@@ -1732,7 +1732,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar (Faik, AskUserQuestion ile):** tam yeniden yazım değil, **katman yaklaşımı** — (1) belgenin/sayfanın başına kod içermeyen "İKİ DAKİKALIK KODSUZ ÖZET" (soru · yöntem · sonuç · "bu ne demek" · "bu ne demek değil"); (2) sonuna bütün terim ve kodları herkesin diliyle açıklayan **SÖZLÜK** (16 madde: önsel, aşkın kaynak, H1–H6, kalem, L, başabaş önseli, ön-kayıt, künye, K-/İ-numarası, kırmızı takım, yanlışlayıcı, Monte Carlo, anlam kilidi, Geç Antik Çağ, kova). Gövde metin **değişmedi**. Kapsam: `13-okur-surumu.md` + web görünümleri (artifact/index/okur-surumu.html). *(Seçenekler sunuldu; "tam sadeleştirme" ve "iki ayrı sayfa" seçilmedi — istenirse ayrı karar olur.)*
 
-**Uygulama:** iki katman iki yüzeye de eklendi; web gezintisine "Özet" ve "Sözlük" bağlantıları, kahraman bölümüne "Kodsuz özet (2 dk)" düğmesi kondu; bayat altbilgi satırı düzeltildi ("kırmızı takım turundan geçti [yazar-içi]; bağımsız okuma davetlidir"). **Sayısal hiçbir şey değişmedi** — katman tamamen editoryaldir.
+**Uygulama:** iki katman iki yüzeye de eklendi; web gezintisine "Özet" ve "Sözlük" bağlantıları, kahraman bölümüne "Kodsuz özet (2 dk)" düğmesi kondu; bayat altbilgi satırı düzeltildi ("kırmızı takım turundan geçti [yazar-içi]; bağımsız okuma davetlidir"). **Sayısal hiçbir şey değişmedi** — katman tamamen editoryaldir. *(Ek, aynı gün: Faik'in takip sorusu üzerine hesaplayıcının giriş metni de aynı ilkeyle netleştirildi — "metnin kaynağı aşkındır" yerine açıkça **"bana göre Kur'an %şu ihtimalle vahiydir"**; "içeriğin yüzde kaçı" değil "iddianın doğruluk ihtimali" olduğu da yazıldı.)*
 
 **Karar veren: Faik (yaklaşım + kapsam seçimi) · uygulayan: Claude.** **Durum:** uygulandı.
 
