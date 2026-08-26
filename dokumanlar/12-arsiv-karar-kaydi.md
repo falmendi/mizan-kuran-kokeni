@@ -1589,6 +1589,27 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (istek ve kapsam); şema ve uygulama Claude.** **Durum:** uygulandı.
 
+## K-064 · 2026-08-26 · **v1 DENETİMİ + OKUR SÜRÜMÜ: eski çalışmanın (GPT diyaloğu) beş yöntem hatası kayda geçti; `13-olasilik-analizi-v2.md` YAZILDI (kırmızı takım bekliyor)**
+
+**Bağlam:** Faik, projenin öncülü olan v1 belgesini ("Kur'an'ın Kökeni ve Olasılık Analizi — Faik & ChatGPT (GPT-5) diyaloğu"; sonucu: insanî üretim ≈ 1/10²³–10³¹, "vahiy modeli en yüksek açıklama gücü") oturuma yükledi; önce arşivin bunu nasıl yanıtlayacağını, ardından "eski çalışmanın doğrusunun" yapılmasını istedi. Seçimler (Faik): üslup **popüler-erişilebilir**, kapsam **tam 12 bölüm**.
+
+**v1 denetiminin özeti** *(tam hâli yeni belgenin EK'inde)*:
+1. **Tek kefeli fiyatlama** — nihai tabloda vahiy satırının olasılığı "—"; olabilirlik oranının paydası hiç kurulmamış.
+2. **Dayanaksız mertebeler** — tek satır (bilimsel sezgi 1/10⁷–10⁹), arşivin 34 kalemlik terazisinin (~10¹) yaklaşık 10⁷ katını taşıyor.
+3. **Bağımlı faktörlerin çarpımı** — dilsel deha / üslup / hafıza-süreklilik aynı olgunun adları; "muhafazakâr üst sınır" iddiasının tersine, çarpım mertebeleri şişirir.
+4. **Tek yönlü tema sayımı** — anlam kilidi, dönem taraması, kontrol korpusu ve simetri testi yok (belirti: Eyüp 36:27-28'in yağmur döngüsü v1'in kendi tablosunda dururken hüküm "tam döngü yalnız Kur'an'da").
+5. **Rakipsiz sınav** — H2+H5 hiç fiyatlanmamış; yerine dört saman adam (komite · geç redaksiyon · dış âlim · kolaj) devrilmiş — ki o dördünün zayıflığında arşiv de hemfikir.
+
+**Olgusal düzeltmeler:** Ṣanʿāʾ minimizasyonu ("küçük bağlaç farkları" ↔ K-018: Uthmânî-olmayan gerçek hat, sure 19 kapsamda) · "%0.02 / %99.8" doğrulanamaz · "Tevrat'ın en eskisi MS 900" (Ölü Deniz yazmaları MÖ 2. yy; v1'in kendi kaynakçasında) · kaynakça triyajı (Luxenberg alanda reddedilmiş; Bucaille/El-Naggar/Moore-Cidde `[APOLOJETİK]`). **Ayakta kalan v1 sezgileri:** korunmuşluk yönü (01 = +0.170 ile doğrulandı) · H3 reddi (arşivde daha güçlü) · radikal H4 reddi · "Tanrı'nın varlığını ölçmez" ilkesi (v1'de sonuç bölümünce ihlal edilmişti; v2 tutarlı uygular).
+
+**Üretilen:** `13-olasilik-analizi-v2.md` — 12 bölüm + EK (v1→v2 karşılaştırması), tamamı K-061 kanonik sayılarıyla; K-063 şemalı frontmatter (`tur: sentez`, `durum: kirmizi-takim-bekliyor`). Belge **yeni iddia içermez** — kaynağı yalnız kanonik arşivdir; yeni araştırma yapılmadı. **İ-08 kapsamı genişletildi:** kırmızı takım geçişi bekleyenler artık 11-EK · 11b · 11c · **13**.
+
+**Senkron:** disk `dokumanlar/` + proje + `yayin/dokumanlar/` üçüne birden; sayaçlar güncellendi (README / HARİTA / CITATION / .zenodo: "64 karar", doküman sayısı 31). v1 dosyasının kendisi arşive **alınmadı** (içeriği EK'te temsil ediliyor); istenirse `temin/` yanında saklanır — karar Faik'te.
+
+**Geri alma:** `13` dosyası üç kopyadan silinir; İ-08 satırı ve sayaçlar geri alınır. Kanonik modele dokunulmadı.
+
+**Karar veren: Faik (istek, üslup, kapsam); denetim ve metin Claude.** **Durum:** uygulandı; kırmızı takım turu açık (İ-08).
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1607,7 +1628,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-21 | K-013'ün "kırılganlık kural artefaktı olabilir" askısı **düştü** (K-025); `03/05/11` derinleştirmesinin önceliği buna göre yeniden değerlendirilmeli | C | yeni |
 | İ-06 | Râzî denetimi: kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | C | sıradaki |
 | İ-07 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) protokole hiç sokulmadı | C | beklemede |
-| İ-08 | 11-EK / 11b / 11c için kırmızı takım geçişi | C | beklemede |
+| İ-08 | 11-EK / 11b / 11c **+ 13 (okur sürümü v2, K-064)** için kırmızı takım geçişi | C | beklemede |
 | İ-13 | Hilali 2017 *The Sanaa Palimpsest* — folyo 22-23'ü kapsıyor mu | C | erişilemedi |
 | İ-14 | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | paywall |
 | İ-15 | el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni yayınlanmamış | C | literatürde yok |
@@ -1662,4 +1683,4 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
 | İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
 
-**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden).
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi).

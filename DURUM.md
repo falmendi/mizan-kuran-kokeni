@@ -8,7 +8,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 
 **Arşiv-geneli sınırlar** (dosya bayrağından bağımsız, `08-10-sentez.md` §6'daki "dürüst liste"): katsayılar duyarlılık parametresidir; 26 kalemin bandı post-hoc ilan edilmiştir (K-011); kaynakçada katsayıya dayanan **34 tam + 1 kısmen `[DOĞRULANMADI]`** kalemi açıktır (İ-17); bir bant-konvansiyonu gerilimi (İ-64) karara bağlanmayı beklemektedir; toplama kuralları olasılık teorisinden türetilmiş değildir (bu yüzden dördü birden raporlanır).
 
-## dokumanlar/ (30)
+## dokumanlar/ (31)
 
 | Dosya | Durum | Not |
 |---|---|---|
@@ -39,7 +39,8 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `11c-yeni-ahit-simetri.md` | 🟥 | Kırmızı takım geçişi bekliyor (İ-08) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **62 karar + açık iş listesi — arşivin omurgası** |
+| `12-arsiv-karar-kaydi.md` | ✅ | **64 karar + açık iş listesi — arşivin omurgası** |
+| `13-olasilik-analizi-v2.md` | 🟥 | Okur sürümü: v1'in (GPT diyaloğu) arşiv temelli yeniden yazımı + denetimi (K-064); kırmızı takım turu görmedi (İ-08) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |
 
