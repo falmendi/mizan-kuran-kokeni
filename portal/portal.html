@@ -18,7 +18,8 @@
   --f-display:"Fraunces",Georgia,serif;
   --f-govde:"Literata",Georgia,serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-  --olcu:68ch;
+  --olcu:76ch;      /* gövde metni */
+  --genis:1000px;   /* tablo, grafik, kart — veri blokları */
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -56,7 +57,7 @@ a{color:inherit}
 /* ── üst çubuk ── */
 .ust{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--zemin) 90%,transparent);
   backdrop-filter:blur(12px);border-bottom:1px solid var(--cizgi)}
-.ust-ic{max-width:1320px;margin:0 auto;padding:0 22px;height:57px;display:flex;align-items:center;gap:6px}
+.ust-ic{max-width:1460px;margin:0 auto;padding:0 26px;height:57px;display:flex;align-items:center;gap:6px}
 .marka{font-family:var(--f-display);font-weight:600;font-size:17.5px;text-decoration:none;
   display:flex;align-items:center;gap:9px;margin-inline-end:14px;flex:none}
 .ust a.bag,.ust button.bag{font:inherit;font-family:var(--f-mono);font-size:12px;letter-spacing:.02em;
@@ -91,10 +92,17 @@ a{color:inherit}
 .menu a small{display:block;color:var(--sonuk);font-size:11.5px;font-family:var(--f-mono)}
 
 /* ── iskelet ── */
-.sayfa{max-width:1320px;margin:0 auto;padding:0 22px}
-.duzen{display:grid;grid-template-columns:66px minmax(0,1fr) minmax(0,236px);gap:40px;padding:40px 0 30px}
+.sayfa{max-width:1460px;margin:0 auto;padding:0 26px}
+.duzen{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,250px);gap:44px;padding:40px 0 30px}
+@media (max-width:1340px) and (min-width:1081px){
+  .duzen{grid-template-columns:58px minmax(0,1fr) minmax(0,206px);gap:28px}
+}
 @media (max-width:1080px){.duzen{grid-template-columns:minmax(0,1fr);gap:0}}
-.icerik{min-width:0;max-width:var(--olcu)}
+.icerik{min-width:0;max-width:var(--genis)}
+/* okunabilir ölçü yalnız metne; veri blokları sütunun tamamını kullanır */
+.icerik>p,.icerik>ul:not(.kisaca),.icerik>ol,.icerik>h1,.icerik>h2,.icerik>h3,
+.icerik>.deck,.icerik>.alt,.icerik>blockquote,.icerik>.kirinti,
+.derin-govde>p,.derin-govde>ul:not(.kunye),.derin-govde>ol,.derin-govde>blockquote{max-width:var(--olcu)}
 
 /* ── terazi rayı ── */
 .ray-ic{position:sticky;top:88px;display:flex;flex-direction:column;align-items:center;gap:10px}
@@ -227,7 +235,8 @@ details.derin>summary em{margin-inline-start:auto;font-style:normal;font-family:
 .kunye .cip{margin-top:2px;flex:none}
 
 /* ── ana sayfa ── */
-.kahraman{padding:56px 0 10px;max-width:var(--olcu)}
+.kahraman{padding:56px 0 10px;max-width:var(--genis)}
+.kahraman h1,.kahraman .deck{max-width:var(--olcu)}
 .kahraman h1{font-size:clamp(33px,5.6vw,54px);line-height:1.06}
 .kase{font-family:var(--f-mono);font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--sonuk)}
 .rozetler{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 0}
@@ -239,7 +248,7 @@ details.derin>summary em{margin-inline-start:auto;font-style:normal;font-family:
   border:1px solid var(--cizgi);border-radius:10px;background:var(--yuzey);display:inline-block}
 .dugme:hover{border-color:var(--cizgi-koyu)}
 .dugme.birincil{background:var(--chrome);color:var(--zemin);border-color:var(--chrome)}
-.eksen{margin:44px 0 0;max-width:var(--olcu)}
+.eksen{margin:44px 0 0;max-width:var(--genis)}
 .eksen svg{width:100%;height:auto;display:block}
 .eksen-not{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);
   font-size:11px;color:var(--sonuk);margin-top:6px;flex-wrap:wrap}
@@ -260,7 +269,7 @@ details.derin>summary em{margin-inline-start:auto;font-style:normal;font-family:
 .model .ad{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;color:var(--sonuk)}
 .model h4{font-size:16px;margin:6px 0 8px;font-weight:600;line-height:1.3}
 .model p{font-size:13px;color:var(--sonuk);margin:0;line-height:1.55}
-.serit{border:1px solid var(--cizgi);border-radius:14px;background:var(--yuzey2);margin:56px 0;padding:30px 26px}
+.serit{border:1px solid var(--cizgi);border-radius:14px;background:var(--yuzey2);margin:56px 0;padding:32px 30px;max-width:var(--genis)}
 .serit .ic{max-width:var(--olcu)}
 @media (max-width:640px){.serit{padding:22px 18px}}
 
@@ -307,7 +316,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 
 /* ── ayak ── */
 .ayak{border-top:1px solid var(--cizgi);margin-top:70px;padding:34px 0 60px;background:var(--yuzey2)}
-.ayak .ic{max-width:1320px;margin:0 auto;padding:0 22px;font-size:13px;color:var(--sonuk);line-height:1.65}
+.ayak .ic{max-width:1460px;margin:0 auto;padding:0 26px;font-size:13px;color:var(--sonuk);line-height:1.65}
 .ayak p{margin:0 0 8px}
 .ayak strong{color:var(--murekkep)}
 
