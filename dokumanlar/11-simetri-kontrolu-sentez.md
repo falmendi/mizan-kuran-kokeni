@@ -1,3 +1,13 @@
+---
+title: "11 · Simetri Kontrolü — Sentez ve Model Etkisi"
+proje: kuran-analizi
+bolum: "11"
+tur: sentez
+durum: hazir
+tags: [kume-11, simetri]
+frontmatter-karari: K-063
+---
+
 # 11 · Simetri Kontrolü — Sentez ve Model Etkisi
 
 **Durum:** kapandı. 09 numaralı bloğun "en kritik açık uç #4"ü (karşılaştırmalı kontrol yapılmadı) **giderildi**.

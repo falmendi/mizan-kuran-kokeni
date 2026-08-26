@@ -1,3 +1,14 @@
+---
+title: "08 / 10 · SENTEZ — Nihai Hesap ve Alternatif İnsanî Senaryolar"
+proje: kuran-analizi
+bolum: "08-10"
+tur: sentez
+durum: hazir
+tags: [sentez, model]
+aliases: ["sentez", "nihai hesap"]
+frontmatter-karari: K-063
+---
+
 # 08 / 10 · SENTEZ — Nihai Hesap ve Alternatif İnsanî Senaryolar
 
 **Tarih:** 2026-08-26 (rev. 3, **K-061**) · **Durum:** altı küme kapalı; 12c bağımsız denetimi yapıldı, D-01/D-02 kararları uygulandı

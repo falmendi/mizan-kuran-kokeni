@@ -1,3 +1,13 @@
+---
+title: "EK · Dye'ın Kendi Metni — LCdH I, s. 769-778"
+proje: kuran-analizi
+bolum: "03-05-11"
+tur: birincil-kaynak
+durum: hazir
+tags: [kume-03-05-11, dye]
+frontmatter-karari: K-063
+---
+
 # EK · Dye'ın Kendi Metni — LCdH I, s. 769-778
 **Kaynak:** Faik'in kütüphane taraması. Birincil metin okundu. **"Rakibin özetinden alıntı" ihlali kapandı.**
 

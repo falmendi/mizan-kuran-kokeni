@@ -1,3 +1,13 @@
+---
+title: "04c · Sayısal ve Analiz Betikleri — tam arşiv"
+proje: kuran-analizi
+bolum: "04"
+tur: veri
+durum: hazir
+tags: [kume-04, sayisal]
+frontmatter-karari: K-063
+---
+
 # 04c · Sayısal ve Analiz Betikleri — tam arşiv
 **Amaç:** oturum konteyneri geçicidir; bu dosya bütün analiz betiklerini kalıcı olarak taşır.
 Betikler ayrıca `Downloads/quran/analiz-arsivi/betikler/` altında çalıştırılabilir hâlde duruyor.

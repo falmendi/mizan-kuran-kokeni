@@ -1,3 +1,13 @@
+---
+title: "01-C · Imbert 2000 — \"Le Coran dans les graffiti\""
+proje: kuran-analizi
+bolum: "01"
+tur: birincil-kaynak
+durum: hazir
+tags: [kume-01, grafiti]
+frontmatter-karari: K-063
+---
+
 # 01-C · Imbert 2000 — "Le Coran dans les graffiti"
 **Künye:** Frédéric Imbert, "Le Coran dans les graffiti des deux premiers siècles de l'Hégire", *Arabica* XLVII (Brill, Leiden, 2000): **381-390**.
 **Kaynak:** Faik tarafından sağlandı. Tam metin okundu.

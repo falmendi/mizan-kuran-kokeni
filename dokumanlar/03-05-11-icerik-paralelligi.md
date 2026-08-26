@@ -1,3 +1,14 @@
+---
+title: "03 · 05 · 11 — İçerik Paralelliği (ham veri + tasnif)"
+proje: kuran-analizi
+bolum: "03-05-11"
+tur: envanter
+durum: hazir
+tags: [kume-03-05-11, paralellik]
+aliases: ["içerik paralelliği", "paralellik envanteri"]
+frontmatter-karari: K-063
+---
+
 # 03 · 05 · 11 — İçerik Paralelliği (ham veri + tasnif)
 **Durum:** dört hatta tarama tamamlandı, dört kovaya tasnif edildi. Karar aşaması ortak.
 **Tarama:** Süryani bağlam · apokrif/midraşik paralellikler · provenans tartışması · ters yön (sapmalar)

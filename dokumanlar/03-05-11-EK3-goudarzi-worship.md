@@ -1,3 +1,13 @@
+---
+title: "03/05/11 · EK-3 — Goudarzi \"Worship (dīn)\" BİRİNCİL OKUMA (temin #3 · İ-34) + *Non Sola Scriptura* böl. 2/15 kimliklendirmesi"
+proje: kuran-analizi
+bolum: "03-05-11"
+tur: birincil-kaynak
+durum: hazir
+tags: [kume-03-05-11, goudarzi]
+frontmatter-karari: K-063
+---
+
 # 03/05/11 · EK-3 — Goudarzi "Worship (dīn)" BİRİNCİL OKUMA (temin #3 · İ-34) + *Non Sola Scriptura* böl. 2/15 kimliklendirmesi
 
 **Tarih:** 2026-08-26 · **Karar bağı:** K-051 · **Okuyan:** Claude (üç belge de baştan sona birinci elden)

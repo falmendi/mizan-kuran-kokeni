@@ -1,3 +1,13 @@
+---
+title: "01 · Ham Veri — Metin Tarihi ve Erken Tanıklar"
+proje: kuran-analizi
+bolum: "01"
+tur: envanter
+durum: hazir
+tags: [kume-01, metin-tarihi]
+frontmatter-karari: K-063
+---
+
 # 01 · Ham Veri — Metin Tarihi ve Erken Tanıklar
 **Durum:** tarama tamamlandı, hüküm verilmedi. Karar aşaması Faik ile ortak.
 **Tarama tarihi:** 24 Ağustos 2026 · 4 paralel blok · ~290 kaynak erişimi

@@ -1,3 +1,13 @@
+---
+title: "03b · Almanca ve Fransızca Literatür Taraması — `03/05/11`"
+proje: kuran-analizi
+bolum: "03-05-11"
+tur: tarama
+durum: hazir
+tags: [kume-03-05-11, tarama]
+frontmatter-karari: K-063
+---
+
 # 03b · Almanca ve Fransızca Literatür Taraması — `03/05/11`
 
 **Tarih:** 2026-08-25 · **Kapsam:** dosyanın E maddesindeki açık ucun kapatılması

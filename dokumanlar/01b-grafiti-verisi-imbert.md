@@ -1,3 +1,13 @@
+---
+title: "01-B · Grafiti Verisi — Imbert (REMMM 2011 + CRAI 2013)"
+proje: kuran-analizi
+bolum: "01"
+tur: veri
+durum: hazir
+tags: [kume-01, grafiti]
+frontmatter-karari: K-063
+---
+
 # 01-B · Grafiti Verisi — Imbert (REMMM 2011 + CRAI 2013)
 **Kaynak:** Faik tarafından sağlandı (açık erişim PDF). Tam metin okundu.
 **Künye 1:** Frédéric Imbert, "L'Islam des pierres : l'expression de la foi dans les graffiti arabes des premiers siècles", *REMMM* 129 (2011): 57-78. DOI 10.4000/remmm.7067

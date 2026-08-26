@@ -1,3 +1,13 @@
+---
+title: "01 · EK-D — Little 2025 Part 1 BİRİNCİL OKUMA (İ-52)"
+proje: kuran-analizi
+bolum: "01"
+tur: birincil-kaynak
+durum: hazir
+tags: [kume-01]
+frontmatter-karari: K-063
+---
+
 # 01 · EK-D — Little 2025 Part 1 BİRİNCİL OKUMA (İ-52)
 
 **Tarih:** 2026-08-26 · **Karar bağı:** K-050 · **Okuyan:** Claude (gövde metni tam, birinci elden; kaynakça hariç)

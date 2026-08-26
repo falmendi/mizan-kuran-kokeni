@@ -1,3 +1,13 @@
+---
+title: "DÖNEM TARAMASI — (b) Koşulu: \"Bu bilgi metnin yazıldığı dönemde çevrede zaten mevcut muydu?\""
+proje: kuran-analizi
+bolum: "11"
+tur: tarama
+durum: hazir
+tags: [kume-11, tarama]
+frontmatter-karari: K-063
+---
+
 I have the material I need. Writing up the findings.
 
 # DÖNEM TARAMASI — (b) Koşulu: "Bu bilgi metnin yazıldığı dönemde çevrede zaten mevcut muydu?"

@@ -1,3 +1,13 @@
+---
+title: "04-B · Dilsel Yapı"
+proje: kuran-analizi
+bolum: "04"
+tur: envanter
+durum: hazir
+tags: [kume-04, dil]
+frontmatter-karari: K-063
+---
+
 # 04-B · Dilsel Yapı
 **Durum:** iki hatta tarama + kendi stilometrik ölçümümüz. Karar aşaması ortak.
 

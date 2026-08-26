@@ -1,3 +1,13 @@
+---
+title: "A · TOMMASO TESEI"
+proje: kuran-analizi
+bolum: "11"
+tur: birincil-kaynak
+durum: hazir
+tags: [kume-11, tesei, kathisma]
+frontmatter-karari: K-063
+---
+
 Research complete on all three fronts. Here are the findings.
 
 ---

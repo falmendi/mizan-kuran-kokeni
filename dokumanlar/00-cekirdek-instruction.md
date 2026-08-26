@@ -1,3 +1,14 @@
+---
+title: "Kur'an Analizi — Ortak Çalışma Sözleşmesi (v2.0)"
+proje: kuran-analizi
+bolum: "00"
+tur: yontem
+durum: hazir
+tags: [yontem, sozlesme]
+aliases: ["çekirdek instruction", "çalışma sözleşmesi"]
+frontmatter-karari: K-063
+---
+
 # Kur'an Analizi — Ortak Çalışma Sözleşmesi (v2.0)
 
 > Proje ayarlarındaki **Instructions** alanına yapıştırılır. İşletim protokolü: `claude/00-yontem-el-kitabi.md`.

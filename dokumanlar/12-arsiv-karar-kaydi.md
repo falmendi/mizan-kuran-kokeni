@@ -1,3 +1,14 @@
+---
+title: "12 · Arşiv — Karar ve Katsayı Kaydı"
+proje: kuran-analizi
+bolum: "12"
+tur: karar-defteri
+durum: hazir
+tags: [karar-defteri]
+aliases: ["karar defteri", "K kayıtları", "açık iş listesi"]
+frontmatter-karari: K-063
+---
+
 # 12 · Arşiv — Karar ve Katsayı Kaydı
 
 Her karar: tarih · içerik · gerekçe · kim verdi. Gerekçesiz katsayı değişikliği yapılamaz.
@@ -1562,6 +1573,22 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (lisans · zamanlama · kimlik-askısı); uygulama Claude.** **Durum:** paket kuruluyor; insan-adımları İ-65'te.
 
+## K-063 · 2026-08-26 · **METADATA STANDARDI: 29 dokümana YAML frontmatter + HARİTA.md (Obsidian/PKM uyumu) — ÖN-KAYIT DOSYASI MUAF**
+
+**Bağlam:** Faik dokümanların Obsidian benzeri bilgi-yönetimi uygulamalarında kullanımı için başlık metadata'sı istedi ("keşke headlerini yapsaydık"); önerilen kapsamı ("Frontmatter + HARİTA.md") onayladı.
+
+**Karar:**
+1. `dokumanlar/`daki 30 dosyadan **29**'una YAML frontmatter eklendi. Şema: `title` (dosyanın ilk başlığından) · `proje: kuran-analizi` · `bolum` · `tur` (sözlük: yontem · envanter · veri · birincil-kaynak · tarama · kirmizi-takim · sentez · model · karar-defteri · kaynakca · denetim) · `durum` (**DURUM.md bayraklarıyla birebir:** hazir / kirmizi-takim-bekliyor) · `tags` · seçili dosyalarda `aliases` · köken damgası `frontmatter-karari: K-063`.
+2. **`04-sayisal-on-kayit.md` MUAF:** ön-kayıt dosyasının "kayıttan beri değişmedi" bütünlüğü bir metadata başlığına feda edilmez; dosyaya hiçbir bayt dokunulmadı (doğrulama: karşılaştırmalı özet, uygulama kaydında).
+3. **`HARİTA.md`** (dizin notu / MOC) eklendi — **standart göreli markdown bağlantılarıyla** (wikilink değil; GitHub ve Obsidian'da aynı anda çözülür). Konum: disk kökü + `yayin/` kökü. **Projeye YÜKLENMEZ** — göreli bağlantıları düz proje yapısında çözülmez (00-ARSIV emsali).
+4. **Gövde metinlerine dokunulmadı** — frontmatter salt ekleme, geri alınabilir. "Yayın kopyası = kanonik kopya" korunur: disk `dokumanlar/` + proje + `yayin/dokumanlar/` **üçü birlikte** güncellendi; `yayin/` deposuna yeni commit atıldı.
+
+**Gerekçe:** metadata katmanı okuma/gezinme araçlarını (özellik panelleri, graf görünümü, Dataview türü sorgular) arşivin kendi disiplinine bağlar — `durum` alanı DURUM.md bayraklarının dosya-içi aynasıdır; ayrı bir doğruluk kaynağı yaratmaz (K-020 ruhu: bayrakların kaynağı DURUM.md kalır, çelişkide o esastır).
+
+**Geri alma:** her dosyanın başındaki ilk `---` bloğu silinir; gövde değişmediği için başka iz yok. HARİTA.md silinir.
+
+**Karar veren: Faik (istek ve kapsam); şema ve uygulama Claude.** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1635,4 +1662,4 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
 | İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
 
-**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya.
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden).

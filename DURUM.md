@@ -1,6 +1,6 @@
 # DURUM MANİFESTİ — v0.9 (2026-08-26)
 
-Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yayına-hazırlık durumu aşağıdadır. Bayraklar:
+Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yayına-hazırlık durumu aşağıdadır. Dokümanlar (ön-kayıt dosyası hariç) K-063 gereği YAML frontmatter taşır; her dosyanın `durum` alanı **bu manifestin aynasıdır, çelişkide bu manifest esastır**. Dizin notu: `HARITA.md`. Bayraklar:
 
 - ✅ **HAZIR** — içerik güncel, K-061 sayılarıyla tutarlı, bilinen bayatlık yok.
 - 🟥 **KIRMIZI-TAKIM-BEKLİYOR** — içerik çalışır durumda ama düşmanca okuma turundan (kırmızı takım) geçmedi; yayına-hazır SAYILMAZ, ham çalışma dosyası olarak okuyunuz (İ-08).

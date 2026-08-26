@@ -1,3 +1,13 @@
+---
+title: "09 · Bilimsel ve Gözlemsel Temalar — A: EMBRİYOLOJİ"
+proje: kuran-analizi
+bolum: "09"
+tur: envanter
+durum: hazir
+tags: [kume-09, embriyoloji, anlam-kilidi]
+frontmatter-karari: K-063
+---
+
 # 09 · Bilimsel ve Gözlemsel Temalar — A: EMBRİYOLOJİ
 **Durum:** anlam kilidi + dönem taraması tamamlandı. **Blok EKSİK** — diğer iddialar (51:47, 57:25, 21:30, 55:19-20, 78:7) henüz incelenmedi. `L₀₉` **geçici**.
 

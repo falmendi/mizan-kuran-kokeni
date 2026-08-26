@@ -1,3 +1,14 @@
+---
+title: "Yöntem El Kitabı — Kur'an Analizi (v1.0)"
+proje: kuran-analizi
+bolum: "00"
+tur: yontem
+durum: hazir
+tags: [yontem, el-kitabi]
+aliases: ["El Kitabı"]
+frontmatter-karari: K-063
+---
+
 # Yöntem El Kitabı — Kur'an Analizi (v1.0)
 
 Çekirdek Yönerge'nin işletim protokolüdür. Yönerge *ne yapılacağını*, bu el kitabı *nasıl yapılacağını* tanımlar. Çelişki hâlinde Çekirdek Yönerge geçerlidir.

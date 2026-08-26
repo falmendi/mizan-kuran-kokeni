@@ -1,3 +1,14 @@
+---
+title: "12c · Bağımsız Denetim Raporu — 2026-08-26"
+proje: kuran-analizi
+bolum: "12"
+tur: denetim
+durum: hazir
+tags: [denetim]
+aliases: ["bağımsız denetim", "12c"]
+frontmatter-karari: K-063
+---
+
 # 12c · Bağımsız Denetim Raporu — 2026-08-26
 
 **Denetleyen:** Arşivden okuyan YENİ oturum (K-046/K-059'un öngördüğü denetim; önceki oturumlarla hiçbir teması olmadı — soru sorulması denendi, erişilebilir oturum yoktu; bulguların tamamı arşiv + betiklerden bağımsız üretildi).

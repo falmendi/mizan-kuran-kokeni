@@ -1,3 +1,13 @@
+---
+title: "06 · 07 — Hz. Muhammed'in Tarihsel İmkânları ve Olağanüstü Deha Modeli"
+proje: kuran-analizi
+bolum: "06-07"
+tur: envanter
+durum: hazir
+tags: [kume-06-07, biyografi]
+frontmatter-karari: K-063
+---
+
 # 06 · 07 — Hz. Muhammed'in Tarihsel İmkânları ve Olağanüstü Deha Modeli
 **Durum:** iki hatta tarama tamamlandı (ümmî + okuryazarlık; H5 savunusu + itirazlar). Karar aşaması ortak.
 

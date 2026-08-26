@@ -1,3 +1,13 @@
+---
+title: "11b — Tanah'ta Karşı-Yön Ayetler: Kozmoloji ve Biyoloji"
+proje: kuran-analizi
+bolum: "11"
+tur: envanter
+durum: kirmizi-takim-bekliyor
+tags: [kume-11, tanah]
+frontmatter-karari: K-063
+---
+
 # 11b — Tanah'ta Karşı-Yön Ayetler: Kozmoloji ve Biyoloji
 
 **Amaç.** Simetri şartı. Kur'an tarafında "bilimsel mucize" iddialarını altı adımlı anlam kilidi protokolüyle incelerken karşı-yön ayetleri de aynı titizlikle saydık. Aynı çift yönlü testi İbranice Kutsal Kitap'a uyguluyoruz. Bu belge **yalnızca karşı-yön** ayetlerini kapsar: Tanah'ta modern bilime ters okunabilecek kozmoloji/biyoloji ifadeleri.

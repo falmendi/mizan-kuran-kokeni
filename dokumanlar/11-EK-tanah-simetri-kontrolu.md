@@ -1,3 +1,13 @@
+---
+title: "11-EK · Simetri Kontrolü — Anlam Kilidi Protokolünün İbranice Kutsal Kitap'a Uygulanması"
+proje: kuran-analizi
+bolum: "11"
+tur: envanter
+durum: kirmizi-takim-bekliyor
+tags: [kume-11, simetri, tanah]
+frontmatter-karari: K-063
+---
+
 # 11-EK · Simetri Kontrolü — Anlam Kilidi Protokolünün İbranice Kutsal Kitap'a Uygulanması
 
 > **Amaç.** Bu belge Tanah'ı çürütmeyi değil, 09 ve 02 numaralı bölümlerde Kur'an'a uyguladığımız altı adımlı anlam kilidi protokolünün **yön-bağımsız** olduğunu göstermeyi hedefler. Yöntem El Kitabı §4'ün "simetri kuralı" gereğidir: *metnin lehine olan örneği elerken kullanılan sertlik, ikinci metne de aynen uygulanır.*

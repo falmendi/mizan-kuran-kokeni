@@ -1,3 +1,14 @@
+---
+title: "08-ÖN · Konsolide Model Durumu ve Bant Ön-Kaydı"
+proje: kuran-analizi
+bolum: "08"
+tur: model
+durum: hazir
+tags: [model, kalem-tablosu]
+aliases: ["model durumu", "kalem tablosu"]
+frontmatter-karari: K-063
+---
+
 # 08-ÖN · Konsolide Model Durumu ve Bant Ön-Kaydı
 
 **Amaç:** Bu dosya, modelin **tek devir noktasıdır**. Altı kümenin bütün kalemleri, katsayıları, belirsizlik bantları, kanıt dereceleri ve gerekçeleri burada. Bir oturum kapanırsa yeni oturum **yalnızca bu dosyayı** okuyup kaldığı yerden devam edebilir.

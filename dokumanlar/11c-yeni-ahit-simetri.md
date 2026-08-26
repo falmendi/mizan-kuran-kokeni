@@ -1,3 +1,13 @@
+---
+title: "11-C · Yeni Ahit — Anlam Kilidi Simetri Kontrolü"
+proje: kuran-analizi
+bolum: "11"
+tur: envanter
+durum: kirmizi-takim-bekliyor
+tags: [kume-11, yeni-ahit]
+frontmatter-karari: K-063
+---
+
 # 11-C · Yeni Ahit — Anlam Kilidi Simetri Kontrolü
 
 **Durum:** kapandı. **Kova A = 0, Kova A′ = 0.**

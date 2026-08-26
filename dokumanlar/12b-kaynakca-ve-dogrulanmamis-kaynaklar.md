@@ -1,3 +1,14 @@
+---
+title: "12b · Kaynakça ve Doğrulanmamış Kaynaklar Listesi"
+proje: kuran-analizi
+bolum: "12"
+tur: kaynakca
+durum: hazir
+tags: [kaynakca, dogrulama]
+aliases: ["kaynakça"]
+frontmatter-karari: K-063
+---
+
 # 12b · Kaynakça ve Doğrulanmamış Kaynaklar Listesi
 **Derleme tarihi:** 2026-08-25
 **Yöntem:** 22 proje dosyasından mekanik derleme. **Hiçbir künye tamamlanmadı, düzeltilmedi veya eklenmedi.** Eksik künyeler `[künye eksik]` diye işaretli.

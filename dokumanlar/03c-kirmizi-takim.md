@@ -1,3 +1,13 @@
+---
+title: "03c · Kırmızı Takım Raporu — `03/05/11` kümesi"
+proje: kuran-analizi
+bolum: "03-05-11"
+tur: kirmizi-takim
+durum: hazir
+tags: [kume-03-05-11, kirmizi-takim]
+frontmatter-karari: K-063
+---
+
 # 03c · Kırmızı Takım Raporu — `03/05/11` kümesi
 
 **Tarih:** 2026-08-25 · **Kapsam:** K-009'un tespit ettiği tek kırılganlık noktası
