@@ -1,0 +1,1638 @@
+# 12 · Arşiv — Karar ve Katsayı Kaydı
+
+Her karar: tarih · içerik · gerekçe · kim verdi. Gerekçesiz katsayı değişikliği yapılamaz.
+
+---
+
+## K-001 · 2026-08-24 · L₀₁ katsayısı sabitlendi
+**Karar:** `L₀₁ = +0.10 [0.00, +0.25]` — küme: *01 metin aktarımı*.
+**Gerekçe:** Korunmuşluk ve aktarım verisi **kökene dair değil, aktarıma dair** veridir. Titizlikle aktarılmış herhangi bir telif eser (H1–H5) de aynı el yazması profilini üretirdi; dolayısıyla veri H6 ile doğal modeller arasında neredeyse hiç ayrım yapmaz. Buna karşılık **H4'ü (kolektif üretim + geç redaksiyon) ciddi biçimde zayıflatır** — van Putten'in ortak imlâ argümanı (B1) ve Sidky'nin dört ata kodeks stemması (B2) tek bir erken yazılı arketip gerektirir.
+**Not:** Pozitif işaret H6'dan değil, H4'ün elenmesinden geliyor. Bu ayrım bölüm metninde açıkça yazılacak.
+**Karar veren:** Faik (öneri: Claude). **Durum:** kabul.
+
+## K-002 · 2026-08-24 · Ağırlık merkezi 03/05/11'e kaydırıldı
+**Karar:** Sıralama değişti. Ana eksen artık "metin ne zaman kapandı?" değil, **"içerik nereden geldi?"**
+**Gerekçe:** Alanın kendisi 2015 sonrası bu eksene kaydı (Sinai *JIQSA* 9/1 2024, Dye'a cevap). Geç-tarihleme kanadının bugünkü en güçlü hâli Shoemaker değil **Dye**'dır: Kur'an'da yoğun Hıristiyan gelenek kesişmeleri var, ancak İslam öncesi Hicaz'da örgütlü Hıristiyan cemaate dair arkeolojik kanıt yok. Bu argüman, erken kapanış kabul edilse **bile** ayakta kalır — dolayısıyla projenin gerçek yükü 03/05/11'dedir.
+**Yeni sıra:** 01 (kapandı, düşük ağırlık) → **03 · 05 · 11** (ana blok) → 06/07 → 04 → 09/02 → 08/10 → 12 sürekli.
+**Karar veren:** Faik (öneri: Claude). **Durum:** kabul.
+
+## K-003 · 2026-08-24 · Yöntem itirazı kaydı (Claude hatası)
+İlk brief'te Marx & Jocham radyokarbon **eleştirmeni** sanıldı. Yanlış: ikisi de Corpus Coranicum'un uygulayıcısı ve yöntemin savunucusu. Eleştirel kanat: Shoemaker (kitap), al-Sarhan (basın), Nongbri (yöntem düzeyi, Kur'an'a özgü değil). Düzeltildi.
+
+
+## K-004 · 2026-08-25 · Küme `03/05/11` genel toplama yanlış girmiş — düzeltildi
+**Karar:** `L₀₃₋₀₅₋₁₁` genel toplamda **−0.500 → −0.395**.
+**Gerekçe:** Bölüm dosyası küme değerini doğru hesaplamıştı (yedi kalem, korelasyon indirimi uygulanmış → −0.395). Ancak `06-07-biyografik-imkanlar.md`'deki "güncel toplam" tablosundan itibaren küme, **baskın kalemin ham değeriyle** (−0.50) toplama girmiş ve hata sonraki her toplamı taşımış. Gerekçesi kayıtsız katsayı değişikliği olduğu için El Kitabı §8'e aykırıydı.
+**Etki:** toplam +0.105. **Bulan:** Claude (11 numaralı simetri kontrolü sırasında). **Durum:** düzeltildi.
+
+## K-005 · 2026-08-25 · `L₀₉` kalemi "Bucaille/Moore + yöntemsel asimetri" sıfırlandı
+**Karar:** Kalem **−0.10 → 0.00**; küme `L₀₉ = −0.45 → −0.42`.
+**Gerekçe:** (a) **Taban oran** — 11c, Hristiyan apolojetik literatüründe birebir aynı patolojiyi belgeledi (taranan YA envanterinin 8'i Kova D; Vahiy 4:11'in "protein mi DNA mı" sorusuna delil gösterilmesi dahil). Apolojetik özensizlik tür-geneldir, `LR ≈ 1`. (b) **Çift sayım** — kalemin "klasik tefsire seçmeli başvuru" ayağı, aynı tablodaki −0.30 kozmoloji kalemiyle aynı olguyu ölçüyor.
+**Yön notu:** Bu düzeltme sonucu **H1 lehine** hareket ettirir, yani Claude'un kendi önceki bulgusunun aleyhinedir.
+**KARAR VEREN: Claude (Faik'in devriyle).** 2026-08-25'te Faik "sen neyi doğru buluyorsan o" diyerek bu kararı devretti. **Bu katsayı Faik'in onayıyla değil, Claude'un takdiriyle konmuştur** — sonradan denetleyen için kayda geçirilmiştir. Belirleyici gerekçe **(b) çift sayım**dır; (a) taban oran destekleyicidir, tek başına dayanak yapılmamıştır.
+**Durum:** uygulandı.
+
+## K-006 · 2026-08-25 · Düşmanca kalibrasyon testi bozuktu — yön düzeltildi
+**Karar:** El Kitabı §8.6 uygulaması düzeltildi. Sonuç negatifse (H1 aleyhine) düşmanca yön **H1 lehinedir**.
+**Gerekçe:** Test şimdiye kadar her kalemi H1 **aleyhine** gererek koşturulmuştu (−3.28) — zaten negatif bir sonucu daha negatif yapıp "işaret korundu" demek hiçbir şey sınamaz.
+**Yeni sonuç:** bandı kayıtlı kalemler H1'e en elverişli uca çekildiğinde toplam **−0.290**; işaret korunuyor → **SAĞLAM**. Ancak marj sanıldığından dar: başabaş önsel %87.5'ten **%66.1'e** iniyor.
+**Zorunlu iş:** kalemlerin çoğunda belirsizlik bandı ön-kayda alınmamış (yalnız 5 kalemde var). Testin tam koşulabilmesi için **her kalemin bandı ilan edilmelidir** → 08/10 bloğuna geçti.
+**Bulan:** Claude. **Durum:** düzeltildi.
+
+## K-007 · 2026-08-25 · Claude'un geri çektiği iddia
+Bu turda önce "blok 09'un kalemleri −0.50 toplanıyor ama −0.45 yazılmış, aritmetik kayma var" denildi. **Yanlıştı** — tablo eksik okunmuştu; iki ayrı −0.30 kalemi var (embriyoloji + kozmoloji). Ham toplam −0.80, korelasyon indirimiyle −0.45. **Blok 09'un hesabı baştan doğruydu.** İddia geri çekildi ve kayda geçirildi.
+
+## K-008 · 2026-08-25 · Simetri kontrolü kapandı — puanlanmayan asimetri kaydı
+**Karar:** 09'un açık ucu #4 (karşılaştırmalı kontrol) kapatıldı. Kova A üç metinde de **boş**; protokolün ayırt etme gücü Tanah'ta 4 kalemin Kova A′'ya girmesiyle **kanıtlandı**.
+**Puanlanmayan kalem:** Tanah'ta 4 Kova A′, Kur'an'da 0 — ham hâliyle H1 lehine bir asimetri. Üç gerekçeyle **puanlanmadı**: (1) tür ve hacim normalize edilemiyor (Lev. 11 diyet taksonomisi ve Yar. 30 hayvan yetiştirmenin Kur'an'da karşılığı yok); (2) kalan iki kalemin Kur'an muadili zaten −0.30 kozmoloji kaleminin içinde (çift sayım); (3) H5 bu asimetriyi zaten öngörüyor (7. yy Yakın Doğu'sunda Ptolemaios Süryanice dolaşımda). **Kalem silinmedi; normalize edilebilir bir ölçüt bulunursa yeniden açılacak.**
+**Yeni model durumu:** toplam **L = −0.845**, `BF_eff = 0.143`, **başabaş önsel %87.5**.
+**Durum:** kabul için Faik'e sunuldu.
+
+## K-009 · 2026-08-25 · Sağlamlık hükmü düzeltildi: "SAĞLAM" → **"KOŞULLU SAĞLAM"**
+**Karar:** K-006'daki "düşmanca kalibrasyon −0.290 → SAĞLAM" hükmü **eksikti** ve düzeltildi.
+**Gerekçe:** O test yalnızca bandı önceden kayıtlı **5 kalemi** uca çekiyordu. İ-05 kapsamında 31 kalemin hepsi bantlandığında tablo değişiyor. Ayrıca ilk bant kuralım hatalıydı — bandı yalnızca *genişlik* olarak tanımlamıştım, o zaman C dereceli zayıf bir kalem +0.45 taşıyabiliyordu. Derece artık **büyüklük tavanını da** belirliyor (C için |L| ≤ 0.15).
+**Yeni üç katmanlı hüküm:**
+1. **Gürültüye karşı sağlam** — Monte Carlo (n=200.000, bantlar içinde bağımsız): `P(işaret döner) = %2.7`; başabaş önsel %5-95 aralığı [%58.6, %97.4].
+2. **Sistematik eğilime karşı sağlam** — işaretin dönmesi için 31 kalemin **hepsinde aynı yönde bandın %50'si kadar** sapma gerekiyor (`b* ≈ 0.50`).
+3. **Tek kırılganlık noktası: `03/05/11`.** Bu küme tek başına H1 ucuna çekildiğinde toplam **+0.240** → işaret döner. Diğer beş kümenin hiçbiri bunu yapamıyor.
+**Doğrudan sonucu:** kalan araştırma emeğinin ağırlığı `03/05/11`'e verilmelidir — K-002'nin öngörüsü sayısal olarak doğrulandı.
+**Bulan:** Claude. **Durum:** kabul (K-004/006/009 hata ve yöntem düzeltmesidir, yorum kararı değildir; Faik itiraz etmedi).
+
+## K-010 · 2026-08-25 · ρ (korelasyon indirimi) duyarlılığı — `01b` uyarısı kapandı
+**Uyarı:** `01b` §6, ρ=0.3'ün küme içindeki **karşıt** kanıtı da bastırdığını kaydetmiş ve arşive yöntem uyarısı istemişti. Uyarı o zaman kaydedilmemiş; şimdi kaydediliyor ve **test ediliyor.**
+**Sonuç:** ρ ∈ {0.00, 0.15, 0.30, 0.50, 1.00} için toplam L = {−0.800, −0.823, −0.845, −0.875, −0.950}; başabaş önsel %86.3–%89.9. **ρ seçimi sonucu neredeyse hiç etkilemiyor.** Uyarı kayda değerdi, sonucu tehdit etmiyor. **Kapandı.**
+
+## K-011 · 2026-08-25 · Bant ön-kaydı post-hoc yapıldı — kusur kaydı
+26 kalemin bandı **sonuç görüldükten sonra** ilan edildi. Ön-kayıt disiplininin ihlalidir. Tek hafifletici, bantların elle değil **kanıt derecesinden mekanik bir kuralla** türetilmiş olmasıdır — ama bu, kuralın sonuca bakılarak seçilmediğini garanti etmez. **Bundan sonraki her yeni kalemin bandı, katsayısıyla aynı anda ve veriyi görmeden ilan edilecektir.**
+
+## K-012 · 2026-08-25 · **K-004 GERİ ALINDI — Claude'un hatası**
+**Karar:** K-004 iptal. `L₀₃₋₀₅₋₁₁` genel toplamda **−0.395 değil −0.500**.
+**Ne oldu:** K-004'te "küme, baskın kalemin ham değeriyle toplama girmiş; korelasyon indirimi atlanmış" dedim ve **"hesap hatası düzeltmesi — tartışmaya açık değil"** notunu düştüm. **Teşhis yanlıştı.** `03-05-11-EK-dye-birincil.md` §7, Dye'ın birincil metni okunduktan sonra üç kalemi **gerekçesiyle** revize etmiş (Dye provenans −0.30→−0.45; epigrafik sessizlik +0.25→+0.10; Sinai karşı-hücumu +0.20→+0.15) ve kendi sonucunu açıkça yazmış: `L₀₃₋₀₅₋₁₁ = −0.50 (önce −0.395)`.
+**Doğrulama:** EK değerleriyle `kume_L` = −0.5000. Diğer altı kalemin toplamı tesadüfen tam 0.00 olduğu için küme değeri baskın kalemin ham değerine eşit çıkıyor — **beni yanıltan buydu.**
+**Kök neden:** Kümenin ana dosyasına (`03-05-11-icerik-paralelligi.md`, 19:55) bakıp EK dosyasını (21:08) görmeden hüküm verdim. Sonraki dosya bir öncekini revize etmişti.
+**Ağırlaştırıcı:** Değişikliği Faik'e "tartışmaya açık değil" diye sundum. Bir hata düzeltmesi olduğundan emin olmadan bu ifadeyi kullanmak, denetimi caydırdığı için ayrıca kaydediliyor. **Bundan sonra hiçbir katsayı değişikliği, o kaleme dokunan BÜTÜN dosyalar tarih sırasıyla okunmadan "hata düzeltmesi" ilan edilmeyecek.**
+**Bulan:** kırmızı takım (`03c-kirmizi-takim.md` §0.1). **Durum:** geri alındı.
+
+## K-013 · 2026-08-25 · Toplama kuralı süreksiz — K-009 hükmü askıya alındı
+**Bulgu:** `L_küme = L_baskın + ρ·Σ(diğerleri)` kuralında baskın kalem `max|L|` ile seçildiği için kural **süreksizdir**: iki kalem baskınlık rolünü değiş tokuş ettiğinde küme değeri sıçrıyor. Ayrıca **yapısal işaret kilidi** var — baskın −0.50 iken diğer altı kalemin işareti çevirmesi için toplamlarının >+1.667 olması gerekiyor, bantların üst uçları toplamı ≈+1.35: **hepsi uçta olsa bile çeviremezler.**
+**Sonuç:** K-009'un "tek kırılganlık noktası `03/05/11`" hükmü büyük ölçüde **kuralın artefaktı.** Düzgün (süreksiz olmayan) bir kuralla küme ancak mutlak uçta ve +0.03 kıl payıyla işareti çeviriyor.
+**Önerilen kural (`03c` §4d):** indirim yalnızca **aynı yöne bakan** kalemler arasında uygulanır: `L_küme = g(negatifler) + g(pozitifler)`.
+**İki zorunlu ek:** (1) kalibrasyon terimleri kalem değildir, kalibre ettikleri kalemin içine **tam ağırlıkla** yazılır; (2) kümeler-arası korelasyon arşivde listelenir.
+**Durum:** K-009'un sağlamlık hükmü **askıda**; kural kararı verilene kadar "KOŞULLU SAĞLAM" ibaresi kullanılmayacak.
+
+## K-014 · 2026-08-25 · İki ters-atıf tespit edildi — künye disiplini ihlali
+1. **Kiel** (C1, "dosyanın en sert kalemi"): Ur Kasdim kelime oyunundan "Kur'an'da türev" hükmü çıkarılmış. **Kiel'in yazısı Kur'an'dan hiç söz etmiyor**; motifi Jubilees/Pseudo-Philo'ya izliyor. Hüküm bizim çıkarımımız, kaynağın değil. Ayrıca kapsam kayması: kelime oyunu **ateş/fırın** motifini açıklıyor, **put kırma**yı değil.
+2. **Firestone** (D10): *"İbrahim'in babası Âzer (Terah değil) — kopyacı isim değiştirmez"* denmiş. Firestone, *EQ* I: 192-193, "Azar" maddesi **tersini** söylüyor: üç türetmenin üçü de Yahudi/Hıristiyan malzemesinden türetme açıklaması; en kabul göreni İbranice *Eliʿezer* (Yar. 15:2, İbrahim'in **hizmetkârı**).
+**Ayrıca kapsam hatası:** D7'nin dayanağı Griffith, *JIQSA* 6/1 (2021): 137-166 — başlığı gereği **yalnızca sure 18** hakkında; üç paralelliğin tavanı yapılamaz.
+**Durum:** C1, D7, D10 yeniden yazılacak. **Bu, katsayıdan bağımsız bir doğruluk sorunudur ve önceliklidir.**
+
+## K-015 · 2026-08-25 · Üç atıf düzeltildi — biri kırmızı takımın da yanlışı
+**C1 (Kiel) — yeniden yazıldı.** Birincil metin okundu. Kırmızı takım *"Kiel Kur'an'dan hiç söz etmiyor"* dedi; **bu yanlış** — makale İslamî yazarlardan söz ediyor (Zerdüşt-İbrahim özdeşleştirmesi bağlamında). Ama asıl kusur daha sert ve doğrulandı: **Kiel yön hükmü vermiyor, açıkça reddediyor** — *"Whether one story influenced the other … is difficult to ascertain."* "Kur'an'da türev" bizim çıkarımımızdı. Ayrıca kapsam kayması (kelime oyunu **ateş** motifini açıklıyor, **put kırma**yı değil) ve Bereşit Rabba'nın geç tanıklığı (Kiel motifi Jubilees MÖ 2. yy ve Pseudo-Philo MS 1-2. yy'a izliyor) doğrulandı. Kalem derecesi **C**'ye indi (TheTorah.com hakemli değil).
+**D7 (Griffith) — kapsam daraltıldı.** Makale başlığı gereği yalnızca sure 18; kümenin üç paralelliği kapsam dışı.
+**D10 (Âzer/Firestone) — ASKIYA ALINDI, düzeltilmedi.** İki dayanağı da geçersiz: Wikipedia (kaynak politikasına aykırı; ilgili sayfa kontrol edildi, hiçbir etimolojik türetme içermiyor) ve Firestone *EQ* I:192-193 (Brill paywall, **doğrulanamadı**). Kırmızı takımın "Firestone tersini söylüyor" iddiası **da doğrulanamadı**. Kalem, EQ maddesi birinci elden okunana kadar hiçbir yöne ağırlık taşımaz.
+**Yöntem kaydı:** Kırmızı takımın üç iddiasından biri fazla ileri gitmişti. **Kırmızı takım çıktısı da doğrulanmadan uygulanmaz** — bu, K-012'nin dersinin simetrik hâlidir.
+**Durum:** C1 ve D7 düzeltildi; D10 askıda. Katsayı etkisi 03/05/11 uzlaştırmasında hesaplanacak.
+
+## K-016 · 2026-08-25 · `03/05/11` uzlaştırıldı — üç raporun çelişkisi çözüldü
+**Görünürdeki çelişki:** `03b` "aktarım mekanizması yok" kalemini +0.25'e çıkarmayı, `03c` silmeyi önerdi.
+**Çözüm:** Kalem iki ayrı şeyi tek başlıkta topluyordu. Ayırt edici ilke: **yokluk yalnızca aranan şey iz bırakacak olsaydı kanıttır.** Üçe ayrıldı — (i) "ortak hata yok" → kalem değil, paralellik kaleminin **tavanı**, içine tam ağırlıkla yazıldı; (ii) "sözlü aktarım gösterilmedi" → **silindi** (§12 yasak #6; sözlü aktarım tanımı gereği iz bırakmaz; ayrıca Yesrib Yahudi cemaati kendi D1 kalemimizde belgeli); (iii) **"pre-İslamî yazılı Arapça Hıristiyan kanalı belgelenmemiş"** → **yeni kalem +0.10** (Tamer; yazılı bir Arapça İncil çevirisi iz bırakırdı — bu farklı bir yokluk).
+**`03b`'nin bir önerisi REDDEDİLDİ:** *"'hata/karışıklık' konumunun ilkesel terki"* için önerilen **+0.10 → 0.00**. Gerekçe: (a) kendi kuralımız "argüman kalktı, veri eklenmedi → 0.00"; (b) daha önemlisi **terk gerekçesi ters yöne çalışıyor** — Sinai birleşmenin *"in the language of Arabophone Jewish and Christian communities prior to the Qurʾan"* gerçekleştiğini söylüyor, bu doğal model lehine bir tezdir.
+**Dye/Kathisma −0.45 → −0.30:** üç bağımsız hat aynı yöne (Sinai'nin eki: füzyon Kathisma'da yok, Dye'ın kendi ifadesiyle; sitedeki tek hurma kanıtı 8. yy Emevî ve kazıcısına göre Kur'an etkisinin ürünü; Dye'ın 6-18 yıllık penceresi). Daha aşağı inilmedi: tetralemma ve formation argümanları etkilenmiyor.
+**Yeni kalem:** Gilliot informant/targum **−0.15**. **Gobillot puanlanmadı** (resepsiyonu doğrulanamadı; C5'i tekrarlıyor).
+**Sonuç:** `L₀₃₋₀₅₋₁₁` = −0.360 (mevcut kural). Genel toplam **L ∈ [−1.300, −0.775]**, başabaş önsel **[%85.6, %95.2]**, işaret dört kuralda da korunuyor.
+**Karar veren:** Claude (Faik'in devriyle). **Durum:** uygulandı.
+
+## K-017 · 2026-08-25 · **08/10 SENTEZ TAMAMLANDI**
+**Nihai sonuç:** `L ∈ [−1.300, −0.775]` (dört toplama kuralı) · başabaş önsel **%85,6 – %95,2** · nokta tahmin **%86,6**. **İşaret dört kuralda da korunuyor.**
+**Sağlamlık:** Monte Carlo (n=200.000) `P(işaret döner) = %2,15`; sistematik eğilim eşiği `b* = 0,34`; küme bazlı düşmanca testte yalnız `03/05/11` tek başına çevirebiliyor. **Karar: KOŞULLU SAĞLAM.**
+**Dürüst kayıt:** `b*` önceki turda 0,50 idi; `03/05/11` uzlaştırması sonucu H6 lehine kaydırdı ve güvenlik payını küçülttü.
+**Asıl bulgu — modeller sıralandı:** H3 (doğrudan metinsel bağımlılık) **büyük ölçüde elendi**; radikal H4 **elendi**; H1 (bilinçli uydurma) **zayıfladı**; **H2+H5 bileşiği ayakta ve en çok desteklenen doğal model**; H5 çizilmedi (kendi yanlışlayıcısı test edildi, tetiklenmedi); H6 elenmedi ama ayırt edici öngörüsü bulunamadı.
+**Faik'in ilk sorusuna cevap:** *"Muhammed uydurdu"* = H1 → zayıfladı. *"Tevrat/İncil'den derlendi"* = H3 → büyük ölçüde elendi. Ayakta kalan doğal model (H2+H5) **aldatma içermiyor.**
+**Çıktılar:** `08-10-sentez.md` (tam metin) · yayınlanmış rapor: https://claude.ai/code/artifact/0272497b-a619-4e97-b7f6-22e3ffaddb53
+**Karar veren:** Claude (Faik'in devriyle). **Durum:** Faik'in incelemesinde.
+
+## K-018 · 2026-08-25 · İki açık uç kapandı — ve birbirlerini tam olarak götürdüler
+**(1) Ṣanʿāʾ 1 testi yapıldı.** Alt metin (Uthmânî olmayan sahabe kodeksi) **Sure 19:1–~74**'ü taşıyor (folyo 22A-23B; Sadeghi & Goudarzi, *Der Islam* 87 [2012], Tablo 3 ss. 37-39, edisyon ss. 62-68). Dye'ın hedef aralığı (19:1-63) **tamamen kapsamda**, hurma+doğum pasajı (19:16-33) dahil. Kodeksin sure dizisi **11, 8, 9, 19** — yapısal olarak gömülü. Sure 19'da **dokuz varyant**, **ikisi hurma pasajında**. → **Dye kalemi −0.30 → −0.20.** Kapatmıyor: C14 parşömeni tarihler (578-669; 635,5'ten eski olma olasılığı %56,2), **Sure 19 folyoları hiç tarihlenmedi**, "bağımsız kol" bir argüman (Hilali itiraz ediyor), pencereler hâlâ iç içe.
+**(2) Firestone maddesi bulundu — D10 ters-atıfı doğrulandı.** *EQ* I: 192-193 archive.org taramasından birinci elden okundu. Madde baştan sona **ödünçleme/bozulma** açıklaması; Eliʿezer türetmesini *"the most widely-accepted view"* diye veriyor. Dosyamızın *"kopyacı isim değiştirmez"* cümlesi **silindi**; bulgu **ters işaretle** yeni kalem oldu: **Âzar türetmesi −0.10, derece A.**
+**Kırmızı takımın iki künye hatası da düzeltildi:** (i) "üç türetme" değil — madde iki katmanlı (3 müfessir yorumu + 4 oryantalist türetme) ve Farsça *ātar* türetmesi Yahudi/Hıristiyan malzemesi değil; (ii) **Firestone Eliʿezer görüşünü benimsemiyor** — iki itiraz koyup kendi alternatifini öneriyor (ʿEzer = Terah, *Vayikra Rabbah* 1:4), ve **o modelde baba/hizmetkâr karışıklığı gerekmiyor**. Kırmızı takımın "sözlü/bozulmuş aktarımın imzası" çıkarımı Firestone'un **reddettiği** modelde geçerli.
+**(3) Gilliot resepsiyonu bulundu.** Adıyla hakemli iki cevap: **Griffith, *The Bible in Arabic* (2013), ~21-23 ve dn. 45, 47, 50** (Diatessaron/lectionary bireylerin malı olmazdı; Hicaz'da kilise/manastır kanıtı yok) ve **Shoemaker, *Creating the Qurʾan* (2022), 269 n.15 ve 286 n.9** ("delillerin çoğu çok daha geç kaynaklardan"; "erken İslamî geleneğe işine geldiğinde muazzam güven"). İkisi de tezi **çürüttüğünü iddia etmiyor**, delil tabanının taşımadığını söylüyor. Böwering (2008: 80) Gilliot'u Lüling/Luxenberg'den **açıkça ayırıyor**: "genuinely scholarly". Sinai 2017 ve 2023 tezi **hiç tartışmıyor** — reddediş değil, ilgisizlik. → **Gilliot kalemi −0.15'te kalıyor**, gerekçesi güçlendi.
+**(4) Gobillot resepsiyonu: sıfır.** Sinai 2017/2023, Griffith, Witztum, Shoemaker, Reynolds, Zellentin, Neuwirth'te **hiç geçmiyor**. K-016'nın "puanlanmadı" kararı doğrulandı.
+**SAYISAL SONUÇ: değişmedi.** Dye yumuşaması (+0.10) ile Âzar eklemesi (−0.10) **tam olarak** birbirini götürdü; kümenin negatif kalemlerinin toplamı iki durumda da −0.85. `L₀₃₋₀₅₋₁₁ = −0.360`, genel toplam **L ∈ [−1.300, −0.775]**, başabaş önsel **[%85,6, %95,2]**. Tesadüf; kayda geçiriliyor.
+**Kümeler-arası korelasyon kaydı (K-013 gereği):** Ṣanʿāʾ 1 aynı anda `01`'de (C-1 varyantları, −0.10) ve `03/05/11`'de (Dye kalemi) kullanılıyor. Model bu korelasyonu **taşımıyor**; bilinen kusur olarak listeye eklendi.
+**Karar veren:** Claude (Faik'in devriyle). **Durum:** uygulandı.
+
+## K-019 · 2026-08-25 · Kaynakça derlendi — 18 künye tutarsızlığı tespit edildi
+**Yeni dosya:** `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md`. İçindekilerin vaat ettiği "12 Kaynakça" bölümünün eksik yarısı. 22 dosyadan **mekanik derleme**; hiçbir künye tamamlanmadı, **215 yerde `[künye eksik]`** işareti kondu.
+**`[DOĞRULANMADI]` konsolidesi:** 18 dosya bölümünden **142 kalem**. **126'sı hâlâ açık**, 13'ü sonradan kapandı, 2'si sahte/yanlış çıktı, 3'üne kullanım yasağı kondu. **Bir katsayıya doğrudan dayanan 35 açık kalem** ayrıca listelendi — bu, kanıt tabanının doğrulama derinliği hakkında bir sınırdır ve sentezin sınırlar bölümüne eklendi.
+**Tespit edilen 18 künye tutarsızlığı — düzeltilmedi, kaydedildi.** En ciddileri:
+1. **Dye, *LCdH* I** üç dosyada **üç farklı sayfa aralığı**: 847-918 / 733-918 / 733-846. `11e` düzeltmiş, `01` ve `03` güncellenmemiş.
+2. **Kiel** — projenin birinci ters-atıfı — hâlâ **tamamen künyesiz** ("Kiel, TheTorah.com"; başlık, tarih, URL yok). Künyesiz bir kaynağa dayanan bir kalem C1'di.
+3. **Imbert 2000** sayfa aralığı `01b`'de yanlış düzeltilmiş, `01c` geri almış, **`01b` hâlâ düzeltilmemiş**.
+4. **Halîl b. Ahmed'in ölüm tarihi** iki dosyada çelişiyor (ö. ~175/791 vs ö. 170/786) — fark, iki kullanımın gerekçesini de etkiliyor.
+5. **Sinai, *BSOAS* 77 (2014) Part I** aynı dosyada iki farklı sayfa aralığı (5-6 vs 273-292).
+6. **Zellentin** iki ayrı künyeyle anılıyor; birinin uydurma olduğu `03b`'de tespit edilmiş ama `03`'teki "Zellentin 2022" ile bağı kurulmamış.
+7. **`03c` (kırmızı takım) iki noktada hatalı** ve K-015/K-018 düzeltmelerine rağmen metni güncellenmemişti → **bu turda düzeltme başlığı eklendi.**
+**Ters-atıf ve uydurma künye tam listesi (8 kalem):** Marx & Jocham (K-003) · Kiel (K-015) · Firestone (K-014/K-018) · Zellentin uydurma künyesi (`03b`'de yakalandı) · kırmızı takımın kendi ters-atıfı (K-018) · sahte Calvin/Mezmur 93 alıntısı (`11b`) · biblehub'ın SBLGNT yanlış bilgisi (`11c`) · `01c`'nin hatalı genellemesi (grafiti %8).
+**Durum:** derlendi; 18 tutarsızlığın düzeltilmesi açık iş listesine eklendi.
+
+## K-020 · 2026-08-25 · Sürüm çatalı kapatıldı — model üç ayrı durumda dolaşıyordu
+**Yakalayan:** yeni bir oturum (arşivi okuyup denetleyerek). **Bütün iddiaları doğrulandı.**
+**Sorun:** kalem tablosunun **iki kopyası** vardı (`model_durumu.py` ve `sentez_hesap.py`), ve dokümanlar üçüncü bir sürümü taşıyordu:
+| Sürüm | Nerede | Ne diyordu |
+|---|---|---|
+| K-016 öncesi | `model_durumu.py`, `08-ON` §4 | L=−0.845 · b*≈0.50 · P=%2,7 |
+| K-018 öncesi | projedeki `sentez_hesap.py`, yayınlanan rakamlar | P=%2,15 |
+| K-018 sonrası | `03-05-11` §F, yerel betik | L=−0.810 · b*=0.34 · P≈%2,4 |
+`08-ON-model-durumu.md` kendi içinde çelişiyordu: §3 güncel toplamı, §4-EK K-016 öncesi aralığı taşıyordu — ve §4-EK hiçbir uyarı içermiyordu. §8 "bu dosya + `model_durumu.py` yeter" diyordu; **yetmiyordu**, o betik iki revizyon eski bir model üretiyordu.
+**Yapısal çözüm (yamalanmadı):** **`kalemler.py`** oluşturuldu — kalem tablosunun **tek doğruluk kaynağı**. `sentez_hesap.py` ve `model_durumu.py` artık onu import ediyor; kimse kendi kopyasını tutmuyor. İkisi de aynı nokta tahmini üretiyor (−0.810 · %86,6).
+**Düzeltilen yayınlanmış rakam:** `P(işaret döner)` **%2,15 → ≈%2,4**. Ayrıca **üç haneli rakam yayınlanmayacak**: 10 tohumla n=100k koşuldu, ortalama %2,366, std 0,032, aralık %2,32–2,41. Üç hane sahte hassasiyettir.
+**Bayat açık iş satırları düzeltildi:** K-004'ün onayı hâlâ "BEKLİYOR — tek açık kalemi bu" diye duruyordu (K-012 onu geri almıştı); İ-09 hâlâ "sentezden ÖNCE zorunlu" etiketliydi (sentez K-017'de yapıldı).
+**Nokta tahminler kıpırdamadı:** `L = −0.810`, aralık `[−1.300, −0.775]`, başabaş önsel `%85,6–95,2`, `b* = 0,34`, küme bazlı düşmanca yalnız `03/05/11` çeviriyor (+0.160).
+**Ders:** K-012 "kaleme dokunan bütün dosyaları tarih sırasıyla oku" demişti. K-020 bunun eşleniği: **aynı veriyi iki yerde tutma.** Kopya varsa er ya da geç çatallanır.
+**EK BULGU (İ-18):** ρ tablosu güncel listeyle yeniden koşuldu ve **bir hüküm düştü.** K-010 "ρ seçimi neredeyse hiç fark etmiyor (%86-90)" demişti. Güncel listeyle aralık **%79,9 – %95,2**. Sebep: uzlaştırma sonrası küme içi kalem sayısı arttı ve karşıt yönlü kalemler çoğaldı, indirim daha çok şeyi bastırıyor. **İşaret hiçbir ρ'da dönmüyor**, ama "fark etmiyor" ifadesi artık yanlış — `08-ON` §4.2 düzeltildi. K-010 bu ekle birlikte okunmalı.
+**Durum:** uygulandı.
+
+## K-021 · 2026-08-25 · Sürüm çatalı **tamamen** kapatıldı — ve `b*` iki kez yanlış çıktı
+
+**Neden gerekti:** K-020 dört hesap betiğinden **ikisini** `kalemler.py`'ye bağladı (`sentez_hesap.py`, `model_durumu.py`). `kural_karsilastirma.py` ve `uzlastirma_03.py` kendi kopyalarını tutmaya devam ediyordu — ve `kural_karsilastirma.py`'nin kopyası **K-016 öncesi** durumdaydı: Dye −0.45, K-016'nın sildiği "Mekanizma/ortak hata yok" +0.20 hâlâ içinde, Gilliot/Âzar/"Yazılı Arapça kanal" hiç yok. Bu betik `08-ON` §4-EK tablosunu üretiyordu; tablo **−0.950 / −0.880 / −1.265 / −1.300** diyor, hemen altındaki elle düzeltilmiş sonuç satırı `[−1.300, −0.775]` diyordu. **Tablo kendi sonucuyla çelişiyordu.**
+
+**Yapılan:**
+1. `kural_karsilastirma.py` → `kalemler.py`'yi import ediyor. Dört kural artık `sentez_hesap.py` §1 ile **birebir**: −0.810 / −0.775 / −1.055 / −1.300 · %86,6 / %85,6 / %91,9 / %95,2.
+2. `uzlastirma_03.py` → `ESKİ` sütunu **donmuş tarihsel kayıt** olarak bırakıldı (işi zaten "uzlaştırma neyi değiştirdi?"); `GÜNCEL` sütunu ve diğer beş kümenin katkıları artık kanonik tablodan türetiliyor (önceden elle yazılmış sabitlerdi). ESKİ sütunu eski §4-EK tablosunu birebir yeniden üretiyor — teşhis böylece doğrulandı.
+3. `bayes_protokol.py`'ye **`b_yildiz()`** eklendi; iki betikteki ayrı ızgaralar kaldırıldı. Protokolün kendi testi (`bayes_protokol_test.py`) geçiyor.
+4. `08-ON` §2'nin `03/05/11` alt tablosu (7 bayat kalem) `kalemler.py`'den yeniden üretildi; §4.4, §4.5, §4-EK, §5 md. 2-3 ve son paragrafı güncellendi. `08-10-sentez.md`'nin Monte Carlo satırı düzeltildi.
+
+**BULGU 1 — yayınlanan `b* = 0.34` bir ızgara artefaktıydı.** `sentez_hesap.py` 1/100, `model_durumu.py` 1/20 ızgara kullanıyor ve aynı eşiği 0.34 / 0.35 diye raporluyorlardı. Ortak çözücüyle gerçek değer **`b* = 0.3334`** → yayında **0.33**. Yön: aleyhimize (eşik sanılandan düşük).
+
+**BULGU 2 — eşikte L sıfırı geçmiyor, atlıyor.** `b = 0.3333`'te L = −0.182; `b = 0.3334`'te L = +0.146. Sıçrama **+0.329**. Sebep K-013'ün tespit ettiği süreksizlik: "mevcut" kuralda baskın kalem `max|L|` ile seçiliyor, rol el değiştirince küme değeri sıçrıyor. **`b*` bu kuralda bir güvenlik marjı değil, bir uçurum kenarıdır.**
+
+**BULGU 3 — eşik kurala bağlı ve yayınlanan kural en iyimseri.**
+
+| Kural | `b*` | Eşikte sıçrama |
+|---|---|---|
+| Mevcut (yayınlanan) | 0.3334 | +0.329 — **süreksiz** |
+| İşarete göre ayrık | 0.3125 | +0.0002 |
+| **Kaynağa göre gruplu** | **0.2440** | +0.0003 |
+| Ham toplam | 0.3024 | +0.0004 |
+
+K-013 `L` için "tek kural seçilmez, aralık raporlanır" demişti; aynı disiplin `b*`'a hiç uygulanmamıştı. Dürüst ifade: **`b* ∈ [0.24, 0.33]`**.
+
+**BULGU 4 — kaba düşmanca testin karşılaştırılabilirliği bozuldu.** Kaynağa-göre-gruplu kuralda kaba kaydırma artık **dört** kümeyi çeviriyor (önce iki). Bu sonucun kötüleşmesi değil: kaba test her kaleme düz +0.25 ekliyor, `03/05/11`'in kaynak grubu sayısı K-016'da 3'ten 7'ye çıktı. **Kaba test revizyonlar arasında karşılaştırılamaz; bant-duyarlı hâli (§4.5) esas alınır.**
+
+**DEĞİŞMEYEN:** `L = −0.810` · aralık `[−1.300, −0.775]` · başabaş önsel `[%85,6, %95,2]` · nokta tahmin **%86,6** · Monte Carlo ≈%2,4 · küme bazlı düşmanca hükmü (yalnız `03/05/11` çeviriyor, +0.160). **Nihai sonuç kıpırdamadı.**
+
+**Kayıt doğruluğu notu:** K-020 satır içinde *"Bayat açık iş satırları düzeltildi"* diyip ikisini de adıyla saymıştı; K-004 satırı gerçekten çizilmiş, **İ-09 satırı değişmemişti.** Bu turda kapatıldı. Karar kaydı yapılandan fazlasını beyan etmemelidir — K-012'nin dersi.
+
+**Sınır:** BULGU 1-3 `b*`'ın ne olduğunu değiştiriyor, sağlamlık hükmünün ne olacağını değil. §5'in "KOŞULLU SAĞLAM" ibaresine **dokunulmadı**; `b* ∈ [0.24, 0.33]`'ün hükme etkisi bir **yorum kararıdır** ve sözleşme §1 gereği Faik'tedir → **İ-19.**
+
+**Karar veren:** Claude (senkronizasyon ve hata düzeltmesi). **Yorum kısmı Faik'e sunuldu.** **Durum:** uygulandı.
+
+## K-022 · 2026-08-25 · İ-19 kapandı — `b*` tek sayı olmaktan çıkarıldı, sağlamlık hükmü korundu
+
+**Yetki kaydı:** Faik "devam et, arkada açık bırakma" dedi. K-005'in biçimi uygulanıyor: **bu bir yorum kararıdır ve Faik'in onayıyla değil, Claude'un takdiriyle konmuştur.** Sonradan denetleyen bunu bilerek okusun.
+
+**Ek tanı (K-021'in ötesinde).** Süreksizlik taraması `b ∈ [0,1]` boyunca, adım 1e-4:
+
+| Kural | `b*` | b boyunca EN BÜYÜK sıçrama | Sürekli mi |
+|---|---|---|---|
+| Mevcut | 0.3334 | **0.3346** (b=0.556) | hayır |
+| İşarete göre ayrık | 0.3125 | 0.0002 | **evet** |
+| Kaynağa göre gruplu | 0.2440 | **0.2541** (b=0.125) | hayır |
+| Ham toplam | 0.3024 | 0.0004 | **evet** |
+
+**Bu, K-021'in kendi ifadesini düzeltiyor.** K-021 "süreksizlik yalnız yayınlanan kuralda var" demişti; yanlış — kaynağa-göre kural da süreksiz, sadece sıçraması kendi `b*`'ının uzağında. Yani en muhafazakâr rakam olan **0.244 de güvenilir bir eşik değil.** İki kuralda geçiş düzgün: **`b* ∈ [0.30, 0.31]`.**
+
+**İkinci tanı — Monte Carlo dört kuralda** (n=200k, aynı tohum):
+
+| Kural | ortanca | %5 | %95 | P(işaret döner) |
+|---|---|---|---|---|
+| **Mevcut (yayınlanan)** | −0.883 | −1.515 | −0.134 | **%2,36** |
+| İşarete göre | −0.744 | −1.263 | −0.223 | %0,88 |
+| Kaynağa göre | −1.152 | −2.024 | −0.264 | %1,52 |
+| Ham | −1.301 | −2.168 | −0.436 | %0,63 |
+
+**Yayınlanan ≈%2,4 dördünün EN KÖTÜMSERİ.** Gürültü katmanı iddia edildiğinden güçlü; bu lehimize bir bulgu ve kayda geçiyor.
+
+**Üçüncü tanı — süreksizlik sadece eşikte değil, merkezde de var.** Baskınlık marjı her kümede dar (0.00–0.10) ve Monte Carlo çekilişlerinde baskın kalem merkezdekinden **%37-60 oranında farklı** çıkıyor. `04 dil` ve `09`'daki 0.00 marjlar **zararsız** (iki kalem aynı değerde, hangisi seçilirse seçilsin küme değeri aynı). Gerçek risk üç kümede: `01` (0.05), `03/05/11` (0.10), `06/07` (0.10) — bu üçünde baskınlık **ilan edilmiş bantların içinde** el değiştiriyor.
+
+**KARAR:**
+1. **`b*` tek sayı olarak raporlanmaz.** Yayında: **`b* ≈ 0.30`** (geçişin düzgün olduğu iki kuralın alt ucu), tam aralık **[0.24, 0.33]** parantezle. Yayınlanmış `0.34` iki kez hatalıydı: ızgara artefaktı **ve** en iyimser kuraldan seçilmişti.
+2. **Mevcut kural eşik tahmininde kullanılmaz.** `L` için nokta tahmin olarak kalır (K-013), ama `b*` için kendi sıçraması yüzünden geçersizdir.
+3. **`KOŞULLU SAĞLAM` korunur.** Üç katmanın hiçbiri düşmedi: gürültü katmanı **güçlendi** (%0,6-2,4), sistematik eğilim katmanı **zayıfladı ama ayakta** (%30 tek tek hataların değil, yöntemsel yanlılığın eşiğidir), kırılganlık noktası **değişmedi** (`03/05/11`, +0.160).
+4. **Nihai sonuç kıpırdamadı:** `L ∈ [−1.300, −0.775]`, başabaş önsel `[%85,6, %95,2]`, nokta tahmin **%86,6**.
+
+**İ-20 açıldı (Faik'te):** K-013 "korelasyon matrisi kurmanın kazancı yok" demişti. O hüküm, baskınlığın bantlar içinde %37-60 oranında el değiştirdiği bilinmeden verildi. **Somut öneri:** nokta tahmin kuralı "mevcut"tan **"işarete göre ayrık"a** taşınsın — sürekli (sıçrama 0.0002), K-013'ün saptadığı kavramsal hatayı (indirimin karşıt kanıta da uygulanması) düzeltiyor, ve K-013'ün kendi ölçütüne göre **daha muhafazakâr** (−0.775 > −0.810). Etkisi: nokta tahmin %86,6 → **%85,6**, `b*` 0.33 → 0.3125, MC %2,4 → %0,9, aralık `[−1.300, −0.775]` **değişmez**. Yayınlanmış bir başlık rakamını değiştirdiği için tek başıma uygulamadım.
+
+**Karar veren:** Claude (Faik'in devriyle). **Durum:** uygulandı; İ-20 Faik'te.
+
+## K-023 · 2026-08-25 · İ-16 · beş künye tutarsızlığı kapandı — ikisi bizim hatamız değilmiş
+
+**1 · Dye, *LCdH* I — ÇÖZÜLDÜ, teşhis kısmen yanlışmış.** K-019 "aynı esere üç farklı sayfa aralığı" demişti. Değil: **Dye'ın LCdH I'de iki ayrı bölümü var** (ULB DI-fusion — yazarın kendi kurumsal kaydı; MIDÉO tanıtımı ve BnFA içindekiler teyit ediyor):
+- **XVIII. "Le corpus coranique : contexte et composition"** — **733-846** (gövde metni 735-843)
+- **XIX. "Le corpus coranique. Questions autour de sa canonisation"** — **847-918**
+
+`01` C7'nin **847-918'i doğruydu** — canonisation bölümüne atıf yapıyor ve içerik-provenans argümanı için yerinde. `11e`'nin 733-846'sı da doğru. **Tek gerçek hata `03` C3'ün 733-918'i:** iki bölümün aralığını birleştiriyor, öyle bir bölüm yok. Üçü de bölüm başlığıyla birlikte yazıldı. `03EK`'in 764-785 / 769-778 birincil okumaları 733-846'nın içinde — tutarlı.
+
+**2 · Kiel — künye tamamlandı.** **Kiel, Yishai, "Why the Midrash Has Abraham Thrown into Nimrod's Furnace," *TheTorah.com* (2015)**, https://www.thetorah.com/article/why-the-midrash-has-abraham-thrown-into-nimrods-furnace. Yıl bağımsız olarak teyit edildi (TheTorah.com'un kendi atıf listesi: "Yishai Kiel, … TheTorah (2015)"). **K-015'in kapsam kayması tespiti de doğrulandı:** başlık *fırın* hakkında; `Ur Kasdim → or` derashası ateş motifini açıklıyor, put kırmayı değil. Derece **C** olarak kalıyor (TheTorah.com hakemli değil).
+
+**3 · Imbert 2000 — `01b` düzeltildi.** `01b`'nin başlığındaki "384-390 / yazarın kendi künyesi esas alınacak" notu yanlıştı; `01c` D-2'nin birinci elden PDF okuması geçerli: **Imbert, Frédéric, "Le Coran dans les graffiti des deux premiers siècles de l'Hégire," *Arabica* 47/3 (2000): 381-390.** İki yerde düzeltildi.
+
+**4 · Halîl b. Ahmed — bizim tutarsızlığımız değilmiş.** Kaynakların kendisi ayrışıyor: Wikipedia künyesi "786 **or** 791", Britannica "c. 791", Wikidata "786". Kullanım **"ö. 170/786 veya 175/791"**e getirildi. K-019 "fark iki kullanımın gerekçesini de etkiliyor" demişti — **etkilemiyor:** kalem sözlüğün *modern-öncesi* olmasına dayanıyor ve iki tarih de 8. yy.
+
+**5 · Sinai *BSOAS* — künye çelişkisi değilmiş.** "I: 5-6" ile "I: 273-292" aynı makalenin iki sayfalaması: birincisi CJO önyayın PDF'i ("Bulletin of SOAS, **Page 1 of 20**"), ikincisi dergi. Künye: **Sinai, "When did the consonantal skeleton of the Quran reach closure?" Part I, *BSOAS* 77/2 (2014): 273-292, DOI 10.1017/S0041977X1400010X; Part II, 77/3 (2014): 509-521.** Önyayın s. 5-6 ≈ dergi s. 277-278 (s.1=273 eşlemesiyle; **sayfa sayfa doğrulanmadı**).
+
+**Yöntem kaydı:** Beşten **ikisi** (Halîl, Sinai) bizim hatamız değilmiş, **biri** (Dye) yanlış teşhis edilmiş. K-019 mekanik derlemeydi ve tutarsızlık sayısını **abartıyor**; kalan 13 kalem de tek tek doğrulanmadan "hata" sayılmamalı.
+
+**Kalan:** 13 künye tutarsızlığı (Zellentin'in çift künyesi + `03`'teki "2022" dahil), 126 açık `[DOĞRULANMADI]`, katsayıya dayanan 35'i.
+
+**Karar veren:** Claude. **Durum:** beşi uygulandı, 13'ü açık.
+
+## K-024 · 2026-08-25 · İ-16 devam — üç künye daha kapandı; Zellentin'de **üç ayrı yayın** çıktı
+
+**#5 · Zellentin — çözüldü, ama "iki künye" değil ÜÇ ayrı yayınmış.** K-019 "aynı yazarın iki farklı yayınına mı atıf yapılıyor, yoksa `03`'ün 2022'si de mi hatalı — dosyalardan çıkarılamıyor" demişti. Çıkarıldı:
+
+| # | Yayın | Durum |
+|---|---|---|
+| 1 | **Zellentin, "Q 96 Sūrat al-ʿAlaq Between Philology and Polemics: A (Very) Critical Assessment of Günter Lüling's Ur-Qurʾān,"** in Georges Tamer (ed.), *Die Koranhermeneutik von Günter Lüling*, Berlin/Boston: De Gruyter, 2019: **159-186**, DOI `10.1515/9783110599176-010` | **Gerçek.** `03b`'nin kullandığı bölüm; okuduğu s. 176 ve 184 bu aralığın içinde — tutarlı. *(Yazarın kendi academia.edu künyesi 159-185 diyor; De Gruyter'in kendi kaydı 159-186. Bir sayfalık fark son sayfa/boş sayfa farkı.)* |
+| 2 | **Zellentin, "Law in the Medinan Qurʾan: The Case of Biblical Incest Law and Its Qurʾanic Re-Iteration,"** in Nicolai Sinai (ed.), *Unlocking the Medinan Qurʾan*, Leiden: Brill, 2022: **315-389** | **Gerçek** — `03` C6'nın "Zellentin 2022: 313-387"i budur. Kaynak: Zellentin'in **kendi önsözü** (*Law Beyond Israel*, OUP 2022). Sayfa aralığımız iki uçta da 2 sayfa kayıyordu; düzeltildi. |
+| 3 | "Brill, *The Qur'ān in Its Historical Context 2*, 2018" | **UYDURMA** (K-019'da zaten yakalanmıştı). Ne yayıncı ne yıl tutuyor; #1'e ait değil. |
+
+**Not edilmeye değer:** uydurma künyedeki "Brill" tesadüfen doğru bir yayıncı — ama **başka** bir Brill cildi (Sinai ed., 2022). Özetleyicinin iki yayını karıştırmış olması muhtemel. Bu, uydurma künyelerin neden bu kadar ikna edici görünebildiğinin iyi bir örneği.
+
+**#10 · *The Qurʾān in Context* — çözüldü.** Tam künye: **Neuwirth, Angelika; Sinai, Nicolai & Marx, Michael (eds.), *The Qurʾān in Context: Historical and Literary Investigations into the Qurʾānic Milieu*, Texts and Studies on the Qurʾān 6, Leiden/Boston: Brill.** İki bölüm artık birbirine bağlandı: `01` A9 = **Heidemann**, `06/07` B.1 = **Stein**. **Yıl konusunda dosyamız haklıydı:** ciltli baskının kendi başlık sayfası **2010** diyor (ISBN 978-90-04-17688-1); Brill'in sitesi yayın tarihini 26 Ekim **2009** gösteriyor, karton kapak **2011** (ISBN 978-90-04-21101-8). Üç yıl da dolaşımda; başlık sayfası esas alındı.
+
+**#2 · Dye'ın Kathisma makalesinin yılı** — K-023'te `03` C3 düzeltilirken kapandı (**Dye 2012, *Partage du sacré*: 55-121**).
+
+**Durum: İ-16'da 8/18 kapandı.** Kalan 10: #8 (Sinai *JIQSA* 2024 DOI/sayfa), #9 (Tesei 2023 sayfasız), #11 (Filon paragraf biçimi), #12 (Tanzil künyesiz), #13 (Al-Jallad & Sidky yalnız DOI), #14 (Klar iki yayın), #15 (`03c` denetim hatası), #16 (Avner/Psödo-Matta tarihi), #17 (başlangıç literatürü künyesizliği), #18 (bant denetim kalemi).
+
+**Yöntem kaydı, K-023'ün devamı:** Sekizin **üçünde** (Halîl, Sinai *BSOAS*, *Qurʾān in Context* yılı) bizim hatamız yoktu, **ikisinde** (Dye, Zellentin) K-019'un teşhisi yanlış ya da eksikti. K-019'un "18 tutarsızlık" sayısı bir üst sınırdır, bulgu değil.
+
+**Karar veren:** Claude. **Durum:** üçü uygulandı, 10'u açık.
+
+## K-025 · 2026-08-25 · İ-20 kapandı — **ayrıcalıklı nokta tahmin kaldırıldı**
+
+**Faik'in kararı:** dördü de yayınlanacak. *"Gizlemek yok."*
+
+**Sorulan soru şuydu:** bizi varsayımdan en çok uzaklaştıran karar hangisi? Cevap "mevcut kuraldan işarete-göre kurala geçmek" değildi — o, bir varsayımı daha iyi savunulan başka bir varsayımla değiştirmek olurdu. **Varsayımı kaldıran karar hiçbir kuralı ayrıcalıklı saymamaktı.**
+
+**K-013'ün kaçağı.** K-013 doğru hükmü vermişti: *"Tek kural seçilmiyor. Bölüm çıktısı dört kuralın ürettiği aralık olarak raporlanır."* Ama hemen ardına *"nokta tahmin gerektiğinde mevcut kural kullanılır"* eklemişti. Varsayım oradan geri sızdı: `08-10-sentez.md`'de **"nokta tahmin %86,6"** manşete çıktı, yayınlanan rapora ve devir notunun ilk satırına girdi. **İlkede reddedilen şey pratikte tek sayı oldu.**
+
+**KARAR:** Ayrıcalıklı nokta tahmin **yoktur**. Çıktı dört değerdir:
+
+| Kural | `L` | Başabaş önsel |
+|---|---|---|
+| İşarete göre ayrık | −0.775 | **%85,6** |
+| Mevcut | −0.810 | %86,6 |
+| Kaynağa göre gruplu | −1.055 | %91,9 |
+| Ham toplam | −1.300 | %95,2 |
+
+Tek sayı zorunlu olduğunda kullanılacak ifade **"alt sınır %85,6"**dır, *nokta tahmin* değil. Fark retorik değil: *nokta tahmin* "en iyi kestirimimiz bu" iddiasını taşır, *alt sınır* taşımaz. Bu ayrıca sözleşme **kural 6**'yla ("nihai yüzde ilan edilmez") uyumludur; nokta tahmin o kuralın etrafından dolaşmanın bir yoluydu.
+
+**AÇIK KAYIT — bu karar sonucu daha GÜÇLÜ gösteriyor.** Yayınladığımız %86,6 dağılımın alt ucuna yakındı; şimdi %91,9 ve %95,2 de görünür oluyor ve yüksek başabaş önsel **H6 aleyhine daha güçlü delil** demektir. Faik bunu bilerek karar verdi; gizlenmediği için kayda geçiyor.
+
+**Kaldırılmayan varsayımlar (bu karar "artık varsayımsızız" anlamına gelmez):** ρ = 0.3 · bantların dereceden türetilme kuralı (K-011: 26'sı post-hoc) · 31 kalemin katsayılarının kendisi · **neden bu dört kural** (beşincisi olamaz mıydı?). Kural seçimi kaldırılan en görünür varsayımdı, en büyüğü değil.
+
+**Zorunlu ek iş — yapıldı.** Bütün duyarlılık testleri dört kuralda birden koşuldu (`sentez_hesap.py`, K-025 sürümü; `dort_kural.py` ayrı bir betik olarak tutulmadı — K-020'nin dersi).
+
+**YENİ BULGU — K-013'ün bir hükmü düştü.** K-013: *"kırılganlık azalmıyor, yer değiştiriyor… işarete duyarlı kuralda hiçbiri kolayca çeviremiyor."* Bant-duyarlı küme-bazlı düşmanca testte **yanlış çıktı:**
+
+| Tek başına H6 ucuna çekilen küme | İşarete göre | Mevcut | Kaynağa göre | Ham |
+|---|---|---|---|---|
+| **03/05/11 içerik** | **+0.020** | **+0.160** | **+0.685** | **+0.300** |
+| diğer beş kümenin hiçbiri | — | — | — | — |
+
+**`03/05/11` dört kuralın dördünde de işareti çeviriyor; başka hiçbir küme hiçbir kuralda çeviremiyor.** K-013 bu hükmü kaba testle (her kaleme düz +0.25) vermişti ve kendi dipnotu "bant-duyarlı hâli 08/10'da koşulacak" diyordu — koşuldu. **Kırılganlık noktası bir kural artefaktı değil, kural-bağımsız bir bulgu.** K-002'nin ("projenin gerçek yükü 03/05/11'dedir") ve K-009'un hükmü güçlendi; K-013'ün askıya alma gerekçesi düştü.
+
+**DEĞİŞMEYEN:** aralık `L ∈ [−1.300, −0.775]` · işaret dört kuralda korunuyor · `KOŞULLU SAĞLAM` · MC %0,63–2,36 · `b* ∈ [0,24–0,33]`.
+
+**Güncellenen dosyalar:** `08-ON` §3/§4-EK/§4.5/§5 · `08-10-sentez` · `DEVIR-NOTU` · `03-05-11` §F.5 · `sentez_hesap.py`.
+
+**Karar veren: Faik.** (Claude'un önerisi; Faik "gizlemek yok" diyerek onayladı.) **Durum:** uygulandı.
+
+## K-026 · 2026-08-25 · İ-16 devam — 6 künye daha; biri **yanlış çıktı**, biri katsayı dayanağını askıya alıyor
+
+**#13 · Al-Jallad & Sidky — kapandı.** Yalnız DOI ile künyelenmişti; bir **A dereceli +0.10** kalemin iki dayanağından biriydi. Tam künye: **Al-Jallad, Ahmad & Sidky, Hythem, "A Paleo-Arabic inscription on a route north of Ṭāʾif," *Arabian Archaeology and Epigraphy* 33/1 (2022): 202-215, DOI `10.1111/aae.12203`** (açık erişim CC BY-NC-ND 4.0; çevrimiçi 20 Eki 2021, basılı 2022). İçerik D2'deki kullanımla örtüşüyor: Rīʿ el-Zallāle yazıtının yeni edisyonu, 6.–7. yy başı Hicaz'ın dinsel ortamı.
+
+**#14 · Klar — KISMEN çözüldü ve bir künye YANLIŞ çıktı.**
+- `03` D6'nın "Klar 2020: 134, 137"i: eser **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Abingdon: Routledge, 2020** (418 s., ISBN 978-0367800055, 4 Ara 2020). **Ama bu bir derleme cilt** ve s. 134-137'deki bölümün yazarının Klar mı başka bir katkıcı mı olduğu belirlenemedi. Dosyamız hükmü **"Klar'ın hükmü"** diye anıyor — bu doğrulanmadı. **D6 bu kalemin tek dayanağıdır**; birincil okuma yapılmadan derece yükseltilemez.
+- `04b`'nin **"Klar, *JQS* 19/1 (2017): 102-121"** künyesi **doğrulanamadı ve büyük olasılıkla yanlış.** Klar'ın *JQS* 19/1 (2017) makalesi "Text-Critical Approaches to Sura Structure… Part One", s. **1-38**'dir (Part Two: 19/2, s. 64-105). Oxford AMES'in resmî yayın listesinde 102-121 aralıklı bir Klar makalesi yok; en yakını *JQS* **15/1 (2013): 102-146**. Cilt ile sayfa çelişiyor. `[DOĞRULANMADI]` işaretiyle metinde bırakıldı — **uydurma künye üretmemek için tahmin edilmedi.**
+
+**#11 · Filon — kapandı.** `11c`'nin "16, 17, 19, 24" biçimi `11d`'nin önerdiği kapsayıcı biçime çevrildi: ***Opif.* 16-25** (mimar analojisi §§17-20, `νοητὸς κόσμος` §§24-25).
+
+**#12 · Korpuslar — kapandı.** Tanzil, AlQuran Cloud, SBLGNT/MorphGNT, WLC, MAM/Halep, Buḫārī, `arbml/ashaar` kaynakçaya alındı. **Sayısal bloğun bütün sonuçları bunlara dayanıyordu ve hiçbiri kaynakçada yoktu.** Kalan eksik: hiçbirinin **sürüm/erişim tarihi** kayıtlı değil — yeniden üretilebilirlik için sabitlenmeli.
+
+**#15 · `03c` düzeltme başlığı — zaten yapılmış.** K-019'un "bu turda düzeltme başlığı eklendi" beyanı doğrulandı: `03c`'nin başında §1d (Kiel) ve §3d (Firestone) için K-015/K-018 düzeltmeleri duruyor. **K-019 bu kez yaptığından fazlasını beyan etmemiş.**
+
+**#18 · Recasting bandı — kapandı.** `03` §F.4 **[−0.15, +0.15]**, `03c` §7 **[−0.25, +0.05]** diyordu. **Kanonik `kalemler.py` [−0.15, +0.15] taşıyor**; `03c`'nin değeri benimsenmemiş bir **öneriydi**, tutarsızlık değil. K-020 sonrası bu tür soruların tek cevabı `kalemler.py`'dir.
+
+**Durum: İ-16'da 14/18 kapandı.** Kalan 4: #8 (Sinai *JIQSA* 2024 DOI/sayfa), #9 (Tesei 2023 sayfasız), #16 (Avner/Psödo-Matta tarihi), #17 (başlangıç literatürü künyesizliği). #14 yarım kapandı.
+
+**YENİ KAYNAK BULUNDU — İ-22.** Al-Jallad & Sidky taramasında arşivde hiç geçmeyen bir yayın çıktı: **Al-Jallad, A. & Sidky, H., "Late Antique Allāh: Ancestral Arabian Religion and the Monotheistic Zeitgeist," *Arabian Archaeology and Epigraphy* (2026): 1-10, DOI `10.1111/aae.70019`.** Özeti tam bizim D1-D3 kalemimizin konusu: Hawting/Crone'un tektanrıcı yorumu ile geleneksel çoktanrıcılık anlatısı arasındaki gerilimi Paleo-Arapça epigrafiyle **uzlaştıran bir sentez** öneriyor. **Bu, `03/05/11`'deki +0.10 "epigrafik sessizlik + tektanrıcılık" kalemini doğrudan ilgilendiriyor ve okunmadı.** Aynı taramada Al-Jallad & Sidky, *JNES* 83/1 (2024): 1-14, DOI `10.1086/729531` ("A Paleo-Arabic Inscription of a Companion of Muḥammad?") de görüldü — o da arşivde yok.
+
+**Yöntem kaydı:** Bu turda kapanan altı kalemin **ikisi** (#15, #18) hiç tutarsızlık değildi. K-023 ve K-024'ün örüntüsü sürüyor: K-019'un 18 rakamı üst sınır. Buna karşılık bu tur **gerçek bir hata** buldu (#14, `04b`'nin *JQS* künyesi) ve **bir katsayı dayanağını askıya aldı** (#14, D6).
+
+**Karar veren:** Claude. **Durum:** altısı işlendi, 4 açık + #14 yarım.
+
+## K-027 · 2026-08-25 · İ-22 kapandı — Al-Jallad & Sidky 2026 **birinci elden okundu**; iki kalem etkileniyor, katsayı DEĞİŞTİRİLMEDİ
+
+**Künye:** Al-Jallad, Ahmad & Sidky, Hythem, "Late Antique Allāh: Ancestral Arabian Religion and the Monotheistic Zeitgeist," *Arabian Archaeology and Epigraphy* (2026): 1-10, DOI `10.1111/aae.70019`. Alındı 6 Kas 2025, revize 10 Oca 2026, kabul 12 Oca 2026. **Açık erişim (CC BY-NC-ND).** Tam metin okundu — özet değil.
+
+**Tezleri.** Hawting/Crone'un "eksik tektanrıcı mušrikūn" okuması ile Ibn el-Kelbî'nin putlarla dolu Câhiliyye'si arasındaki çelişki, Paleo-Arapça epigrafiyle uzlaştırılıyor: atalardan kalan **yaratıcı tanrı Allāh**, geç antik "tektanrıcı Zeitgeist" içinde İncil'in Tanrısıyla özdeşleşti; eski tanrılar özerk fail olmaktan çıkıp aracıya (melek/şefaatçi) indirgendi; Ibn el-Kelbî'nin putlarının çoğu ise antik panteonun üyeleri değil, **yerel batıl nesneler** — yazar bu iki kategoriyi tek etiket altında toplamış.
+
+### Bu bizi neden ilgilendiriyor
+
+**BULGU 1 — D2'ye eksik olan MEKANİZMAYI veriyor.** Dye'ın argümanının öncülü: yoğun Hıristiyan içerik **örgütlü Hıristiyan cemaat** gerektirir; Hicaz'da yok; öyleyse içerik başka yerden/sonradan. Makale bu öncüle **birincil epigrafik kanıttan** cevap veriyor:
+- Hicaz Paleo-Arapça yazıtları içerikçe tektanrıcı, **ama Hıristiyan yazıtlarından niteliksel olarak ayrı**: haç yok, `ḏkr ʾl-ʾlh` formülü yok, Roma eyalet takvimiyle tarihlenmiyor, ve `al-ʾilāh` değil **`allāh`** çağırıyorlar.
+- Buna karşılık formül repertuvarı — takva telkini, bereket, `istiġfār` — Hıristiyan dindarlık ideallerine (tebliğ ve tövbe) oturuyor; yazarların ifadesiyle ortam *"if not Christian, deeply impacted by Christianity"*.
+- Model: Batı Arabistan'da tektanrıcılık **örgütlü kurum olmadan, organik ve aşağıdan yukarıya** yayıldı — Güney Arabistan'ın yukarıdan-aşağı Ḥimyer dönüşümüyle açık karşıtlık içinde. Atalardan kalan ritüeller İncilî kılığa büründü.
+
+Bu, `03/05/11`'deki **"epigrafik sessizlik + tektanrıcılık" (+0.10, derece A)** kalemini gerekçe olarak **güçlendiriyor**: elimizde artık sadece bir yokluk argümanı değil, **pozitif bir yayılım mekanizması** var.
+
+**BULGU 2 — ama aynı makale kalemin KAPSAMINI daraltıyor, ve bu bizim aleyhimize.** Yazarlar kendi modellerinde şunu söylüyor: yaratıcı tanrı ve günah bağışlanması gibi kavramlar alansal olarak yayılabildi çünkü **karşılıkları zaten vardı**; buna karşılık **bedensel diriliş ve ayrıntılı eskatolojik hesap** "gündelik, alansal bir yayılımla" geçemeyecek kadar yabancıydı. Yani makale şunu destekliyor: *jenerik tektanrıcılık kilise gerektirmez*. Şunu **desteklemiyor**: *ayrıntılı İncilî anlatı kilise gerektirmez*. **Dye'ın hedefi ikincisidir** (Q19'un Protevangelium + hurma mucizesi birleşimi, Kathisma litürjisi). Kalem bu ayrımı yapmadan kullanılırsa **kapsam kayması** olur — K-014/K-015'te iki kez yakaladığımız hata türü.
+
+**BULGU 3 — "Yazılı Arapça Hıristiyan kanalı belgelenmemiş" (+0.10) kalemi de güçlendi.** Hicaz'da yazılı, Arapça, dinî metinler artık var (Ṭāʾif, Medine bölgesi, Ḫazreç'e hitap eden tebliğ yazıtı dahil) — **ama yazarlar bunların Hıristiyan olmadığını açıkça gösteriyor.** Yani "yazılı Arapça *Hıristiyan* kanal belgelenmemiş" iddiası ayakta ve artık daha keskin: yazılı Arapça tektanrıcı kanal **var**, Hıristiyan olanı **yok**.
+
+**BULGU 4 — kendi kaynağımız içeriden eleştiriliyor.** D2'nin diğer dayanağı Lindstedt. Al-Jallad & Sidky, Lindstedt'in **"gentile monotheist" kategorisini "kendi ürettiği bir anakronizm"** diye reddediyor ve şunu soruyor: diriliş inkâr ediliyor, kült taşlarında kurban sürüyor, başka üstün varlıklar hâlâ anılıyorsa bu kategori ne işe yarıyor? **D2'nin iki dayanağından biri, diğerini eleştiriyor.** Ayrıca dosyamızın künyesi **"Lindstedt 2024: 275"**; makale eseri **Lindstedt 2023, *Muḥammad and His Followers in Context*, Brill** olarak, s. 142 ve 144'ten anıyor. **Yıl ve muhtemelen eser uyuşmuyor — yeni künye kalemi (İ-23).**
+
+**BULGU 5 — epigrafik sessizlik argümanının tabanı zayıf.** Dipnot 26, Lindstedt'in "Mekke ve Medine çevresinde epigrafik/arkeolojik araştırma hiç yapılmadı" ifadesini düzeltiyor: Mekke-Ṭāʾif artık Paleo-Arapça yazıtlar verdi, Medine çevresindeki bazalt çölde binlerce erken İslamî ve yüzlerce Thamudic metin belgelendi — **ama bölge hâlâ "sistematik bilimsel yüzey araştırmasına şiddetle muhtaç".** K-016'nın kendi ilkesi gereği (*yokluk yalnızca aranan şey iz bırakacak olsaydı kanıttır*) bu, **her iki yöndeki** yokluk argümanını — hem bizimkini hem Dye'ınkini — zayıflatıyor.
+
+### KATSAYI DEĞİŞTİRİLMEDİ — gerekçe
+
+Bulgu 1 ve 3 `03/05/11`'in iki pozitif kalemini güçlendiriyor; yükseltme **H6 lehine** hareket ettirir (L daha az negatif → başabaş önsel düşer). Buna rağmen **uygulamadım:**
+1. **K-011 ihlali riski.** Kural: "her yeni kalemin bandı, katsayısıyla aynı anda ve **veriyi görmeden** ilan edilecek." Veriyi gördüm. Revizyon mevcut bandın içinde kalsa da (`[−0.05, +0.25]`), ön-kayıt disiplini gereği kararı veriyi görmüş olan taraf tek başına veremez.
+2. **Bulgu 2 ters yönde çalışıyor** ve hangi net etkinin doğru olduğu bir yorum kararı: mekanizma kazancı mı ağır basıyor, kapsam daralması mı?
+3. Sözleşme §1: yorum ve ağırlıklandırmada nihai söz Faik'te.
+
+**Faik'e sunulan öneri (İ-24):** "Epigrafik sessizlik + tektanrıcılık" kalemi **+0.10 → +0.15**, bant `[−0.05, +0.25]` içinde, derece **A** korunur; **ama kalem metni Bulgu 2'nin kapsam sınırını taşımak zorunda** — aksi hâlde jenerik tektanrıcılıktan ayrıntılı İncilî anlatıya geçersiz bir genelleme yapmış oluruz. Etkisi ölçüldü: `L₀₃₋₀₅₋₁₁` −0.360 → **−0.345**, toplam (mevcut kural) −0.810 → **−0.795**, alt sınır %85,6 → **%85,2**. Dört kuralın hepsinde işaret korunur.
+
+**Yan bulgular — okunmadı, açık:** Al-Jallad, "Ancient Allah: An Epigraphic Reconstruction," *Journal of Semitic Studies* 70/2 (2025): 693-748 (bu makalenin öncülü) · Al-Jallad & Sidky, *JNES* 83 (2024): 1-14 · **Reynolds, G. S., *Christianity and the Qur'an: The Rise of Islam in Christian Arabia*, Yale UP, 2025** — makalenin "geç İslam öncesi Arabistan'da Hıristiyanlık üzerine en güncel değerlendirme" dediği eser; **`03/05/11`'in tam merkezinde ve arşivde hiç yok** · Goudarzi, *Der Islam* 101/1 (2024): 25-73 (Mekke kültü) · Sinai, *Rain-Giver, Bone-Breaker, Score-Settler*, AOS 2019 (Câhilî kasidelerinde Allāh).
+
+**Yöntem notu:** İ-22'yi künye işine tercih ettim çünkü künyeler biçimsel, bu katsayıya dokunuyordu. Doğru tercih çıktı — ama beklediğim yönde değil: kalemi güçlendirirken **aynı anda kapsamını daralttı.**
+
+**Karar veren:** Claude (okuma ve tespit). **Katsayı önerisi Faik'te (İ-24).** **Durum:** kaydedildi, katsayı değişmedi.
+
+## K-028 · 2026-08-25 · İ-24 kapandı — kalem **ikiye ayrıldı** (Faik'in kararı: seçenek 3)
+
+**Faik'in kararı.** +0.10'da bırakmak ya da +0.15'e çıkarmak yerine **kalemi ayırmak.** Gerekçe: tek kalem iki farklı gücü taşıyordu ve bunları tek katsayıda toplamak, güçlü olandan zayıf olana geçersiz bir genelleme yapılmasına izin veriyordu.
+
+### Ayrılan kalemler
+
+| Kalem | L | Bant | Der. | Ne taşıyor |
+|---|---|---|---|---|
+| **Tektanrıcı ortam: organik yayılım mekanizması belgelendi** | **+0.15** | [0.00, +0.30] | **A** | Hicaz Paleo-Arapça yazıtları tektanrıcı ama **Hıristiyan değil** (haç yok, `ḏkr ʾl-ʾlh` yok, Roma takvimi yok, `al-ʾilāh` değil `allāh`); tektanrıcılık örgütlü kurum olmadan **organik ve aşağıdan yukarıya** yayıldı. Dye'ın "örgütlü Hıristiyan cemaat **gerekli koşuldur**" öncülüne birincil epigrafik cevap |
+| **Ayrıntılı İncilî anlatının kanalı: mekanizma GÖSTERİLMİYOR** | **−0.05** | [−0.20, +0.10] | **C** | Aynı makale: diriliş ve ayrıntılı eskatoloji "gündelik, alansal bir yayılımla" geçemeyecek kadar yabancıydı. **Dye'ın hedefi tam burası.** Birinci kalemin **tavanı** |
+
+**Neden ikinci kalem negatif ve neden yalnızca −0.05:** Yazarlar özgül öğretiler için bir **kanal gerektiğini olumlu olarak** söylüyor; bu Dye'ın tarafına küçük bir katkıdır. Büyük olamaz, çünkü "içerik başka yerden geldi" yükünü zaten **paralellik külliyatı (−0.30)** ve **Dye Q19 (−0.20)** taşıyor — daha fazlası **çift sayım** olurdu (K-016'nın uyarısı). Derece **C**: tek kaynak ve **dolaylı** — yazarlar Kur'an'ın anlatı malzemesi hakkında doğrudan hüküm vermiyor, biz onların modelinden çıkarıyoruz.
+
+**Bantlar mekanik kuraldan:** A → ±0.15 (tavan \|L\| ≤ 0.50) · C → ±0.15 (tavan \|L\| ≤ 0.15). Elle seçilmedi. Her ikisi de **aynı kaynak grubunda** (`epigrafi`), çünkü ikisi de tek makaleden geliyor — kaynağa-göre kural bunları doğru biçimde birbirine karşı indiriyor.
+
+### ⚠ K-011 İHLALİ — açık kayıt
+Kural: *"bundan sonraki her yeni kalemin bandı, katsayısıyla aynı anda ve **veriyi görmeden** ilan edilecektir."* **Bu ihlal edildi:** makaleyi K-027'de okudum, kalemleri K-028'de kurdum. Tek hafifletici, K-011'in kendi savunmasıyla aynı: bantlar elle değil **dereceden mekanik** türetildi ve dereceler kanıt niteliğine göre verildi (A: hakemli, birincil epigrafik, birinci elden okundu · C: tek kaynak, dolaylı çıkarım). **Ama bu, derecelerin sonuca bakılarak seçilmediğini garanti etmez.** Denetleyen bunu bilerek okusun.
+
+### Sayısal sonuç
+
+**Toplam kıpırdamadı: +0.15 − 0.05 = +0.10.** Ayrılmadan önceki değerle aynı. Bu **tesadüf değil, tercih**: her iki alt-iddianın ağırlığını bağımsız olarak takdir ettim ve toplamları eski değere denk geldi. K-018'de aynı durum yaşanmış ve "tesadüf" diye kaydedilmişti; burada da kayda geçiyor ki sonradan okuyan "sayıyı korumak için ayarlanmış" diye düşünmesin — **ayarlanmadı, ama ayarlanmış gibi görünebileceğini biliyorum.**
+
+| | Ayrılmadan önce | Ayrıldıktan sonra |
+|---|---|---|
+| `L₀₃₋₀₅₋₁₁` (mevcut) | −0.360 | **−0.360** |
+| Dört kural toplamı | −0.810 / −0.775 / −1.055 / −1.300 | −0.810 / −0.775 / **−1.020** / −1.300 |
+| Başabaş önsel | %86,6 / %85,6 / %91,9 / %95,2 | %86,6 / %85,6 / **%91,3** / %95,2 |
+| **Alt sınır** | **%85,6** | **%85,6 — değişmedi** |
+
+**Kaynağa-göre kural değişti** (−1.055 → −1.020) çünkü iki kalem aynı kaynak grubunda ve birbirini indiriyor. Diğer üç kural etkilenmedi.
+
+**Bantlar değiştiği için duyarlılık testleri de değişti** (K-018'in dersi — kalem bölmek toplamı korur, **dağılımı korumaz**):
+
+| | Önce | Sonra |
+|---|---|---|
+| MC `P(döner)` mevcut | %2,36 | **%2,55** |
+| MC `P(döner)` dört kural | %0,63–2,36 | **%0,71–2,55** |
+| `b*` işarete göre (sürekli) | 0.3125 | **0.3070** |
+| `b*` ham (sürekli) | 0.3024 | **0.2922** |
+| `b*` yayın değeri | ≈0.30 | **≈0.29** |
+| `03/05/11` düşmanca (mevcut) | +0.160 | **+0.205** |
+
+**Hepsi aleyhimize hareket etti** — gürültüye ve sistematik eğilime karşı marj biraz daraldı, kırılganlık noktası biraz derinleşti. **Sonuç değişmedi:** işaret dört kuralda da korunuyor, `03/05/11` hâlâ tek kırılganlık noktası ve hâlâ dört kuralın dördünde de çeviriyor, `KOŞULLU SAĞLAM` ayakta.
+
+**Karar veren: Faik** (seçenekler ve etkileri Claude'un hesabı). **Durum:** uygulandı.
+
+## K-029 · 2026-08-25 · İ-25 · Reynolds 2025 **okunamadı** — tez ve dört temas noktası tespit edildi, katsayı değişmedi
+
+**Künye:** Reynolds, Gabriel Said, *Christianity and the Qurʾan: The Rise of Islam in Christian Arabia*, New Haven: Yale University Press, 2025, xi + 271 s., ISBN 978-0-300-28175-0.
+
+**Erişim durumu:** Kitap **okunmadı.** Elimdeki: yayıncı tanıtımı, iki popüler değerlendirme ve bir seminer değerlendirmesi. **En içerikli olanı hakemli değil** — Southern Baptist Theological Seminary'de bir M.Div. öğrencisinin bölüm bölüm özeti (Nisan 2026), ve yazarın kendi çerçevesi misyoner ("Müslümanlara ulaşmak için araçlar"). **Bu bir kanıt tabanı değildir**; aşağıdaki tespitler *Reynolds'ın ne iddia ettiğine* dair, iddianın doğruluğuna dair değil. Hakemli değerlendirme mevcut: **Kaltner, John, *Theological Studies* (2026)** — paywall.
+
+**Tez:** Kur'an ağırlıklı olarak **pagan değil Hıristiyan** bir kültür içinde doğdu. İslam öncesi Arapça yazıtlara dayanarak tektanrıcılığın — **özellikle Hıristiyanlığın** — Hicaz'da ciddi bir varlık olduğunu savunuyor; Kur'an'ın "her zaman mevcut, bazen görünmez muhatabı" Hıristiyanlıktır.
+
+### Dört temas noktası
+
+**T1 · `03/05/11` "+0.15 organik yayılım mekanizması" — DOĞRUDAN ÇATIŞMA.** Kalem, Al-Jallad & Sidky 2026'nın Hicaz Paleo-Arapça yazıtlarının tektanrıcı **ama Hıristiyan olmadığı** bulgusuna dayanıyor; ayırt edici işaret `al-ʾilāh` (Hıristiyan) / `allāh` (Hicazî, Hıristiyan olmayan). Reynolds **aynı türden kanıtı** ters okuyor: Güney Arabistan Hıristiyanlarının Tanrı'ya `al-ilāh` demesini İslam'la Hıristiyanlığı bağlayan bir halka sayıyor ve Hıristiyanlığın "6. yy Arapları arasında, **Hicaz'da bile**" geliştiğini söylüyor.
+> **Kritik ayrıntı:** Al-Jallad & Sidky 2026 (Şubat 2026) **Reynolds 2025'i biliyor** — dipnot 38'de "geç İslam öncesi Arabistan'da Hıristiyanlık üzerine en güncel değerlendirme" diye anıyor — **ve buna rağmen Hicaz metinlerinin Hıristiyan olmadığı ayrımını koruyor.** Bu bir bilgisizlik değil, **uzmanlar arası açık bir görüş ayrılığı**, ve epigrafi uzmanlarının okuması daha geç tarihli. Kalemin **derecesi A'dan B'ye düşürülmeli mi** — açık soru.
+
+**T2 · `03/05/11` "+0.10 yazılı Arapça Hıristiyan kanalı belgelenmemiş" — görünürde tehdit, ama muhtemelen DESTEK.** Reynolds Hicaz'da Hıristiyan varlığı (belki manastır cemaatleri) savunuyor; bu kalemi tehdit ediyor gibi. **Ama kalem özel olarak *yazılı Arapça* kanal hakkında** (Arapça bir İncil çevirisi iz bırakırdı). Reynolds'ın kanıtı yazıtlar ve Kur'an-içi delil; dahası kendi terimi **"nonverbatim correspondence"** — Kur'an Hıristiyan efsane ve deyişleriyle uğraşıyor ama **birebir metinsel örtüşme yok** ve altta yatan İncilî kavramları anlamadığını ele veriyor. **Bu tam olarak sözlü/işitsel temasın imzasıdır, yazılı kanalın değil.** Yani Reynolds geniş iddiayı (Hıristiyan varlığı yok) çürütürken dar iddiayı (yazılı Arapça kanal yok) **destekliyor olabilir.** K-028'de yaptığımız kapsam ayrımının aynısı.
+
+**T3 · Dye kalemi (−0.20) — Reynolds Dye'ın ÖNCÜLÜNÜ çürütüyor, ama sonucu bize yaramıyor.** Dye: (a) yoğun Hıristiyan içerik var, (b) Hicaz'da örgütlü Hıristiyan cemaat yok, (c) öyleyse içerik başka yerden/sonradan. Reynolds (b)'yi reddediyor → (c) çöker. Bu Dye kalemini yumuşatır (+ yönü). **Ama aynı hamle içeriğe güçlü bir yerel kanal sağlıyor** → Kur'an'ın Hıristiyan malzemesi **H2 (sözlü sentez) ile tamamen açıklanabilir** hâle geliyor (− yönü). **Net yön belirsiz ve kitabı okumadan kestirilemez.**
+
+**T4 · `06/07` ve H1/H5 — en ciddi olanı, ve şimdiye kadar hiç görmediğimiz bir açı.** Değerlendirmeye göre Reynolds iki şey söylüyor: (i) Kur'an'ın sözleri **Muhammed'e güvenilir biçimde atfedilemez** ve onun düşüncesine dair güvenilir bilgi vermez; (ii) Kur'an Hıristiyanlığı **"yaratıcı fail" ve "amaçlı yanlış temsil"** yoluyla kendi teolojik amaçları için kullanıyor. (ii) bir **kasıtlı yazarlık iddiasıdır** — bizim "zayıfladı" dediğimiz **H1'e yakın**. Sentezimizin H1 hükmü bu iddiayla doğrudan yüzleşmiyor. **Bu, `06/07` bloğuna ve 08/10 sentezinin model sıralamasına dokunabilir** — künye işinden çok daha büyük bir mesele.
+
+### KATSAYI DEĞİŞTİRİLMEDİ
+
+Dört temasın üçü kalemleri tehdit ediyor. **Hiçbiri uygulanmadı**, çünkü elimdeki tek içerikli kaynak **hakemli olmayan, misyoner çerçeveli bir öğrenci özeti.** Sözleşme kural 2 ve kural 3 gereği bu C/D dereceli bir tanıklıktır ve **belirleyici olamaz.** K-015'in dersi burada birebir geçerli: *"kalem, birincil metin okunana kadar hiçbir yöne ağırlık taşımaz."*
+
+**Açık iş:** İ-25 **kapanmadı**, daraltıldı. Gereken: kitabın kendisi (özellikle Böl. 3 — Hicaz'daki Hıristiyanlık kanıtı) ve Kaltner'ın *Theological Studies* değerlendirmesi. **Faik'ten kaynak temini gerekebilir** (sözleşme: ağ erişiminin yetmediği yayınlar için ayrıca sorulacak).
+
+**Karar veren:** Claude. **Durum:** tespit kaydedildi, katsayı değişmedi, İ-25 açık.
+
+## K-030 · 2026-08-25 · Bell 1926 birinci elden okundu — **Reynolds'ın aykırı taraf olduğu ortaya çıktı**
+
+**Künye:** Bell, Richard, *The Origin of Islam in its Christian Environment: The Gunning Lectures, Edinburgh University, 1925*, London: Macmillan, **1926**. (Faik'in sağladığı taranmış nüsha; 238 s., metin katmanı yok — OCR ile okundu.) Bell o tarihte Edinburgh Üniversitesi'nde Arapça öğretim görevlisi.
+
+**İçindekiler:** I. Doğu Kilisesi ve Arabistan'ın Hıristiyan Çevresi (s. 1) · II. Güney Arabistan'da Hıristiyanlık ve Araplar Üzerindeki Etkisi (s. 33) · III. Muhammed'in Dinî Faaliyetinin Başlangıçları · IV. Peygamber'in Biçimlenişi · V. Peygamber'in Hıristiyanlığa Tutumu · VI. Arap Fethinde Hıristiyan Nüfuslar · VII. Erken İslam'da Hıristiyan Etkileri.
+
+### BULGU 1 — Bell, başlığına rağmen Hicaz'da Hıristiyanlığı REDDEDİYOR
+
+Lecture II'nin sonu, **s. 42**: Hıristiyanlık kuzeydoğudan Basra Körfezi kıyılarına, kuzeybatıdan yarımadanın kuzey merkezine ve Kızıldeniz kıyılarına yayıldı — *"ama, ve bu önemlidir"*, Kâbe'nin sütunlarından birinde İsa resmi bulunduğuna dair rivayetlere rağmen, **Hicaz'da ya da Mekke'nin, hatta Medine'nin yakın çevresinde herhangi bir Hıristiyanlık merkezine dair iyi bir delil yoktur.**
+
+**Bu, Reynolds 2025'in tam tersidir** — ve iki kitabın başlıkları neredeyse aynı. Bell'in tezi "Arabistan Hıristiyandı" değil, **"Hıristiyanlık Arabistan'ı çevreliyordu"**; Önsöz'de kendi ifadesiyle Kur'an, Muhammed'in *"Arabistan'ı çevreleyen o büyük dine dair **cılız** bir bilgiye ulaşma çabalarının kaydını"* içeriyor.
+
+**Sonucu — İ-27 için belirleyici:** "Hicaz'da örgütlü Hıristiyan cemaat yok" iddiası ne Dye'ın icadı ne de yeni bir revizyonist hamle. **Hıristiyan-çevre tezinin kurucu metninin kendi hükmü.** Ve bir yüzyıl sonra, tamamen bağımsız bir kanıt tabanıyla (Paleo-Arapça epigrafi), **Al-Jallad & Sidky 2026 aynı yerde duruyor** (Hicaz yazıtları tektanrıcı ama Hıristiyan değil). **Reynolds bu iki hattın da aykırısıdır ve ispat yükü ondadır.**
+→ **İ-27 kararı: `+0.15` kaleminin derecesi A'da KALIYOR.** Reynolds tek başına dereceyi düşürmez; kitabı okununcaya kadar "uzmanlar arası açık görüş ayrılığı" olarak kaydedilir.
+
+### BULGU 2 — Bell, "yazılı kanal yok" kalemimize bağımsız bir hat ekliyor
+
+**s. 104** (Lecture IV): Muhammed'in kullandığı apokaliptik malzeme için *"bilinen hiçbir kitabı, bir nüshasına sahip olduğundan şüphelenmemizi sağlayacak kadar yakından yeniden üretmiyor. Sonraki yöntemlerinden bildiğimiz kadarıyla **herhangi bir yazılı kaynak kullanmış olması çok düşük bir ihtimaldir**. Sorularına cevaben kendisine verilen **sözlü bilgiye** dayanırdı."* Ayrıca: informantların **Yahudi mi Hıristiyan mı olduğunu bile kesinleştiremeyeceğimizi** söylüyor.
+
+Bu üç kalemimize dokunuyor:
+- **"Yazılı Arapça Hıristiyan kanalı belgelenmemiş" (+0.10):** Bell, epigrafiden bir yüzyıl önce, tamamen **metin-içi analizle** aynı sonuca varıyor. Bağımsız bir hat — **kalemi güçlendiriyor.**
+- **H3 (doğrudan metinsel bağımlılık):** "nüsha şüphesi doğuracak kadar yakın değil" — bizim "büyük ölçüde elendi" hükmümüzle örtüşüyor.
+- **Gilliot informant tezi (−0.15):** Bell bir yüzyıl önce sözlü informant varsayıyor — Gilliot'un **öncülü**. Ama aynı yerde informantların kimliğinin belirlenemeyeceğini söylüyor, ki bu Sinai/Stewart'ın Gilliot'a itirazının ta kendisi. **Net etki: Gilliot kalemi üzerinde nötr.**
+
+### BULGU 3 — Bell ile Reynolds yazarlık tutumunda da ayrışıyor, ve bu H1/H5 ekseni
+
+Bell: samimi bir arayıcı, **cılız** bilgiye ulaşmaya çabalıyor, Kur'an bu çabanın kaydı → **H5'e yakın**.
+Reynolds (K-029 T4): "yaratıcı fail", Hıristiyanlığı kendi teolojik amaçları için **amaçlı olarak yanlış temsil ediyor** → **H1'e yakın**.
+**Aynı kanıt tabanı üzerinde iki karşıt yazarlık portresi.** İ-28 bu eksende yürütülmeli.
+
+### KANIT DERECESİ — çift kayıt
+
+Bell 1926'nın ampirik tabanı **tamamen aşılmıştır**: epigrafi yok, Ṣanʿāʾ palimpsesti yok, radyokarbon yok, "maddî dönüş" yok. Ayrıca Bell'in sonraki çalışması (1937-39 çevirisi ve Kur'an'ı parçalara ayıran yeniden düzenlemesi) alanda büyük ölçüde reddedilmiştir.
+- **6. yy Arabistan tarihi hakkında kanıt olarak: derece D** (argüman aşıldı, veri eklenmedi → `L = 0`, arşive işlenir).
+- **Sorunun tarihi hakkında birincil tanıklık olarak: derece A** — birinci elden okundu, ifade tartışmasız, ve "Hıristiyan-çevre tezi epigrafiden önce Hicaz hakkında ne diyordu?" sorusuna doğrudan cevap.
+
+**KATSAYI DEĞİŞTİRİLMEDİ.** Bell'in kendisi hiçbir kaleme ağırlık eklemiyor (derece D). Etkisi **derece kararına**: Reynolds'ın tek başına `+0.15` kaleminin A derecesini düşürmesini engelliyor.
+
+**Arşiv boşluğu kaydı:** Bell, `00b`'nin "başlangıç literatürü" listesinde **yok** — tam olarak bu konudaki kurucu İngilizce eser için tuhaf bir eksik. İ-16 #17 (başlangıç literatürü künyesizliği) bu boşlukla birlikte okunmalı.
+
+**Okuma sınırı:** 238 sayfanın tamamı okunmadı. OCR edilen ve taranan bölüm **s. 1-106** (Lecture I-IV); Lecture V-VII (Peygamber'in Hıristiyanlığa tutumu, fetihte Hıristiyan nüfuslar, erken İslam'da Hıristiyan etkileri) **okunmadı** ve Bulgu 3 için özellikle Lecture V gerekli. **İ-29.**
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** kaydedildi; İ-27 kapandı, İ-29 açıldı.
+
+## K-031 · 2026-08-25 · Bell, Lecture V okundu — **Reynolds'la ampirik olarak sınanabilir bir çelişki** çıktı
+
+**Okunan:** Bell 1926, Lecture V "The Attitude of the Prophet towards Christianity", kitap s. **134-154** (PDF 145-165). Lecture VI-VII hâlâ okunmadı.
+
+### BULGU 1 — Bell'in hükmü, Reynolds'ın resminin tam tersi
+
+**s. 136:** Muhammed Hıristiyanlarla **doğrudan ilişkiye ancak Hicret'ten sonra** girdi; Hıristiyan cemaatlerle siyasî ilişkileri Medine döneminin, hatta **o dönemin geç yıllarının** işidir. *"Hıristiyanlık hakkındaki doğrudan bilgisi başlangıçta çok sınırlıydı. Hıristiyan öğretisi ya da Hıristiyan Kilisesi'nin ne olduğu hakkında pek az fikri vardı. **Aslında bu şeyler hakkında hiçbir zaman çok yakın bir bilgi edinmedi.**"* (s. 148'de yine: *"Muhammed'in Hıristiyanlar hakkındaki **cılız** bilgisini edinmekte çektiği zorluk"*.)
+
+**Reynolds 2025 (K-029):** Kur'an, **gerçek Hıristiyanlarla aktif bir konuşma** içindedir, muhtemelen manastır cemaatleri dahil; Hıristiyanlık Hicaz'da bile gelişiyordu.
+
+**İkisi aynı anda doğru olamaz.** Bu bir vurgu farkı değil, olgusal bir çelişki.
+
+### BULGU 2 — Yazarlık tutumu: "alıcı" mı, "amaçlı yanlış temsil" mi
+
+Bell, Muhammed'in önceki tektanrıcılığa tutumunu **"çok alıcı" (very receptive)** diye niteliyor ve bu terimi **bilerek** seçtiğini söylüyor: Yahudilik mi Hıristiyanlık mı sorusunu peşinen kapatmamak için. Ekliyor: *"Kendisi ikisi arasında hiç ayrım yapmıyordu."*
+
+Reynolds (K-029 T4, hakemli olmayan özetten): Kur'an "yaratıcı fail" ve **"amaçlı yanlış temsil"** kullanıyor.
+
+**Bu tam olarak H5 ↔ H1 eksenidir.** Aynı metinsel veri — Kur'an'ın Hıristiyan öğretisini yanlış aktarması — iki karşıt biçimde okunuyor: **cehalet** (Bell → H2/H5) ya da **tasarım** (Reynolds → H1). Sentezimizin "H1 zayıfladı, H2+H5 ayakta" hükmü bu meydan okumayla **hiç yüzleşmedi.**
+
+### BULGU 3 — ve ortada AYIRT EDİCİ BİR TEST var (İ-30)
+
+Bell, Nöldeke'ye dayanarak somut bir veri noktası veriyor: **Q 5:111 vd.** Kur'an'ın **en geç** kısımlarından biri, ve Hıristiyanlığın merkezî ayinini öyle bozuk aktarıyor ki bunu yazan kişi Kilise hakkında fazla şey bilemezdi.
+
+Buradan işlenebilir bir test çıkıyor — sözleşme kural 8'in istediği türden:
+
+> **Kur'an'ın Hıristiyan öğretisi hakkındaki DOĞRULUĞU kronoloji boyunca artıyor mu, azalıyor mu?**
+> - **H1 / Reynolds:** gerçek Hıristiyanlarla aktif diyalog + stratejik yazarlık → doğruluk yüksek veya **artan** olmalı; yanlışlar hedefli ve işlevsel olmalı.
+> - **H2+H5 / Bell:** cılız erişimli alıcı bir öğrenci → doğruluk düşük kalır; **geç pasajlar bile ağır yanlış olabilir.**
+
+Bell/Nöldeke ikinciyi iddia ediyor ve elimizde zaten kronoloji altyapısı var (`04b`, Bazargan/Sadeghi).
+
+**⚠ AMA VERİ NOKTASININ KENDİSİ TARTIŞMALI.** Q 5:112-115 (*mâide*) Nöldeke'nin okumasında Efkaristiya'nın bozulmuş hâlidir; modern literatürde bu okuma **tartışmalıdır** — pasajı ayrı bir gelenekle, Res. 10 ile ya da litürjik arka planla açıklayan okumalar var, ve Reynolds'ın kendi *The Qur'an and the Bible*'ı muhtemelen farklı okuyor. **Testi kurmadan önce bu tek veri noktası bağımsız doğrulanmalı** — aksi hâlde 100 yıllık bir yorumu olgu diye kullanmış oluruz (K-014/K-015'in hata türü).
+
+### KATSAYI DEĞİŞTİRİLMEDİ
+
+Bell derece **D** (ampirik tabanı aşılmış, `L = 0`). Buradaki değeri kanıt değil, **sorunun keskinleşmesi**: bir yüzyıl önce yazılmış bir eserin, bugünkü en yeni tezle ampirik olarak sınanabilir biçimde çelişmesi, ortada **karar verilebilir bir soru** olduğunu gösteriyor — ve o soru sentezin H1 hükmüne dokunuyor.
+
+**Karar veren:** Claude. **Durum:** kaydedildi; İ-28 keskinleşti, İ-30 açıldı, İ-29 kısmen kapandı.
+
+## K-032 · 2026-08-25 · Kaltner değerlendirmesi okundu — **T1 çözüldü, T4 ise BENİM HATAMDI**
+
+**Künye:** Kaltner, John, değerlendirme: Reynolds, *Christianity and the Qurʾan*, **Theological Studies 87/2 (2026): 341-342**. Rhodes College. **Hakemli.** (Faik sağladı.) K-029'da paywall diye kaydedilmişti.
+
+### BULGU 1 — Alanın taban görüşü doğrulandı, ve Bell'in konumu "mevcut uzlaşma"ymış
+
+Kaltner, sorunun geleneksel cevabını özetliyor: Muhammed ve ilk Müslümanlar Hıristiyanlığa ne kadar aşinaydı? **"Pek değil"** — çünkü uzmanların çoğu Hıristiyanlığın 7. yy başında Arap yarımadasının **başka bölgelerinde** bulunduğu ama **İslam'ı doğuran Hicaz bölgesinde bulunmadığı** sonucuna varmıştır.
+
+**Bu, K-030'un Bell'den çıkardığı hükmü bağımsız olarak doğruluyor:** "Hicaz'da örgütlü Hıristiyan cemaat yok" **alanın taban görüşüdür**, Dye'ın icadı değil. Artık üç bağımsız hat: **Bell 1926** (metin-içi analiz) · **Al-Jallad & Sidky 2026** (Paleo-Arapça epigrafi) · **Kaltner 2026** (alanın durum tespiti).
+
+### BULGU 2 — T1 ÇÖZÜLDÜ: Reynolds'ın epigrafik ayağı, hakemli değerlendirmede **en zayıf halka**
+
+Kaltner, Reynolds'ın **3. bölümünü** ("Christianity in the Qurʾan's Historical Context") *argümanın en az ikna edici kısmı* olarak niteliyor. Gerekçesi tam bizim sorduğumuz şey:
+- Bölümün büyük kısmı yazıt kanıtını tartışıyor, **ama bu Reynolds'ın davasını ilerletmiyor**, çünkü andığı yazıtların çoğu (birçoğu muhtemelen tektanrıcı, bazıları belki Hıristiyan) **Hicaz'dan çok uzak bölgelerden**.
+- Bu coğrafî engeli **Reynolds'ın kendisi kabul etmek zorunda kalıyor** ve o bölümde sonuçlarının **spekülatif niteliğini itiraf ediyor**; ifadeleri kitabın geri kalanından çok daha fazla "eğer" ve "olabilir" ile kayıtlı.
+- Kaltner'ın sonucu: Muhammed'in zamanında kuzey kabilelerin çoğu Hıristiyanlaşmış olabilir, **ama Hicaz'da benzer bir gelişmeyi destekleyecek maddî kanıtın yokluğu Reynolds'ın tezine ciddi bir meydan okumadır.**
+
+→ **İ-27 kesin olarak kapandı.** `+0.15` "organik yayılım mekanizması" kaleminin **derecesi A'da kalıyor** ve gerekçesi güçlendi. Reynolds Hicaz'daki Hıristiyanlığı epigrafik olarak **kurmuyor**; kendisi de bunu kabul ediyor.
+*(Derece **S**'ye yükseltilmedi: Kaltner ve Bell taban görüşü destekliyor ama **mekanizmayı** desteklemiyor — mekanizmanın tek birincil kaynağı hâlâ Al-Jallad & Sidky 2026.)*
+
+### BULGU 3 — T4 · **KENDİ HATAMI DÜZELTİYORUM**
+
+K-029'da Reynolds'a şunu atfetmiştim: Kur'an Hıristiyanlığı **"yaratıcı fail" ve "amaçlı yanlış temsil"** yoluyla kullanıyor → **H1'e yakın**, ve sentezimizin H1 hükmü bununla yüzleşmiyor.
+
+**Bu nitelemenin kaynağı hakemli değildi** — SBTS'de bir M.Div. öğrencisinin özeti — ve K-029'da bunu açıkça uyarı olarak kaydetmiştim. **Uyarı haklı çıktı.** Kaltner'ın hakemli özetinde bu dil yok. Reynolds'ın iddiası şu: Kur'an İncilî gelenekleri (İsa'nın doğumu, müjde, meseller, şehitler) **kendi meşruiyetini kurmak** için kullanıyor ve Hıristiyanlığı incelikle kabul ederken kendini yeni ve meşru bir otorite olarak sunuyor. Bu bir **retorik strateji** iddiasıdır; güçlü anlamda "kasıtlı yanlış temsil" değil.
+
+**Dahası, Kaltner'ın kendi itirazı Reynolds'ın H1'e yakın okumasını zayıflatıyor:** Kur'an gerçekten büyük bir Hıristiyan kitleye onların bildiği geleneklerle hitap edip onları kazanmayı amaçlıyorduysa, **neden bunu bu kadar dolaylı ve muğlak bir tarzda yapıyor?** Reynolds'ın ele aldığı İncilî deyişlerin bazılarının önerilen paralellerle bağı **en iyi ihtimalle zayıf**; asıl amaç Hıristiyanları kazanmak olsaydı Kur'an'ın **çok daha kasıtlı** olması beklenirdi.
+
+**Bu, Bell'in "cılız bilgi / alıcı tutum" resmine (H2+H5) Reynolds'ın kendi hakemli değerlendiricisinden gelen destektir.** İ-28 zayıfladı: **Reynolds sentezin H1 hükmüne sanıldığı kadar meydan okumuyor.**
+
+**Yöntem kaydı — disiplin işe yaradı.** K-029'da hakemli olmayan kaynaktan katsayı hareket ettirmeyi reddetmiş ve nitelemeyi "iddianın doğruluğuna değil, ne iddia ettiğine dair" diye kayıtlamıştım. Hakemli kaynak geldiğinde niteleme **abartılı çıktı**. Puanlasaydım, sentezin H1 hükmünü hatalı bir özet yüzünden sarsmış olacaktım.
+
+### BULGU 4 — Kaltner'ın nihai hükmü bizim K-028 ayrımımızla ÖRTÜŞÜYOR
+
+Kaltner, Hıristiyanların Kur'an'ın önemli erken muhatapları olduğunda Reynolds'ın **"kuşkusuz haklı"** olduğunu söylüyor, ama bitiriyor: konuşmanın *"yakın mesafede mi yoksa daha uzak bir mesafeden mi"* gerçekleştiği **açık bir soru olarak kalıyor**.
+
+Bu, K-028'de kalemi ikiye ayırırken kurduğumuz eksenle **aynı eksendir**: temasın *varlığı* ile *yakınlığı* ayrı sorulardır. Faik'in "ayırsın" kararı, bağımsız olarak alanın kendi ayrımıyla örtüştü. Kayda geçiyor.
+
+### BULGU 5 — envanterimizde olmayan bir paralellik adayı
+
+Kaltner, Reynolds'ın Kur'an'la ilginç benzerlikler kurduğu İncil-dışı yazılar arasında ***Life of Adam and Eve*** (Âdem ve Havva'nın Hayatı, 2.-3. yy) ve **Efes'in Yedi Uyurları** (5. yy) sayıyor. İkincisi bizim paralellik tablomuzda var (Ashâb-ı Kehf, kova 2). **Birincisi hiç yok.** Âdem/İblîs anlatısına (Q 2:34, 7:11-18, 15:28-35) dokunan bir aday — **İ-31.**
+
+### KATSAYI DEĞİŞTİRİLMEDİ
+
+Hiçbir kalem hareket etmedi. Değişen: **İ-27 kesin kapandı** (derece A doğrulandı), **İ-28 zayıfladı** (tehdit abartılıydı, kendi hatam), **İ-25 büyük ölçüde ilerledi** (kitap hâlâ okunmadı ama hakemli değerlendirmesi elimizde).
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** kaydedildi.
+
+## K-033 · 2026-08-25 · **ALEYHTE BULGU** — İ-30'un dayanağı çürüdü; Bell'in veri noktası modern literatürde ters okunuyor
+
+**İ-30'un ön şartı test edildi ve GEÇMEDİ.** K-031'de kurduğum ayırt edici testin tek somut veri noktası Bell/Nöldeke'nin **Q 5:112-115** okumasıydı: Kur'an'ın en geç kısımlarından biri Hıristiyanlığın merkezî ayinini öyle bozuk aktarıyor ki yazan Kilise'yi bilemezdi → cehalet → H2+H5. Modern literatürü taradım. **Okuma ayakta değil.**
+
+### Karşı kaynak
+
+**Goudarzi, Mohsen, "The Eucharist in the Qurʾan," *Islam and Christian–Muslim Relations* 34/2 (2023): 113-133**, DOI `10.1080/09596410.2023.2246314`. (Alındı 18 Nis 2023, kabul 17 Tem 2023, yayın 1 Eyl 2023.) **Hakemli. Özet okundu, gövde metni okunmadı.**
+
+Goudarzi'nin tezi: `māʾida` pasajı **Efkaristiya'nın tesisine** atıf yapıyor. Gerekçesi yapısal — ibadet Sure 5'in **merkezî meselesidir** ve pasaj, surenin Hıristiyan ibadetine değinen önceki ayetlerine bağlıdır. Dahası pasaj ve çevresi **üç konuyu eleştirel olarak** ele alıyor: (i) Efkaristiya sırasında Hıristiyan **inanç ikrarı**, (ii) ayinin **bağışlanma ve kurtuluş** sağlama kapasitesi, (iii) **Mesih'in Tanrı ile insanlık arasında baş aracı** olduğu düşüncesi. Bunu Hıristiyanların Müminlere yönelttiği eleştirilere bir **tepki** olarak okuyor.
+
+### Neden bu aleyhimize
+
+Goudarzi haklıysa pasaj **bozuk bir hatıra değil, doktrinel olarak bilgili ve hedefli bir eleştiridir.** Böyle bir eleştiri şunları bilmeyi gerektirir: ayin sırasında **ne söylendiği**, ayinin **ne sağladığına inanıldığı**, ve arkasındaki **aracılık teolojisi**. Bu, Bell'in *"cılız bilgi"* ve *"hiçbir zaman yakın bir bilgi edinmedi"* hükmünün **tam tersidir**.
+
+**Sonuç: K-031'in önerdiği test bu veri noktası üzerine kurulamaz.** Test fikri ilkece geçerli (kronoloji boyunca doğruluk artıyor mu azalıyor mu?) ama **tek çıpası kırıldı**. Sistematik bir taban gerekiyor, tek örnek değil.
+
+### Ama sınırı da doğru çizelim — bu H1'i desteklemiyor
+
+**"Bilgili eleştiri" ≠ "kasıtlı uydurma".** Goudarzi'nin gösterdiği şey, Kur'an'ın Hıristiyan ibadetini bilerek eleştirdiğidir; bu **H2 ile tamamen bağdaşır** (Hıristiyan temaslı bir ortamda sözlü sentez) ve H5 ile de, H6 ile de bağdaşır. Zedelediği şey H2+H5 değil, **Bell'in "cılız bilgi" öncülüdür** — yani benim K-031'de kullandığım desteklerden biri.
+**Doğru ifade: K-032'de H1 tehdidinin abartılı olduğunu tespit etmiştim; o hâlâ geçerli. Ama H2+H5'e Bell'den gelen destek zayıfladı.**
+
+### İki yan etki
+
+- **`03/05/11` "+0.10 yazılı Arapça Hıristiyan kanalı belgelenmemiş" kalemi zarar görmüyor**, hatta güçlenebilir: ayin sırasında **söylenenlerin** bilinmesi tam olarak **işitsel/sözlü** aktarımın imzasıdır, yazılı bir Arapça İncil'in değil.
+- **Kaltner'ın "yakın mesafede mi uzaktan mı" sorusunda (K-032 Bulgu 4) Goudarzi "yakın" tarafına ağırlık koyuyor.** Bu, K-028'de ayırdığımız ikinci kalemin (**−0.05**, "ayrıntılı içeriğin kanalı gösterilmiyor") gerekçesini **güçlendiriyor** — yani o kalem büyütülmeye aday olabilir. Ölçülmedi, önerilmedi.
+
+### Katsayı değiştirilmedi — ama bu sefer gerekçe daha dar
+
+Yalnızca **özet** okundu. K-015'in kuralı: birincil metin okunana kadar kalem hiçbir yöne ağırlık taşımaz. **Ama bu bir "erişilemedi" değil, "okunmadı" durumudur** ve Goudarzi artık **iki ayrı yerden** öne çıkıyor (bu makale + Al-Jallad & Sidky'nin andığı *Der Islam* 101/1 [2024]: 25-73, Mekke kültü). **Okuma sırasında başa alınıyor.**
+
+**Dürüstlük kaydı:** Bu bulguyu ben aradım ve bulduğum şey kendi bir önceki turumun dayanağını çürüttü. Aramasaydım İ-30 testi kurulacak ve **yanlış bir çıpayla** koşulacaktı.
+
+**Karar veren:** Claude. **Durum:** İ-30 askıya alındı, Goudarzi öne alındı.
+
+## K-034 · 2026-08-25 · **K-033 DÜZELTİLDİ — özetten hüküm vermişim, gövde daha ölçülü**
+
+Goudarzi 2023'ün gövde metninin ilk kısmı bulundu (academia.edu, s. 113-114 + künye). **K-033'te yazdığım "okuma ayakta değil" hükmü fazla güçlü ve yanlıştır.**
+
+**Tam künye:** Goudarzi, Mohsen (**Harvard Divinity School**), "The Eucharist in the Qurʾan," *Islam and Christian–Muslim Relations* 34/2 (2023): **113-133**, DOI `10.1080/09596410.2023.2246314`. Anahtar kelimeler: Qur'an; Eucharist; worship; cultic rituals; intercession. **Gövdenin yalnız açılışı okundu (s. 113-114); 21 sayfanın kalanı okunmadı.**
+
+### Düzeltme 1 — Goudarzi'nin KENDİSİ uzlaşma olmadığını söylüyor
+
+s. 114: *"Modern akademide bu pasajın olası ara-metinleri, iletmek istediği mesaj ya da Sûretü'l-Mâide'nin diğer kısımlarıyla ilişkisi konusunda **bir uzlaşma yoktur.**"* Pasaj literatürde **"Kur'an'ın en tuhaf metinlerinden biri"** (Gerock), yorum tarihi **"düğümlenmiş"** (Cuypers), önemi **"özellikle çözülmez"** (Radscheit) diye nitelenmiş.
+
+**Dört rakip ara-metin dolaşımda:** (1) Efkaristiya'nın tesisi · (2) İsa'nın kalabalığı doyurması · (3) **Petrus'un gökten inen çarşaf görüsü (Res. 10)** · (4) İsrailoğullarına inen *man*. Goudarzi birincisi için **yeni argümanlar sunuyor**; diğerlerini çürütmüş değil.
+
+→ **Nöldeke/Bell okuması çürütülmedi; TARTIŞMALI.** K-033'ün ifadesi düzeltildi.
+
+### Düzeltme 2 — Goudarzi'nin argümanı yapısal, "yakın bilgi" kanıtı değil
+
+Goudarzi'nin dayanağı **sure düzeyinde tutarlılık**: ibadet Sûretü'l-Mâide'nin başlıca meselesi; sure Ehl-i Kitab'ın çoğunu Müminlerin ibadet biçimine **kayıtsızlık ve küçümsemeyle** suçluyor, karşılığında Hıristiyanları ibadette **aşırılıkla** eleştiriyor; pasaj ile surenin önceki Hıristiyan-ibadeti eleştirisi arasında **edebî bağlar** var. Sonuç: pasaj, ibadet üzerine **iki yönlü bir polemiğin** parçası.
+
+Çıkardığı üç nokta: (a) Efkaristiya **Tek Tanrı'ya ve Mesih'in O'nun Elçisi olduğuna** iman ikrarı vesilesi olmalı; (b) doğru tevhide bağlılık olmadan Efkaristiya bağışlanma ve kurtuluşa **güvenli bir yol değildir**; (c) Mesih'i **güçlü bir şefaatçi ve aracı** saymak temellendirilemez.
+
+**Burada K-033'te atladığım şey:** bu üç nokta, Hıristiyan pratiğinin **en görünür, en kamusal** özellikleridir — Mesih'in ilahlığı, ayinin kurtarıcılığı, aracılık. Bunları eleştirmek **kasıtlı bir angajman** gösterir ama **mahrem bir litürjik bilgi gerektirmez.** Yani Goudarzi'nin tezi doğru olsa bile, Bell'in "cılız bilgi" hükmünü **otomatik olarak çürütmez**; "bilgisiz" ile "bilerek eleştiren" arasında, "genel olarak bilen" diye bir orta konum var ve pasaj oraya da oturur.
+
+Dahası pasajın **Nöldeke'yi rahatsız eden unsuru duruyor**: havarilerin *"Rabbin buna kâdir mi?"* diye sorması hiçbir Efkaristiya anlatısına uymuyor. Goudarzi dn. 1'de bunu kaydediyor: ikinci şahıs okuyuşu (*tastaṭīʿu*) bu tuhaflığı gideriyor ve Âişe'ye atfedilen bir rivayet *"havariler Allah'ı bundan iyi bilirlerdi"* diyor (Taberî, *Câmiʿu'l-beyân* 9:117-18). **Tuhaflık geleneğin kendisi tarafından da hissedilmiş.**
+
+Ayrıca **İbn Kesîr** (*Tefsîr* 3:231) Hıristiyanların bu kıssayı bilmediğini ve kendi kitaplarında bulunmadığını söylüyor — klasik gelenekten Efkaristiya okumasına karşı bir ses.
+
+### Yeni durum
+
+- **İ-30 askıda kalıyor** ama gerekçesi değişti: çıpa **çürümedi**, **tartışmalı** çıktı. Tek pasaj üzerine test kurulamaz; **sistematik bir taban** gerekiyor — bu zaten K-033'ün de sonucuydu.
+- **Bell'in veri noktası zayıfladı ama düşmedi.** Derece: en fazla **C** (tek pasaj, dört rakip okuma, uzman uzlaşması yok).
+- **Katsayı değişmedi.**
+
+### ⚠ YÖNTEM KAYDI — üç turda İKİ kez aynı hatayı yaptım
+
+- **K-029:** hakemli olmayan bir öğrenci özetinden Reynolds'a "amaçlı yanlış temsil" atfettim → **K-032'de abartılı çıktı.**
+- **K-033:** hakemli bir makalenin **özetinden** "okuma ayakta değil" hükmü verdim → **K-034'te gövde daha ölçülü çıktı.**
+
+**Örüntü açık: özetler ve tanıtımlar kaynağın gücünü SİSTEMATİK OLARAK ABARTIYOR.** Özet, makalenin *iddiasını* verir; gövde *ne kadar kanıtladığını* verir ve neredeyse her zaman daha ihtiyatlıdır. **Kural olarak kayda geçiyor: hiçbir kaynağın gücü özetinden nitelendirilmeyecek.** İki kez de katsayı hareket ettirmediğim için zarar yalnızca karar kaydında kaldı — ama üçüncüsünde bu şansım olmayabilir.
+
+### Envanterde olmayan kaynaklar (bu makaleden çıktı)
+
+- **Cuypers, Michel, *Le Festin: une lecture de la sourate al-Mâ'ida*** — Sûretü'l-Mâide'nin tam retorik analizi. **Bloğumuzun tam merkezinde, arşivde yok.**
+- **Radscheit, M., "Table"** (muhtemelen *EQ* maddesi) · **Gerock, *Versuch*** (19. yy) · **Taberî 9:117-18** ve **İbn Kesîr 3:231** (klasik tefsir tanıklığı, `04` anlam kilidi için kullanılabilir).
+
+**Karar veren:** Claude. **Durum:** K-033 düzeltildi; İ-30 askıda; İ-33 açıldı.
+
+## K-035 · 2026-08-25 · Goudarzi'nin kalanı **erişilemedi**; Cuypers künyelendi — ve Goudarzi'nin argümanının **yöntemsel bağımlılığı** ortaya çıktı
+
+### 1 · Goudarzi 2023, s. 115-133 — ERİŞİLEMEDİ
+
+Denenen: Taylor & Francis tam metin ve ePDF (**Cloudflare bot koruması**), Harvard deposu, ResearchGate, Semantic Scholar. **Semantic Scholar API açık: `openAccessPdf: status CLOSED`** — açık erişim kopyası **yok**. Elimizde kalan: s. 113-114 + özet (K-034).
+→ **İ-32 "erişilemedi" olarak işaretlendi**, İ-13/14/15'in yanına. Kaynak temini gerekirse Faik'e sorulacak.
+
+**Yan kazanç — Goudarzi'nin bloğumuza dokunan diğer yayınları** (Harvard NELC/HDS listelerinden, hiçbiri arşivde yok):
+- **"Was the Ṣanʿāʾ Qurʾān Palimpsest a Work in Progress?"** in *The Yemeni Manuscript Tradition*, Brill: 12-27 — **doğrudan K-018'in Ṣanʿāʾ 1 kalemini ilgilendiriyor**
+- **"The Written Torah and the Oral Qurʾan in Pagan Mecca: Towards a New Reading of Q 6:91,"** in Fudge et al. (eds.), *Non Sola Scriptura*, Routledge 2022: 3-22 — **doğrudan "yazılı Arapça kanal" kalemimizi ilgilendiriyor**
+- "Worship (dīn), Monotheism (islām), and the Qurʾan's Cultic Decalogue," *JIQSA* 8 (2023): 30-71
+- "Unearthing Abraham's Altar," *JNES* 82/1 (2023): 77-102
+- "Mecca's Cult and Medina's Constitution," *Der Islam* 101/1 (2024): 25-73
+- "The Ascent of Ishmael," *Arabica* 66/5 (2019): 415-484
+
+### 2 · Cuypers — tam künye
+
+**Cuypers, Michel, *Le Festin: Une lecture de la sourate al-Mâʾida*, Collection «Rhétorique sémitique», Paris: Lethielleux, 2007, iv + 453 s., ISBN 978-2-283-61251-4.**
+İng. çev.: ***The Banquet: A Reading of the Fifth Sura of the Qurʾan***, çev. Patricia Kelly, Series "Rhetorica Semitica", Miami: Convivium Press, 2009, 565 s., ISBN 978-1-934-99605-8. Ar. çev.: Dâru'l-Maşrık, Beyrut, 2016.
+Cuypers: Dominiken, IDEO Kahire; Tahran Üniversitesi'nden Fars edebiyatı doktorası (1983).
+
+**Değerlendirmeler tespit edildi:** **Boisliveau, Anne-Sylvie**, *JQS* 9/1 (2007): 119-123 · **Reynolds, Gabriel Said** — *Le festin* değerlendirmesi (academia.edu'da erişilebilir). **Reynolds'ın Cuypers'ı doğrudan değerlendirmiş olması, K-029/K-032'deki Reynolds soruşturmasıyla bu hattı birleştiriyor.**
+
+**Resepsiyon notu:** Kitap 2009'da İran Kültür ve İslamî İrşad Bakanlığı'nın "Yılın Kitabı Dünya Ödülü"nü aldı. Bu bir kalite göstergesi değil ama **resepsiyon verisidir** ve kaydedilmesi gerekir: yöntem, tutarlılık bulan bir yöntemdir ve tutarlılık bulması itikadî çevrelerde hoş karşılanır.
+
+### 3 · ASIL BULGU — Goudarzi'nin argümanı yöntemsel olarak bağımlı
+
+Goudarzi'nin Efkaristiya okumasının dayanağı **lafzî değil, sure düzeyinde yapısaldır** (K-034): "ibadet Sûre 5'in merkezî meselesidir", "pasaj surenin önceki Hıristiyan-ibadeti eleştirisine edebî bağlarla bağlıdır". **Bu argüman ancak sure düzeyinde retorik yapının GERÇEK olması hâlinde geçerlidir.**
+
+Cuypers'ın *Le Festin*'i tam olarak bunu iddia eden başyapıttır: Sûre 5'i eşmerkezli, katmanlı bir kompozisyon olarak okuyor (Bölüm A 5:1-71, Dizi A1 5:1-11, A2 5:12-26, A3 5:27-40 …). Yani **Goudarzi'nin zemini Cuypers'ın yöntemidir** — ve o yöntem tartışmalıdır: "Sâmî retoriği"/retorik analiz, İncil çalışmalarında **"aradığın yerde yapı bulursun"** eleştirisini almış bir yöntem ailesidir.
+
+**Ve bu, arşivimizde zaten duran bir açık kalemle birleşiyor.** `04b`'de kullandığımız ve İ-16 #14'te künyesi **doğrulanamayan** **Klar** tam bu tartışmanın içinde: *"Text-Critical Approaches to Sura Structure,"* **JQS 19/1 (2017): 1-38** ve editörlüğünü yaptığı ***Structural Dividers in the Qurʾan*** (Routledge, 2020) — kitabın konusu **Kur'an'da yapısal bölücülerin gerçekliği**. Yani:
+
+> **Zincir:** Bell'in veri noktası → Goudarzi'nin Efkaristiya okuması → sure düzeyinde retorik yapının gerçekliği → Cuypers'ın yöntemi → Klar'ın yöntem eleştirisi → **İ-16 #14'te künyesi doğrulanamayan kalemimiz.**
+
+**İ-30'un "sistematik taban" ihtiyacı işte burada.** Test kurulacaksa önce bu yöntemsel soru cevaplanmalı, çünkü hem Goudarzi'nin hem bizim D6 kalemimizin altında aynı soru duruyor.
+
+**Katsayı değişmedi.** Hiçbir metin birinci elden okunmadı; bu tur **künye ve bağ kurma** turudur.
+
+**Karar veren:** Claude. **Durum:** İ-32 erişilemedi; İ-33 künyelendi; İ-34, İ-35, İ-36 açıldı.
+
+## K-036 · 2026-08-25 · Klar 2020 künyelendi — **D6 muhtemelen YANLIŞ ATIF**; ve İ-35 büyük ölçüde cevaplandı
+
+**Künye:** **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge Studies in the Qurʾan, Abingdon/New York: Routledge, 2020** (baskı 2021 olarak da görünüyor), 408 s., ISBN 978-0-367-80005-5, e-ISBN 9781003010456. **Bölüm 3 ve 6 AÇIK ERİŞİM** (CC BY-NC-ND, taylorfrancis.com / OAPEN).
+
+### İçindekiler — dokuz bölüm, SEKİZ farklı yazar
+
+1. **Klar** — "Structural Dividers in the Qurʾan: Preliminary Remarks…"
+**Kısım I · Competing Structures:** 2. **Reda** — Q 3 · 3. **Zellentin** — "Beyond Ring Composition… Q 96 ve Bavli Bava Batra 8a", **s. 54-91** *(yazarın kendi kurumsal sayfasından doğrulandı)* · 4. **Zahniser** — Q 19
+**Kısım II · Small-Scale Structural Markers:** 5. **Schmid** — yeminler · 6. **Klar** — "A Preliminary Catalogue of Qurʾanic Sajʿ Techniques" · 7. **El-Awa** — Q 20
+**Kısım III · The Question of Composite Surahs:** 8. **Stewart** — giriş yeminleri · 9. **Abdel Haleem** — "Structural Coherence in the Qurʾan: How to See the Connections"
+
+### BULGU 1 — `03` D6 muhtemelen yanlış atıf
+
+Dosyamız D6'yı **"Klar'ın hükmü"** diye anıyor ve **"Klar 2020: 134, 137"** künyesini veriyor. Ama bu **dokuz bölümlü, sekiz yazarlı bir derleme cilttir** ve Klar'ın kendi katkısı yalnız **1. ve 6. bölümdür.**
+
+**Doğrulanan tek sayfa aralığı: Zellentin, s. 54-91.** Buradan s. 134/137'nin **Zellentin'in bölümünde olmadığı kesin.** Klar'ın 1. bölümü cildin başında (düşük sayfa); 6. bölümü 5. bölümden sonra geliyor ve sıralama gereği 134-137'nin çok üstünde başlıyor olmalı. **Dolayısıyla s. 134/137'deki sözler büyük olasılıkla Klar'ın değil** — sıralamaya göre **Zahniser (böl. 4) ya da Schmid (böl. 5)** aralığına düşüyor.
+
+> ⚠ **Bu, K-014/K-015'in yakaladığı hata ailesindendir:** bir derleme cildin editörüne, başka bir katkıcının hükmünü atfetmek. **D6 kaleminin dayanağı askıya alınmalı** — tıpkı K-015'te D10'un askıya alındığı gibi — ta ki cildin sayfa dizini görülüp s. 134-137'nin **hangi bölüme ve hangi yazara** ait olduğu saptanana kadar.
+> **Not:** Sayfa aralıkları çıkarımdır, doğrulanmış değildir. **Yalnız Zellentin'inki doğrulandı.** Bu yüzden "yanlış atıf" değil, **"muhtemelen yanlış atıf"** olarak kaydediliyor.
+
+### BULGU 2 — İ-35 büyük ölçüde cevaplandı: sure düzeyinde yapı **TARTIŞMALI BİR YÖNTEMDİR**
+
+Cildin kendi mimarisi bunu ilan ediyor:
+- **Kısım I'in adı "COMPETING STRUCTURES"** — aynı sureler için **rakip yapılar** sunuluyor.
+- **Kısım III'ün adı "The Question of Composite Surahs"** ve tanıtımı cildin bu bölümünü *"diakronik dikişlerin saptanmasına karşıt tutumları yan yana koyan"* kısım diye tanımlıyor: **Stewart** sure-ortası kehanet yeminlerinden dikiş çıkarıyor, **Abdel Haleem** ise kopukluk iddialarının tarihsel olarak öne sürüldüğü bir dizi örneği **sorguluyor**.
+- **Klar'ın kendi giriş bölümü** katkıcılarının yapı iddialarını **eleştirel olarak** tartıyor — örneğin katı terminolojik *inclusio*'ların Sûre-i Meryem'in yapısını saptamada **az rol oynadığını** ve Reda'nın varsaydığı inclusio-işaretli birimlerin sorunlu olduğunu kaydediyor.
+
+**Sonuç:** Sure düzeyinde retorik yapı, alanda **yerleşmiş bir araç değil, tartışmalı bir yöntemdir.** Dolayısıyla:
+- **Goudarzi'nin Efkaristiya okuması** (K-034) — dayanağı sure düzeyinde tutarlılık olduğu için — **bu tartışmayı devralır.** K-034'ün başka gerekçelerle vardığı sonuç bağımsız olarak doğrulandı.
+- **Cuypers'ın yöntemi** (Meynet'in Sâmî retoriği) bu ciltte tartışılan yaklaşımlardan biridir, kabul edilmiş bir standart değil.
+
+### BULGU 3 — Zellentin üçüncü kez karşımıza çıkıyor
+
+K-024'te iki yayını (Tamer/De Gruyter 2019, Sinai/Brill 2022), şimdi üçüncüsü. Ayrıca **ERC Consolidator Grant: "The Qurʾan as a Source for Late Antiquity" (QaSLA, 2020-2025)** yürütücüsü; 2022 sonbaharında üç konferans düzenlemiş — biri **epigrafi ve arkeolojinin Kur'an anlayışımıza etkisi**, biri **Kur'an ile İslam öncesi Süryani Hıristiyanlığı ilişkisi**. **Bildiriler yayımlanacak.** Bu, bloğumuzun tam komşusunda duran bir araştırma programıdır ve arşivde hiç yok.
+
+### FAİK'TEN İSTEK
+
+**Bölüm 3 (Zellentin) ve Bölüm 6 (Klar) AÇIK ERİŞİMDİR** ama OAPEN otomatik erişimi engelliyor (`ROBOTS_DISALLOWED`) ve doğrudan indirme HTML döndürüyor. **Tarayıcıdan indirilebilir:**
+`https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003010456/` (Böl. 3 ve 6)
+Bunlar geldiğinde hem **İ-35 tam kapanır** hem de cildin sayfa dizininden **D6'nın gerçek yazarı** saptanabilir.
+
+**Katsayı değiştirilmedi.** D6 kaleminin **askıya alınması önerildi** (İ-37) — bu bir yorum kararıdır ve Faik'tedir.
+
+**Karar veren:** Claude. **Durum:** İ-16 #14 kısmen çözüldü; İ-35 büyük ölçüde cevaplandı; İ-37 ve İ-38 açıldı.
+
+## K-037 · 2026-08-25 · **D6'nın yanlış atfı KESİNLEŞTİ ve düzeltildi** — hüküm Klar'ın değil, ZAHNISER'in
+
+Faik, cildin **önizleme PDF'ini** sağladı (109 s., metin katmanlı, T&F/Routledge). **Sayfa numaralı içindekiler** her şeyi kesinleştirdi.
+
+### Tam içindekiler — ON bölüm, DOKUZ yazar
+
+| # | Yazar | Bölüm | s. |
+|---|---|---|---|
+| 1 | **Klar** | Structural Dividers…: Preliminary Remarks | **1** |
+| | | *Kısım I · Competing Structures* | *25* |
+| 2 | Reda | Sūrat Āl ʿImrān (Q 3) | 27 |
+| 3 | **Zellentin** | Beyond Ring Composition: Q 96 ve Bavli Bava Batra 8a | **54** |
+| 4 | **Zahniser** | **The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)** | **92** |
+| | | *Kısım II · Small-Scale Structural Markers* | *141* |
+| 5 | Schmid | Oaths in the Qurʾan | 143 |
+| 6 | **Klar** | A Preliminary Catalogue of Qurʾanic Sajʿ Techniques | **181** |
+| 7 | El-Awa | Discourse Markers… Sūrat Ṭāhā (Q 20) | 232 |
+| | | *Kısım III · The Question of Composite Surahs* | *265* |
+| 8 | Stewart | Introductory Oaths and the Question of Composite Surahs | 267 |
+| 9 | Abdel Haleem | Structural Coherence in the Qurʾan | 338 |
+| 10 | **Sinai** | **Toward a Redactional History of the Medinan Qurʾan: Q 4 ve Q 5** | **365** |
+| | | Index | 403 |
+
+### BULGU 1 — s. 134/137 = **Zahniser, böl. 4 (s. 92-140)**. Kesin.
+
+Böl. 4 s. 92'de başlıyor, Kısım II ayracı s. 141'de, böl. 5 s. 143'te. **Dolayısıyla 134 ve 137 tartışmasız Zahniser'in bölümündedir.** Dosyamızın "**Klar**'ın hükmü" ifadesi **yanlış atıftır**; Klar cildin **editörüdür**, o bölümün yazarı değil.
+
+**Düzeltilmiş künye:** **Zahniser, A. H. Mathias, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19): An Exercise in a Discourse Grammar of the Qurʾan," in Marianna Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge Studies in the Qurʾān, Abingdon/New York: Routledge, 2021 [ilk baskı 2020]: 92-140**, burada s. 134, 137.
+
+**⚠ ÖNERİMİ GERİ ÇEKİYORUM.** K-036'da D6'nın **askıya alınmasını** önermiştim (İ-37). Gerekçe "yazarı belirlenemedi"ydi; artık belirlendi. **Askıya alma gerekmiyor** — künye düzeltiliyor, kalem yerinde kalıyor. **Ama alıntının içeriği hâlâ `[DOĞRULANMADI]`:** bölüm birinci elden okunmadı, Zahniser'in gerçekten o cümleleri kurup kurmadığı doğrulanmadı. K-015'in kuralı burada da geçerli.
+
+**Ve bu, kalemi GÜÇLENDİRİYOR.** Zahniser'in bölümü tam olarak **Sûre-i Meryem'in (Q 19) mucizevî doğum anlatıları** üzerine — yani **Dye kaleminin hedef pasajının ta kendisi** (Q 19:16-33). "Benzerlik fark etmek ile etkiyi açıklayacak makul tarihsel model kurmak ayrı şeylerdir" uyarısı, o pasaj üzerinde çalışan bir uzmandan geliyorsa, genel bir yöntem uyarısından **daha ağırdır.**
+
+### BULGU 2 — İ-35 için DOĞRUDAN KARŞI METİN bulundu: **Sinai, böl. 10**
+
+Cildin son bölümü: **Sinai, Nicolai, "Toward a Redactional History of the Medinan Qurʾan: A Case Study of Sūrat al-Nisāʾ (Q 4) and Sūrat al-Māʾidah (Q 5)," s. 365-402.**
+
+**Goudarzi'nin Efkaristiya okuması, Q 5'in sure düzeyinde tematik tutarlılığına dayanıyor** (K-034/K-035). **Sinai aynı ciltte Q 5'in REDAKSİYONEL KATMANLARINI savunuyor.** Q 5 redaksiyonel olarak katmanlıysa, Goudarzi'nin dayandığı "māʾida pasajı ile surenin önceki Hıristiyan-ibadeti ayetleri arasındaki edebî bağlar" **yazarın tasarımı değil, editoryal yan yana gelme** olabilir.
+
+**Bu, İ-35'in aradığı belirleyici metindir** — ve Sinai zaten arşivimizin merkezî isimlerinden (BSOAS 2014, JIQSA 2024, *Key Terms*). Bölümün **bloğumuzun iki ana suresini birden** (Q 4 ve Q 5) ele alması ek değer.
+
+### BULGU 3 — cildin mimarisi K-036'nın hükmünü pekiştiriyor
+
+Kısım I **"Competing Structures"**, Kısım III **"The Question of Composite Surahs"** ve tanıtım metni Kısım III'ü *"diakronik dikişlerin saptanmasına karşıt tutumları yan yana koyan"* kısım diye tanımlıyor: **Stewart** dikiş buluyor, **Abdel Haleem** kopukluk iddialarını sorguluyor, **Sinai** redaksiyonel katman savunuyor. **Sure düzeyinde yapı, alanın tartıştığı bir sorudur — yerleşmiş bir araç değil.** K-036 doğrulandı.
+
+**Katsayı değiştirilmedi.** Düzeltilen: bir künye ve bir yanlış atıf.
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** İ-16 #14 **kapandı**; İ-37 **geri çekildi**; İ-39 açıldı.
+
+## K-038 · 2026-08-25 · **İ-35 KAPANDI** (Klar'ın kendi sözleriyle) — ve K-026'daki hükmüm **yanlıştı**, düzeltildi
+
+Önizleme, **Klar'ın 1. bölümünün tamamını** (s. 1-24) içeriyor. "Concluding Remarks" bölümü (s. 10-11) İ-35'i doğrudan cevaplıyor.
+
+### BULGU 1 — sure düzeyinde yapı, keşfedilen bir olgu değil, **verilen bir karardır**
+
+Klar'ın hükmü şu: Herhangi bir Kur'an suresinde **çok sayıda olası yapısal işaretçi katman katman üst üste bindiği** için, önerilen her yapıda **düşünülmüş bir yargı** verilmek zorundadır — bir işaretçi kümesine, **muhtemelen aynı ölçüde geçerli olan** diğerlerine karşı öncelik verilir. Saydığı işaretçiler: konuşan/muhatap değişimi, kafiye örüntüsü, ayet biçimi, karşıt çiftler, dilbilgisel/biçimbirimsel paralellikler, kalıplaşmış açılış/kapanış, zarf yapısı (*inclusio*), kiyastik şema, kronolojik katmanlar.
+
+**Dokuz katkıcı topluca şunu gösteriyor:** rakip *inclusio*'lar, çoklu ve birbirine zıt halka yapıları, *sajʿ* kaynaklı ritmik/fonetik/dilbilgisel birimler, ve **Sâmî retorik analizinin "parçaları", "kısımları", "pasajları"** — yani **Cuypers/Meynet terminolojisi, adıyla anılıyor** — hepsi **aynı metin parçasında bir arada bulunabilir.**
+
+**Ve aynı işaretçi zıt sonuçlara götürebiliyor:** kafiye ya da ritimdeki çıkıntı, yeni bir yapısal birime de işaret edebilir, **bir eklemeyi de ele verebilir**; bağlaçlar hem **metinsel bütünlüğün** hem **bütünlük eksikliğinin** delili sayılabilir; canlı terminolojik *inclusio*'lar ayırma, bütünleme ya da teolojik karşıtlık üretebileceği gibi **sonradan yapılmış eklemelere** de işaret edebilir.
+
+> **Bu, Goudarzi ↔ Sinai ayrımının tam kendisidir.** Goudarzi Q 5'teki edebî bağları **tasarım** olarak okuyor; Sinai (aynı ciltte, böl. 10) **redaksiyonel katman** olarak. Klar'ın çerçevesine göre **ikisi de aynı kanıttan meşru biçimde çıkarılabilir.**
+
+**Ama Klar septik aşırı-okumayı da açıkça kapatıyor:** buradan Kur'an'ın ya da onu inceleyenlerin yöntemlerinin gelişigüzel veya hatalı olduğu sonucunu çıkarmak **yanlış olur**; Zellentin'den aktardığı gibi (s. 79) *"structural analysis can seem subjective because it can be subjective"* — ama aynı zamanda metinde **birçok üst üste binen yapı bulunduğu için de** öyle görünebilir. Klar'a göre metinsel karmaşıklığın kabulü Kur'an'ın bütünlüğünü ya da özgünlüğünü **hiçbir biçimde zayıflatmaz**; *"özgün olarak bağımsız ayet gruplarının birleştirilmesi"* ve *"edebî biçimin retorik veya stratejik etki için bilinçli kullanımı"* metnin dokusunun parçasıdır. Kapanış: Kur'an'ın yapısal ve kompozisyonel örüntülerinin tasnifi **devam eden bir iştir.**
+
+### **İ-35 KARARI**
+**Sure düzeyinde retorik yapı, yerleşmiş bir araç DEĞİLDİR** — ama **gelişigüzel de değildir.** Doğru ifade: her yapı iddiası, eşit ölçüde geçerli olabilecek alternatifler arasında **açıkça savunulması gereken bir tercihtir.**
+**Sonuç:** Goudarzi'nin Q 5 tutarlılık argümanı **geçersiz değil**, ama **tek başına belirleyici de değil**; aynı kanıt Sinai'nin redaksiyonel okumasını da taşıyor. **K-034'ün "bilgisiz ile bilerek eleştiren arasında orta konum var" hükmü bağımsız olarak pekişti.**
+
+### BULGU 2 — ⚠ **K-026'daki hükmüm YANLIŞTI**
+
+K-026'da `04b`'nin **"Klar, *JQS* 19/1 (2017): 102-121"** künyesi için *"doğrulanamadı ve büyük olasılıkla yanlış"* demiştim. Gerekçem: Klar'ın *JQS* 19/1 makalesi s. 1-38'dir, 102-121 aralıklı bir Klar makalesi yok.
+
+**Yanlıştı. `JQS` 19/1'de Klar'ın İKİ ayrı yazısı var:**
+- "Text-Critical Approaches to Sura Structure… Part One," s. **1-40**
+- **Review Article: "An Oral-Formulaic Study of the Qurʾan. By Andrew G. Bannister," s. 97-131**, DOI `10.3366/jqs.2017.0269`
+
+Bizim 102-121'imiz **ikincisinin içinde bir aralıktır** ve içerik birebir uyuyor (`04b`'deki alıntı Bannister'ın "base" tanımı, kontrol korpusu eksikliği, hapax mantığının Lord'la çelişmesi hakkında — hepsi sözlü-kalıp kuramı tartışması). **Künyede eksik olan tek şey BAŞLIKTI.** Tamamlandı.
+
+**Yöntem kaydı:** Bu, üç turda **üçüncü** özeleştirim (K-032, K-034, şimdi bu). Ama örüntü farklı: öncekiler **fazla ileri gitmekti**; bu **eksik aramaktı.** Bir yazarın aynı dergi sayısında birden fazla yazısı olabileceğini hesaba katmadım. **Kural: bir künye "uymuyor" diye elenmeden önce, yazarın o cilt/sayıdaki BÜTÜN yayınları taranacak.**
+
+### BULGU 3 — Cuypers'ın yöntemine doğrudan bir değerlendirme yazısı çıktı
+
+**"Going Round in Circles," Michel Cuypers'ın *The Composition of the Qurʾan: Rhetorical Analysis* ve Raymond Farrin'in *Structure and Qurʾanic Interpretation* üzerine değerlendirme yazısı, *JQS* 19 (2017): 106-122.** Yazarı bu turda kesinleştirilemedi. **İ-35'in çekirdeğine — Cuypers'ın yönteminin geçerliliğine — doğrudan hitap ediyor.** İ-41.
+
+**Katsayı değiştirilmedi.** Düzeltilen: bir künye ve **kendi yanlış hükmüm.**
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** İ-35 kapandı; İ-16 #14 **tam kapandı**; İ-41 açıldı.
+
+## K-039 · 2026-08-25 · İ-41 çözüldü — **"Going Round in Circles" SİNAİ'nin**; Goudarzi'nin karşısında sistematik bir hat var
+
+### BULGU 1 — İ-41 kapandı, ve yazar Sinai
+
+Sinai'nin **Oxford AMES resmî yayın listesinden**: **Sinai, Nicolai, "Going Round in Circles," Michel Cuypers, *The Composition of the Qurʾan: Rhetorical Analysis* ve Raymond Farrin, *Structure and Qurʾanic Interpretation: A Study of Symmetry and Coherence in Islam's Holy Text* üzerine değerlendirme yazısı, *Journal of Qurʾanic Studies* 19/2 (2017): 106-122.**
+
+Başlığın kendisi ("Daireler çizip durmak") halka kompozisyonuna dönük **şüpheci bir kelime oyunudur.** Yani **Cuypers'ın yönteminin en görünür eleştirmeni Sinai'dir.**
+
+### BULGU 2 — Goudarzi'nin öncülünün karşısında **tek bir isim, dört ayrı yayınla** duruyor
+
+K-034/K-035'te Goudarzi'nin Efkaristiya okumasının **Q 5'in sure düzeyinde tutarlılığına** bağımlı olduğunu saptamıştık. O bağımlılığın karşısında duran hat şimdi tam olarak görünüyor ve hepsi **Sinai**:
+
+| # | Yayın | Ne yapıyor |
+|---|---|---|
+| 1 | **"Going Round in Circles," *JQS* 19/2 (2017): 106-122** | **Cuypers'ın retorik analiz yöntemini** doğrudan değerlendiriyor (başlıktan anlaşıldığı kadarıyla şüpheci) |
+| 2 | **"Processes of Literary Growth and Editorial Expansion in Two Medinan Surahs,"** in Bakhos & Cook (eds.), *Islam and its Past*, OUP 2017: 69-119 | Medenî surelerde **edebî büyüme ve editoryal genişleme** |
+| 3 | **"Toward a Redactional History of the Medinan Qurʾan: … Q 4 ve Q 5,"** *Structural Dividers*: **365-402** | **Q 5'te redaksiyonel katmanlar** — Goudarzi'nin tam suresi |
+| 4 | **"Towards a Compositional Grammar of the Medinan Suras,"** in *Unlocking the Medinan Qurʾan*, Brill 2022, böl. 1 | Medenî surelerin kompozisyon grameri |
+
+**Sonuç:** Goudarzi'nin argümanı yalnız "tartışmalı bir yöntem"e değil, **o yöntemin en sistematik eleştirmeninin tam o sure üzerine yazdığı bir bölüme** karşı duruyor. Ve Sinai zaten arşivimizin merkezî isimlerinden (*BSOAS* 2014, *JIQSA* 2024, *Key Terms*). **K-034'ün hükmü — "Goudarzi geçersiz değil ama belirleyici de değil" — üçüncü kez, bağımsız olarak pekişti.**
+
+**Erişim:** Böl. 10 (s. 365-402) **erişilemedi** — ResearchGate yalnız "yazardan tam metin iste" sunuyor, açık erişim bölümleri 3 ve 6 ile sınırlı. **İ-39 erişilemedi olarak işaretlendi.**
+
+### BULGU 3 — K-024 bağımsız olarak doğrulandı
+
+*Unlocking the Medinan Qurʾan* (Brill 2022) içindekileri bulundu: **böl. 8 = Zellentin, "Law in the Medinan Qurʾan: The Case of Biblical Incest Law and Its Qurʾanic Reiteration."** K-024'te `03` C6'nın "Zellentin 2022: 313-387"inin bu bölüm olduğunu yazarın kendi önsözünden çıkarmıştık — **cildin içindekiler listesi bunu doğruluyor.**
+
+Ayrıca aynı ciltte **Klar, böl. 2: "Lexical Layers vs Structural Paradigms in the Opening of Sūrat al-Baqara"** — başlığın kendisi aynı yöntemsel ayrımı taşıyor (**sözlük katmanları ↔ yapısal paradigmalar**). İ-35'in tartışması bu ciltte de sürüyor.
+
+### BULGU 4 — ⚠ kendi sayısal kalemimize dönük bir karşı-iddia
+
+Taramada, Kur'an'ın komşu sureler arasındaki merkez-çevre bağlarından hareketle **"tek bir yazar ya da otoritenin Kur'an'ı düzenlediği"** sonucuna varan ve bunu **"Princeton Üniversitesi'nde yapılan yeni bir stilometrik analiz"** ile uyumlu gösteren bir çalışma görüldü (yazar bu turda kesinleştirilmedi).
+
+**Bu bizim `04 dil` kümesindeki stilometri kalemimize doğrudan dokunuyor.** O kalem **0.00, derece A** ve gerekçesi: *"ayırt edici gücü olmadığını **kendimiz ölçtük**"* (Buhtürî 0,947 ≈ çok-şair 0,946). Eğer Princeton'da tek-düzenleyici lehine sonuç veren bir stilometrik çalışma varsa, **bizim kendi ölçümümüzle çelişen bir dış veri** demektir ve kaleme bakılması gerekir. **İ-42.**
+
+**Katsayı değiştirilmedi.** Hiçbir metin birinci elden okunmadı.
+
+**Karar veren:** Claude. **Durum:** İ-41 kapandı; İ-39 erişilemedi; İ-42 açıldı.
+
+## K-040 · 2026-08-25 · Sinai'nin Cuypers değerlendirmesi **BİRİNCİ ELDEN OKUNDU** — Goudarzi'nin zemini doğrudan sarsılıyor, ve bize bir `LR ≈ 1` beyanı geliyor
+
+Faik iki metin sağladı. **İkisi de istediğim üç metinden biri değil** — ama biri, üçünden birinden daha değerli çıktı.
+
+### Künye düzeltmesi
+**Sinai, Nicolai, "Review Essay: Going Round in Circles," *Journal of Qurʾanic Studies* 19 (2017): 108-124.** Değerlendirilen: **Cuypers, *The Composition of the Qurʾan: Rhetorical Analysis*, çev. Jerry Ryan, London: Bloomsbury, 2015, xii + 202 s.** ve **Farrin, Raymond, *Structure and Qurʾanic Interpretation*, Ashland: White Cloud Press, 2014, xvii + 163 s.**
+→ **K-039'da Oxford AMES listesinden "106-122" yazmıştım; makalenin kendi künyesi 108-124.** Kurumsal listeler de yanılabiliyor; **birinci el kazandı.**
+
+### BULGU 1 — Sinai önce alanın uzlaşmasını teslim ediyor
+Avrupa/Kuzey Amerika akademisinde uzlaşma **"en azından bir dereceye kadar sure bütünlüğü"** lehine dönmüş durumda ve Sinai bunu **hoş karşılanacak ve haklı bir gelişme** sayıyor. **Yani sure bütünlüğü marjinal bir görüş değildir.** İ-35'in cevabı bu nüansı taşımalı.
+
+### BULGU 2 — ama Cuypers ve Farrin "ellerindekini fazlasıyla oynuyor"
+Sinai'nin hükmü: ikisi de halka yapılarının **bütün Kur'an'da yaygın olduğunu** savunmakta ellerini fazlasıyla oynuyorlar. **İki temel kusur:**
+1. **Kur'an metinlerini sezgiye aykırı, hatta keyfî biçimde bölme eğilimi.**
+2. **İki pasajın birbirini yansıttığını savunurken öne sürülen metin-içi bağların sık sık zayıf ya da işine geldiği gibi seçilmiş olması.**
+İkisinin de kökü: **simetrik, özellikle eşmerkezli yapıların sayısını azamîleştirme arzusu.**
+
+### BULGU 3 — ⚠ **İŞLENMİŞ ÖRNEK TAM OLARAK Q 5'TEN, ve Cuypers'ın Q 5 kitabına atıfla**
+Sinai'nin baş örneği **Q 5:7-8**. Cuypers bu pasajı üç "parça"ya bölüyor ve ortada bir "merkezî parça" (8a-8c) buluyor. Sinai gösteriyor ki bu bölme, **kafiyeyle desteklenen ayet sınırını** (7/8 arası) yapısal olarak önemsiz sayıp kesiği **8. ayetin ortasına** koymayı gerektiriyor. Kafiye ciddiye alınırsa pasaj eşmerkezli değil, **iki paralel birime** ayrılıyor ve v. 6 da v. 7'yle birlikte gidiyor.
+**Ve Sinai bunun Cuypers'ın kendi Q 5 monografisiyle çeliştiğini gösteriyor:** *The Banquet* s. 113'te Q 5:5-11 dizisinin **merkezi v. 6**, v. 7 ise kapanış pasajına atanmış.
+> **Bu doğrudan Goudarzi'nin zeminine iniyor.** Goudarzi'nin Efkaristiya okuması **Q 5'in sure düzeyinde tutarlılığına** dayanıyordu (K-034). Sinai, Q 5'in Cuypers tarafından yapılan bölümlemesinin **kafiye sınırlarını geçersiz saymayı gerektirdiğini** işlenmiş bir örnekle gösteriyor. Cuypers ayrıca kafiyenin yapı için **en fazla ikincil** öneme sahip olduğunu açıkça söylüyor (s. 43-44).
+
+### BULGU 4 — yöntemin kendisi: tümevarımsal değil **tümdengelimsel**, ve **yanlışlanamaz**
+Sinai'nin özeti: Meynet'in retorik sistemi doğru varsayılır → Kur'an, gerekirse **kendi içkin edebî işaretleri yok sayılarak** bu sisteme uydurulur → sonunda sistemin bir korpusa daha uygulandığı ilan edilir. **Bu tümevarım değil tümdengelimdir**; usul **döngüsel ve indirgemeci** bulunabilir.
+Halka kuramının olası cevabı ("Sâmî mantığı bizim Batılı mantığımızla ölçüştürülemez") ise bir **iman sıçraması** talebinden ibaret kalır ve kuram *"comfortably ensconced itself in an unfalsifiable position"* — **yanlışlanamaz bir konuma yerleşir.**
+> **Sözleşme kural 8 gereği bu belirleyicidir:** yanlışlanamaz bir yöntemden çıkan bir sonuç, bizim protokolümüzde ağırlık taşıyamaz.
+
+### BULGU 5 — ⭐ **SİNAİ'DEN BİZE BİR `LR ≈ 1` BEYANI**
+Sinai, halka kompozisyonundan tarihsel/teolojik sonuç çıkarmaya açıkça karşı çıkıyor. **Halka kompozisyonuna göre kurulmuş bir metin, en azından ilk bakışta, şu üçünün de ürünü olarak eşit ölçüde düşünülebilir:**
+1. **çok kuşaklı insanî bir editoryal süreç** (aktarılan malzemenin gitgide simetrikleştirilmesi) → **bizim H4**
+2. **benzer metinlere uygun ölçüde maruz kalmış tek bir insan yazar** → **bizim H1/H5**
+3. **ilahî vahiy** → **bizim H6**
+Ve: bu üçünden birine öncelik vermek, **şu an ortada olandan çok daha ayrıntılı bir argüman gerektirir.**
+
+**Bu, bizim çerçevemizin diliyle konuşan bağımsız, hakemli bir `LR ≈ 1` beyanıdır** — ve tam olarak bizim üç model sınıfımız arasında ayrım yapmadığını söylüyor. **Kendi sayısal bloğumuzun stilometri için ölçtüğü şeyin (ayırt edici güç yok, `L = 0`) yapısal analiz için bağımsız bir karşılığı.**
+
+### BULGU 6 — İ-42'nin yarısı burada cevaplanıyor
+K-039'da, "merkez-çevre bağları tek bir yazar/otoritenin düzenlediğini gösteriyor" diyen ve **Princeton stilometrisine** dayandırılan bir iddia görmüştük. **Farrin tam bu çıkarımı yapıyor** ("Peygamber'in kendisi bütün Kur'an'ı düzenledi", çok yazarlılık olası değil, s. 70-71) ve **Sinai bu çıkarımı açıkça reddediyor** (Bulgu 5). Ayrıca Farrin'in dayanağının *sīra* kaynaklarına eleştirisiz güvendiğini not ediyor.
+→ **İ-42'nin "yapıdan tek-yazarlılığa" ayağı düştü.** Kalan: Princeton stilometrik çalışmasının kendisi.
+
+### BULGU 7 — Cuypers'ın kendi tarihsel çıkarımı **bizim 03/05/11 bloğumuza dokunuyor**
+Sinai kaydediyor: Cuypers, retorik analizin Kur'an'ın **"bir Hıristiyan manastır çevresinden"** çıkmış olmasını **"çok muhtemel"** kıldığını iddia etmiş (Cuypers 2012: 364) — Mezmurlar'ın orada iyi bilineceği ve edebî paradigma işlevi göreceği varsayımıyla. **Sinai bu çıkarımı da sorunlu buluyor** (Bulgu 5'in kapsamında).
+> **Bu Dye'ın tarafına yakın bir iddiadır ve arşivimizde yoktu.** Ama dayanağı, Sinai'nin yanlışlanamaz bulduğu yöntemdir. **Kalem yapılmadı**; kaydedildi.
+
+### BULGU 8 — ikinci metin: Sinai'nin **ekleme ölçütleri** (yalnız s. 69-70 okundu)
+**Sinai, "Processes of Literary Growth and Editorial Expansion in Two Medinan Surahs," in Bakhos & Cook (eds.), *Islam and Its Past: Jahiliyya, Late Antiquity, and the Qurʾan*, Oxford: OUP, 2017: 69-119.**
+Sinai önce şunu kuruyor: surelerin ikincil ekleme ve genişletmeler içerdiği **geleneksel bir kabuldür** (Mekkî surelerde Medenî ayetler ve tersi). **Ama** bunu *esbâb-ı nüzûl* ya da sahâbeye atfedilen rivayetlerle temellendirmek **umutsuzca şüphelidir** — rivayetler *ex post facto* doğmuş olabilir, isimler sonraki müfessirlerin kendi tahminlerini astıkları **askılar** olabilir. Dolayısıyla **yerli İslamî geleneği baypas etmek** ve hükmü **metnin kendi içkin özelliklerine** dayandırmak zorunludur.
+**A'nın S suresine ikincil ekleme olduğunu savunmanın iki ölçütü:** (1) A metinden **sürdürülemez bir boşluk yaratmadan kaldırılabilmeli**; (2) argüman, **A'nın neden şimdiki yerinde bulunduğuna** dair bir açıklama sunulabilirse epey güçlenir — örneğin A, S'nin başka bir yerindeki bir ifadeyi **açıklıyor, değiştiriyor, genişletiyor ya da dengeliyorsa.**
+
+> ⚠ **VE BURADA K-038'İN SOYUT NOKTASI SOMUTLAŞIYOR.** Klar demişti ki aynı işaretçi hem **bütünlüğün** hem **bütünlük eksikliğinin** delili sayılabilir. İşte örneği: **Goudarzi**, `māʾida` pasajı ile surenin önceki Hıristiyan-ibadeti ayetleri arasındaki bağı **yazarın tasarımı** sayıyor. **Sinai'nin ölçüt (2)'si tam o bağ türünü ekleme göstergesi sayıyor.** Aynı veri, iki karşıt okumayı da besliyor. **K-038 doğrulandı, bu kez somut olarak.**
+
+### Katsayı değiştirilmedi
+Bulgu 5 çekici bir kalem adayı ("yapısal/halka kanıtı H1/H4/H6 arasında ayrım yapmıyor") ama **böyle bir kalemimiz yok** ve K-011 gereği veriyi gördükten sonra kalem kuramam. **Faik'e önerilmedi bile** — çünkü ortada puanlanacak bir iddia değil, bir **ayırt-edememe** kaydı var; bizim çerçevede bu zaten `L = 0`'dır.
+
+### Yeni kaynak
+**Robinson, Neal, "Hands Outstretched: Towards a Re-reading of Sūrat al-Māʾida," *JQS* 3 (2001): 1-19** — Sinai'nin Q 5'in metin-içi örtüşmelerinin envanteri için işaret ettiği çalışma. **Q 5 üzerine, arşivde yok.** İ-43.
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** İ-41 **birinci elden kapandı**; İ-35 pekişti; İ-42 yarı kapandı; İ-43 açıldı.
+
+## K-041 · 2026-08-25 · Sinai 2017 s. 69-70 tam çıkarıldı — **kronoloji öncülü bizimle ORTAK**, ve bir savunma notu gerekiyor
+
+**Erişim kaydı:** Faik'in sağladığı PDF **yalnız 3 sayfadır** (kitap kapağı + s. 69-70). **s. 71-119 dosyada yok.** K-040'ta bu iki sayfayı yüzeysel geçmiştim; tam çıkarım aşağıda.
+
+### BULGU 1 — ⭐ Sinai'nin bütün redaksiyon eleştirisi **bizim de dayandığımız öncüle** dayanıyor
+
+Sinai açıkça yazıyor: surelerde ikincil ekleme iddiaları, **Kur'an korpusunun farklı kısımları hakkında savunulabilir göreli kronolojik yargılar verebildiğimiz** varsayımına dayanır — örneğin sure 37'nin (çoğunun) sure 2'den (çoğundan) önce geldiği türünden iddialar. **Sinai bu öncülü kabul ettiğini belirtiyor.**
+
+**Bu bizim öncülümüzdür de.** `04b`'deki kronoloji altyapımız (Bazargan'ın 22 fazı, Sadeghi'nin analiz birimi) ve **K-031'de önerdiğim İ-30 testi** ("Kur'an'ın Hıristiyan öğretisi hakkındaki doğruluğu kronoloji boyunca artıyor mu azalıyor mu?") **tamamen aynı öncüle** dayanıyor.
+> **Sonuç:** İ-30 testi ile Sinai'nin yöntemi **aynı temeli paylaşıyor**. Kronoloji öncülü düşerse **ikisi birden** düşer. Bu, İ-30'un askıya alınma gerekçesine eklenmeli: testin yalnız çıpası değil, **zemini de** koşullu.
+> **Ve bir fırsat:** Sinai'nin *"Inner-Qurʾanic Chronology"* makalesi (Abdel Haleem & Shah [eds], *The Oxford Handbook of Qurʾanic Studies*, 2017'de "yayımlanacak" kaydıyla) tam bu zeminin değerlendirmesidir. **İ-44.**
+
+### BULGU 2 — ⚠ **Bize dönük bir itirazın önünü kesmek gerekiyor**
+
+Sinai net bir **kabul edilebilir delil kuralı** koyuyor: ekleme sorununda **yerli İslamî gelenek baypas edilmelidir.** *Esbâb-ı nüzûl* rivayetlerinin *ex post facto* doğmuş olma ihtimalini kesin olarak dışlamak neredeyse hiç mümkün değildir; sahâbeye atfedilen rivayetleri olduğu gibi kabul etmek ise **fazlasıyla saftır** — isimler, sonraki anonim müfessirlerin kendi tahminlerini üzerine astıkları **askılar** olarak işlev görüyor olabilir. Dolayısıyla, İncil literatüründe olduğu gibi, sonraki eklemelere dair hükümler **her şeyden önce metnin kendisinin yakın okumasıyla ve ona içkin özelliklerle** temellendirilmelidir. Keskin sonuç: bir iddiayı İbn Abbâs'a atfeden bir rivayetin **varlığı**, o iddianın lehinde **kabul edilebilir delil sayılmaz.**
+
+> **Denetleyen biri şunu sorabilir:** "Sinai geleneği baypas et diyor; siz `04`'te anlam kilidini Taberî, Kurtubî ve Halîl b. Ahmed'le kuruyorsunuz. Çelişmiyor musunuz?"
+> **Cevap — ve arşive kaydediliyor: Hayır, çünkü delil rolleri farklı.** Sinai'nin yasakladığı şey, geleneğin **bir pasajın NE ZAMAN eklendiğine** dair tanıklığıdır (tarihsel-redaksiyonel iddia). Bizim kullandığımız şey, geleneğin **bir kelimenin modern-öncesi okur için NE ANLAMA GELDİĞİNE** dair tanıklığıdır (leksik-semantik iddia) — ve bu, sözleşme kural 4'ün ("anlam önce sabitlenir, modern bilgiyle karşılaştırmadan önce klasik tefsir ve modern-öncesi sözlükle kilitlenir") tam gereğidir. **Halîl b. Ahmed'in `er-recʿ` = yağmur tanımı bir tarihlendirme iddiası değil, bir sözlük tanığıdır.** İki rol karıştırılırsa sözleşme kural 4 ile Sinai'nin kuralı yanlışlıkla çatışıyormuş gibi görünür; çatışmıyorlar.
+
+### BULGU 3 — Sinai'nin ekleme ölçütleri (K-040'ta özetlenmişti, burada tam)
+
+A'nın S suresine ikincil ekleme olduğunu savunmak için:
+1. **A, metinden sürdürülemez bir boşluk yaratmadan kaldırılabilmelidir.**
+2. **A'nın neden şimdiki yerinde durduğuna dair bir açıklama sunulabilirse argüman epey güçlenir** — örneğin A, S'nin başka bir yerindeki bir ifadeyi **açıklıyor, değiştiriyor, genişletiyor ya da dengeliyorsa.**
+
+Ayrıca: **Ekleme fikri gelenekseldir** — modern-öncesi İslam âlimleri Mekkî surelerde Medenî pasajlar bulunduğunu (ve tersini) zaten savunuyordu; İbn Abbâs sure 6'yı Mekkî sayarken 151-153. ayetleri Medenî tutuyordu. **Yani "redaksiyonel katman" iddiası dışarıdan dayatılan bir revizyonizm değil.** Bu, `03/05/11`'de H4'ü tartışırken hatırlanmalı.
+
+### BULGU 4 — dört kaynak daha, hiçbiri arşivde yok
+
+- **Nagel, Tilman, *Medinensische Einschübe in mekkanischen Suren*, Göttingen: Vandenhoeck & Ruprecht, 1995** — Mekkî surelerdeki Medenî eklemeler üzerine tam bir Almanca monografi. **`03b`'nin Almanca taramasında yoktu; İ-09'un "Almanca literatür" ayağı bununla eksik sayılmalı.**
+- **Sinai, "The Unknown Known: Some Groundwork for Interpreting the Medinan Qurʾan," *Mélanges de l'Université Saint-Joseph* 66 (2015-2016): 47-96** — Medenî katmanı **metne içkin ölçütlerle** izole etme denemesi.
+- **Sinai, *Fortschreibung und Auslegung: Studien zur frühen Koraninterpretation*, Wiesbaden: Harrassowitz, 2009**, s. 157 dn. 8 — sonraki eklemeleri saptama ölçütlerinin ilk formülasyonu. Almanca.
+- **Rippin, Andrew, "The Function of *Asbāb al-Nuzūl* in Qurʾānic Exegesis," *BSOAS* 51 (1988): 1-20** — *esbâb* rivayetlerinin güvenilirliği üzerine temel çalışma. **Arşivimizde *esbâb*'a dayanan her yerde referans olmalı.**
+
+**Katsayı değiştirilmedi.** Bu tur bir **öncül tespiti**, bir **savunma notu** ve dört künye üretti.
+
+**Karar veren:** Claude. **Kaynağı sağlayan:** Faik. **Durum:** İ-44, İ-45 açıldı; İ-30'un gerekçesi genişletildi; İ-09'un Almanca ayağı eksik işaretlendi.
+
+## K-042 · 2026-08-25 · İ-16 · #8, #9, #16 kapandı — **17/18**; ve #16 bir KATSAYI SORUSU çıkardı
+
+### ⚠ ÖNCE ARİTMETİK DÜZELTMESİ
+K-037 ve K-038'de **"15/18 kapandı"** yazmıştım ve kalanı "3" diye adlandırıp **dört kalem saymıştım.** Tek tek sayıldı: kapalı olan **14**, açık olan **4** (#8, #9, #16, #17). **Doğrusu 14/18 idi.** Bu turdan sonra **17/18.**
+
+### #8 · Sinai *JIQSA* — **tutarsızlık değilmiş**
+**Tam künye:** **Sinai, Nicolai, "The Christian Elephant in the Meccan Room: Dye, Tesei, and Shoemaker on the Date of the Qurʾān," *Journal of the International Qurʾanic Studies Association* 9/1 (2024): 57-118**, DOI `10.1515/jiqsa-2023-0013`, EISSN 2474-8420. **Açık erişim, CC BY 4.0.** Kabul **1 Kas 2023**, çevrimiçi yayın **20 Nis 2024**. Tam metin: **Oxford ORA**, `uuid:473d5a54-c835-408e-b5ab-f03f1ee01ede`.
+
+**(a) DOI'deki "2023" bir hata değil.** De Gruyter DOI'yi **kabul tarihinde** veriyor, makale sonraki cildin sayısında çıkıyor. Aynı örüntü Goudarzi'de (`jiqsa-2023-0006` → *JIQSA* 8 [2023]) ve Al-Jallad'da (`jiqsa-2024-0001`) görülüyor. **Yayıncı konvansiyonu; künye tutarsızlığı değil.**
+
+**(b) `11e`'nin "iç sayfa + 56" dönüşümü ARİTMETİK OLARAK DOĞRU.** Makale s. 57'de başlıyor → iç s. 1 = dergi s. 57 → ofset **+56**. Excursus 1 için hesaplanan **94-109**, iç s. 38-53'e karşılık geliyor ve yöntem tutarlı. **Türetilmiş olduğu kaydı kalsın** ama artık **doğrulanabilir**: tam metin Oxford ORA'da açık.
+
+**Not:** Bu makale **tam bizim bloğumuzun konusu** — Dye, Tesei ve Shoemaker'ın "Hicaz'da örgütlü Hıristiyan cemaat kanıtı yok, öyleyse Kur'an'ın çoğu Muhammed'in vaazından ayrıştırılmalı" argümanına Sinai'nin cevabı; sorunun **sanıldığı kadar keskin olmayabileceğini** savunuyor ve alternatif senaryonun **kendi açıklayıcı zorluklarını** doğurduğunu gösteriyor; ek olarak Shoemaker'a uzun bir eleştiri. **Açık erişim olduğu için okunabilir — İ-46.**
+
+### #9 · Tesei 2023 — künye tamam, **ama bir bağımlılık ortaya çıktı**
+**Tam künye:** **Tesei, Tommaso, *The Syriac Legend of Alexander's Gate: Apocalypticism at the Crossroads of Byzantium and Iran*, Oxford Studies in Late Antiquity, New York: Oxford University Press, 2023**, ISBN 978-0-19-764687-8; çevrimiçi edisyon Oxford Academic, 19 Eki 2023, DOI `10.1093/oso/9780197646878.001.0001` (bölümlerin ayrı DOI'leri var).
+**Bölüm yapısı** (artık bölüm düzeyinde atıf yapılabilir): Giriş · **Kısım I:** 1. Metin, Hikâye ve Kaynakları · 2. *Neṣḥānā*'nın Tarihlendirme ve Bağlam Tartışmaları · 3. 940 AG Kehaneti · 4. İskender'in Kapısı Hikâyesi ve 6. yy Siyasî Bağlamı · 5. Tubarlaq'la Çatışma · 6. Süryani İskender · **Kısım II:** 7. İskender, Daniel Görüleri ve Ye'cûc-Me'cûc'e Karşı Kapı · 8. Apokaliptik İdeoloji · 9. İskender'in Boynuzları · 10. Taç, Taht ve Son Roma İmparatoru · Sonuç · Ek 1 · Ek 2.
+
+> **⚠ KATSAYI İLGİLENDİREN NOT:** `03/05/11` paralellik tablosunda Zülkarneyn satırı *"GEÇER (Tesei 2023 ile 6. yy'a çekiliyor)"* diyor. **Ama Tesei'nin 6. yy (Justinianos, 527-565) tarihlemesi ALANIN UZLAŞMASI DEĞİL, ona karşı bir tezdir.** OUP tanıtımı ve kitabın kendi değerlendirme alıntısı açık: *yerleşik uzlaşma metni Herakleios dönemine (610-641) tarihliyor*, Tesei bunu **yüz yıl geriye** çekiyor. Yani o satırdaki "GEÇER" hükmü **azınlık bir tarihlendirmeye dayanıyor.** Tablo bunu belirtmiyor. **Kalem hâlâ kova 2-3'te ve mekanizma "GÖSTERİLMEMİŞ" diye kayıtlı** — yani ihtiyat zaten var — ama **bağımlılık açıkça yazılmalı.** İ-47.
+
+### #16 · Avner / Psödo-Matta — **`11e` haklı, ve tahmininden fazlasıyla**
+`11e` C4, Avner'in (IAA Reports 69) Psödo-Matta'yı **"6. yy'a tarihli"** diye verip **Gijsel & Beyers 1997**'yi kaynak göstermesini, o edisyonun **7. yy** dediğini söyleyerek uyarmıştı: *"Avner arkeolog, filolog değil; bu detayda ona dayanmamalıyız."*
+
+**Doğrulandı — ve durum daha keskin. Hiçbir uzman 6. yy demiyor:**
+
+| Kaynak | Tarih |
+|---|---|
+| **Gijsel** (*CCSA* 9, Brepols 1997) | telif **600-625**; Joachim'in Merovenj asilzadesi portresinden hareketle **Dagobert I dönemi (629-639)** |
+| **Berthold** | **en erken ~650** — Psödo-Ambrosius'un *Vita Agnetis*'ine edebî bağımlılık; o da Aldhelm'in 690'daki *De Virginitate*'sinde kullanılmış |
+| **Schneider** | **8.-9. yy**, Karolenj dönemi |
+| **Recensio α arketipi** | **~800** |
+
+Üstelik **Beyers'in kendisi** Gijsel'in Merovenj-asilzade argümanına *"özellikle eleştirel"* bakıyor, ve Hawk, Gijsel'in bu iddiayı **başka delille temellendirmediğini** kaydediyor.
+
+> **Bu, bir künye düzeltmesinden fazlası.** Psödo-Matta'nın 20. bölümü **hurma mucizesini** taşır — Q 19:23-25'in klasik paraleli, yani **Dye'ın çekirdek pasajı.** Tarih 600-650 veya sonrasıysa, Latin tanık **Kur'an'la çağdaş ya da sonrasıdır** ve bir kaynak olarak kullanılamaz — tıpkı elediğimiz **Arapça Çocukluk İncili** ve **Pirke de-Rabbi Eliezer** gibi. Böylece hurma paralelliği için Dye'ın davası **tümüyle Kathisma litürjisine** kalıyor — ki K-016 zaten *"sitedeki tek hurma kanıtı 8. yy Emevî ve kazıcısına göre Kur'an etkisinin ürünü"* diye kaydetmişti. **İki maddî tanığın ikisi de Kur'an sonrası ya da tartışmalı.** Bu, Dye kalemi (−0.20) için **yön testinde bir zayıflama**dır ve `11e`/`03` metinlerine işlenmeli. **İ-48.**
+
+### #17 · başlangıç literatürü — **tek kalan**
+Déroche · Neuwirth · Reynolds · Motzki · Schoeler · Crone & Cook · Luxenberg · Bucaille · Khalifa — dokuz isim için yazar+yıl+eser+sayfa dörtlüsü hiçbir dosyada tamamlanmıyor. **Bu turda yapılmadı:** dokuz ayrı doğrulama gerektiriyor ve **hafızadan künye yazmak sözleşme kural 1-2 ihlalidir.** Ayrı bir tur gerekiyor.
+
+**Katsayı değiştirilmedi** — ama #9 ve #16 **iki katsayı sorusu** doğurdu (İ-47, İ-48) ve ikisi de **bizim aleyhimize değil, Dye'ın aleyhine** çalışıyor. Bu yüzden **özellikle dikkatli olunmalı**: kendi lehimize çalışan bulguları da aynı titizlikle sınamalıyız.
+
+**Karar veren:** Claude. **Durum:** İ-16 **17/18**; kalan yalnız #17. İ-46, İ-47, İ-48 açıldı.
+
+## K-043 · 2026-08-25 · İ-16 #17 · **yük taşıyan üç künye tamamlandı** — ve Schoeler kendi kalemimizde bir sorun gösterdi
+
+**Önce bir ayrım:** dokuz ismin hepsi aynı statüde değil. Arşiv taraması:
+- **Yük taşıyanlar** (bir iddiaya dayanak): **Motzki** (`01`, isnâd-cum-matn) · **Schoeler** (`06/07`, *hypomnema/syngramma*) · **Crone & Cook** (`01`, revizyonist kanadın referansı)
+- **Resepsiyon denetimi olarak anılanlar**: Neuwirth (paralellikleri kova 2 okuyor), Reynolds (C5), Luxenberg (Böwering'in ayrımı üzerinden, `03`'te "çekirdek tezi reddedilmiş" kalemi)
+- **Apolojetik/polemik referans noktaları, kanıt taşımıyor**: Bucaille (K-005'te **0.00**'a indirildi), Khalifa (`00a`'da **D notu** örneği)
+- **Hiç kullanılmayan: Déroche.** `00b`'nin başlangıç listesi dışında **hiçbir dosyada geçmiyor.** Yani bu bir "künye eksiği" değil, **kullanılmayan bir isim.** Kaynakçadan çıkarılabilir ya da "yalnız başlangıç listesinde" diye işaretlenebilir.
+
+### Tamamlanan üç künye
+
+**1 · Motzki, Harald, "The Collection of the Qurʾān: A Reconsideration of Western Views in Light of Recent Methodological Developments," *Der Islam* 78/1 (2001): 1-34.**
+Yazarın kendi kurumsal listesi ve iki bağımsız kaynakçadan doğrulandı. **Başlık artık var; sayfa aralığımız doğruydu.**
+> ⚠ **Dikkat: *Der Islam* 78/1'de Motzki'nin İKİ makalesi var** — s. **1-34** (Kur'an'ın toplanması) ve s. **147-163** ("Ar-radd ʿalā r-radd — Zur Methodik der ḥadīṯ-Analyse", saf yöntem makalesi). Bizim kullanımımız (`01`, metin aktarımı) **1-34'e uyuyor**, doğru. **Ama bu, K-038'de Klar'da yaşadığımızın aynısı: bir yazarın aynı ciltte birden fazla yazısı olabilir.** K-038'in kuralı ikinci kez doğrulandı.
+
+**2 · Schoeler, Gregor, *The Oral and the Written in Early Islam*, çev. Uwe Vagelpohl, ed. ve giriş James E. Montgomery, Routledge Studies in Middle Eastern Literatures, London/New York: Routledge, 2006, viii + 248 s.**
+*Hypomnēma* (özel, ders için bellek desteği yazısı) / *syngramma* (üslup kanonlarına göre üretilmiş, kamuya dolaşıma girecek eser) ayrımı bu eserde kuruluyor. Bölümler: 1. Erken İslam'da bilimlerin aktarımı: sözlü mü yazılı mı · 2. Aynı konuya dönüş · 3. Yazma ve yayımlama · 4. Sözlü şiir kuramı ve Arap edebiyatı · 5. Sözlü Tora ve hadis · **6. *Kitâbü'l-ʿAyn*'ın yazarı kim?**
+
+> ### ⚠⚠ BULGU — **Schoeler'in 6. bölümü BİZİM `09` KALEMİMİZE DOKUNUYOR, ve K-023'te bu veriyi görüp önemini kaçırmışım**
+> `09`'da **86:11 `dhāti l-rajʿ`** için anlam kilidini **Halîl b. Ahmed'in *Kitâbü'l-ʿAyn*'ına** dayandırıyoruz: *"er-recʿ: yağmurun kendisi"*, "en eski Arapça sözlük".
+> **Schoeler'in 6. bölümü tam olarak "*Kitâbü'l-ʿAyn*'ın yazarı kim?" sorusunu soruyor** ve sonucu: Halîl sözlüğü **başlatmış** ve önemli bir katkıcıdır **ama tek yazarı değildir** — eser **el-Leys** tarafından tamamlanmıştır.
+> **Ve bu veriyi K-023'te elimde tutmuştum:** Halîl'in ölüm tarihini araştırırken Britannica'nın *"Kitāb al-ʿayn... öğrencisi Horasanlı el-Leys b. el-Muzaffer tarafından kısmen yazılmış olabilir"* notunu görmüş, **ölüm tarihine odaklanıp yazarlık sorununu kaydetmemiştim.** K-023'te "5 yıllık fark gerekçeyi etkilemiyor" demiştim — doğruydu, **ama sorulması gereken soru ölüm tarihi değil YAZARLIKTI.**
+> **Sonuç:** `09`'un `er-recʿ` anlam kilidi, tarihi ve yazarı **sanıldığından belirsiz** bir esere dayanıyor. Kalem hâlâ ayakta olabilir (el-Leys de 8. yy'dır, "modern-öncesi sözlük" niteliği düşmez) **ama "en eski Arapça sözlük, Halîl'in tanıklığı" ifadesi düzeltilmeli.** **İ-49.**
+
+**3 · Crone, Patricia & Cook, Michael, *Hagarism: The Making of the Islamic World*, Cambridge: Cambridge University Press, 1977**, 277 s., ISBN 978-0-521-21133-8 (ciltli) / 978-0-521-29754-7 (karton kapak). Yalnız gayrimüslim kaynaklardan (Ermenice, Yunanca, Aramice, Süryanice) erken İslam tarihi kurma denemesi; revizyonist kanadın klasik metni.
+
+### Kalan altı isim
+**Neuwirth · Reynolds · Luxenberg · Bucaille · Khalifa** için tam künye bu turda **yapılmadı**; **Déroche** için ise **gerekmiyor** (kullanılmıyor). Bunlardan Bucaille ve Khalifa zaten **kanıt taşımıyor** (biri 0.00'a indirildi, öteki D notu örneği); Neuwirth, Reynolds ve Luxenberg resepsiyon denetimi olarak anılıyor ve **hangi esere atıf yapıldığı dosyalardan belirsiz** — bu yüzden künye yazmak yerine **kullanım yerinin netleştirilmesi** gerekiyor. **İ-50.**
+
+**Katsayı değiştirilmedi.** Bu tur üç künye tamamladı, bir **kullanılmayan isim** ortaya çıkardı ve **kendi kalemimizde bir belirsizlik** buldu.
+
+**Yöntem kaydı:** İ-49 benim K-023'teki eksik dikkatimin ürünü. Veriyi görmüş, sorduğum soruya (ölüm tarihi) uymadığı için **kaydetmemiştim.** **Kural: bir kaynağı bir soru için tararken, o kaynağın başka kalemlere dokunan verisi de kaydedilecek.**
+
+**Karar veren:** Claude. **Durum:** İ-16 #17 **kısmen**; İ-49, İ-50 açıldı.
+
+## K-044 · 2026-08-26 · **İ-46 KAPANDI** — Sinai *JIQSA* 9/1 (2024) tam metin birinci elden okundu (62 sayfa); katsayı değişmedi, **iki katsayı önerisi Faik'te (İ-51)**
+
+**Künye (birinci elden doğrulandı):** Sinai, Nicolai, "The Christian Elephant in the Meccan Room: Dye, Tesei, and Shoemaker on the Date of the Qurʾān," *JIQSA* 9/1 (2024): 57-118, DOI `10.1515/jiqsa-2023-0013`, CC BY 4.0. Oxford ORA'dan indirildi (`uuid:473d5a54-c835-408e-b5ab-f03f1ee01ede`, 620 KB, 62 s.), tam metin çıkarıldı ve **baştan sona okundu** — özet değil. Paderborn *Unlocking the Byzantine Qurʾān* (Ağu 2023, Ghaffar & Zellentin) bildirisi, QaSLA (ERC 866043) çerçevesinde → **İ-38'in beklediği bildiri dizisinin İLKİ elimize geçmiş oldu.** Yan not: makale, Little'ın Shoemaker eleştirisiyle (İ-52) **bağımsız ve eşzamanlı** yazıldığını açıkça kaydediyor (n. 5).
+
+### A · Dye'ın öncülüne cevabın YAPISI — üç bacak, güçleri eşit değil
+
+- **A1 (zayıf — Sinai da öyle sunuyor):** Mekke'de cemaat izi kırıntıları (Azrakî'deki Hıristiyan mezarlığı kaydı, Makdisî'nin *masājid maryam*'ı; Shahîd'den) — kendi nitelemeleri: "regrettably succinct", "tantalizing snippet" (s. 60-61).
+- **A2 (Sinai'nin KENDİ etiketiyle yardımcı hipotez):** misyoner maruziyeti. *"There is, admittedly, no positive evidence at the current time that the Ḥijāz was indeed a significant target of Christian missionary efforts"* (s. 62); hipotezin statüsü *"auxiliary hypothesis… colors in a blank spot"* (s. 62-63). **Savunmanın bu ayağı kanıt değil, boşluk doldurmadır — bizim dilimizle LR taşımaz.** (Sinai s. 63 n. 20 ve Sonuç s. 92-93'te yardımcı-hipotez epistemolojisini açıkça kuruyor; sözleşme kural 8'le aynı ruh.)
+- **A3 (güçlü — verinin dokusuna dair pozitif karakterizasyon):** Kur'an'ın Hıristiyanlık bilgisi **"extensive rather than intensive"** (s. 65). Kesin teolojik/heresiografik/ritüel dil YOK: *"strikingly devoid of precise theological, heresiographical, and ritual Christian language"* (s. 67) — Dyophysite, Efkaristiya terimi, Teslis "kişi"si, *theotokos*, *ex nihilo* için Kur'an Arapçasında karşılık yok; Q 5:116 (Meryem'e tanrılık atfı) Hıristiyan doktrini olarak yanlış; metinlerarasılık **"hit-and-run"**, uzun pasajda **verbatim örtüşme hiç yok** (s. 66, Rudolph 1922 + Griffith'e yaslanarak). Hikâyeler doktrinden kolay seyahat eder (s. 65); doğa teolojisi (āyāt) misyoner vaazının topos'u (s. 66); Nābiga örneğiyle bölgeler-arası Arabofon temas (s. 68-69); Hawting/Crone müşrik senkretizmi taban aşinalığı sağlar (s. 69-70).
+- **Dürüst kalıntı:** Robinson'ın Mekke nüfus tahmini **~552 kişi** (*Der Islam* 99 [2022]: 10-37) gerçek bir kısıt (s. 70); *"some loose ends do remain."* Merkezî çerçeve: **iki paradigma da açıklıdır; karar tek tarafın açıklarına bakarak verilemez** (s. 59-60). Üç senaryo formalize ediliyor: Muhammedî · Osmanî/erken halifelik · Mervanî (s. 74-75); pasaj-bazlı "mixing and matching" meşru — Sinai'nin kendi adayları: Q 3:7, besmele, Q 9:29, belki Q 2:102 ortası (s. 75, 78-79, 90).
+
+**Kalemlerimizle örtüşme:** A3, K-028'in "+0.15 organik yayılım" ayrımıyla aynı eksende ve ondan **bağımsız** (epigrafi değil metin dokusu). "Hit-and-run" gözlemi **"+0.10 yazılı Arapça kanal" kalemine ÜÇÜNCÜ bağımsız hat** (Bell 1926 metin-içi [K-030] + Reynolds "nonverbatim" [K-029 T2] + şimdi Rudolph/Griffith/Sinai). Q 25:5 argümanı (n. 6: muhalifler Muhammed'i *yazdırmakla* suçluyor) Stein kalemini (+0.10 okuryazarlık) destekliyor.
+
+### B · Karşı-hücum: D-T-S senaryosunun üç açıklama açığı (s. 75-89)
+
+- **B1 · Fetih-çağı kaygılarının yokluğu (Donner hattı):** Kutsal Topraklar'a açık hak iddiası **sıfır**; Psödo-Sebeos'un Muhammed vaazı (İbrahim soyu + toprak hakkı, Yar. 15) fetih-çağı bir metnin nasıl görüneceğinin belgesi — Kur'an öyle görünmüyor (s. 76-77). Militan-territoryal hedef Mekke haremiyle sınırlı (s. 77). Devasa müşrik-polemiği hacmi fetih bağlamında (rakipler: Hıristiyan/Yahudi/Zerdüştî/Maniheist) açıklanamıyor; Q 22:17 mecûsu müşrikten ayırıyor (s. 81 + n. 84). Shoemaker'ın "ekümenizm anakronizmi" cevabı Donner hipotezini veri değil aksiyom olarak kullanıyor (s. 80-81 + n. 83).
+- **B2 · Yorumsal direnç:** *bakkah* → *makkah* asla düzeltilmemiş (s. 84); Q 24:2 celde ↔ sonraki recm; *ummī*; Q 2:158 ↔ sa'y farzı; sīra anekdotları metne işlenmemiş (Sure 96 örneği, s. 82 n. 89). Akışkan sözlü aktarım + geç redaksiyon bu direnci üretemezdi. Shoemaker'ın kaçış hipotezi (Muhammed'in elinde **eski YAZILI metinler**) kendi Hicaz-yazısızlık aksiyomuyla *"rather flagrant contradiction"* (s. 85 + n. 100).
+- **B3 · Dilsel:** çekirdek dinî terimlerin en yakın ataları **Klasik Etiyopyaca** (*ḥawāriyyūn* < *ḥawārәyān*; *al-shayṭān*) — Suriye/Irak'ta fetih-sonrası üretimin değil, **Batı Arabistan'dan geçişin** imzası (s. 86). van Putten'in hamza argümanı döngüsellik itirazından muaf (n. 103) — 01/04 kalemlerimizle uyumlu.
+- **Tesei'ye özgü:** "Muhammedî çekirdek" külliyatı bile Hıristiyan-paralel eskatolojiyle dolu (göğün yarılması, sûr, amel defterleri, *yawmaʾidhin* < Süryanice, *yawm al-dīn* < *yawmā d-dīnā* — s. 87); Q 79:42'deki *al-sāʿah*'ı enterpolasyon ilan etmek *"somewhat ad hoc"* (s. 87-88; vv. 43-46'nın zamirleri geriye işaret ediyor); üslup sınırı *"exaggerated"* (s. 71-72 n. 57). **Genel sonuç:** Hıristiyan içeriksiz bir çekirdek izole edilemiyor (s. 88-89) — D-T-S'nin kendi "Hicazî taban" tavizi filin altında kalıyor; hayvan kurbanı ve Q 53:19-20 gibi Arabistan süreklilikleri de o tabana muhtaç (s. 73-74).
+
+### C · Excursus 1 (s. 94-109) — **Dye kalemimize (−0.20) doğrudan dokunuyor**
+
+1. Shoemaker'ın Kathisma kanıtı *"emphatically circumstantial"* (s. 97): hurma + doğum **füzyonunu Kur'an dışında hiçbir metin tanıklamıyor** — *"we thus lack an unequivocal Christian witness to the narrative fusion"* (s. 97). **Dye'ın kendisi teslim ediyor** (Dye 2023: 178, Sinai n. 135'te aynen): *"The Qurʾān goes further and merges more decidedly both episodes, offering a creative variation."*
+2. **Pozitif alternatif mekanizma:** Sure 19'un kendi tematik tasarımı — yalnızlık/topluluk salınımı (Zekeriya·Meryem·İbrahim·Musa), *kallama* üçlüsü (vv. 10/26/29), Yusuf'un tamamen çıkarılması — füzyonu **sure-içi motivasyonla** açıklıyor (s. 96-98). Teleskopaj, vv. 17-21 müjdesinin doğrudan tamamlanışı olarak işlev görüyor.
+3. Dye'ın Gürcüce Yeremya lectio'su (Tbilisi A-144) Kathisma'ya **özgül değil**: Miriam-Meryem bağı Nyssalı Gregorios'ta (De virg. 19 — üstelik tam **Çık. 15:20 "Harun'un kız kardeşi"** üzerinde), Severus'ta (Kavvadas), zayıf biçimde Aphrahat'ta da var (s. 101-102). Kavvadas n. 170: Shoemaker'ın yayımlanacak bir çalışması Miriam-Meryem tipolojisi anan **on iki** erken metin sayıyormuş — "nadirlik" öncülü eriyor.
+4. **"Hyper-erudite okuma" teşhisi** (s. 103-104): "yazar Hıristiyan geleneğini yakından bilir, karışıklık olamaz" varsayımı → azamî sofistike okuma → sofistikasyon Hicaz aleyhine kanıt: **döngü.** ʿİmrān, Q 3:35/66:12'de düz anlamıyla Meryem'in babası (s. 104-105, 109); Hāmān ve Q 18:60-64 (İskender anlatısının Musa'ya aktarımı) "radical reuse" emsalleri; *"biblical genealogy is not invariably a safe benchmark"* (s. 109). Bu, K-014/K-015/K-027-28'deki kapsam/atıf disiplinimizin hakemli literatürdeki karşılığı.
+5. Sinai **kendi önceki geçici kabulünü geri çekiyor**: *The Qur'an* (2017), 48'de Shoemaker'ın Filistin soyağacını "provisionally accepted" — şimdi *"ultimately speculative"* (s. 95). Crone da fetih-sonrası tarihlemeyi sorgulamıştı (n. 127: hurma anlatısı "popüler vaizlerce" Arabistan'a taşınmış olabilir).
+
+> ### ⚠ İ-48'E DÜZELTME — lehimize çalışan bulgunun sınırı (K-042 kuralı)
+> Sinai n. 124: hurma sahnesinin ünlü taşıyıcısı Latin Psödo-Matta, ama *"it is not likely that this text was the direct source of the qurʾānic account"* (Shoemaker 2003: 18-19) — **kaçış-bağlamlı** hurma mucizesi Etiyopyaca *Liber Requiei*'de (Dormition geleneği) Kur'an öncesi zaten var. Yani İ-48'in doğru ifadesi şudur: Psödo-Matta'nın geç tarihi hurma **geleneğinin** erkenliğini düşürmez; düşürdüğü şey **doğum-bağlamlı füzyonun** Kur'an öncesi tanığı olduğu iddiasıdır — ve Excursus 1, bu füzyonun Latin dahil **hiçbir** Kur'an öncesi tanığı olmadığını gösteriyor. **İ-48 daraldı ama güçlendi.**
+
+### D · Excursus 2 (s. 110-113) — 01 ve 06/07'ye dokunuyor
+
+1. Shoemaker'ın bellek-bilimi argümanının Kur'an'a uygulanan kısmını Sinai **teslim ediyor**: uzun surelerin onlarca yıl salt sözlü, birebir korunması *"roundly discredit[ed]"* (s. 111). Çözümü: **kompozisyon ve saklama Muhammed döneminde YAZILI** — Q 2-5 için *"could only have been assembled and stored in writing"* (s. 112); salt sözlü senaryo yalnız Q 1, 105-106, 112-114 için makul. → 01 kümemizin erken yazılı arketip okumasıyla aynı yönde.
+2. İslam-öncesi şiirin *"wholesale inauthenticity"* iddiasına cevap: uzman taşıyıcı sınıfı + vezin + kafiye kısıtları; Shoemaker, Rubin 1995'i anıp argümanıyla hiç hesaplaşmıyor — sunum *"self-servingly selective"* olabilir (s. 110-111). (06/07 Medjedović kalemimiz kompozisyon **kapasitesi** hakkında; aktarım sadakati tartışmasından etkilenmiyor. Yazının kompozisyonda mevcut olması insanî üretimi ayrıca **kolaylaştırır**.)
+
+### E · KATSAYI DEĞİŞTİRİLMEDİ — öneriler Faik'te (İ-51)
+
+> ⚠ **K-045 DÜZELTMESİ (bulan: Faik).** Bu bölümdeki Ö-1 "artık çeviremiyor" ifadesi yanlıştı (tam değer 0.000 — bıçak sırtı, K-022 kuralı); Ö-2'nin etki tablosu **ilan edilmemiş bir bant değişikliğiyle** hesaplanmıştı (K-011 ihlali); birleşik düşmanca "+0.015" bant seçimine bağlıydı. **Geçerli bant ve sayılar K-045'tedir.**
+
+K-011 ve K-027 usulü: veriyi gören taraf bandı/katsayıyı tek başına oynatmaz. Etkiler kanonik betiklerle ölçüldü (kalem tablosu varyantlanıp `sentez_hesap.py` koşuldu; MC n=200k, aynı tohum).
+
+**Ö-1 · "Sinai karşı-hücumu" (+0.15 [−0.10, +0.40], grup Dye) → derece A, bant mekanik [0.00, +0.30], L değişmez.** Gerekçe: kalem şimdiye dek özet/ikincil zemindeydi; artık birinci elden, hakemli, tam okundu; içerik beklenenden güçlü (üç bağımsız açıklama açığı + Excursus 1). Ölçülen etki: toplamlar ve aralık AYNI; MC `P(döner)` %0,71-2,55 → **%0,59-1,71**; küme-bazlı düşmancada `03/05/11` **işarete-göre kuralda artık çeviremiyor** (−0.000) — kırılganlık dört kuraldan üçe iner.
+
+**Ö-2 · "Dye Q19 provenans+formation" (−0.20 [−0.40, −0.05]) — üç zayıflatıcı TEK kararda:** (i) K-016/K-018: sitedeki tek hurma kanıtı 8. yy Emevî; (ii) İ-48 (düzeltilmiş hâliyle): doğum-bağlamlı füzyonun Kur'an öncesi tanığı yok; (iii) K-044 C1-C5: Dye'ın "creative variation" tavizi + Gürcüce hattın özgül olmaması + hyper-erudite döngüsü + Sinai'nin kendi geri çekilişi. Seçenekler ve ölçülen etkiler:
+
+| Seçenek | Aralık | Alt sınır | MC P(döner) | b* (düzgün kurallar) |
+|---|---|---|---|---|
+| −0.20 kalsın | [−1.300, −0.775] | %85,6 | %0,71-2,55 | 0.307 / 0.292 |
+| **−0.15 [−0.35, 0.00]** | [−1.250, −0.760] | **%85,2** | %0,90-3,04 | 0.301 / 0.281 |
+| −0.10 [−0.30, +0.05] | [−1.200, −0.745] | %84,8 | %1,16-3,48 | 0.295 / 0.270 |
+
+Birleşik (Ö-1 + Ö-2 = −0.15): aralık [−1.250, −0.760] · alt sınır **%85,2** · MC **%0,78-2,10** · düşmancada işarete-göre kural kıl payı çeviriyor (+0.015).
+
+**Ö-3 · "−0.05 ayrıntılı anlatının kanalı" (C):** Sinai aday mekanizmayı (misyoner vaazı hikâye + eskatoloji taşır) hakemli zeminde kuruyor **ama kendisi "pozitif kanıt yok" diye etiketliyor** → kalem metnine not düşülür, **katsayı değişmez** önerisi.
+
+**Ö-4 · "+0.10 yazılı Arapça kanal":** üçüncü bağımsız hat eklendi; **gerekçe güçlendi, katsayı değişmez** (K-042 kuralı: lehimize çalışan bulguda temkin).
+
+**Açık kayıt:** Ö-1 tek başına sağlamlığı artırır ama L'yi değiştirmez; Ö-2 alt sınırı **düşürür** (%85,6 → %85,2/84,8) ve Dye'ın aleyhine çalışır. İki öneri zıt retorik yönlere gidiyor ve ikisi de veriden geliyor — **birlikte karara bağlanmalı** ki seçim yanlılığı oluşmasın.
+
+### F · Yeni kaynaklar ve künye kapanışları
+
+- **İ-44 künyesi KAPANDI:** Sinai, "Inner-Qur'anic Chronology," in Shah & Abdel Haleem (eds.), *The Oxford Handbook of Qur'anic Studies*, Oxford: OUP, **2020: 346-61** (kaynakçadan; içerik işi açık kalır).
+- **İ-52** · Little, Joshua J., "In Defence of the ʿUthmānic Canonisation" (yayımlanacak) — Shoemaker böl. 1-2'nin bağımsız-eşzamanlı eleştirisi; Sinai "excellent" diyor, paralel okunmasını öneriyor (n. 5) → 01 kümesi.
+- **İ-53** · Kavvadas, Nestor, "A Talking New-Born (Q 19:30), Aaron's Sister (Q 19:28), Mary Who is Not God (Q 5:116): Qur'anic Cruces and Their Syriac Intertexts" (yayımlanacak) — hem Q 19 hem Q 5:116 (K-033/034'ün pasajı!) kalemlerimize dokunuyor.
+- **İ-54** · Dye, "The Qur'anic Mary and the Chronology of the Qurʾān," in Dye (ed.), *Early Islam: The Sectarian Milieu of Late Antiquity?*, Brüksel: EUB, 2023: 159-201 — **Dye kaleminin GÜNCEL birincil metni** (dosyalarımız *LCdH* 2019'a dayanıyor). Aynı ciltte: Wood, "Christianity in the Arabian Peninsula": 225-48 — 6. yy edebî kaynaklarında Hicaz'da Hıristiyanlığın önemli olduğuna dair bir şey **bulamadığını** teslim ediyor (s. 241).
+- **İ-55** · Robinson, Majied, "The Population Size of Muḥammad's Mecca and the Creation of the Quraysh," *Der Islam* 99 (2022): 10-37 — Mekke ~552 kişi → 06/07 bloğuna dokunur.
+- **İ-56** · Stefanidis, Emmanuelle, "Du texte à l'histoire: la question de la chronologie coranique" (doktora tezi, Sorbonne, 2019) — kronoloji "fabula" eleştirisi; **İ-30/İ-44'ün yöntem zemini.**
+- **İ-57** · Eich, Thomas & Doroftei, Doru C., *Adam und Embryo*, Baden-Baden: Ergon, 2023 — Lehmann & Pedersen'in diriliş-delili öncüllerine "more cautious assessment" (n. 25) → **09 embriyoloji dönem taramasına** yeni Almanca monografi.
+
+**Yöntem kaydı:** K-042'nin özet-değerlendirmesi ("sorun sanıldığı kadar keskin olmayabilir + alternatif senaryonun kendi zorlukları") tam metinle **doğrulandı** — bu kez özet abartmamıştı; K-032/K-034 örüntüsünün karşı örneği olarak kayda geçiyor.
+
+**Karar veren:** Claude (okuma ve tespit). **Katsayı önerileri Faik'te (İ-51).** **Durum:** İ-46 kapandı · İ-38'in ilk bildirisi okundu · İ-48 düzeltildi · İ-44 künyesi kapandı · İ-51…İ-57 açıldı.
+
+## K-045 · 2026-08-26 · **K-044 §E DÜZELTİLDİ — Faik'in denetimi üç hata yakaladı** (kırılganlık abartısı · ilansız bant · banda bağlı düşmanca değeri)
+
+**Bulan: Faik.** İ-51, bu düzeltmeler yapılmadan karara bağlanmadı. Üçü de kayda geçiyor:
+
+### 1 · Ö-1'in kırılganlık iddiası GERİ ÇEKİLDİ — K-022 kuralının ihlaliydi
+
+K-044 §E'de *"işarete-göre kuralda artık çeviremiyor"* yazmıştım. Tam hassasiyetle değer: **−0.000000 — TAM SIFIR.** Analitik olarak: Ö-1 bandıyla H6 ucuna çekilen `03/05/11` kümesinin değeri **+0.520**, diğer beş kümenin işarete-göre toplamı **−0.520** — kuruşu kuruşuna birbirini götürüyor. Bu "çeviremiyor" değil, **bıçak sırtı**dır; K-022'nin kuralı ("eşikteki değer marj değildir") burada da geçerlidir. **Ö-1'in gerçek kazancı yalnız Monte Carlo'dadır:** `P(döner)` %0,71–2,55 → **%0,59–1,71**. Kırılganlık hükmü değişmez: `03/05/11` tek kırılganlık noktasıdır ve öyle raporlanmaya devam eder.
+
+### 2 · Ö-2'nin bandı ilan edilmemişti — K-011 ihlali; üstelik kullanılan bant elle kaydırmaydı
+
+K-044 §E tablosundaki MC rakamları örtük bir bant değişikliğiyle üretilmişti: **[−0.35, 0.00]** — eski bandın +0.05 kaydırılmışı, hiçbir kuraldan türetilmemiş. Bant sabit kalsaydı MC hiç değişmezdi; rakamların değişmesi bandın değiştiğini ele veriyordu ve bunu yazmamıştım.
+
+**İlan edilen bant (mekanik):** Dye kalemi **derece B** ("uzmanlar arasında tartışmalı" — K-044'ten sonra da durum bu). `08-ON` §1 kuralı: B → yarım genişlik **±0.25** → **bant [−0.40, +0.10]**. Emsal birebir: Gilliot kalemi de B'dir, −0.15'tedir ve bandı [−0.40, +0.10]'dur.
+
+**Bandın önemi sayıyla kanıtlandı.** Üç makul bant, Ö-1+Ö-2 birleşiminin işarete-göre düşmanca değerinde üç farklı sonuç veriyor: üst uç −0.05'te sabit tutulursa **+0.000** (Faik'in bulduğu değer), elle kaydırılmış [−0.35, 0.00] ile **+0.015** (K-044'te yazdığım), mekanik [−0.40, +0.10] ile **+0.045**. Faik'le aramdaki fark hesap hatası değil, **ilan edilmemiş bant seçimiydi** — tam olarak K-011'in önlemek için var olduğu şey.
+
+### 3 · Üç sayı, ilan edilen mekanik bantlarla yeniden koşuldu
+
+Kanonik betikler; MC n=200k, aynı tohum. Ö-1: Sinai +0.15, derece A önerisi, bant mekanik [0.00, +0.30]. Ö-2: Dye −0.15, derece B, bant mekanik [−0.40, +0.10].
+
+| | Ö-2 tek başına | Ö-1 + Ö-2 |
+|---|---|---|
+| Dört kural L | −0.795 / −0.760 / −0.970 / −1.250 | aynı |
+| Alt sınır | **%85,2** | **%85,2** |
+| MC `P(döner)` dört kural | **%1,15 – 3,13** | **%1,00 – 2,20** |
+| `b*` (düzgün kurallar) | 0.2975 / 0.2748 | 0.3096 / 0.2809 |
+| `03/05/11` düşmanca (dört kural) | +0.250 / **+0.110** / +0.810 / +0.600 | +0.185 / **+0.045** / +0.710 / +0.500 |
+
+**Dürüst okuma:** Ö-2 alt sınırı düşürmekle kalmıyor; mekanik bant üst ucu +0.10'a çıkardığı için **kırılganlığı da derinleştiriyor** (işarete-göre düşmanca V0'da +0.065 iken Ö-2'de +0.110). Ö-1+Ö-2 birlikte: **dört kuralda da çeviriyor** (+0.045 işarete-göre). K-044'ün "+0.015" değeri ve "çeviremiyor" ifadesi geçersizdir.
+
+### 4 · YAN BULGU — mevcut Dye bandının kendisi kurala uymuyor (İ-58)
+
+Denetim şunu da ortaya çıkardı: kalemin **mevcut** bandı [−0.40, −0.05] = ±0.175 asimetrik. B kuralı ±0.25 der; satırda `KAYITLI` muafiyeti yok (KAYITLI üç kalem başka kümelerde: Međedović, "uygun vahiy", 86:7). İ-05 mirası bir tutarsızlık — bugüne dek fark edilmemişti. İ-51'in Ö-2 kararı kabul edilirse mekanik bantla kendiliğinden düzelir; **reddedilirse bant ayrıca karara bağlanmalı.**
+
+**Karar veren:** düzeltmeleri talep eden ve #1 ile #3'ün yanlışını bulan **Faik**; hesaplar Claude. **Durum:** K-044 §E'ye düzeltme işareti kondu · İ-51 güncellenmiş sayılarla yeniden Faik'te · İ-58 açıldı.
+
+## K-046 · 2026-08-26 · **İ-51 BAĞLANDI — Ö-1 kabul; Ö-2 karara bağlanmadı, İ-54 okuması ŞART koşuldu** (denetim oturumu doldu)
+
+**Yetki kaydı (K-005 usulü):** Faik kararı devretti (*"anlamıyorum, senin önermen gerek… sen yapacaksın, doğrusunu al"*). Ayrıca **bağımsız denetim oturumu bağlam sınırına ulaştı ve yeni mesaj alamıyor** — K-044'ün üç hatasını yakalayan katman şu an boş; sonraki denetim, arşivden okuyan YENİ bir oturumla yapılmalı. **Bu karar Faik'in onayıyla değil, Claude'un takdiriyle konmuştur** — sonradan denetleyen bunu bilerek okusun.
+
+### Ö-1 — KABUL: Sinai karşı-hücumu kalemi derece B → A
+
+Ölçüt mekanik: kalem şimdiye dek özet/ikincil zemindeydi; K-044'te makale hakemli + birincil + **birinci elden tam** okundu — derece tanımının A koşulu tam olarak bu. Bant derece kuralından: A → ±0.15 → **[0.00, +0.30]**; **L = +0.15 değişmedi.** `kalemler.py` güncellendi, `sentez_hesap.py` tam koşuldu:
+
+- **Toplamlar ve aralık DEĞİŞMEDİ:** L = −0.810 / −0.775 / −1.020 / −1.300 · alt sınır **%85,6**.
+- **MC `P(döner)` dört kural: %0,59 – 1,71** (önce %0,71–2,55): mevcut %1,71 · işarete %0,73 · kaynağa %1,19 · ham %0,59. Yayın değeri **≈%1,7** (dördünün en kötümseri).
+- **Küme-bazlı düşmanca `03/05/11`** (işarete / mevcut / kaynağa / ham): **0.000** / +0.140 / +0.665 / +0.350. İşarete-göre **TAM 0.000 = bıçak sırtı** — K-045 §1 hükmü aynen: "çeviremiyor" SAYILMAZ; kırılganlık hükmü değişmez, `03/05/11` tek kırılganlık noktası olarak raporlanmaya devam eder.
+- **b*:** düzgün kurallarda **0.3196 (işarete) / 0.2989 (ham)** → yayın **≈0.30**, aralık **[0.30, 0.32]**. Süreksiz kuralların eşikleri (0.2374 / 0.4264) K-022 md. 2 gereği **raporlanmaz** — önceki "[0.23, 0.33]" ifadesi süreksiz değerleri içeriyordu; K-022'yle tutarlı hâle getirildi. *(Mevcut kuralın 0.4264'ü kendi süreksizliğinin artefaktıdır: Ö-1 bandı daralınca sıçrama noktası eşiğin önüne geçti.)*
+
+### Ö-2 — KARARA BAĞLANMADI; İ-54 ŞARTINA ERTELENDİ
+
+Yumuşatmanın üç dayanağından en ağırları (**Dye'ın "creative variation" tavizi**, Gürcüce hattın Kathisma'ya özgül olmaması) **Sinai'nin aktarımı** üzerinden geliyor; kalemin **güncel birincil metni Dye 2023 ("The Qur'anic Mary") hiç okunmadı** ve listede zaten "öncelikli" duruyordu (İ-54). K-032/K-034 kuralı: **hiçbir kaynağın gücü özetinden — hele rakibinin aktarımından — nitelendirilmez.** İki kez bu hatadan döndük (K-029→K-032 Reynolds; K-033→K-034 Goudarzi); üçüncüsü katsayıya işlerdi. **Sıra:** İ-54 birinci elden okunur → Ö-2 nihai hâliyle yeniden önerilir (−0.15 doğrulanabilir de, −0.20 savunulabilir de). **Bu bir ret değildir:** K-045 §3'ün sayıları geçerli kalır ve İ-54 sonrası kararın zeminidir.
+
+### İ-58 — aynı pakete bağlandı
+
+Mevcut Dye bandı [−0.40, −0.05] kural dışı (B → ±0.25); **bilinen kusur olarak açık kalır**, Ö-2 kararıyla birlikte çözülür. Yayınlanmış rakamları değiştirmez (V0 zaten bu bantla üretilmişti; kusur İ-05'ten beri tabloda).
+
+### EK BULGU — `08-ON` §4.5 tablosu K-028'den beri kısmen bayattı (düzeltildi)
+
+Tablonun beş satırının **Kaynağa-göre hücresi** K-028 öncesi değerleri taşıyordu — kalem bölünmesi kaynak kuralı toplamını +0.035 kaydırmıştı, K-028 yalnız `03/05/11` satırını güncellemişti: 01 −0.490→−0.455 · 04 dil −0.610→−0.575 · 04 sayısal −1.055→−1.020 · 06/07 −0.185→−0.150 · 09 −0.760→−0.725. Ayrıca tabloda eski sürümden kalma **bozuk çift başlık** duruyordu — kaldırıldı. Tablo `sentez_hesap.py` çıktısından yeniden üretildi. **Aynı taramada üç tablo daha çıktı:** kaynak kuralının K-028 değerleri (−1.020 / %91,3; küme −0.500) yerine K-025 dönemi değerlerini (−1.055 / %91,9; −0.535) taşıyan `08-ON` §3 ve §4-EK tabloları, `08-10-sentez` §1 tablosu (BF 0.088→0.095) ve `03-05-11` §F.5'in GÜNCEL sütunu — hepsi düzeltildi; `08-10`'un sağlamlık tablosundaki b* satırı da (≈0.29 / [0.23, 0.33]) K-046 değerlerine çekildi. *(K-020'nin dersi bir kez daha: elle güncellenen tablo çatallanır.)*
+
+### Açık kayıt — seçim yanlılığı denetimi
+
+K-044 "iki öneri birlikte karara bağlanmalı" demişti; ikisi de bağlandı — biri kabulle, biri adı konmuş şarta ertelemeyle. Ö-1'in kabulü **hiçbir başlık rakamını oynatmıyor** (L, aralık, alt sınır sabit; kazanç yalnız gürültü marjı). Ö-2'nin ertelenmesi ise alt sınırı DÜŞÜRECEK (sonucu yumuşatacak) bir önerinin geciktirilmesidir — erteleme lehimize çalışıyor gibi okunabilir; bu yüzden İ-54 **sıradaki iştir**, süresiz askı değil.
+
+**Bağımsız doğrulama kaydı:** Bu oturum, karar ÖNCESİNDE K-045 §3'ün bütün sayılarını kanonik betiklerle bağımsız yeniden üretti (V0 / Ö-1 / Ö-2 / Ö-1+Ö-2 + iki teşhis koşusu; K-044'ün sapan rakamlarının ilansız [−0.35, 0.00] bandından geldiği sayıyla kanıtlandı: %0,90–3,04 · %0,78–2,10 · +0.015 birebir). `bayes_protokol_test.py` hatasız koştu (rc=0).
+
+**Güncellenmeyenler (açık beyan):** yayınlanmış iki HTML rapor (MC/düşmanca/b* satırları K-028 değerlerinde) — İ-54 sonrası Ö-2'yle birlikte tek turda güncellenecek · `04c`'nin gömülü kopyaları (00-ARSIV §4: çelişkide betikler esas) · `03c`/`11e`/`03-05-11-EK`'teki eski öneri tabloları (tarihsel kayıt).
+
+**Güncellenen dosyalar:** `kalemler.py` · `08-ON` (kalem tablosu, MC, b*, düşmanca satırları + §4.5 tablosu) · `08-10-sentez` (sağlamlık satırları) · `03-05-11` §F tablosu · `DEVIR-NOTU` (rev. 4) · açık iş listesi (İ-51 kapandı; İ-58 → İ-54 paketi; İ-54 sıradaki iş) · `00-ARSIV` durum satırı.
+
+**Karar veren: Claude (Faik'in devriyle).** **Durum:** uygulandı.
+
+## K-047 · 2026-08-26 · **İ-54 KAPANDI — Dye 2023 birinci elden okundu; Ö-2 UYGULANDI (−0.20 → −0.15, mekanik bant) · İ-58 kapandı**
+
+**Künye (birinci elden doğrulandı):** Dye, "The Qur'anic Mary and the Chronology of the Qur'ān," in Dye (ed.), *Early Islam: The Sectarian Milieu of Late Antiquity?* (Problèmes d'histoire des religions 29), Brüksel: EUB, 2023: 159-201 + Annex 1-6 (190-201). **Açık erişim** (OAPEN 20.500.12657/88782; OAPEN bot duvarı nedeniyle cildin almuslih.org açık kopyasından okundu). **Tam metin okundu — özet değil.** Aynı ciltten **Wood**, "Christianity in the Arabian Peninsula and Possible Contexts for the Qur'ān": 225-248'in kilit bölümleri de okundu. **Ayrıntılı okuma kaydı: `03-05-11-EK2-dye-2023.md` (YENİ DOSYA).**
+
+**Yetki kaydı:** K-046'daki devir (*"sen yapacaksın, doğrusunu al"*) bu kararı da kapsıyor; K-046 §Ö-2 "İ-54 okunur → nihai öneriyle dönülür" demişti — okundu, karar **Claude'un takdiriyle uygulandı**, Faik'e raporlandı ve **tek kelimeyle geri alınabilir** (iki yönün sayıları da hazır).
+
+### Üç zayıflatıcının birinci elden testi (ayrıntı: EK2 §2)
+
+- **Z-ii · füzyonun Kur'an öncesi tanıksızlığı — AYNEN DOĞRULANDI** (s. 178, "creative variation" tam bağlamıyla). Ama Dye bunu taviz değil **bağımlılık imzası** olarak okuyor ("Kur'an Kathisma geleneklerini yalnız tekrarlamıyor, VARSAYIYOR"). Aynı veri iki yorumu da taşıyor — K-038/K-040'ın "aynı işaretçi iki yöne" dersi.
+- **Z-iii · Gürcüce hattın özgüllüğü — KISMEN; ve Dye'ın kendi n. 67'siyle güçlendi.** Miriam-Meryem tipolojisinin Nyssa + 6. yy anonim diyalog + beş Batılı yazardaki varlığını **Dye kendisi sayıyor** (Shoemaker'ın 12-tanıklık çalışmasına teşekkürle atıf yaparak). Özgüllük iddiası tipolojiden, **tek elyazmalı (Tbilisi A-144, 10. yy)** *Lection of Jeremiah*'ın Kathisma-liturjik bağlamına daralıyor.
+- **Z-i · "sitedeki tek hurma kanıtı 8. yy" — FAZLA GENİŞTİ, daraltıldı.** Dye'ın elinde iki site-geleneğinin **6. yy edebî tanıkları** var (Theodosius ~518-530 · *Vita Theodosii* ×2 · **Piacenza Hacısı ~570**, kaçış molası) + 6. yy hac fazına bağlanan **hurma bezemeli şişe** + *Lection*'ın Mısır bölümleri (n. 59). Füzyon tanıksız; site-bağının erken kanıtı **dolaylı ama sıfır değil**. *(Piacenza'da hurmanın o noktada açıkça geçip geçmediği bizce [DOĞRULANMADI] — Dye toplu atıf yapıyor, temel analiz Shoemaker 2003: 22-31.)*
+
+### Yeni görülen: argüman dosyamızın sıkıştırdığından çok bacaklı
+
+11 maddelik yazar profili (ḥanān/Yoḥanān kelime oyunu, soghitha türü, Yunanca liturji erişimi…) + **Annex 6'nın Kur'an-içi yama analizi** (19:35b = 3:47c birebir; 19:36-37 ≈ 43:64-65) + görece kronoloji (Q 19:1-33 → Q 3:33-63 → Q 19:34-40; Kubbetü's-Sahra kitabeleri terminus ante quem). **Katmanlaşma kanıtı güçlü — ama katmanlaşma ≠ Filistin**; provenans iddiası Kathisma+profil bacaklarına yaslanıyor. Dye'ın kendi tavizleri: sözlü yayılım *"of course not impossible"* ama *"unprovable and unfalsifiable"* (s. 179) · kolektif yazarlık itirazını kabul (s. 182) · kesin tarihleme imkânsız (s. 188). **"Yanlışlanamazlık" silahı iki yönde de işliyor** — kendi Kudüslü-kâtip senaryosu da pozitif belgesiz.
+
+### KARAR — Ö-2 uygulandı
+
+**Dye kalemi −0.20 → −0.15 · bant mekanik B → ±0.25 → [−0.40, +0.10] · derece B kalır.** (Sinai kalemiyle derece asimetrisi bilinçli ve kayıtlı: o kalem metin-içi GÖZLEMLERİ, bu kalem çıkarımsal bir TEZİ fiyatlıyor.) **−0.10'a inilmedi:** Z-i'nin daralması + kümülatif liturji ağı (Aaron'un 12 Ağustos anması, İbr 9 okumaları, Ps-Chrysostom "annene hürmet" paraleli) + Annex 6 bunu savunulamaz kılıyor. **İ-58 kendiliğinden kapandı.**
+
+**Sayılar** (`sentez_hesap.py` tam koşum; K-045 döneminde bu oturumca bağımsız da doğrulanmıştı):
+- Dört kural L: **−0.795 / −0.760 / −0.970 / −1.250** · başabaş önsel **%86,2 / %85,2 / %90,3 / %94,7** · **alt sınır %85,2**.
+- MC `P(döner)`: **%1,00–2,20** · yayın **≈%2,2** (mevcut kural, en kötümser).
+- `b*`: düzgün kurallar **0.3096 / 0.2809** → yayın **≈0.28**, aralık **[0.28, 0.31]**; süreksizlerin eşikleri (0.4120 / 0.2307) raporlanmaz (K-022 md. 2).
+- Küme-bazlı düşmanca `03/05/11`: **+0.045 / +0.185 / +0.710 / +0.500** (işarete/mevcut/kaynağa/ham) — **dört kuralda da çeviriyor**; K-046'nın bıçak-sırtı ara durumu kapandı, K-045'in öngördüğü derinleşme gerçekleşti. Tek kırılganlık noktası hükmü değişmedi.
+- **Açık kayıt:** Ö-2 alt sınırı %85,6 → %85,2'ye indirdi ve kırılganlığı derinleştirdi — sonucu YUMUŞATAN bir karardır, kanıt gerekçesiyle verilmiştir (K-042: iki yönde aynı titizlik).
+
+### Yan bulgular (K-043 kuralı)
+
+- **Wood 2023, s. 236** (K-044'ün "s. 241"i düzeltildi): *"we do not have evidence for the presence of an institutional Christianity in the Ḥijāz… we need to look elsewhere in the Arabian peninsula."* Taban görüşü zinciri **beş bağımsız halka**: Bell 1926 · Kaltner 2026 · Al-Jallad & Sidky 2026 · Sinai 2024 · **Wood 2023, Dye'ın kendi cildinde.** `+0.15` kaleminin gerekçesi güçlendi; katsayı oynatılmadı (K-042).
+- **Ṣan'ā' 1 ayna okuması:** Dye (n. 12 #7) alt metnin varyantlarını **geç editoryal işin kanıtı** sayıyor — K-018 aynı nesneyi Dye'ı yumuşatmak için kullanmıştı. Kümeler-arası korelasyon kaydı (K-018) geçerli.
+- **İ-59 açıldı:** van Reeth, "Le Vaticinans Puer" I-III (2015-2017) — ortak-yazılı-kaynak tezi, **Dye n. 33'te karşı çıkıyor**; + Q 23:50 (rabwa/maʿīn) paralellik envanterinde yok (Annex 3.1).
+- **İ-60 açıldı:** Decharneux'nün Q 55:5-13 için Serug'lu Yakub/Narsai bağlantısı iddiası (Wood n. 69) — paralellik kümesine dokunur.
+
+**Güncellenen dosyalar:** `kalemler.py` · **`03-05-11-EK2-dye-2023.md` (YENİ)** · `08-ON` · `08-10-sentez` · `03-05-11` §F/F.5 · `DEVIR-NOTU` (rev. 5) · `00-ARSIV` (durum + doğrulama satırları + sayımlar) · açık iş listesi. Yayınlanmış **Sentez raporunun** sayı satırları da bu turda güncellenmeye çalışıldı (sonuç raporda).
+
+**Karar veren: Claude (Faik'in K-046 devriyle; geri alınabilir).** **Durum:** uygulandı.
+
+## K-048 · 2026-08-26 · **İ-47 ve İ-49 KAPANDI — iki metin/doğruluk düzeltmesi; KATSAYI DEĞİŞMEDİ**
+
+**İ-47 · Zülkarneyn satırına gizli bağımlılık yazıldı** (`03-05-11` paralellik tablosu). Eski hüküm koşulunu gizliyordu: *"GEÇER (Tesei 2023 ile 6. yy'a çekiliyor)"*. Yeni hüküm: **GEÇER — KOŞULLU**: yalnız Tesei 2023'ün 6. yy (Justinianos) tarihlemesi kabul edilirse; **bu tarihleme uzlaşma değil, uzlaşmaya karşı bir tezdir** (yerleşik görüş: Herakleios dönemi, 610-641 — o durumda Süryani tanık Kur'an'la çağdaş/sınırda ve yön tartışması açılır). Satırın mevcut ihtiyatları zaten kayıtlıydı (kova 2-3, mekanizma GÖSTERİLMEMİŞ, Q 18:86 kıraat varyantı, en eski yazma 1708) ve Tesei 2025 geri çekilmesi D9'da duruyor; K-042 #9'un istediği açıklık eklendi. Paralellik külliyatı kalemi (−0.30) tek satırın koşulluluğuyla oynamaz — **katsayı değişmedi**.
+
+**İ-49 · er-recʿ kilidinin yazarlık ifadesi üç dosyada düzeltildi** (`09` · `06/07` · `12b`). "En eski Arapça sözlük, Halîl'in tanıklığı" ifadesi, eserin **Halîl b. Ahmed'in başlattığı, öğrencisi el-Leys b. el-Muzaffer'in tamamladığı** olduğu bilgisiyle değiştirildi (Schoeler, *The Oral and the Written in Early Islam*, böl. 6 — K-043'ün bulgusu; K-023'te görülüp kaçırılmıştı). Kalemlerin dayanağı etkilenmiyor: kilit "modern-öncesi en eski sözlük tanıklığı"na dayanıyor ve el-Leys de 8. yy'dır; `ummī` zaman argümanı iki isimde de eşiğin sonrasında kalıyor. **Katsayı değişmedi** (86:11 kalemi −0.10 · ummī 0.00).
+
+**Güncellenen dosyalar:** `03-05-11` (Zülkarneyn satırı) · `09` (86:11 satırı) · `06-07` (ummī paragrafı) · `12b` (künye) · `DEVIR-NOTU` §8 · `00-ARSIV` durum satırı · açık iş listesi.
+
+**Karar veren:** Claude (K-014 sınıfı doğruluk düzeltmesi; yorum kararı değil). **Durum:** uygulandı.
+
+## K-049 · 2026-08-26 · **İ-31 KAPANDI (secde/İblis satırı envantere girdi) + İ-34/İ-52 erişim haritası — Little YAYIMLANMIŞ; dört hedef makine erişimine kapalı, TEMİN LİSTESİ Faik'te**
+
+### İ-31 · Meleklerin secdesi / İblis'in reddi — iki birincil tanık ilgili bölümleriyle okundu, satır eklendi
+
+1. ***Vita Adae et Evae* 12-16** (Anderson/Custis/Layton çev., Meyer'in Latince edisyonundan; Hanover College metni): Mikail *"Tanrı'nın suretine secde et"* → şeytan *"I will not worship him who is lower and posterior to me"* → kovulma.
+2. ***Hazineler Mağarası*** (Budge 1927 çev.): *"It is meet that ye should worship me, because I am fire and spirit; and not that I should worship a thing of dust"* → 6. günde kovulma.
+
+**Belirleyici ayrıntı:** Kur'an'ın ret gerekçesi (**ateş/çamur kıyası**, Q 7:12; 38:76) **Süryani tanıkla** örtüşüyor; Latin Vita'nın gerekçesi farklı (rütbe/öncelik). Witztum'un "Süryani kanal" örüntüsüyle tutarlı. Ortak hata yok; mekanizma satırı "makul (Süryani kanal)". Kova **2**. Tarihleme notları satırda (Vita MS 1.-4. yy tartışmalı; *Hazineler Mağarası* ~6. yy, 6.-7. sınırı kayıtlı). **Katsayı değişmedi** — K-042: külliyata lehte bir satır eklemek kalemi kendiliğinden oynatmaz (paralellik külliyatı −0.30'da).
+
+### İ-52 · Little YAYIMLANMIŞ — künye kapandı, gövde temin bekliyor
+
+**Little, Joshua J., "On the Historicity of ʿUthmān's Canonization of the Qur'an, Part 1: The State of the Field," *JIQSA* 10/1 (2025): 102-172, DOI `10.1515/jiqsa-2025-0016`, CC BY 4.0.** (Sinai n. 5'in "In Defence of the ʿUthmānic Canonisation" diye andığı projenin yayımlanmış hâli; **seri** — Part 2+ çıktıkça aranacak.) Yayıncı özeti: kanıtın ʿUthmânî hipotezi güçlü biçimde desteklediğini, Ḥaccâc alternatiflerini çürüttüğünü savunuyor → `01` kümesiyle aynı yön. **Gövde okunmadı** (K-032/K-034: özetten güç nitelendirilmez).
+
+### Erişim haritası (makine tarafı — bu turda denenen her yol)
+
+De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam metin/PDF uç noktaları makineye kapalı · **OAPEN: *Non Sola Scriptura* (Routledge 2022) AÇIK ERİŞİMMİŞ** — tespit bu turun kazancı; ama OAPEN bot duvarı · DOAB 403 · T&F robots · kütüphane aynaları robots · Brill *Yemeni Manuscript Tradition* (Ṣanʿāʾ bölümü) ve *Oxford Handbook* (İ-44): kapalı — **OA olmayan eserlerin korsan aynaları kullanılmadı** (sözleşme kural 2 ruhu).
+
+### TEMİN LİSTESİ (Faik — tarayıcıdan indirip `analiz-arsivi/temin/` klasörüne bırakmak yeter)
+
+1. **Little PDF** (tek tık, açık erişim): `degruyterbrill.com/document/doi/10.1515/jiqsa-2025-0016/html`
+2. ***Non Sola Scriptura* tam PDF** (açık erişim; içinde Goudarzi böl. 2: 3-22): `library.oapen.org/handle/20.500.12657/57643`
+3. **Goudarzi, "Worship (dīn), Monotheism (islām)," *JIQSA* 8** (açık erişim): `degruyterbrill.com/document/doi/10.1515/jiqsa-2023-0006/html`
+4. *Kütüphane erişimi varsa:* Goudarzi, "Was the Ṣanʿāʾ Qurʾān Palimpsest a Work in Progress?" (*Yemeni Manuscript Tradition*, Brill: 12-27) · Sinai, "Inner-Qur'anic Chronology" (*Oxford Handbook*: 346-61, İ-44) · Goudarzi, *ICMR* 34/2: 115-133 (İ-32)
+
+**Karar veren:** Claude. **Durum:** İ-31 kapandı · İ-52 künyesi kapandı (gövde temin bekliyor) · İ-34 temin bekliyor · sıradaki makine-erişilebilir iş: **İ-56** (Stefanidis tezi — Sorbonne/HAL taranacak).
+
+---
+
+## K-050 · 2026-08-26 · **İ-52 KAPANDI — Little 2025 Part 1 birinci elden tam okundu; üç kalem denetlendi, katsayı hareketi YOK; İ-61 açıldı**
+
+**Usul:** K-005 devri (Faik'in devriyle, Claude'un takdiriyle). **Temin:** Faik — K-049 listesi #1, tarayıcı indirmesi (`temin/10.1515_jiqsa-2025-0016.pdf`; sohbete de yüklendi). Kimlik PDF üzerinden doğrulandı: Little, Joshua J., "On the Historicity of ʿUthmān's Canonization of the Qur'an, Part 1: The State of the Field," *JIQSA* 10/1 (2025): 102-172, DOI `10.1515/jiqsa-2025-0016`, CC BY — üç parçalı serinin ilki. **Gövde metni tam okundu (kaynakça hariç); okuma kaydı: `dokumanlar/01d-little-2025.md`** (alan haritası U1-U9 / ¬U1-¬U7 / Ḥ1-Ḥ4 / ¬Ḥ1-¬Ḥ14 + kalem temasları + dürüst kalıntılar).
+
+**Karar — üç kalem denetlendi, üçü de OYNATILMADI:**
+
+1. **`01` kalemi (+0.20 [0.05, +0.35], derece A):** üç dayanağımız (van Putten ortak imlâ · Sidky stemma · C14) makalede bağımsız ve sistematik biçimde aynı sonuca bağlanıyor; n. 231'in 700-öncesi kanonik-tip yazma listesi bizim dosyadakinden geniş. **Gerekçe güçlendi, katsayı sabit** — K-042: lehte bulguya da aynı temkin; derece zaten A, +0.20 bandın içinde kalır.
+2. **Ṣanʿāʾ C-1 (−0.10):** Little C-1'i "literally one known exception" — kanonik tipin bilinen tek istisnası, kanon-ÖNCESİ tip — olarak teyit ediyor; C-1 ile kanon ortak yazılı arketipten eş-iner (¬Ḥ14). K-018 kullanımımızla uyumlu; hareket yok.
+3. **Dye kalemi (−0.15, K-047):** dolaylı basınç kaydedildi — ʿUthmânî kapanış sağlamlaştıkça fetih-sonrası kompozisyon penceresi ~638-650 aralığına sıkışıyor (Q 19* → Q 3 → Q 19:34-40 zincirinin tamamı rasm'ın içinde). Bu, K-047 gerekçesindeki "pencereler iç içe ama dar" hattının keskinleşmesi; yeni veri sınıfı değil. Hareket yok.
+
+**Dürüst kalıntılar (K-042 disiplini — Little'ın KENDİ kayıtları):** U6-U7 kısmen düşürülmüş (varyant doğruluğu → atıf doğruluğu otomatik transfer edilemez; van Putten + Sidky) · C14'te laboratuvarlar-arası sapmalar teslim ediliyor ("bir miktar ihtiyat şart"; ama Ḥ4'ü tek yazma bile çürütür) · qurrāʾ tam-ezber doğruluğu şüpheli (n. 247; bizim kalem YAZILI arketipe dayandığından etkilenmiyor — "kusursuz sözlü koruma" retoriğine karşı not) · ʿUthmân-ÖNCESİ gelişim "murky", kompozisyon tarihi bu makalenin kapsamı dışında.
+
+**Açılan — İ-61:** Little Part 2 (kanonlaşma hadislerinin isnâd-cum-matn analizi) ve Part 3 (Ḥaccâc/ʿAbd al-Malik ek argüman) yayımlandıkça okunacak; Sidky "Radiocarbon Dating" (forthcoming) izlemede.
+
+**EK GÖZLEM — `temin/` klasörü doldu:** bu tur sırasında arşiv kökündeki `temin/` klasöründe **12 PDF** görüldü. Kimliği kesin olanlar: #1 Little (bu turda işlendi) ve dosya adından #3 Goudarzi "Worship (dīn)..." (K-049 listesi). Kalanlar (aralarında bir Routledge önizleme PDF'i — #2 *Non Sola Scriptura* olabilir —, iki Fransızca grafiti makalesi, *Le Coran des historiens* I'den bir sayfa aralığı, 1925 Gunning dersleri cildi, bir CRAI 2013 makalesi vb.) **tek tek kimliklendirilip okuma sırasına konacak — sıradaki iş (K-051 adayı).** K-032/K-034 gereği kimliklendirme yapılmadan hiçbiri hakkında içerik hükmü verilmedi.
+
+**Geri alma:** bu tur katsayı değiştirmedi; geri alınacak sayı yok. `01d-little-2025.md` silinirse İ-52 yeniden açılır.
+
+**Karar veren:** Claude (K-005 devri). **Durum:** İ-52 kapandı · İ-61 açıldı · sıradaki: temin envanteri.
+
+---
+
+## K-051 · 2026-08-26 · **Temin #3 (Goudarzi "Worship") OKUNDU — katsayı hareketi YOK, envantere kova-3 satırı; NSS böl. 2/15 hedef ÇIKMADI (K-049 bölüm numarası düzeltildi: Goudarzi = BÖLÜM 1); Zellentin künyesine aday çözüm**
+
+**Usul:** K-005 devri (Faik'in devriyle, Claude'un takdiriyle). **Temin:** Faik — üç PDF sohbete yüklendi ("3 numara bu sanırım; 2 numaranın sadece chapter-2 ve chapter-15'ini buldum"); üçü de baştan sona birinci elden okundu. **Belge:** `dokumanlar/03-05-11-EK3-goudarzi-worship.md`.
+
+**Kimliklendirme:** (1) Goudarzi, "Worship (dīn), Monotheism (islām), and the Qurʾān's Cultic Decalogue," *JIQSA* 8/1 (2023): 30-71, DOI `10.1515/jiqsa-2023-0006` = **temin #3 ✓**. (2) *Non Sola Scriptura* böl. 2 = **Lange, "Qurʾanic Anosmia"** (23-43). (3) Böl. 15 = **Savant, "People Versus Books"** (281-302). **K-049 HATASI DÜZELTİLDİ:** #2 hedefi "böl. 2: 3-22" diye kaydedilmişti; böl. 2'nin Lange çıkmasıyla numaranın yanlış olduğu kesinleşti — **Goudarzi, "The Written Torah and the Oral Qurʾan in Pagan Mecca" (3-22) = BÖLÜM 1.**
+
+**Karar:**
+
+1. **Katsayı hareketi YOK.** "Worship"in tezi semantik (*dīn*=kulluk/ibadet, *islām*=münhasır tektanrıcı kulluk) + Q 5:3'ün kült okuması; model hipotezleri arasında ayrım gücü taşımıyor (EK3 §3.3). D-kalemi (K-028 çifti) için yalnız arka plan.
+2. **Envantere BİR satır (kova 3):** kült-diyet dekaloğu (Q 5:3; 6:118-121, 145) ← Lev 17 + **Havariler Kararı (Elç 15: *pniktón* ↔ *munkhaniqa*)** + 1 Kor 10:20-21 + Lev 19:26. Yön testi geçer, ortak hata yok, mekanizma "makul" (Zellentin monografisi OKUNMADI). Kova-3 külliyatı taban-oran kaleminin kapsamında: **sayı oynamaz** (`03c` §1 düzeni).
+3. **12b sorun #5'e aday çözüm:** künyesiz "Zellentin 2022: 313-387" ≈ *Law Beyond Israel: From the Bible to the Qur'an* (OUP 2022; künye Goudarzi kaynakçasından). Sayfa aralığı DOĞRULANMADI — monografi temin edilirse kapanır. 12b'ye işlendi.
+4. **Lange/Savant:** kalem teması yok; arka plan notları EK3 §5 (Kur'an'ın koku sessizliği — `11` hattına kontrast verisi; KITAB isnâd-fraksiyonu — `06-07` Schoeler zeminine sayısal destek). Witztum'un Yusuf-gömleği *soghitha* notu (Lange n. 20) envantere ALINMADI (birincil metin okunmadı).
+
+**Dürüst kalıntılar (K-042):** EK3 §4 — tez yeni (2023), resepsiyon oluşmadı; *dīn*="din/law" okumaları hâlâ savunulabilir (Sinai n. 40, Nongbri/Lindstedt, Reynolds n. 109); Dīn Deklarasyonu'nun sonradan-ekleme sorusunu Goudarzi AÇIK bırakıyor — `04`/derleme tartışmasında kimseye kanıt vermiyor.
+
+**Kapanan/İlerleyen:** temin #3 kapandı · İ-34'ün *JIQSA* 8 kalemi OKUNDU · #2'nin doğru hedefi Faik'te (BÖLÜM 1) · sıradaki: `temin/` klasörü envanteri (12 PDF, K-052 adayı).
+
+**Geri alma:** envanter satırı silinirse durum K-050'ye döner; katsayı değişmedi.
+
+**Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-052 · 2026-08-26 · **Temin #2 SONUCU: Goudarzi Torah bölümü KAPALI ERİŞİM — eldeki yalnız 8 sayfalık yazar önizlemesi; katsayı kararı YOK (K-032), bölüm kütüphane listesine; K-049'un "cilt açık erişim" tespiti düzeltildi**
+
+**Usul:** K-005 devri. **Temin:** Faik — `The_Written_Torah_and_the_Oral_Quran_in.pdf` (8 s.; academia.edu'daki yazar önizlemesiyle aynı) yüklendi.
+
+**Tespitler:**
+
+1. **Kimlik doğru, metin EKSİK:** dosyada ön madde + bölümün ilk ~3 sayfası var (Mālik b. al-Ṣayf anlatısı · Q 6:91'in A-E bölümlemeli çevirisi · "The puzzle"). **Basılı bölüm numarası fragmandan doğrulandı: 1** ("1 The Written Torah and the Oral Qurʾan in Pagan Mecca", s. 3-22; içindekilerde 17 basılı bölüm, Savant 15 — K-051 düzeltmesi teyit). T&F web sırası girişi saydığı için "Chapter 2" / DOI `10.4324/9781003252221-2` gösteriyor.
+2. **Erişim gerçeği:** cildin telif sayfası açık — **yalnız böl. 2 (Lange) ve 15 (Savant) açık erişim.** K-049'daki "*Non Sola Scriptura* AÇIK ERİŞİMMİŞ (OAPEN)" tespiti bu ölçüde YANLIŞTI (OAPEN kaydı büyük olasılıkla yalnız OA bölümleri kapsıyor); Faik'in böl. 1'i bulamaması bundandı. Yazarın academia.edu yüklemesi de aynı 8 sayfalık önizleme (sayfa üzerinden doğrulandı; indirme girişi gerektirdiğinden denenmedi).
+3. **Katsayı kararı YOK:** K-032/K-034 — fragman + yayıncı özeti katsayı gerekçesi olamaz. "+0.10 yazılı Arapça kanal" kalemi mevcut üç bağımsız hattıyla (Bell metin-içi K-030 · Reynolds "nonverbatim" K-029 T2 · Rudolph/Griffith/Sinai hattı, Ö-4) olduğu yerde.
+4. **Özet-düzeyi kayıt `[ÖZET — güç nitelemesi YOK]`:** T&F abstract'ına göre bölümün iddiaları: Q 6:91 yalnız paganlara hitap eder; baskın kıraat yerine bir **varyant kıraat** tercih edilmelidir; ayet Kur'an vahyinin **parça parça ve SÖZLÜ** doğasının örtük savunusu + Tevrat'ın yazılı korunma tarzının eleştirisidir; modern tartışma tefsir/kıraat literatürüyle temastan kazançlı çıkardı. **Kaleme olası temas İKİ YÖNLÜ** (pagan Mekke'de yazılı Tevrat bilinci ↔ Kur'an'ın bilinçli sözlülüğü) — tam metin okunmadan hüküm yok.
+5. **Yan bulgu:** Goudarzi, "Between Bible and Byzantium: 'Corruption on Earth' (fasād fī l-arḍ) and the Qur'an's Penal Code (Q 5:33-34.38-39)," *JIQSA* (2025) — yeni görüldü; JIQSA CC BY olduğundan **makine-erişilebilir aday**, İ-34 satırına eklendi. (Q 5 ceza hukuku ← İncilî/Bizans hukuku — K-051'in dekalog satırıyla aynı aile.)
+
+**Karar:** Torah bölümü **kütüphane listesine** (Brill Ṣanʿāʾ · *Oxford Handbook* İ-44 · *ICMR* 34/2 İ-32 yanına). **Faik'ten şu an istenen bir şey YOK.** Sıradaki: `temin/` klasörü envanteri (12 dosya, K-053 adayı).
+
+**Geri alma:** kayıt niteliğinde; sayı değişmedi.
+
+**Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-053 · 2026-08-26 · **`temin/` ENVANTERİ ÇIKARILDI — 8 dosya zaten işlenmiş çıktı, 4 yeni okuma sıralandı (başta Dye XVIII: İ-62); İ-63 açıldı (Reynolds 2025 kitabı); yeni tek-tık ricası: Goudarzi *JIQSA* "Between Bible and Byzantium"**
+
+**Usul:** K-005 devri. Klasördeki her PDF sayfa sayısı + ilk sayfa metniyle, metin katmanı olmayanlar görsel okumayla kimliklendirildi.
+
+**A · Zaten işlenmiş / arşiv kopyası (8):** Little Part 1 (K-050, `01d`) · Goudarzi "Worship" (K-051, `EK3`) · NSS böl. 2 Lange + böl. 15 Savant (K-051) · Goudarzi Torah önizlemesi (K-052) · **Bell 1926 taraması (238 s.) — K-030'da OCR ile birinci elden okunan nüshanın kendisi** · Sinai, "Going Round in Circles" yazar kopyası (İ-41, K-040'ta okunmuştu) · **Kaltner'ın Reynolds 2025 değerlendirmesi** (*Theological Studies* 87/2 [2026]: 341-342; 3 s. görüntü, görsel okundu) — arşivin "Kaltner 2026 durum tespiti" hattıyla aynı metin (Hicaz'a uzak yazıtlar itirazı · "ifs and mights" kaydı · kitabın tezi: Hıristiyanlar "Kur'an'ın dinleyicisinin önemli, belki baskın kısmı" [s. 22]).
+
+**B · Yeni okunacak (4) — okuma sırası:**
+
+1. **Dye, "Le corpus coranique: contexte et composition"** = *Le Coran des historiens* I (2019), böl. XVIII: 733-840 (113 s., Fransızca, metin katmanı VAR) — **Dye kalemi (−0.15) ve `03` derleme tartışmasının ana sentez metni. İ-62 AÇILDI; sıradaki iş.**
+2. **Imbert, "Graffiti islamiques du début de l'Islam: nouvelles découvertes en Arabie Saoudite," *CRAI* 157/2 (2013)** (11 s., metin VAR) — `01b`/`01c` açık uçlarını (12b B.2/B.3: §7/§8) besler.
+3. **Imbert, "L'Islam des pierres: l'expression de la foi dans les graffiti arabes des premiers siècles," *REMMM* 129 (2011)** (17 s., OpenEdition çıktısı, metin VAR) — aynı hat.
+4. **"Le Coran dans les graffiti des deux premiers siècles de l'hégire"** (10 s., görüntü — metin katmanı YOK; başlıktan Imbert) — Imbert turunda görsel/OCR ile kimliklendirilip okunacak.
+
+**C · Önizleme/fragman (2):** *Structural Dividers in the Qur'an* (ed. Klar, Routledge 2021) 109 s. önizlemesi — telif sayfasına göre ciltte yalnız böl. 3+6 OA; önizlemede Klar'ın girişi var; İ-35/K-038 arka planı, **düşük öncelik** · Sinai, "Processes of Literary Growth and Editorial Expansion in Two Medinan Surahs" (*Islam and Its Past*, ed. Bakhos & Cook, OUP 2017: 69-119) — dosyada yalnız başlık + s. 69-70 (3 s., görüntü); **tam metin kapalı**, kütüphane/yazar-arşivi adayı (Goudarzi'nin Dīn Deklarasyonu tartışmasının kaynağı — EK3 §4).
+
+**D · Not (1):** UCLouvain LSREL2250 ders sayfası ("The figures of Muhammad throughout history," Azaiez, 2026, 2 s.) — bibliyografya işaretçisi; kalem işi yok.
+
+**Açılan:** **İ-62** (Dye XVIII tam okuma — elde) · **İ-63** (Reynolds, *Christianity and the Qur'an*, Yale UP 2025, xi+271 s. — kitabın temini; K-030/İ-27 kapanışı "kitap okununcaya kadar uzmanlar arası açık görüş ayrılığı" demişti, bu satır o şartı iş kalemine çevirir; değerlendirme üzerinden katsayıya DOKUNULMAZ — K-032/K-034).
+
+**Yeni temin ricası (tek tık, Little yöntemi):** Goudarzi, "Between Bible and Byzantium: 'Corruption on Earth' (fasād fī l-arḍ) and the Qur'an's Penal Code (Q 5:33-34.38-39)," *JIQSA*, DOI `10.1515/jiqsa-2024-0027` — De Gruyter makineye kapalı (WebFetch 405; K-049 haritasıyla tutarlı), tarayıcıdan iner: `degruyterbrill.com/document/doi/10.1515/jiqsa-2024-0027/html`
+
+**Katsayı hareketi YOK.** **Geri alma:** kayıt niteliğinde. **Karar veren:** Claude (K-005 devri). **Durum:** sıradaki İ-62.
+
+---
+
+## K-054 · 2026-08-26 · **K-053 ricası geldi ve OKUNDU — yazar düzeltmesi: "Between Bible and Byzantium" GOUDARZI DEĞİL, ZELLENTIN; katsayı hareketi YOK, envantere kova-2/3 ceza-kataloğu satırı; İ-38 ilerledi (Paderborn dizisinin 2. bildirisi)**
+
+**Usul:** K-005 devri. **Temin:** Faik — tek tık, `temin/` yöntemi (sohbete yüklendi). **Belge:** `dokumanlar/03-05-11-EK4-zellentin-2025.md`.
+
+**YAZAR DÜZELTMESİ (açık kayıt):** K-052/K-053 makaleyi **Goudarzi'ye** atfetmişti — academia.edu arama sonucundan yaptığım çıkarımdı ve **yanlıştı**. Birinci elden künye: **Zellentin, Holger,** "Between Bible and Byzantium: 'Corruption on Earth' (fasād fī l-arḍ) and the Qur'an's Penal Code (Q 5:33-34.38-39)," *JIQSA* 10/1 (2025): 11-56, DOI `10.1515/jiqsa-2024-0027`, CC BY. İ-34 satırından düşüldü; EK3 §7 düzeltildi. *(Tarih uyuşmazlığı da kayda: Paderborn konferansı Zellentin'e göre 29-31 Ağustos 2022; K-044-dönemi kaydımız "Ağu 2023" demişti — kaynağı doğrulanamadı, EK4.)*
+
+**Okuma sonucu (tam metin, 46 s.):** *fasād fī l-arḍ* = Kuzey Arabistan iç-savaş dili (Medine Vesikası §14/§51; Ḥātim al-Ṭāʾī *ḥarb al-fasād*) + İncilî-rabbinik "yeryüzünün ifsadı / Kutsal Toprağın kirlenmesi" (Gen 6; Lev 19-26; Jubilees/Clementine Homilies'te evrenselleşme) füzyonu. Q 5:33 cezaları ↔ **2 Sam 4:12 (Targum Jonathan: yedi kalemlik dil örtüşmesi)** + **Justinianus Nov. 134 (556)**; Q 5:38 hırsız cezası Justinianus'un YASAKLADIĞI eski taşra pratiğine daha yakın; çarmıhın korunması "Kitab'a dönüş" hermeneutiği.
+
+**Karar:**
+
+1. **Katsayı hareketi YOK.** Yazarın kendi aktarım modeli — "yazılı, metinselleşmiş süreklilik ancak istisnai durumlarda"; kanal yaşayan hukuk pratiği + Gassânî kuşağı — bizim "+0.10 yazılı Arapça kanal" çerçevesini ve kova taksonomisini DESTEKLER; K-042 gereği lehte bulgu katsayı oynatmaz.
+2. **Envantere BİR satır (kova 2-3):** Q 5:33 ceza kataloğu ← 2 Sam 4:12 (Targum) + Nov. 134 — yön testi geçer, ortak hata yok, "şablon değil" (yazarın kendi kaydı). Taban-oran kapsamı: **sayı oynamaz.**
+3. **Dürüst kayıtlar (EK4 §3):** Davidik model "ultimately unprovable but more than probable" · Nov. 134 retorik olabilir · ortak kökler tek başına temas göstermez · n. 2'nin "genel civarında kesin" cümlesi Mekke İÇİ cemaat iddiası değildir ama sınıra yakın — +0.15 kalemi cümle etiketiyle nota alındı, dokunulmadı.
+4. **Mâide 32 kova-4 satırına dayanak notu:** Zellentin "en yakın bağlantılardan biri"; Koller 2025 (*JSQ* 32: 99-116) [GÖRÜLMEDİ]. Satır değişmedi.
+5. **12b #5 adayı güçlendi:** *Law Beyond Israel* (OUP 2022) bu makalede yoğun atıfla; kesinleşme monografiyle.
+
+**İlerleyen:** İ-38 — Paderborn/QaSLA dizisinden okunan 2. bildiri (1.: Sinai K-044). **Kapanan rica:** K-053'ün tek-tık ricası. **Sıradaki:** İ-62 (Dye XVIII) — değişmedi.
+
+**Geri alma:** envanter satırı silinirse durum K-053'e döner; katsayı değişmedi.
+
+**Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-055 · 2026-08-26 · **İ-62 KAPANDI — Dye'ın sentez bölümü (LCdH XVIII, 92 s.) birinci elden tam okundu; Dye kalemi −0.15 SABİT; envantere Q 55:7 mīzān satırı (kova 2-3); İ-60 ilerledi; karşı taraftan iki veri teyidi**
+
+**Usul:** K-005 devri. **Temin:** Faik — `temin/` klasörü (K-053 envanteri #B1). **Belge:** `dokumanlar/03-05-11-EK5-dye-lcdh18.md`.
+
+**Künye:** Dye, "Le corpus coranique : contexte et composition," *Le Coran des historiens* I (2019): 735-826. Kanonlaşma ayrı bölümde (XIX) — elimizde YOK, temin adayı.
+
+**Karar:**
+
+1. **Dye kalemi (−0.15, bant [−0.40, +0.10]) SABİT.** Bölüm programın 2019 kuruluş sentezi; somut vakaları (Q 19 zinciri, Zülkarneyn, Q 55) ya EK2'de birinci elden tartıldı (K-047) ya envanterde ayrı satır; Sinai 2024/Little 2025 sonrası duruma göre YENİ kanıt sınıfı yok. K-011/K-042 gereği hareketsiz.
+2. **+0.15 kalemine KARŞI TARAFTAN veri teyidi:** Dye, Hicaz merkezinde Hıristiyan cemaat kanıtının yokluğunu kendisi belgeliyor ("yokluğun yakınsaması"; Munt, Hainthaler; Shahîd bile). K-030'un "alan taban görüşü" hattı rakip sentezden doğrulandı. Katsayı oynamaz (K-042).
+3. **`01` çerçevesine karşı taraftan teyit:** Dye — rasm "7. yy'ın ikinci yarısında" şeklini aldı; Walter'ın 10. yy tezi "parfaitement intenable" (yazmalar). Üst sınır ortak; ihtilaf alt sınırda (çoğul yazarlık penceresi) — `08`'de zaten fiyatlı.
+4. **Envantere BİR satır (kova 2-3):** Q 55:7 *mīzān* = kozmolojik terazi/gök kubbe ← **Narsai, 1. Yaratılış Homilisi 47-56** (+ Yakub, 2. gün; *ḥusbān* ↔ ay hesabı) — Q 55:8-9 ara ekleme teziyle birlikte (ekleyen "yazar 2" kozmolojik anlamı anlamayıp ticari gloss yazmış). **Sınır:** homililer yalnız Dye'ın alıntılarından; eklenen ayetler TÜM eski yazmalarda → iddia edilen süreç rasm-ÖNCESİ (K-018/K-047 "dar pencere" hattıyla uyumlu). **İ-60 İLERLEDİ** — kapanış Decharneux'nün kendi yayınıyla (var mı, doğrulanacak).
+5. **`04` çaprazı:** Dye, Bell'e VE Cuypers'a birlikte mesafeli (Sinai "Going Round" atıfıyla) — İ-35/K-038 ve İ-41/K-040 kapanışlarımızla uyumlu; kayıt.
+
+**Dürüst kalıntılar (K-042):** EK5 §4 — bölüm 2019'da kalmış (karşı-hücumları görmemiş); dört-önerme paradoksu gerçek gerilim, veri ortak/model farklı, tek başına hakem çıkarmaz; Q 55 vakası katmanlaşma iddialarının en güçlü türü ama rasm-öncesi kalıyor.
+
+**Kapanan:** İ-62. **İlerleyen:** İ-60. **Sıradaki:** Imbert üçlüsü (*CRAI* 2013 + *REMMM* 2011 + grafiti taraması) — K-053 sırası.
+
+**Geri alma:** envanter satırı silinirse durum K-054'e döner; katsayı değişmedi.
+
+**Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-056 · 2026-08-26 · **K-053 envanter DÜZELTMESİ: "Imbert üçlüsü" zaten işlenmişti (01b/01c arşiv kopyaları) — okuma sırası düştü; İ-56 kaydı kapandı (tez ÇEVRİMİÇİ DEĞİL, makale ikamesi sıraya); İ-60 monografisi bulundu (kapalı — Faik'e tek-tık kontrol)**
+
+**Usul:** K-005 devri. Katsayı işi yok; envanter/erişim turu.
+
+**1 · K-053 DÜZELTMESİ (usul notu ile):** K-053'ün "yeni okunacak" B2-B4 kalemleri yanlış sınıflandırılmıştı — üçü de İŞLENMİŞ kaynakların arşiv kopyası çıktı: **01b = REMMM 2011 + CRAI 2013'ün okuma kaydı** (başlık satırı bunu açıkça söylüyor), **01c = Imbert 2000'in okuma kaydı** (*Arabica* 47/3: 381-390). 10 sayfalık tarama görsel olarak kimliklendi: **Imbert, "Le Coran dans les graffiti des deux premiers siècles de l'hégire," © Brill, *Arabica* XLVII (2000), s. 381'den başlıyor** — 01c'nin kaynağının ta kendisi. **Usul dersi (K-020 ruhu): temin envanteri kimliklendirmesi, arşivdeki okuma kayıtlarının KÜNYELERİYLE çapraz kontrol edilmeden yapılmayacak.** 01b §7 / 01c §8 açık uçları (payda ayrımları, Suudi tarama külliyatı, güncel sayılar) bu dosyalarla KAPANMIYOR — yeni yayın gerektiriyorlar; oldukları yerde açık.
+
+**2 · İ-60 / Decharneux:** Monografi YAYIMLANMIŞ: **Decharneux, Julien, *Creation and Contemplation: The Cosmology of the Qur'ān and Its Late Antique Background*, De Gruyter 2023 (SHCME 47), ISBN 9783110794083** — ama **açık erişim DEĞİL** (De Gruyter sayfası WebFetch ile doğrulandı: ön madde hariç kimlik doğrulama istiyor). Yazarın academia.edu'da bir kaydı var; tam metin mi önizleme mi bilinmiyor (Goudarzi Torah vakasındaki gibi önizleme olabilir). **Faik'e tek-tık kontrol ricası:** academia kaydına bak — tam metinse indir `temin/`e; önizlemeyse kütüphane listesine gider. Q 55:7 mīzān satırının (K-055) ve İ-60'ın nihai kapanışı bu kitaba bağlı.
+
+**3 · İ-56 / Stefanidis:** Tez kaydı bulundu ve künye kapandı: **theses.fr `2019SORUL003`** — "Du texte à l'histoire : la question de la chronologie coranique," Sorbonne Université, savunma **19 Ocak 2019**; danışman Cheikh-Moussa; jüri Lory (başkan), Tottoli, Helali, Tillier. **Tam metin çevrimiçi DEĞİL** (TEL/HAL depozitosu yok). **İkame okuma sıraya alındı:** Stefanidis, "The Qur'an Made Linear: A Study of the *Geschichte des Qorâns*' Chronological Reordering," *JQS* (2008) — İ-30/İ-44'ün yöntem zemini, Dye XVIII'in atıfladığı metin; yazar paylaşımlı PDF erişilebilir görünüyor (sonraki tur denenecek).
+
+**Sıradaki:** Stefanidis 2008 makalesi (makine-erişim denemesi + okuma) → Klar önizlemesi (düşük). Faik'te iki hafif rica: Decharneux academia kontrolü · (isteğe bağlı) Reynolds 2025 kitabı (İ-63).
+
+**Geri alma:** kayıt niteliğinde; sayı değişmedi. **Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-057 · 2026-08-26 · **Stefanidis 2008 makine erişimi HIZ SINIRINA takıldı (dolaşılmadı) → Faik tek-tığına; Klar önizlemesinin içeriği çıkarıldı — İKİ YENİ ÜCRETSİZ BÖLÜM tespit edildi (Zellentin Q 96↔Bavli · Klar sajʿ katalogu); rica listesi konsolide (4 tık)**
+
+**Usul:** K-005 devri. Katsayı işi yok; erişim/envanter turu.
+
+**1 · Stefanidis, "The Qur'an Made Linear" (*JQS* 2008) erişimi:** Semantic Scholar, OpenAlex ve scholar.archive.org uçları bugün tümü **429 (hız sınırı)** verdi — K-049 etiği gereği curl ile DOLAŞILMADI. İki yol açık: sonraki oturumda makine yeniden denenir; **daha hızlısı Faik tek-tığı: yazarın academia.edu yüklemesi** (kayıt: academia.edu/2508916). İndirilirse `temin/`e.
+
+**2 · Klar önizlemesi içerik envanteri (K-053 C1 netleşti):** `9781003010456_previewpdf.pdf` = ön madde + **böl. 1 TAM: Klar, "Structural Dividers in the Qur'an: Preliminary Remarks and Suggestions for Supplementary Reading" (s. 1-24 ve devamı; çıkarılan metin 53.114 kelime — bölüm 1 kaynakçasıyla birlikte)**. İçindekiler çıkarıldı: Part I — Reda (Q 3 anlatı yapısı) · **Zellentin (böl. 3: "Beyond Ring Composition: ... Sūrat al-ʿAlaq [Q 96] and Bavli Bava Batra 8a")** · Zahniser (Q 19 söylem grameri); Part II — Schmid (yeminler) · **Klar (böl. 6: "A Preliminary Catalogue of Qur'anic Sajʿ Techniques", s. 181-)**. **YENİ BULGU: cildin telif sayfasına göre ücretsiz (OA) bölümleri böl. 3 ve böl. 6** — ikisi de Routledge'dan tek tıkla iner (NSS böl. 2/15 yöntemi). Temas: böl. 6 → `04b` dilsel yapı (sajʿ) için doğrudan malzeme; böl. 3 → `04` yapı tartışması + rabbinik biçim karşılaştırması (Zellentin'in K-054'te okuduğumuz hattının yapı ayağı).
+
+**3 · Faik'te bekleyen tıklar (konsolide):** (1) **Decharneux** academia kontrolü (K-056; İ-60) · (2) **Stefanidis 2008** academia indirmesi (İ-56 ikamesi) · (3) **Klar cildi böl. 3** (Zellentin) · (4) **böl. 6** (Klar sajʿ) — dördü de tarayıcıdan tek tık, `temin/`e. İsteğe bağlı: İ-63 Reynolds kitabı (kütüphane/satın alma).
+
+**Sıradaki (temin beklemeden, elimizde):** **Klar böl. 1 tam okuma** — yapı tartışmasının güncel araştırma raporu; İ-35 (K-038) ve İ-41 (K-040) kapanışlarımızın arka planını tek metinde konsolide eder. K-058 adayı.
+
+**Geri alma:** kayıt niteliğinde; sayı değişmedi. **Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-058 · 2026-08-26 · **İ-56 İKAME İLE KAPANDI — Stefanidis, "The Qur'an Made Linear" (*JQS* 10/2, 2008) birinci elden TAM okundu (gövde + 79 not); katsayı teması YOK; İ-60 kütüphaneye düştü (Decharneux academia kopyası önizleme çıktı)**
+
+**Usul:** K-005 devri. **Temin:** Faik — academia.edu indirmesi (K-057 ricası #2), sohbete yüklendi. **Künye (birinci elden):** Stefanidis, Emmanuelle, "The Qur'an Made Linear: A Study of the *Geschichte des Qorâns'* Chronological Reordering," *Journal of Qur'anic Studies* 10/2 (2008): 1-22, DOI `10.3366/E1465359109000394` (Paris 8). Okuma kaydı bu girdinin içinde (İ-41/K-040 emsali; ayrı dosya açılmadı).
+
+**Okuma özeti:**
+
+1. **Batılı kronolojiler geleneğin mirasçısı:** Weil 1844 açıkça ed-Diyârbekrî'nin *Taʾrîhu'l-hamîs* listesine yaslanır ("ilk 34 sure neredeyse geleneksel sırayla"); Muir/Grimme/Hirschfeld listeleri de aynı LİSTE formatını devralır. Nöldeke'nin üstünlüğü filolojik ölçülülük + üçlü Mekkî dönemlendirmenin berraklığı.
+2. **Üçlü dönemlendirmenin temeli "üslup çöküşü" varsayımı — döngüsel:** metin analizi ile kuramsal ilke birbirini destekler; Schwally'nin bunu "doğa yasası" (*Naturgesetz*) ilan etmesi kırılganlığı teşhir eder. 2. Mekkî dönem tanımsız kalır ("kademeli geçiş"); *al-raḥmān* bütünlüğü bilinçli olarak geri planda tutulur.
+3. **Geschichte kesin bir kronolojik SIRA vermez:** Nöldeke'nin kendisi kesin sıralamayı "ulaşılamaz" sayar (Muir'in "ana hatası"); sunuş sırası ≠ kronoloji (tematik çağrışımlar, "yazma stratejisi" ↔ "anlatı stratejisi"); Q 112/109/113/114 gibi tarihlenemeyen sureler liste biçimi yüzünden "donar".
+4. **1909 revizyonu ikili yazarlık gerilimi taşır:** Schwally *esbâb* raporlarına sistematik güvensizlik getirir ("müfessir kombinasyonları"), utanç ölçütü hariç; Nöldeke'nin tek *sebeb*e dayalı Medenî tarihlemeleri (Q 63/66/60) böylece boşa düşer ama sıralama korunur. Medenî iskelet = sîre olaylarına bağlı sureler (Bedir/Uhud/Hendek/Hudeybiye...) + içerik/psikoloji çağrışımı.
+5. **Sonuç:** "bugün çoğu araştırmacı artık sabit bir kronolojik sıra kurmaya çalışmıyor"; ama **"diyakronik yaklaşım yine de vazgeçilmez görünüyor"** — Stefanidis kronolojiyi gömmez, SINIRLAR (Robinson'ın bulmaca metaforunu da "tek çözüm yanılsaması" diye eleştirir).
+
+**Kaleme temas: YOK — tasarım teyidi VAR.** Modelimizin hiçbir kalemi küresel Mekkî/Medenî listesine yaslanmıyor; bu okuma o tasarım kararını alanın kendi iç eleştirisiyle teyit etti. Envanterdeki göreli-kronoloji zincirleri (Q 19→Q 3; Pohlmann dizisi) Stefanidis'in hedefi DEĞİL — onun hedefi küresel liste girişimi. Dye XVIII'in bu makaleye atfı (EK5) böylece yerine oturdu; karşı savunma İ-44'te (Sinai, "Inner-Qur'anic Chronology" — hâlâ kapalı erişim). **Dürüst kayıt:** makale 2008 tarihli; Sinai'nin sonraki savunmasını görmemiştir — tartışma İ-44 okunmadan kapanmaz.
+
+**İ-60 güncellemesi:** Faik'in kontrolü sonucu Decharneux'nün academia kopyası **ÖNİZLEME çıktı** → monografi (*Creation and Contemplation*, De Gruyter 2023) **kütüphane listesine** (Goudarzi Torah/Sinai "Processes" yanına). Q 55:7 mīzān satırı (kova 2-3) mevcut sınır notlarıyla kalır.
+
+**Klar böl. 3/6 durumu:** Faik önizlemeyi yeniden yükledi — **böl. 3 ve böl. 6 henüz İNMEDİ** (önizleme yalnız böl. 1'i içeriyor). Rica açık: T&F kitap sayfasında Chapter 3 (Zellentin) ve Chapter 6 (Klar) satırlarındaki ücretsiz PDF indirmeleri.
+
+**Kapanan:** İ-56 (ikame ile; tez `2019SORUL003` çevrimiçi değil — çıkarsa yeniden açılır). **Sıradaki:** Klar böl. 1 tam okuma (elimizde, 53k kelime — K-059 adayı).
+
+**EK BULGU (tur içinde iki yükleme daha, Faik):** (1) De Gruyter'in resmî 30 sayfalık Decharneux önizlemesi — önizleme statüsü teyit. (2) **İskenderoğlu'nun değerlendirmesi tam okundu:** Muammer İskenderoğlu, *Islam and Christian–Muslim Relations* (2023): 406-407, DOI `10.1080/09596410.2023.2292444`. Künye kesinleşti: De Gruyter 2023, x+288 s., ISBN 978-3-11-079401-4; ULB tezinin (2021) yayını; altı bölüm (Doğal Teoloji · Temaşa · Yaratılış Doktrini · İlahî İktisat ve Sürekli Yaratılış · Göklerin Yaratılışı · Meleklerin ve İnsanın Yaratılışı). `[ÖZET — kitap okunmadan kalem işi YAPILMAZ, K-032/K-034]` etiketiyle temas adayları: **yedi kat göğün Doğu Hıristiyan mutabakatına aykırı olduğu ve Ptolemaios'tan değil "daha az bilimsel bir gelenekten" türediği savı** (→ `09` yedi-gök dosyasına aday) · **Q 2:31 "isimleri Allah öğretir" ↔ *Okulların Kuruluş Sebebi* (6. yy, Nusaybin okulu) paraleli** (→ Dye XVIII'in Q 2:30-33 tartışmasına ek tanık adayı) · *āyāt* ← Süryanice *ātā* işlev paraleli (Evagrius/Efrem temaşa modeli). Değerlendirmecinin ana eleştirisi — Decharneux'nün "Kur'an'ın uzun bir sürede birden çok meçhul yazarca yazıldığı iması... alanda modası geçmiş sayılan bir iddia" — TEK değerlendirmecinin nitelemesi olarak resepsiyon dosyasına kaydedildi; güç nitelemesi yapılmadı. Kitap kütüphane listesinde.
+
+**Geri alma:** kayıt niteliğinde; sayı değişmedi. **Karar veren:** Claude (K-005 devri).
+
+---
+
+## K-059 · 2026-08-26 · **FAİK KARARI: Okuma programı "EŞİKLİ İZLEME"ye geçti — zorunlu okuma bitti; kalan kaynaklar eşik kuralına bağlandı**
+
+**Usul:** Bu bir **Faik kararıdır** (sözleşme: yorum ve ağırlıklandırmada nihai söz Faik'te). Claude'un durum dökümü ve önerisi üzerine, sunulan üç seçenekten "Eşikli izlemeye geç" seçildi (2026-08-26). Uygulama Claude'da.
+
+**Gerekçe (karara sunulan döküm):** Altı küme kapalı; model K-047'den beri koşullu sağlam; K-050…K-058'de sekiz büyük kaynak birinci elden işlendi ve **hiçbir katsayı kımıldamadı** — doygunluk işareti. Açık kalanların hiçbirine bir karar bağlı değil.
+
+**Karar — üç hüküm:**
+
+1. **Son okuma turu:** elimizdeki Klar böl. 1 (+ böl. 3/6 gelirse) okunur ve kaynak gerektirmeyen **iç işler** kapatılır (İ-59'un Q 23:50 envanter ayağı · İ-16/İ-50 künye kalıntıları). Bundan sonrası için yeni okuma turu AÇILMAZ.
+2. **Eşik kuralı:** kalan tüm kaynaklar iki eşikten biri gerçekleşince okunur — (a) **ele geçme/yayımlanma eşiği:** izleme kalemleri (İ-61 Little Part 2-3 · Sidky C14 · İ-53 Kavvadas · İ-38 QaSLA devamı · Goyal) yayımlanınca, kütüphane sınıfı (İ-44 Sinai kronoloji · Zellentin *LBI* · İ-63 Reynolds · İ-34 kalanı · İ-60 Decharneux · İ-33 Cuypers · İ-45 Nagel · İ-43/İ-55 Robinson · İ-57 Eich & Doroftei · İ-39/İ-40 Klar kapalı bölümleri) Faik'in eline geçince; (b) **hedefleme eşiği:** bir denetim ya da karşı-iddia belirli bir kalemi hedef alırsa, o kalemin kaynağı öncelikle açılır.
+3. **Aşama geçişi:** okuma döngüsü kapanır; proje **rapor/denetim aşamasına hazır** sayılır. "Devam" akışı bundan böyle yeni dosya/yayın geldiğinde ya da Faik yeni iş verdiğinde işler.
+
+**Geri alma:** Faik tek sözle programı yeniden açabilir; hiçbir sayı değişmedi.
+
+**Karar veren: FAİK** (uygulama: Claude, K-005 devri).
+
+---
+
+### K-060 · Son okuma turu TAMAM — Klar böl. 1 birinci elden; iç işler kapandı (İ-59'un Q 23:50 ayağı · İ-16 18/18 · İ-50) (2026-08-26)
+
+**Durum:** UYGULANDI — K-059 hüküm 1'in icrası (K-005 usulü: Faik'in devriyle, Claude'un takdiriyle).
+
+**1 · Klar böl. 1 okuma kaydı.** Künye (birinci elden): **Klar, Marianna, "Structural Dividers in the Qur'an: Preliminary Remarks and Suggestions for Supplementary Reading," M. Klar (ed.), *Structural Dividers in the Qur'an*, Londra: Routledge, 2021: 1-24, DOI `10.4324/9781003010456-1`** (sayfa aralığı içindekilerden: Part I s. 25'te başlıyor). Giriş, ERC 771047 ("Qur'anic Commentary: An Integrative Paradigm") çerçevesinde; cilt, Haziran 2016 SOAS çalıştayından. Gövde tamamı + 48 son not okundu (temin: Faik'in yüklediği önizleme; usul gereği kaynakça listesi hariç). İçerik: sûre-yapısı literatürünün tarihi (Quṭb'un maqāṭiʿ/miḥwar'ı · Fārāhī-Iṣlāḥī · Robinson · Zahniser · Reda · Farrin'in halka yapısı · Bazargan'ın artzamanlı bölmesi · Meynet/Cuypers Semitik retorik); editörün tezi: görünüşte çatışan yapısal göstergeler "rakip yapılar" değil, bir arada var olabilen doku katmanları; Zellentin'den aktarılan ihtiyat ("yapısal analiz öznel olabilir; çok sayıda örtüşen yapı"); en sağlam mutabakat vurgulu kapanış cümleleri; Abdel Haleem'in beş retorik stratejisi (Q 5:3'ün sûre içindeki konumu istikhdām örneği); Sinai'nin Medenî sûreler için "appendicular growth" hipotezi (ciltte böl. 9 = İ-39).
+
+**Kalem teması YOK; üç çapraz teyit:** (a) `04` kümesinin "yapı iddiaları belirleyici değil" hattı (İ-35/K-038 Cuypers · İ-41/K-040) yapı-cildinin editör girişinde de paylaşılıyor — duruşumuz alan-içi azınlık konumu değil. (b) Abdel Haleem'in Q 5:3 istikhdām okuması, EK3 §4'teki dürüst kalıntıya (Dīn Deklarasyonu'nun konumu) üçüncü açıklama ekliyor — konum retorik strateji / kült okuması / ekleme senaryosu ile de açıklanabiliyor: kimseye kanıt vermiyor. (c) Sinai "appendicular growth" = İ-39'un içeriği; kütüphane sınıfında, eşik kuralında.
+
+**2 · İ-59'un Q 23:50 ayağı — envantere satır (kova 3).** Dye 2023 (EK2) Annex 3, KENDİ sözleriyle: bu temaslar "benzersiz paralellikler değil… genel tezi daha dolaylı biçimde destekleyebilir." (i) **Q 23:50** rabwa ḏāt qarār wa-maʿīn ↔ Kathisma bölgesi (kuyuları ve tepeleriyle ünlü; kilise tepe üstünde; qarār, Meryem'in dinlendiği kaya geleneğine metafor olabilir — "salt edebî tercih" ihtimalini Dye da kaydediyor; rabwa Q 19'dan türetilemiyor, orada tepe yok). (ii) **Q 19:32** barran bi-wālidatī ↔ Ps.-Chrysostom Dormition vaazı (yalnız Gürcüce; 15 Ağustos litürjisi; Outtier 1995: 166-172): "annene hürmet" emri iki metinde de Meryem savunusu işlevinde (Q 19:14'te Yahyâ için çift ebeveynli biçim — İncil'deki gibi). Satır envantere işlendi; kova 3 = taban-oran kaleminin kapsamı, **sayı oynamaz** (`03c` §1). **İ-59'un Q 23:50 ayağı KAPANDI;** van Reeth I-III eşikli izlemede.
+
+**3 · İ-16 #17 + İ-50 künye kapanışı (12b yamaları).** (i) **Reynolds** `00b` ve "Reynolds (2010)" satırları: *The Qurʾān and Its Biblical Subtext*, Londra: Routledge, 2010 — künye Zellentin 2025 kaynakçasından birinci elden; kullanım Dye XVIII'de de görüldü. Reynolds (2018) satırı kaynakçalarımızda birinci elden çıkmadı — `[künye eksik]` DURUYOR (İ-16 kapsamında değildi; dürüst kalıntı). (ii) **Luxenberg**: *Die Syro-aramäische Lesart des Koran. Ein Beitrag zur Entschlüsselung der Koransprache*, Berlin: Das arabische Buch, 2000 [gözden geçirilmiş İng. çev. 2007: *The Syro-Aramaic Reading of the Koran*, Verlag Hans Schiller] — Dye XVIII kaynakçasından birinci elden. (iii) **Bucaille · Khalifa**: modelde kanıt taşımıyorlar (`[APOLOJETİK]`); **künye avı kapatıldı** — K-042 simetrisi: kanıt değeri olmayan popüler literatüre iki yönde de bibliyografik emek harcanmaz. (iv) **Neuwirth**: 12b'de `00b` kaynaklı künyesiz satır YOK (tarama boş) — beş ismin biri zaten temizmiş. → **İ-50 KAPANDI; İ-16 18/18 KAPANDI** (Déroche'un gerekmediği K-043'ten beri kayıtlı).
+
+**4 · Hüküm.**
+1. **Son okuma turu TAMAM;** K-059'un eşik kuralı artık tek başına yürürlükte (yeni okuma yalnız: izlemedeki kaynak yayımlanır/ele geçerse ya da bir denetim/karşı-iddia belirli bir kalemi hedef alırsa). Faik-tarafı opsiyonel: Klar böl. 3 (Zellentin) + böl. 6 (Klar, sajʿ) ücretsiz tıklar; İ-63 Reynolds 2025 (kütüphane).
+2. **Model değişmedi:** L = −0.795/−0.760/−0.970/−1.250 · başabaş önsel %86,2/%85,2/%90,3/%94,7 · **alt sınır %85,2** · b* ≈ 0.28 [0.28, 0.31] · KOŞULLU SAĞLAM. K-050'den beri okunan her kaynak sıfır katsayı hareketiyle kapandı — doygunluk teyidi.
+3. **Proje rapor/denetim aşamasında.** Sıradaki doğal adım: arşivden okuyan YENİ bir oturumla bağımsız denetim.
+
+---
+
+---
+
+## K-061 · 2026-08-26 · **12c BAĞIMSIZ DENETİMİ + D-01/D-02 KARARLARI — eşitlik kuralı İLAN edildi (ortalama), bantlar SAF MEKANİK konvansiyona çekildi; kaynağa-göre −0.865/%88,0; İKİNCİL kırılganlık bulundu (06/07, yalnız kaynağa-göre); alt sınır %85,2 DEĞİŞMEDİ**
+
+**Denetim:** K-046/K-059'un öngördüğü bağımsız denetim, arşivden okuyan YENİ bir oturumca yapıldı (rapor: **`12c-bagimsiz-denetim-2026-08-26.md`**). **Yeniden üretim GEÇTİ** — K-047/K-060 durumunun bütün yayın sayıları betiklerden birebir üretildi; K-020 sınıfı sürüm çatalı bulunamadı; yayınlanmış Sentez artifact'ının K-047 durumunda olduğu doğrulandı. Sekiz bulgu raporlandı (D-01…D-08) + bayatlık/senkron listesi.
+
+**Usul/yetki kaydı:** İki karar (D-01, D-02) seçenekleriyle Faik'e soruldu (mobil); Faik ikisinde de **"Sen karar ver"** dedi (K-005 devri). **Kararlar Faik'in onayıyla değil, Claude'un takdiriyle konmuştur** ve tek kelimeyle geri alınabilir. Denetleyenle uygulayanın aynı oturum olması Faik'in "burada devam edelim" talimatıyladır (K-020 emsali). Uygulama önce yalnız projede yapıldı (Faik mobildi), aynı gün masaüstü senkronuyla diske işlendi.
+
+### 1 · D-01 kararı: baskınlık eşitliğinde ORTALAMA kuralı
+
+**Bulgu:** K-047 Dye'ı −0.15'e çekince kaynağa-göre kuralın `Dye` grubunda Dye (−0.15) ile Sinai (+0.15) mutlak değerce **tam eşitlendi**; "baskın = mutlak değeri en büyük" kuralı eşitlikte tanımsızdı ve uygulama sessizce **liste sırasını** kullanıyordu. Yayınlanan −0.970/%90,3, iki satırın sırası ters çevrilince −0.760/%85,2'ye kayıyordu — 0.21 log-birimlik bir sıra artefaktı. (K-022'nin "0.00 marjlar zararsız" teşhisi aynı-işaretli eşitlikler içindi; bu zıt-işaretli vaka K-047'de doğdu ve teşhis yeniden koşulmamıştı.)
+
+**KARAR:** Birden çok kalem aynı en büyük |L|'yi taşıyorsa değer, **eşit adayların her biri baskın sayılarak hesaplanan değerlerin ORTALAMASIDIR.** Gerekçe: (i) permütasyon değişmezliği — kuralın çıktısı bir uygulama ayrıntısına bağlı olamaz; (ii) tahmin ediciye yön yanlılığı enjekte etmez — evin kötümserlik geleneği zaten raporlama katmanında ("dördün en kötümseri") işliyor; (iii) aynı-değerli eşitliklerde tekil seçimle özdeş, yalnız kusurun olduğu zıt-işaretli eşitlikte fark yaratıyor. **Reddedilen alternatifler:** muhafazakâr uç (−0.760/%85,2) · gerekçeli mevcut sıra (−0.970/%90,3).
+
+**Uygulama:** `bayes_protokol.py`'ye **`grup_L()`** eklendi (baskın+ρ·Σ kuralının TEK ortak uygulaması); `kume_L` ve beş betiğin yerel `_g` kopyaları ona bağlandı (K-020/K-021 dersi; `bayes_protokol_test.py`'nin yerel kopyası da — D-08'in gizli dışlama inceliğiyle birlikte — kaldırıldı). Sonuç: `Dye` grubu 0.000 → **kaynağa-göre kural −0.865 / %88,0**. Diğer üç kural, aralık ve alt sınır değişmedi. **Açık kayıt (K-042):** karar dört yayın değerinden birini YUMUŞATTI (%90,3 → %88,0); kanıt değil kural-tutarlılığı gerekçesiyle verildi.
+
+### 2 · D-02 kararı: bantlar SAF MEKANİK `L±h` konvansiyonuna çekildi
+
+**Bulgu:** 12c taraması İ-58 sınıfından 5 kalem daha buldu (Imbert ters-etki · Tür dönüşümü · Recasting · Paralellik külliyatı · Âzar) + iki C-kalemi (K-028 kalemi ↔ Stein) birbiriyle çelişen konvansiyondaydı.
+
+**KARAR:** `KAYITLI` olmayan her bant **saf mekanik `L±h`** (h: S ±0.10 · A ±0.15 · B ±0.25 · C ±0.15); **tavan yalnız katsayıyı sınırlar, bant uçlarını kırpmaz** — K-028 ve K-047'nin fiilî emsali (kırpma konvansiyonu o iki kararın bantlarını geriye dönük değiştirirdi). Altı bant güncellendi: Imbert [−0.20,+0.10] · Tür [−0.25,+0.05] · Recasting [−0.25,+0.05] · Paralellik [−0.55,−0.05] · Âzar [−0.25,+0.05] · Stein [−0.05,+0.25]. `KAYITLI` üçlü muaf. **İ-64 açıldı (Faik'te):** bu konvansiyonda C-derece bir kalem stres testinde ±0.25 taşıyabiliyor — bant kuralının "zayıf kalem büyük değer taşıyamaz" ruhuyla gerilim; alternatif (uç-kırpma) K-028/K-047'yi geriye dönük değiştirir.
+
+### 3 · Sayısal sonuç (kanonik betikler; MC n=200k, aynı tohum)
+
+- **Dört kural L: −0.795 / −0.760 / −0.865 / −1.250** · önsel **%86,2 / %85,2 / %88,0 / %94,7** · **aralık [−1.250, −0.760] ve alt sınır %85,2 DEĞİŞMEDİ.**
+- **MC `P(döner)`: %1,83 / %0,59 / %1,40 / %0,52** → yayın **≈%1,8** (mevcut, en kötümser; önce ≈%2,2 — mekanik bantlar gürültü marjını güçlendirdi). Mevcut kural: ortanca −0.933, %5–95 [−1.606, −0.185], önsel [%60,5, %97,6].
+- **`b*`:** düzgün kurallar **0.3161 / 0.2841** → yayın **≈0.28**, aralık **[0.28, 0.32]**; süreksizlerin eşikleri (0.3750 · 0.2269) K-022 md. 2 gereği raporlanmaz.
+- **Küme-bazlı düşmanca:** `03/05/11` → **+0.185 / +0.080 / +0.640 / +0.500** — dört kuralın dördünde de çeviriyor (birincil kırılganlık; işarete-göre +0.045→+0.080 derinleşti).
+- ⚠ **YENİ BULGU — İKİNCİL KIRILGANLIK:** **`06/07` yalnız kaynağa-göre kuralda çeviriyor (+0.105)** (sürücüler: Stein C-bandı üst ucu +0.25, patolojik-model B bandı +0.35). **Ayrıştırma:** yalnız D-02 → tam 0.000 bıçak sırtı; yalnız D-01 → +0.005 kıl payı; birlikte → +0.105. Emsal: K-013'ün kaba testi de aynı kümeyi aynı kuralda çeviriyordu. **Kırılganlık hükmü güncellendi:** *birincil `03/05/11` (kural-bağımsız) · ikincil `06/07` (yalnız kaynağa-göre, kural-bağımlı).* Bu, tabloyu kötüleştiren dürüst bir kayıttır. *(12c'nin kendi D-02 ön ölçümü düşmanca tabloda yalnız hedef satıra bakmıştı; 06/07'nin bıçak sırtı görülmemişti — ders: düşmanca tablo raporlanırken BÜTÜN satırlarına bakılır.)*
+- **`KOŞULLU SAĞLAM` korunur** (gürültü katmanı güçlendi, işaret her pertürbasyonda korundu).
+
+### 4 · Uygulanan diğer 12c düzeltmeleri
+
+**D-03:** "31 kalem" sayısı bayattı — kanonik tabloda **34 kalem** (9'u [0,0]; oynayabilen 25); doküman/betik/artifact ifadeleri düzeltildi. **D-04:** `03` A-tablosunda İbrahim-putlar ve Mâide 32 satırlarının bayat "Kova 4" hücreleri **3**'e düzeltildi (mekanizma "makul", gösterilmiş değil — sentezin "Kova 4 kurulamadı" hükmüyle çelişki giderildi; katsayı zaten kova-3 fiyatındaydı). **D-05:** `03` D9 yeniden yazıldı — Tesei 2025 "geri çekilme" değil (11e A3); K-048'in bu eski satıra atfı çelişki olarak kayıtlı; gövde eşik listesinde. **D-06:** `08-ON` §4.1 tornado satırı güncellendi (en etkili küme güncel tabloda 09). **D-07:** `model_durumu.py` H1→H6 etiketleri (03c #16'nın kalan yarısı). Bayatlık listesi (sentezdeki %86,6/−0.81 kalıntıları, §5↔§6.7 çelişkisi, `08-ON` "onay bekleyen" tablosu vb.) kapatıldı; yayınlanmış Sentez artifact'ı K-061 sayılarıyla yeniden yayınlandı.
+
+**Güncellenen dosyalar:** `kalemler.py` · `bayes_protokol.py` · `bayes_protokol_test.py` · `sentez_hesap.py` · `model_durumu.py` · `kural_karsilastirma.py` · `uzlastirma_03.py` · `tani_i19.py` · `08-ON` · `08-10-sentez` · `03-05-11` · `DEVIR-NOTU` · **`12c-bagimsiz-denetim-2026-08-26.md` (YENİ)** · Sentez artifact'ı · bu kayıt. Disk+proje senkronu aynı gün masaüstünde tamamlandı.
+
+**Geri alma:** `grup_L`'nin ortalama satırı eski `max` davranışına, altı bant eski değerlerine döndürülür; iki yönün sayıları §1-§3'te.
+
+**Karar veren: Claude (Faik'in "sen karar ver" devriyle).** **Durum:** uygulandı.
+
+## K-062 · 2026-08-26 · **YAYIN KARARI: AÇIK ARAŞTIRMA ARŞİVİ (v0.9) — GitHub + Zenodo DOI · CC BY 4.0 (dokümanlar) + MIT (betikler) · durum bayraklı erken yayın · yazar kimliği ASKIDA**
+
+**Bağlam:** Masaüstü senkronu ve K-061 kapanışından sonra Faik yönelim sorusunu açtı ("bu çalışmayı nasıl bir yayına dönüştürürüz?"). Beş yol haritalandı: açık arşiv+DOI · etkileşimli sentez sitesi · bilgi bankası/bot · kitap · yöntem makalesi. Faik **açık arşiv + DOI** yolunu seçti; önerilen sıralama (önce donmuş atıf-yapılabilir sürüm, üstüne diğerleri) kabul edildi.
+
+**Kararlar (üçü de Faik, 2026-08-26):**
+1. **Lisans:** dokümanlar **CC BY 4.0** · betikler **MIT**.
+2. **Yazar kimliği: ASKIDA** ("şimdilik kararsız") — paket yer tutucuyla hazırlanır; karar GitHub/Zenodo hesap adımına ertelendi. Müstearın *geri döndürülebilir*, gerçek ismin *geri alınamaz* seçenek olduğu ve TCK 216/3 bağlamı konuşuldu. Git deposu **repo-yerel nötr kimlikle** başlatılır ki commit meta verisi kimlik sızdırmasın.
+3. **Zamanlama: v0.9 "bayraklarla" ŞİMDİ** — kırmızı takım geçişi bekleyen üç dosya (11-EK · 11b · 11c; İ-08) ve 12b doğrulama borcu (katsayıya bağlı **34 tam + 1 kısmen**; İ-17) kapatılmadan, dosya-bazlı durum manifesti (`DURUM.md`) ve README'de açık sınır beyanıyla yayın. Zenodo sürümlü DOI verir; kapılar kapanınca **v1.0** aynı DOI ailesinde. Gerekçe: sınırların açık ilanı (08-10 §6) erken yayını K-042 ile uyumlu kılar; "sonucuma güvenme, kendin çalıştır" ilkesinin yayın biçimi budur.
+
+**Kişisel iz taraması (yayın öncesi, 2026-08-26):** soyad / e-posta / kullanıcı-yolu (`/Users/…`) izi bütün yayın kapsamında **sıfır**. Metinlerde geçen yalın **"Faik"** ön adı korunur ve README'de **proje yürütücüsünün çalışma adı** olarak beyan edilir — **yayın kopyası = kanonik kopya (içerik sapması sıfır)** ilkesi; grameri bozan otomatik ad-değiştirme reddedildi. Bu kayıttaki tek `claude.ai` bağlantısı (K-061 çıktı satırı) kimlik taşımaz, denetim izi olarak kalır.
+
+**Kapsam:** yayımlanan = `dokumanlar/` (30 md) + `betikler/` (22 betik) + `raporlar/` (2 HTML) + `sonuclar/` (4 JSON) + yayın üst dosyaları (README.md · DURUM.md · LICENSE.md · LICENSE-CODE · CITATION.cff · .zenodo.json · .gitignore). **Yayın dışı:** `temin/` (telifli PDF'ler — künyeleri zaten 12b'de) · oturum-operasyon dosyaları (`DEVIR-NOTU.md`, `00-ARSIV-YAPISI-VE-SENKRONIZASYON.md`, `YAYIN-KILAVUZU.md`) · `analiz-arsivi.tar.gz` · `__pycache__` · `.DS_Store`. Paket disk kökünde **`yayin/`** klasörüne kurulur ve git deposu orada başlatılır.
+
+**İ-65 açıldı (Faik'te):** yayının insan-adımları — kimlik kararı · GitHub deposu + push · Zenodo bağlantısı + v0.9.0 sürümü → DOI · DOI'nin CITATION.cff/README'ye işlenmesi (kılavuz: `YAYIN-KILAVUZU.md`, disk kökünde).
+
+**Öncelik notu:** İ-64 ve El Kitabı v1.1 açık durumda; İ-64 kararı bant tablosunu değiştirebileceği için **v1.0 kapısına bağlanmaları** doğaldır (v0.9'u etkilemez).
+
+**Geri alma:** `yayin/` klasörü silinir; hiçbir kanonik dosya değişmediği için model tarafında geri alınacak bir şey yoktur.
+
+**Karar veren: Faik (lisans · zamanlama · kimlik-askısı); uygulama Claude.** **Durum:** paket kuruluyor; insan-adımları İ-65'te.
+
+## Açık iş listesi
+
+**Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
+
+| # | İş | Sahip | Durum |
+|---|---|---|---|
+| ~~K-004/005/006 onayı~~ | K-004 **geri alındı** (K-012); K-005/006 Faik'in devriyle uygulandı | — | **kapandı** |
+| İ-01 | Imbert grafiti verisi — Kur'an alıntı frekansı ve varyant oranları | ~~F~~ → C | **F tarafı kapandı** (üç PDF sağlandı: CRAI 2013, REMMM 2011, Arabica 2000 → `01b`, `01c`). Kalan: %8'in yüzyıllara dağılımı + Imbert'in sonraki yayınları — **artık C'nin işi**, ağ erişimi açık |
+| İ-02 | BnF Arabe 328(c) neden C14'lenmedi — literatürde açıklama var mı | C | beklemede |
+| İ-03 | Parşömen üretimi ↔ yazım gecikmesinin ampirik ölçümü | C | beklemede |
+| İ-04 | 03/05/11 bloğu için kaynak taraması (Dye, Reynolds, Griffith, Neuwirth, Sinai 2024) | C | tamamlandı |
+| İ-05 | Her kalem için belirsizlik bandı ön-kaydı (K-006) | C | **tamamlandı** → `08-ON-model-durumu.md` |
+| ~~İ-09~~ | `03/05/11` derinleştirme (Lüling, Prémare, Gallez; Tesei 2025) | C | **kapandı (K-021)** — `03b` ile yapıldı, sentez K-017'de tamamlandı. Kalan: Persée/OpenEdition erişimi yok, **Fransızca resepsiyon taraması eksik sayılır** |
+| ~~İ-19~~ | `b*`'ın raporlanma biçimi ve sağlamlık hükmüne etkisi | C | **kapandı (K-022)** — `b* ≈ 0.30`, aralık [0.24, 0.33]; KOŞULLU SAĞLAM korundu |
+| ~~İ-20~~ | Nokta tahmin kuralı | F | **kapandı (K-025)** — kural değiştirilmedi, **ayrıcalıklı nokta tahmin tümden kaldırıldı**; dördü birlikte yayınlanıyor |
+| İ-21 | K-013'ün "kırılganlık kural artefaktı olabilir" askısı **düştü** (K-025); `03/05/11` derinleştirmesinin önceliği buna göre yeniden değerlendirilmeli | C | yeni |
+| İ-06 | Râzî denetimi: kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | C | sıradaki |
+| İ-07 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) protokole hiç sokulmadı | C | beklemede |
+| İ-08 | 11-EK / 11b / 11c için kırmızı takım geçişi | C | beklemede |
+| İ-13 | Hilali 2017 *The Sanaa Palimpsest* — folyo 22-23'ü kapsıyor mu | C | erişilemedi |
+| İ-14 | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | paywall |
+| İ-15 | el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni yayınlanmamış | C | literatürde yok |
+| ~~İ-16~~ | **18 künye tutarsızlığının düzeltilmesi** (K-019) | C | **KAPANDI (K-060) — 18/18.** Yük taşıyan üçü K-043'te (Motzki, Schoeler, Crone & Cook); #17'nin beş ismi K-060'ta İ-50 ile kapandı; Déroche hiç kullanılmıyor |
+| ~~İ-49~~ | `er-recʿ` kilidinin yazarlık ifadesi (K-043) | C | **KAPANDI (K-048)** — üç dosyada düzeltildi (Halîl başlattı, el-Leys tamamladı; Schoeler böl. 6); katsayı değişmedi |
+| ~~İ-50~~ | **#17'nin kalan beş ismi:** Neuwirth · Reynolds · Luxenberg · Bucaille · Khalifa. **Önce hangi esere atıf yapıldığı netleşmeli**, sonra künye. Bucaille ve Khalifa zaten kanıt taşımıyor. **Déroche gerekmiyor — hiç kullanılmıyor** | C | **KAPANDI (K-060):** Reynolds → *The Qurʾān and Its Biblical Subtext* (Routledge 2010; Zellentin 2025 kaynakçası); Luxenberg → *Die Syro-aramäische Lesart des Koran* (2000; İng. 2007; Dye XVIII kaynakçası); Bucaille/Khalifa `[APOLOJETİK]` — künye avı kapatıldı; Neuwirth'ün 12b'de künyesiz `00b` satırı YOK |
+| **İ-46** | Sinai, "The Christian Elephant in the Meccan Room," *JIQSA* 9/1 (2024): 57-118 | C | **kapandı (K-044)** — 62 sayfa tam metin birinci elden okundu; iki katsayı önerisi **İ-51**'e |
+| ~~İ-51~~ | Birleşik katsayı kararı (K-044 §E + K-045) | F | **KAPANDI (K-046):** Ö-1 kabul — derece **A**, bant [0.00, +0.30]; MC %0,59–1,71, manşetler değişmedi · Ö-2 **karara bağlanmadı → İ-54 şartına ertelendi** (K-032/K-034: güncel birincil metin okunmadan kalem oynatılmaz); K-045 §3 sayıları İ-54 sonrası kararın zemini; **Ö-2 kuyruğu K-047'de bağlandı: −0.15 uygulandı** |
+| **İ-52** | **Little, "On the Historicity of ʿUthmān's Canonization of the Qur'an, Part 1: The State of the Field," *JIQSA* 10/1 (2025): 102-172**, DOI `10.1515/jiqsa-2025-0016`, CC BY (K-049 — künye kapandı; Sinai n. 5'in andığı proje, seri) → `01` kümesi | C | **KAPANDI (K-050)** — birinci elden tam okundu (`01d-little-2025.md`); katsayı hareketi yok; Part 2-3 → İ-61 |
+| **İ-53** | Kavvadas, "A Talking New-Born (Q 19:30), Aaron's Sister (Q 19:28), Mary Who is Not God (Q 5:116)" (yayımlanacak) — Q 19 ve Q 5:116 kalemlerimize dokunuyor | C | yeni |
+| ~~İ-54~~ | **Dye 2023, "The Qur'anic Mary,"** in *Early Islam* (ed. Dye): 159-201 + Wood: 225-48 | C | **KAPANDI (K-047)** — tam metin birinci elden okundu (**EK2**); Ö-2 kararı verildi; Wood'un kilit hükmü s. 236'da doğrulandı |
+| **İ-55** | Robinson, "Population Size of Muḥammad's Mecca," *Der Islam* 99 (2022): 10-37 — Mekke ~552 kişi → `06/07` | C | yeni |
+| **İ-56** | Stefanidis, "Du texte à l'histoire" (Sorbonne doktora tezi, 2019) — kronoloji "fabula" eleştirisi; İ-30/İ-44'ün yöntem zemini | C | **İKAME İLE KAPANDI (K-058)** — çekirdek makale (*JQS* 10/2, 2008: 1-22) birinci elden TAM okundu (kayıt K-058 içinde); hiçbir kalemimiz küresel kronolojiye yaslanmadığı teyit edildi; tez (`2019SORUL003`) çevrimiçi değil — çıkarsa yeniden açılır; karşı savunma İ-44'te |
+| **İ-57** | Eich & Doroftei, *Adam und Embryo* (Ergon, 2023) — Lehmann & Pedersen'e "daha ihtiyatlı değerlendirme" → `09` dönem taraması | C | yeni |
+| ~~İ-58~~ | Mevcut Dye bandı [−0.40, −0.05] kurala uymuyordu (K-045 #4) | F | **KAPANDI (K-047)** — mekanik bant [−0.40, +0.10] uygulandı |
+| **İ-59** | **van Reeth, "Le Vaticinans Puer" I-III** (2015-2017) — ortak-yazılı-kaynak tezi (Dye n. 33'te karşı çıkıyor); + **Q 23:50** (rabwa/maʿīn) paralellik envanterinde yok (Dye 2023 Annex 3.1) | C | **Q 23:50 ayağı KAPANDI (K-060):** envantere kova-3 satırı (Q 23:50 + Q 19:32 ← Kathisma toporafyası + Dormition vaazı; Dye'ın kendi etiketi "dolaylı"). van Reeth I-III eşikli izlemede |
+| **İ-60** | **Decharneux:** Q 55:5-13'te Serug'lu Yakub / Nisibis'li Narsai bağlantısı iddiası (Wood 2023 n. 69) — paralellik kümesine dokunur | C | **İLERLEDİ (K-055)** — iddianın yayımlanmış ana ifadesi (Dye XVIII: 815-822, Narsai alıntılarıyla) birinci elden okundu; envantere kova 2-3 satırı girdi; kapanış Decharneux'nün monografisiyle — **bulundu: *Creation and Contemplation* (De Gruyter 2023); academia kopyası ÖNİZLEME çıktı (K-058) → KÜTÜPHANE listesinde**; mīzān satırı mevcut sınır notlarıyla envanterde |
+| **İ-61** | **Little serisi izleme:** Part 2 (kanonlaşma hadislerinin ICMA'sı) + Part 3 (Ḥaccâc/ʿAbd al-Malik ek argüman) yayımlandıkça okunacak; Sidky "Radiocarbon Dating" (forthcoming) da izlemede | C | yeni (K-050) |
+| **İ-62** | **Dye, "Le corpus coranique: contexte et composition,"** *Le Coran des historiens* I (2019): 733-840 — birinci elden tam okuma; Dye kalemi (−0.15) ve `03` derleme tartışmasının ana sentez metni (elde: `temin/`) | C | **KAPANDI (K-055)** — 92 s. birinci elden tam okundu (`03-05-11-EK5`); Dye kalemi −0.15 sabit; envantere Q 55:7 mīzān satırı; +0.15 ve `01`e karşı taraftan veri teyidi |
+| **İ-63** | **Reynolds, *Christianity and the Qur'an: The Rise of Islam in Christian Arabia*** (Yale UP 2025) — kitabın temini (kütüphane/satın alma, ~$30); K-030/İ-27: "kitap okununcaya kadar uzmanlar arası açık görüş ayrılığı"; Kaltner değerlendirmesi arşivde (K-053 A) | F | temin bekliyor (K-053) |
+| **İ-64** | **C-bandı uçları ↔ tavan gerilimi (K-061/D-02):** saf mekanik konvansiyonda C-derece kalem stres testinde ±0.25 taşıyabiliyor (Stein üst ucu) — bant kuralının ruhuyla gerilim. Seçenekler: mevcut hâlin bilinçli kabulü · uç-kırpma konvansiyonu (K-028/K-047 bantlarını geriye dönük değiştirir) | F | yeni (K-061) |
+| **İ-65** | **Yayının insan-adımları (K-062):** kimlik kararı (müstear/gerçek) · GitHub deposu + push · Zenodo bağlantısı + v0.9.0 sürümü → DOI · DOI'nin CITATION.cff/README'ye işlenmesi. Paket: `yayin/` · kılavuz: `YAYIN-KILAVUZU.md` (disk kökü) | F | yeni (K-062) |
+| ~~İ-47~~ | Zülkarneyn satırındaki gizli bağımlılık (K-042 #9) | C | **KAPANDI (K-048)** — hüküm "GEÇER — KOŞULLU" yapıldı, Herakleios uzlaşması tabloya yazıldı; katsayı değişmedi |
+| **İ-48** | **⚠ Psödo-Matta / hurma paralelliği (K-042 #16) — K-044'te DÜZELTİLDİ ve daraltıldı:** kaçış-bağlamlı hurma mucizesi *Liber Requiei* ile Kur'an öncesi zaten var; düşen şey **doğum-bağlamlı füzyonun** öncül tanığı — o füzyonun Kur'an öncesi HİÇBİR tanığı yok (Sinai s. 97; Dye 2023: 178 kendi tavizi). Dye kalemi kararı **İ-51**'de birleşik | C | **kapandı (K-047)** — karar verildi (−0.15); Z-i ifadesi EK2 §2'de daraltıldı |
+| ~~İ-22~~ | Al-Jallad & Sidky 2026 | C | **kapandı (K-027)** — tam metin okundu |
+| ~~İ-24~~ | Kalem revizyonu | F | **kapandı (K-028)** — Faik **ayırmayı** seçti; +0.15 / −0.05, toplam +0.10 sabit, alt sınır %85,6 değişmedi |
+| İ-23 | `03` D2'nin **"Lindstedt 2024: 275"** künyesi — Al-Jallad & Sidky eseri **Lindstedt 2023, *Muḥammad and His Followers in Context*, Brill**, s. 142/144 diye anıyor; yıl ve eser uyuşmuyor | C | yeni |
+| İ-25 | Reynolds 2025 | C | **büyük ölçüde kapandı (K-032)** — hakemli değerlendirme (Kaltner, *TS* 87/2) okundu; kitabın kendisi hâlâ okunmadı ama epigrafik ayağının zayıflığı tespit edildi |
+| ~~İ-27~~ | Reynolds vs Al-Jallad & Sidky çatışması | C | **kapandı (K-030)** — **derece A'da kalıyor.** Bell 1926 ve Al-Jallad & Sidky 2026 bir yüzyıl arayla, bağımsız kanıtla aynı yerde; **Reynolds aykırı taraf** |
+| İ-29 | Bell 1926 · **Lecture V okundu (K-031)**; kalan: Lecture VI-VII (fetihte Hıristiyan nüfuslar · erken İslam'da Hıristiyan etkileri), kitap s. 155-227 | C | **kısmen kapandı** |
+| **İ-30** | Ayırt edici test (K-031) | C | **ASKIDA (K-033)** — tek çıpası olan Q 5:112-115 okuması **çürüdü**; Goudarzi 2023 pasajı bilgili ve hedefli bir Efkaristiya eleştirisi olarak okuyor. Test ilkece geçerli, **sistematik bir taban gerekiyor** |
+| İ-32 | Goudarzi, *ICMR* 34/2 (2023): 115-133 | C | **ERİŞİLEMEDİ (K-035)** — açık erişim kopyası yok (Semantic Scholar: CLOSED), T&F Cloudflare arkasında. Faik'ten temin gerekebilir |
+| **İ-34** | **Goudarzi'nin bloğa dokunan diğer yayınları**, hiçbiri arşivde yok: **Ṣanʿāʾ palimpsesti** (*Yemeni Manuscript Tradition*, Brill: 12-27) → K-018'i ilgilendirir · **"Written Torah and Oral Qurʾan in Pagan Mecca"** (*Non Sola Scriptura*, Routledge 2022: 3-22) → "yazılı kanal" kalemini ilgilendirir · *Der Islam* 101/1 (2024) · *JIQSA* 8 (2023) · *JNES* 82/1 (2023) | C | **öncelikli — *JIQSA* 8 OKUNDU (K-051); NSS böl. 1 Torah: tam metin KAPALI, yalnız 8 s. yazar önizlemesi serbest (K-052) → kütüphane listesi; kalan: Ṣanʿāʾ Brill, *JNES* 82/1, *Der Islam* 101/1** *(K-052'nin "Between Bible and Byzantium" kaydı Goudarzi'ye yanlış atıftı — yazar Zellentin; K-054'te okundu ve listeden düşüldü)* |
+| ~~İ-35~~ | Sure düzeyinde retorik yapı gerçek mi? | C | **KAPANDI (K-038)** — Klar'ın kendi sonuç bölümünden: her yapı iddiası, **eşit ölçüde geçerli olabilecek alternatifler arasında savunulması gereken bir tercihtir**; gelişigüzel değil ama belirleyici de değil |
+| ~~İ-41~~ | Sinai, "Going Round in Circles," *JQS* 19 (2017): **108-124** | C | **BİRİNCİ ELDEN OKUNDU (K-040)** — Cuypers'ın yöntemi *"unfalsifiable"*; Q 5:7-8 işlenmiş örneği Goudarzi'nin zeminine iniyor; **halka kanıtı H1/H4/H6 arasında ayrım yapmıyor** |
+| **İ-43** | **Robinson, Neal, "Hands Outstretched: Towards a Re-reading of Sūrat al-Māʾida," *JQS* 3 (2001): 1-19** — Sinai'nin Q 5 metin-içi örtüşme envanteri için işaret ettiği çalışma. Q 5 üzerine, arşivde yok | C | yeni |
+| **İ-42** | Stilometri kalemimize karşı-iddia | C | **YARI KAPANDI (K-040)** — "yapıdan tek-yazarlılığa" çıkarımı (Farrin) **Sinai tarafından açıkça reddediliyor**. Kalan: **Princeton stilometrik çalışmasının kendisi** bulunmalı |
+| ~~İ-37~~ | D6'nın askıya alınması önerisi | F | **GERİ ÇEKİLDİ (K-037)** — yazar belirlendi (**Zahniser**, böl. 4, s. 92-140); askıya alma gerekmiyor, künye düzeltildi. İçerik hâlâ `[DOĞRULANMADI]` |
+| **İ-39** | Sinai, "Toward a Redactional History…: Q 4 ve Q 5," *Structural Dividers*: 365-402 | C | **ERİŞİLEMEDİ**. Öncülü Sinai 2017 (*Islam and Its Past*: 69-119) — **s. 69-70 tam okundu (K-041)**; **s. 71-119 sağlanan PDF'te yok** |
+| **İ-44** | **Sinai, "Inner-Qur'anic Chronology,"** in Shah & Abdel Haleem (eds.), *The Oxford Handbook of Qur'anic Studies*, OUP **2020: 346-61** — hem Sinai'nin redaksiyon eleştirisinin hem bizim İ-30 testimizin dayandığı kronoloji öncülünün değerlendirmesi (K-041) | C | **öncelikli** — künyesi kapandı (K-044), içerik işi açık |
+| **İ-45** | **Dört kaynak, hiçbiri arşivde yok** (K-041): **Nagel, *Medinensische Einschübe in mekkanischen Suren*, 1995** (Almanca monografi — **İ-09'un Almanca ayağı bununla eksik**) · Sinai, *MUSJ* 66 (2015-16): 47-96 · Sinai, *Fortschreibung und Auslegung*, 2009 · **Rippin, *BSOAS* 51 (1988): 1-20** (*esbâb* güvenilirliği) | C | yeni |
+| **İ-40** | **Zahniser böl. 4 (s. 92-140)** birinci elden okunmalı — D6'nın alıntısı doğrulanmadı; bölüm **Q 19 doğum anlatıları** üzerine, yani Dye kaleminin hedef pasajı | C | **yeni** |
+| **İ-38** | **Zellentin'in ERC projesi QaSLA (2020-2025)** — 2022'de üç konferans: Bizans, **epigrafi/arkeoloji ve Kur'an**, **Kur'an ve İslam öncesi Süryani Hıristiyanlığı**. Bildiriler yayımlanacak. Bloğun tam komşusu, arşivde yok | C | **izlemede — diziden 2 bildiri okundu:** Sinai *JIQSA* 9/1 (K-044) · Zellentin *JIQSA* 10/1 (K-054, `EK4`) |
+| İ-36 | **Reynolds'ın Cuypers *Le festin* değerlendirmesi** (academia.edu'da erişilebilir) — Reynolds soruşturmasıyla Cuypers hattını birleştiriyor | C | yeni, erişilebilir |
+| **İ-33** | **Cuypers, Michel, *Le Festin: une lecture de la sourate al-Mâ'ida*** — Sûretü'l-Mâide'nin tam retorik analizi; K-034'te çıktı, **arşivde yok, bloğun merkezinde** | C | **yeni** |
+| ~~İ-28~~ | Reynolds'ın H1'e yakın iddiası | C | **büyük ölçüde düştü (K-032)** — niteleme hakemli olmayan özetten geliyordu ve **abartılıydı**; Kaltner'ın kendi itirazı Bell'in H2+H5 resmini destekliyor |
+| ~~İ-31~~ | *Life of Adam and Eve* + *Hazineler Mağarası* — secde/İblis paraleli | C | **KAPANDI (K-049)** — iki birincil tanık okundu, envantere kova-2 satırı eklendi; Kur'an'ın ateş/çamur gerekçesi Süryani tanıkla örtüşüyor; katsayı değişmedi |
+| İ-26 | Al-Jallad, *JSS* 70/2 (2025): 693-748 · Al-Jallad & Sidky *JNES* 83 (2024) · Goudarzi *Der Islam* 101/1 (2024) · Sinai 2019 (AOS) — K-027'de görüldü, okunmadı | C | yeni |
+| İ-17 | 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | sıradaki |
+| İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
+| İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
+| İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
+| İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
+
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya.

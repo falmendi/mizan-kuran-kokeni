@@ -1,0 +1,36 @@
+# DOI, ilk Zenodo sürümü yayımlandığında "identifiers" alanına eklenecektir (İ-65).
+cff-version: 1.2.0
+message: >-
+  Bu arşivi kullanırsanız lütfen aşağıdaki biçimde atıf veriniz. /
+  If you use this archive, please cite it as below.
+type: dataset
+title: >-
+  Kur'an Analizi — Açık Araştırma Arşivi / The Qur'an Analysis Open Research
+  Archive
+authors:
+  - name: "Faik (çalışma adı / working name)"
+version: 0.9.0
+date-released: "2026-08-26"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - Kur'an
+  - Qur'an
+  - Quranic studies
+  - Bayesian analysis
+  - Late Antiquity
+  - textual criticism
+  - preregistration
+  - open science
+  - digital humanities
+  - Turkish
+abstract: >-
+  Pre-registered, decision-logged and independently audited Bayesian weighing
+  (in Turkish) of six evidence clusters bearing on the origins of the Qur'an,
+  against six explanation models (single-author fabrication to transcendent
+  source). 34 graded evidence items, four aggregation rules reported as a
+  range with no privileged point estimate: log10 likelihood ratio in
+  [-1.250, -0.760] favouring natural models (break-even prior 85.2-94.7%),
+  with declared falsifiers, a 62-entry decision log, and a single
+  dependency-free reproduction script.

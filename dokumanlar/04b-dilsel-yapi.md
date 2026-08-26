@@ -1,0 +1,130 @@
+# 04-B · Dilsel Yapı
+**Durum:** iki hatta tarama + kendi stilometrik ölçümümüz. Karar aşaması ortak.
+
+---
+
+## A · KENDİ ÖLÇÜMÜMÜZ — ve beklenmedik bir negatif sonuç
+
+**Tasarım (sonuç görülmeden sabitlendi):** 2.500 jetonluk bloklar (Eder 2015 eşiği), birleşik Arapça korpusun en sık 150 jetonu, Burrows's Delta, korpus **içi** ortalama ikili uzaklık = üslup dağılımı. Düşük = homojen.
+
+### İlk sonuç
+| Korpus | Blok | Delta |
+|---|---|---|
+| Kur'an | 30 | **0,760** |
+| Buhârî (çok râvi, aynı dil) | 222 | 1,043 |
+
+Kur'an %27 daha homojen. **Boyut kontrolü:** Buhârî'den Kur'an büyüklüğünde 200 bitişik dilim → ortalama 1,093 (sd 0,008); Kur'an **z = −40**. Kur'an içinde kısa/uzun ayet ayrımı da heterojenlik göstermiyor (0,790 / 0,771) — yani sonuç iki ayrı üslubun ortalanmasından doğmuyor.
+
+### Ama kritik itiraz: kafiye kısıtı
+Kur'an baştan sona secili, Buhârî nesir. Biçimsel kısıt tek başına üslup çeşitliliğini bastırabilir. Bunu test etmek için **biçimsel kısıtlı ama çok yazarlı** bir Arapça korpus gerekti: klasik Arap şiiri (`arbml/ashaar`, 254.630 şiir, şair ve dönem etiketli).
+
+| # | Korpus | Yazar | Biçim | **Delta** |
+|---|---|---|---|---|
+| A | Kur'an | ? | secili | **0,846** |
+| B | Buhârî | çok râvi | nesir | 1,079 |
+| C | Klasik dönem, 6.000 şiir | **çok şair** | vezinli+kafiyeli | **0,946** |
+| D | el-Buhtürî divanı | **tek şair** | vezinli+kafiyeli | **0,947** |
+
+*(Hepsi 30 blok × 2.500 jeton, aynı 150 özellik, 60 tekrar.)*
+
+### **BULGU: C ve D birebir aynı.**
+**Tek yazarlı bir divan, çok yazarlı bir şiir derlemesinden daha homojen değil.** Yani bu yöntemin, bu ölçekte, **tek yazar ile çok yazarı ayırt edici gücü yok.**
+
+Sonuç: Kur'an'ın düşük dağılımı (0,846) "tek yazar" olarak okunamaz. Biçim etkisi görünür (kafiyeli ~0,95 vs nesir 1,08) ama yazar sayısı görünmüyor. Kur'an bunların da altında — bunun nedeni yazar tekliği olabilir, register birliği olabilir, secî kısıtının şiirinkinden sıkı olması olabilir. **Ölçüm bunları ayıramaz.**
+
+**Kapsam kaydı:** Bu bizim yöntemimizdir, Sadeghi'ninki değil. O, 7 kronolojik faz üzerinde morfem frekanslarının "eşzamanlı düzgünlüğü"nü kullanıyor. Bizim sonucumuz basit dağılım ölçümünün ayırt edici gücü olmadığını gösterir; **Sadeghi'nin daha ayrıntılı tasarımının gücü olup olmadığı ayrı bir sorudur** ve burada test edilmemiştir.
+
+---
+
+## B · LİTERATÜR: STİLOMETRİ
+
+| Kaynak | Bulgu |
+|---|---|
+| **Sadeghi**, *Arabica* 58 (2011): 210-299 | Yayıncı özetinin kendi cümlesi: *"It also shows that the Qurān has one author."* 4 bağımsız gösterge (ortalama ayet uzunluğu; en sık 28 morfem; 114 yaygın morfem; 3.693 seyrek morfem) 7 faz boyunca **düzgün** değişiyor. Sıralama Nöldeke değil, **Bazargan'ın 22 fazlısından** türetilmiş |
+| **Stefanidis**, *ReOrient* 9/1 (2024): 70-95 | *"Stylometry cannot produce a chronological order; it can only put one to the test."* Birim tanımı sonucu belirliyor; korpus kısa; paralel korpus yok |
+| **Sidky** (2019, **yayımlanmamış**) | Erken Mekkî sureler "üslupsal olarak ayrık", çok yazarlılığa işaret **edebilir**; ama korpus kısalığı kesinliği engelliyor → **kararsız** |
+| **Sayoud** (2014-2025) | 14 Kur'an segmenti tek küme; Kur'an ve Buhârî ayrı kümeler. **Ama:** segmentleri ~2.076 kelime, Eder'in 2.500 eşiğinin altında (kendisi kabul ediyor) ve Kur'an–Hadis farkı **tür farkı** olabilir |
+| **Bannister** (2014) | 3-tabanlı tekrar %52,18; Medenî sureler Mekkî'den belirgin daha formülcü |
+| **Klar, Marianna, Review Article: "An Oral-Formulaic Study of the Qurʾan. By Andrew G. Bannister. Lanham: Lexington Books, 2014," *Journal of Qurʾanic Studies* 19/1 (2017): 97-131**, DOI `10.3366/jqs.2017.0269` — burada s. 102-121. **(K-038: künye tamamlandı. K-026'da "doğrulanamadı, muhtemelen yanlış" demiştim — YANLIŞTI. `JQS` 19/1'de Klar'ın İKİ ayrı yazısı var: sure-yapısı makalesi s. 1-40 ve bu değerlendirme makalesi s. 97-131. Bizim 102-121'imiz ikincisinin içinde bir aralık; eksik olan yalnız BAŞLIKTI.)** | Bannister'a: "base" tanımı istatistiksel tesadüfü formül sayıyor; **kontrol korpusu yok**; hapax mantığı Lord'la çelişiyor |
+| **Eder**, *DSH* 30/2 (2015) | Güvenilir yazar atfı için asgari 2.500-5.000 kelime, **yöntemden bağımsız** |
+
+**Sadeghi'nin mantıksal boşluğu (Sidky'nin itirazı):** eşzamanlı düzgünlük tek yazarlılığın **yeterli** kanıtı değil — koordineli bir redaksiyon geleneği de düzgünlük üretebilir. **Bizim C/D ölçümümüz bu itirazı bağımsız olarak destekliyor.**
+
+Ayrıca: Sadeghi'nin analiz birimi Bazargan'ın **sure-altı blokları**. Bu, örtük olarak "sureler bileşiktir" tezini kabul ediyor; itirazı blokların farklı **ellerden** çıktığına.
+
+---
+
+## C · TÜR: "benzersizlik" iddiası karşılaştırmaya dayanmıyor
+
+- **Stewart**, *JQS* 24/1 (2022): 1-45 — sonuç cümlesi: **"the Qur'an not only draws on pre-existing genres but also modifies and transforms them."** Saydığı türler: ceza kıssaları, *mathal*, *duʿāʾ*, kehânet yeminleri, *mā adrāka* yapıları, tılsımlar, hitabetler, beddualar, hikmet edebiyatı, anlatı, litürji. Kur'anî türleri tanımak **İslam öncesi kâhin geleneğini** bilmeye dayanıyor.
+- **Flowers**, *JQS* 20/2 (2018): 19-46 — Kur'an tek tür değil; Âl-i İmrân tek başına **34 ayrı sözce ve dokuz edebî tür** içeriyor.
+- **Neuwirth** (1981) — erken Mekkî surelerde **80 farklı kafiye biçimi**, geç dönemde 8'e düşüyor: bilinçli edebî çeşitlilik.
+- **Friedman**, *Der Islam* 87 (2012): 130-156 — Neuwirth'in yapısal bölümlemesi "açık biçimsel sınırlar yokluğunda zorunlu olarak öznel".
+
+**Değerlendirme:** "Kur'an türsel olarak benzersizdir" iddiası, karşılaştırma yapıldığında **dönüşüm** iddiasına indirgeniyor — ki bu farklı ve çok daha savunulabilir bir iddia, ama i'câz argümanını taşımıyor.
+
+---
+
+## D · İ'CÂZ DOKTRİNİNİN TARİHİ — ümmî'nin aynısı
+
+- Kur'an'da *i'câz/mu'ciza* "taklit edilemezlik" anlamında **geçmez**; kelime *âyet*'tir.
+- Terimin başlıkta ilk kullanımı: **el-Vâsıtî** (ö. 306/918), eser **mevcut değil**. Günümüze ulaşan ilk sistematik eser **er-Rummânî** (ö. 384/994). Câhiz'in *Nazmü'l-Kur'ân*'ı da kayıp — **doktrinin doğuş anı doğrudan tanıksız.**
+- **Sarfe**: "Araplar taklit edebilirdi ama Allah engelledi." Nazzâm, Rummânî (yedi vecihten üçüncüsü), Ebû Müslim el-İsfahânî; **Şerîf el-Murtazâ münhasıran** savunuyor. Toriq'in tezi: sarfe dilsel i'câz'dan **önce gelen** bir katman değil, onunla **eşzamanlı bir rakip**.
+- Doğuş nedenleri: Hıristiyan polemiği (Timotheos I: "Muhammed mucize göstermedi"), İbn er-Râvendî, rakip peygamber adayları, halku'l-Kur'an tartışması.
+
+**Sonuç — ümmî ile aynı yapı:** *"Kur'an dilsel olarak taklit edilemez"* Kur'an'ın kendi açık iddiası değil, **3./9. yüzyıldan itibaren gelişen teolojik bir doktrindir**; ve erken dönemde Müslüman kelâmcıların bir kısmı bunu **reddediyordu** (sarfe). Bu argüman da bu projede kullanılamaz. **İkinci apolojetik sütun kendi tarafımızdan kaldırıldı.**
+
+*(Karşı taraf, en güçlü hâliyle: Kermani, *Gott ist schön* — i'câz teorisi salt doktrinleşme değil, **en baştan metnin estetik etkisinden beslenmiş**tir; en erken resepsiyon anlatıları buna tanık. **Not: Kermani'ye doğrudan erişilemedi, Stewart'ın tanıtımı üzerinden.**)*
+
+---
+
+## E · DİLSEL KATMAN — burada iş tersine dönüyor
+
+**van Putten (2020)'in bulgusu, Süryani-bağımlılık tezine karşı sert:**
+> *"Süryanice'nin 'kuşkusuz Kur'ânî ödünçlemelerin en bereketli kaynağı' olmak şöyle dursun, **Kur'an'daki Aramîce sözvarlığı hiç de Süryanice görünmemektedir.**"*
+
+Delil: *malakūt, malik, masǧid, zakariyā, mīkāʔīl* — hiçbiri Süryanice biçimlerden değil. Bunlar *bəḡaḏkəp̄aṯ* lenisyonu (MS 1.-3. yy) ve senkop (3. yy) **öncesinde** ödünçlenmiş **arkaik Aramîce**. Karşıt delil: gerçek Süryanice ödünçlemeler (*tilmīḏ*) lenisyon **gösteriyor**; Kur'ânî katman göstermiyor.
+
+**Habeşçe katmanı fonetik olarak kesin:** *jahannam* < Ge'ez *gähännäm* (İbranice/Süryanice biçimlerden değil), *šayṭān* < Ge'ez *śäyṭan*, *ḥawāriyyūn*, *muṣḥaf*, *al-injīl*.
+
+**van Putten (2022) — Hicaz için bağımsız delil:** hemze kaybı hem imlâda hem **kafiyede** doğrulanıyor (Q 55:29 *šān*; Q 19:74 *wa-riyya*), ve Ferrâ'nın Hicaz'a nispet ettiği durumlar QCT ile **birebir örtüşüyor**. On bir morfolojik + dokuz fonolojik izoglos, hepsi Hicaz'a işaret ediyor, hiçbiri Kuzey Eski Arapçasında yok. Sonucu: *"Kur'an'ın biçimlendiği yer için **güçlü ve bağımsız bir delil**: Hicaz."* Durie'nin Güney Levant önerisini ve Vollers'i açıkça reddediyor.
+
+**Karşı taraf:** Kerr — *Allāh*'ın morfo-fonetiği "Hicaz'dan ziyade **Suriye-Filistin**'e işaret ediyor"; *zayt, ḫamr, zuǧāǧ* Suriye teması gösteriyor; Eski Güney Arabî ödünç kelimeler **şaşırtıcı derecede az**. **Not: Kerr Inârah çevresinden, van Putten'le doğrudan çelişiyor.** Rippin'in mekanizma itirazı duruyor: *"bütün bu sözvarlığı nasıl sızdı?"*
+
+**Sinai'nin dengeli hükmü:** Süryani Hıristiyanlığının Kur'an için önemi doktrinel ve söz-öbeksel gözlemlerle gösterilebilir, **özellikle Süryanice ödünç kelimelerle teyit edilmeyi gerektirmez.**
+
+---
+
+## F · KATSAYI — küme "04 dil"
+
+| Kalem | L | Gerekçe |
+|---|---|---|
+| van Putten: Hicazî lehçe delili | **+0,15** | E; hemze kaybı kafiyeyle teyitli, 20 izoglos |
+| Aramîce katman **arkaik**, Süryanice değil | **+0,15** | E; Süryani-bağımlılık tezinin dilsel ayağını zayıflatıyor |
+| Stilometri | **0,00** | A; **ayırt edici gücü olmadığını kendimiz ölçtük** |
+| İ'câz doktrini geç | **0,00** | D; argüman kaldırıldı, veri eklenmedi |
+| Tür: önceki türlerin dönüştürülmesi | **−0,10** | C; benzersizlik iddiası karşılaştırmada erimiyor ama zayıflıyor |
+
+**`L₀₄₋dil = +0,165`** · `L₀₄₋sayısal = 0,00`
+
+### Güncel toplam
+| Küme | L |
+|---|---|
+| 01 metin aktarımı | +0,170 |
+| 04 dil | +0,165 |
+| 04 sayısal | 0,000 |
+| 03/05/11 içerik paralelliği | −0,500 |
+| 06/07 biyografik | −0,365 |
+| **TOPLAM** | **−0,530** |
+
+`BF_eff = 0,295` → **başabaş önsel %77,2**
+
+## G · YÖNTEM UYARISI — çapraz küme korelasyonu
+Hicaz-köken delili artık **iki kümede birden** görünüyor: 03/05/11'de Sinai'nin Habeşçe argümanı içinde, 04-dil'de van Putten'in lehçe argümanı olarak. Korelasyon indirimimiz **küme içi** çalışıyor, küme **arası** çalışmıyor. Bu yüzden van Putten kalemini +0,20 yerine **+0,15**'te tuttum. Bu, modelin bilinen bir zayıflığıdır ve arşive işlenmiştir.
+
+## H · AÇIK UÇLAR
+1. **Sadeghi'nin yöntemi kendi tasarımıyla test edilmedi.** Bizim ölçümümüz onu çürütmez.
+2. Kermani'ye doğrudan erişilemedi.
+3. Jeffery'nin madde sayısı (318) yalnızca Kerr'in beyanı; Mingana'nın yüzde dağılımı **doğrulanamadı, kullanılmamalı**.
+4. Kur'an'ın kelime sayısı standart değil (Kerr: "3.000-7.000") — ödünç kelime oranı bu yüzden %6-10 gibi geniş bir aralıkta.
+5. Şiir korpusu (`ashaar`) dönem etiketleri kaynakta verilmiş; bağımsız doğrulanmadı.

@@ -1,0 +1,250 @@
+{
+ "Kuran": {
+  "A": {
+   "hits": 15,
+   "null_mean": 2.3681,
+   "p": 0.0396,
+   "range": [
+    19,
+    2763
+   ],
+   "S_in_range": 13,
+   "examples": [
+    [
+     "منهم",
+     153
+    ],
+    [
+     "اليهم",
+     40
+    ],
+    [
+     "قوما",
+     40
+    ],
+    [
+     "نارا",
+     19
+    ],
+    [
+     "تتقون",
+     19
+    ],
+    [
+     "ترجعون",
+     19
+    ],
+    [
+     "ولكم",
+     19
+    ],
+    [
+     "تشكرون",
+     19
+    ],
+    [
+     "قولا",
+     19
+    ],
+    [
+     "انها",
+     19
+    ]
+   ]
+  },
+  "B": {
+   "pairs": 1952,
+   "has_partner": 422,
+   "topn": 500,
+   "pct": 84.4
+  },
+  "C": {
+   "n": 12,
+   "div19": 2,
+   "div7": 0,
+   "exp19": 0.631578947368421,
+   "exp7": 1.7142857142857142,
+   "which19": [
+    "bolum sayisi",
+    "bolum no toplami"
+   ],
+   "which7": [],
+   "aggs": {
+    "toplam ayet": 6236,
+    "toplam kelime": 77429,
+    "toplam harf": 325386,
+    "bolum sayisi": 114,
+    "bolum no toplami": 6555,
+    "bolum basina ayet toplami": 6236,
+    "bolum no + ayet sayisi toplami": 12791,
+    "ilk bolum kelime": 29,
+    "son bolum kelime": 20,
+    "ort ayet uzunlugu (yuvarlak)": 12,
+    "benzersiz kelime bicimi": 14702,
+    "ayet+bolum toplami": 6350
+   }
+  }
+ },
+ "Tanah": {
+  "A": {
+   "hits": 8,
+   "null_mean": 0.7102,
+   "p": 0.0083,
+   "range": [
+    75,
+    7372
+   ],
+   "S_in_range": 10,
+   "examples": [
+    [
+     "בו",
+     365
+    ],
+    [
+     "בניו",
+     153
+    ],
+    [
+     "ימי",
+     144
+    ],
+    [
+     "שלח",
+     144
+    ],
+    [
+     "שלשימ",
+     114
+    ],
+    [
+     "ואשר",
+     114
+    ],
+    [
+     "חמשימ",
+     99
+    ],
+    [
+     "גבול",
+     99
+    ]
+   ]
+  },
+  "B": {
+   "pairs": 543,
+   "has_partner": 345,
+   "topn": 500,
+   "pct": 69.0
+  },
+  "C": {
+   "n": 12,
+   "div19": 0,
+   "div7": 1,
+   "exp19": 0.631578947368421,
+   "exp7": 1.7142857142857142,
+   "which19": [],
+   "which7": [
+    "ilk bolum kelime"
+   ],
+   "aggs": {
+    "toplam ayet": 23213,
+    "toplam kelime": 306801,
+    "toplam harf": 1203071,
+    "bolum sayisi": 39,
+    "bolum no toplami": 780,
+    "bolum basina ayet toplami": 23213,
+    "bolum no + ayet sayisi toplami": 23993,
+    "ilk bolum kelime": 20629,
+    "son bolum kelime": 876,
+    "ort ayet uzunlugu (yuvarlak)": 13,
+    "benzersiz kelime bicimi": 39962,
+    "ayet+bolum toplami": 23252
+   }
+  }
+ },
+ "YeniAhit": {
+  "A": {
+   "hits": 11,
+   "null_mean": 0.6701,
+   "p": 0.0137,
+   "range": [
+    29,
+    8978
+   ],
+   "S_in_range": 12,
+   "examples": [
+    [
+     "επ",
+     144
+    ],
+    [
+     "εμου",
+     114
+    ],
+    [
+     "ανθρωπων",
+     99
+    ],
+    [
+     "σωμα",
+     70
+    ],
+    [
+     "ψυχην",
+     40
+    ],
+    [
+     "λεγειν",
+     40
+    ],
+    [
+     "χρειαν",
+     40
+    ],
+    [
+     "απηλθεν",
+     40
+    ],
+    [
+     "θελημα",
+     40
+    ],
+    [
+     "φωνην",
+     40
+    ]
+   ]
+  },
+  "B": {
+   "pairs": 1352,
+   "has_partner": 378,
+   "topn": 500,
+   "pct": 75.6
+  },
+  "C": {
+   "n": 12,
+   "div19": 0,
+   "div7": 1,
+   "exp19": 0.631578947368421,
+   "exp7": 1.7142857142857142,
+   "which19": [],
+   "which7": [
+    "bolum no toplami"
+   ],
+   "aggs": {
+    "toplam ayet": 7943,
+    "toplam kelime": 137779,
+    "toplam harf": 680215,
+    "bolum sayisi": 27,
+    "bolum no toplami": 378,
+    "bolum basina ayet toplami": 7943,
+    "bolum no + ayet sayisi toplami": 8321,
+    "ilk bolum kelime": 18299,
+    "son bolum kelime": 9832,
+    "ort ayet uzunlugu (yuvarlak)": 17,
+    "benzersiz kelime bicimi": 17356,
+    "ayet+bolum toplami": 7970
+   }
+  }
+ }
+}
