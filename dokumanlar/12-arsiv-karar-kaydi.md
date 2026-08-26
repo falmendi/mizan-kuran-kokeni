@@ -1610,6 +1610,20 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (istek, üslup, kapsam); denetim ve metin Claude.** **Durum:** uygulandı; kırmızı takım turu açık (İ-08).
 
+## K-065 · 2026-08-26 · **OKUR SÜRÜMÜNÜN WEB SAYFASI: artifact + depo `index.html` (GitHub Pages'e hazır)**
+
+**Bağlam:** Faik, v2 okur sürümünün "modern bir web sayfası" yapılmasını istedi.
+
+**Üretilen:** `13-olasilik-analizi-v2.md`'den türetilen tek dosyalık, tema-uyumlu (açık/koyu, üç-durum token deseni) web sayfası; içerik 12 bölüm + EK + kapanış. Merkez etkileşim: **önsel kaydıracı** — okur H6 önselini girer, dört kurala göre sonsalı görür (sonsal oran = önsel oran × 10^L; dört başabaş değeri sayfa matematiğiyle %50±0,4 olarak doğrulandı). Grafikler: dört-kural sayı doğrusu (kahraman) + küme katkıları (çift yönlü çubuk, doğrudan etiketli, araç ipuçlu). Renk çifti iki temada altı-kontrol doğrulayıcısından GEÇTİ (açık `#00836B`/`#9A6316` beyaz zeminde · koyu `#2A9A89`/`#C4863A` `#1B2124` zeminde). Tipografi: Fraunces (başlık) + Literata (gövde) + IBM Plex Mono (sayı/etiket). Sayfanın üst şeridi kırmızı-takım durumunu okura açıkça söyler.
+
+**Konumlar:** yayımlanan artifact `https://claude.ai/code/artifact/eb3f6c3f-cc5c-4fcf-be1a-b886e463f448` (etiket `v2-okur-surumu`) · depo kökü **`yayin/index.html`** (GitHub Pages girişi; `YAYIN-KILAVUZU.md`'ye Pages adımı eklendi) · kanonik kopya `raporlar/okur-surumu-v2.html`.
+
+**Durum bağı:** sayfa `13`'ün türetilmiş görünümüdür — `13` kırmızı takım turu görmeden sayfa da görmüş sayılmaz (İ-08); çelişkide kanonik olan `kalemler.py` + `13`'tür (K-020 ruhu).
+
+**Geri alma:** üç kopya silinir; kanonik modele dokunulmadı.
+
+**Karar veren: Faik (istek); tasarım ve uygulama Claude.** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1683,4 +1697,4 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
 | İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
 
-**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi).
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi). **K-065:** okur sürümünün web sayfası üretildi — artifact + `yayin/index.html` (GitHub Pages'e hazır) + `raporlar/okur-surumu-v2.html`.

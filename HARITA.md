@@ -19,7 +19,7 @@ Bu not arşivin dizinidir; bağlantılar standart göreli yollardır ve hem GitH
 2. [08-ÖN · Model durumu — tam kalem tablosu ve dört duyarlılık testi](dokumanlar/08-ON-model-durumu.md)
 3. [12 · Arşiv karar kaydı — K-001'den K-064'e bütün kararlar + açık iş listesi](dokumanlar/12-arsiv-karar-kaydi.md)
 
-Tek belgede hepsi: [Okur sürümü (v2) — 12 bölüm + eski çalışmanın (v1) denetimi](dokumanlar/13-olasilik-analizi-v2.md) *(🟥 kırmızı takım bekliyor)*
+Tek belgede hepsi: [Okur sürümü (v2) — 12 bölüm + eski çalışmanın (v1) denetimi](dokumanlar/13-olasilik-analizi-v2.md) *(🟥 kırmızı takım bekliyor)* · web görünümü: yayın kökündeki `index.html` (GitHub Pages girişi; K-065)
 
 ## 00 · Sözleşme ve yöntem
 

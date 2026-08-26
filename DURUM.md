@@ -58,6 +58,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | Dosya | Durum | Not |
 |---|---|---|
 | `raporlar/sentez-raporu.html` | 📊 | K-061 sayılarıyla; kanonik = `kalemler.py` + `08-10-sentez.md` |
+| `raporlar/okur-surumu-v2.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) — kaynak 13 🟥 olduğu sürece bu da 🟥 sayılır |
 | `raporlar/sayisal-yapi-raporu.html` | 📊 | 04 sayısal blok görünümü |
 | `sonuclar/*.json` (4) | 📊 | Sayısal aile betiklerinin donmuş çıktıları |
 
@@ -69,4 +70,4 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 
 ## v1.0 kapısı
 
-v1.0 şunlar kapanınca çıkar: 🟥 üç dosyanın kırmızı takım geçişi (İ-08) · katsayıya dayanan `[DOĞRULANMADI]` kalemlerinin doğrulanması ya da ilgili kalemlerin düşürülmesi (İ-17) · İ-64 bant-konvansiyonu kararı. Sürüm geçmişi Zenodo DOI ailesinde tutulur.
+v1.0 şunlar kapanınca çıkar: 🟥 dosyaların (11-EK · 11b · 11c · 13) kırmızı takım geçişi (İ-08) · katsayıya dayanan `[DOĞRULANMADI]` kalemlerinin doğrulanması ya da ilgili kalemlerin düşürülmesi (İ-17) · İ-64 bant-konvansiyonu kararı. Sürüm geçmişi Zenodo DOI ailesinde tutulur.
