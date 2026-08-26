@@ -17,7 +17,7 @@ Bu not arşivin dizinidir; bağlantılar standart göreli yollardır ve hem GitH
 
 1. [08/10 · Sentez — nihai hesap, model hükümleri, sınırlar, yanlışlayıcılar](dokumanlar/08-10-sentez.md)
 2. [08-ÖN · Model durumu — tam kalem tablosu ve dört duyarlılık testi](dokumanlar/08-ON-model-durumu.md)
-3. [12 · Arşiv karar kaydı — K-001'den K-071'e bütün kararlar + açık iş listesi](dokumanlar/12-arsiv-karar-kaydi.md)
+3. [12 · Arşiv karar kaydı — K-001'den K-072'ye bütün kararlar + açık iş listesi](dokumanlar/12-arsiv-karar-kaydi.md)
 
 Tek belgede hepsi: [Okur sürümü — çalışmanın 12 bölümlük anlatımı](dokumanlar/13-okur-surumu.md) · web görünümü: yayın kökündeki `index.html` (GitHub Pages girişi; K-065)
 
@@ -63,7 +63,7 @@ Tek belgede hepsi: [Okur sürümü — çalışmanın 12 bölümlük anlatımı]
 
 ## 12 · Kararlar, kaynakça, denetim
 
-- [Arşiv karar kaydı — 71 karar, gerekçeleriyle](dokumanlar/12-arsiv-karar-kaydi.md)
+- [Arşiv karar kaydı — 72 karar, gerekçeleriyle](dokumanlar/12-arsiv-karar-kaydi.md)
 - [Kaynakça + `[DOĞRULANMADI]` listesi](dokumanlar/12b-kaynakca-ve-dogrulanmamis-kaynaklar.md)
 - [Bağımsız denetim raporu (2026-08-26)](dokumanlar/12c-bagimsiz-denetim-2026-08-26.md)
 

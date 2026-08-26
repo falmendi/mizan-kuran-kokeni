@@ -12,9 +12,25 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **71 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **72 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
+
+---
+
+## BAŞLAMADAN · İKİ DAKİKALIK KODSUZ ÖZET
+
+*Aşağısı yer yer teknik dille konuşur: H1–H6 gibi model kodları, K-071 gibi defter kayıt numaraları, "önsel", "kalem" gibi terimler. Önce aynı şeyi herkesin diliyle söyleyelim; bütün terimler ve kodlar en sondaki **SÖZLÜK** bölümünde tek tek açıklanır.*
+
+**Soru.** Kur'an'ın kaynağı ne olabilir? Bu çalışma soruyu "insan mı yazdı, Tanrı mı gönderdi" diye iki şıkka indirmez; altı ayrı açıklamayı yan yana koyar: bilerek uydurdu · çağında kulaktan duyduklarını olağanüstü bir yetenekle yeniden işledi · Tevrat-İncil'den kopyaladı · sonradan bir topluluk derledi · samimi bir dinî deneyim yaşadı ve onu olağanüstü bir dille anlattı · Tanrı'dan geldi. (Metinde bunların kod adları H1'den H6'ya kadardır.)
+
+**Yöntem.** Altı grup tarihsel kanıt incelendi: metin nasıl korunmuş · dili nasıl · sayısal bir düzeni var mı · çağının diğer metinlerine ne kadar benziyor · Muhammed'in hayat şartları neye izin veriyordu · "bilimsel mucize" denilen ayetler ne diyor. Her kanıt için **iki kefeli** aynı soru soruldu: *"bu gözlem, Tanrısal kaynak varsayımında mı daha beklenir, insanî açıklamalarda mı?"* Cevaplar puana çevrilip toplandı. Test kuralları sonuç görülmeden önce yazıldı, her iddia kaynağının aslından okundu, her karar gerekçesiyle numaralı deftere işlendi.
+
+**Sonuç.** Kanıtlar bazı açıklamaları fiilen eledi: "kutsal kitaplardan kopyaladı" ve "sonradan topluca derlendi" verinin zayıflattığı açıklamalardır; "bilerek uydurdu" da zayıfladı. Ayakta iki açıklama kaldı: **çağının malzemesini olağanüstü bir yetenekle işleyen samimi bir insan** ile **Tanrısal kaynak**. Terazi toplamda ilkine doğru hafifçe eğiktir — kabaca **6'ya 1 ile 18'e 1 arası** — ama Tanrısal kaynak açıklamasını **elemez**.
+
+**Bu ne demek?** Kararı kanıt tek başına vermez; senin başlangıç kanaatinle birleşerek verir. Kanıtlara bakmadan önce "bu kitap Tanrı'dan" ihtimaline yüzde kaç veriyorsan — buna **önsel** denir — çalışmanın sayısı o kanaatin üzerine eklenir. Başlangıç ihtimalin kabaca %85'in üzerindeyse sonuç senin için yine Tanrısal kaynakta kalır; altındaysa doğal açıklamada kalır. Son söz hesabın değil, okuyucunun.
+
+**Bu ne demek değil?** "Kur'an uydurmadır" demek değil — uydurma modelleri tam da verinin zayıflattıklarıdır. "Vahiy kanıtlandı" da demek değil — vahyi ayırt edecek bir iz bulunamadı. Ve bu çalışma **Tanrı'nın varlığını ölçmez.**
 
 ---
 
@@ -37,7 +53,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 71 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 72 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -277,7 +293,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (71 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (72 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
 
 ---
 
@@ -306,7 +322,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 71 karar, düzeltmeleriyle |
+| Hata defteri | yok | 72 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---
@@ -320,3 +336,27 @@ Eldeki bütün veri tartıldığında ortaya çıkan tablo şudur: bu metin, kop
 Gerisi önseldir. Ve önsel, hesabın değil, **okuyucunun** hakkıdır.
 
 *(Bu belgeyi çürütmenin yolları Bölüm 10'da ilan edilmiştir. Bir tanesini tetikleyen okur, en değerli katkıyı yapmış olur.)*
+
+---
+
+## SÖZLÜK — bu belgedeki terimler ve kodlar
+
+| Terim / kod | Herkesin diliyle |
+|---|---|
+| **önsel** | Kanıtlara bakmadan *önceki* başlangıç kanaatin; "bu kitap Tanrı'dan" ihtimaline peşin verdiğin yüzde. (İstatistikte "prior".) |
+| **aşkın kaynak** | Doğanın ve insanın ötesinden gelen kaynak; bu çalışmada "Tanrısal kaynak / vahiy" demektir (model H6). |
+| **H1…H6** | Altı açıklama modelinin kod adları: **H1** bilinçli uydurma · **H2** çağın malzemesinden sözlü sentez · **H3** Tevrat-İncil'den doğrudan derleme · **H4** kolektif üretim + geç redaksiyon · **H5** olağanüstü kompozisyon + samimi öznel deneyim · **H6** aşkın kaynak (vahiy). |
+| **kanıt kalemi** | Puanlanan tek tek kanıt maddesi; bu çalışmada 34 tane. |
+| **kanıt kümesi** | Kalemlerin altı ana başlığı: korunmuşluk · dil · sayısal yapı · paralellikler · imkânlar · bilimsel temalar. |
+| **L (log oran)** | Kanıt gücünü 10'un katları olarak yazan puan: −1 = "doğal açıklama lehine 10 kat", +1 = tersi. Buradaki toplam −0.760 ile −1.250 arası, yani 6:1–18:1. |
+| **başabaş önseli** | Kanıt eklendikten sonra iki tarafın 50-50'ye geldiği başlangıç ihtimali. Burada %85,2–%94,7: başlangıçta bundan fazlasını veren okuyucuda sonuç Tanrısal kaynakta kalır. |
+| **ön-kayıt** | Bir testin kurallarının, sonuç görülmeden **önce** yazılıp kilitlenmesi — sonucu beğenmeyince kuralı değiştirmeyi imkânsız kılar. |
+| **künye** | Bir kaynağın kimlik satırı (yazar, eser, sayfa). `[DOĞRULANMADI]` = henüz aslından okunamamış künye. |
+| **K-numarası** | Karar defterinin kayıt numarası (K-001…K-072): hangi karar, neden, ne zaman. |
+| **İ-numarası** | Açık iş listesinin numarası: henüz yapılmamış işler ve eksikler. |
+| **kırmızı takım** | Metni bilerek düşman gözüyle okuyup zayıf noktalarını arayan kontrol turu. |
+| **yanlışlayıcı** | "Şu bulunursa bu sonuç çöker" diye peşinen ilan edilen somut bulgu. |
+| **Monte Carlo** | Puanlara binlerce kez rastgele sarsıntı verip sonucun işaretinin ne sıklıkla döndüğüne bakan dayanıklılık testi (burada ≈%2). |
+| **anlam kilidi** | Bir ayete modern bilimsel anlam vermeden önce, kelimenin 7. yüzyıldaki anlamını en eski sözlük ve tefsirlerle sabitleme kuralı. |
+| **Geç Antik Çağ** | Kabaca MS 250–750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem. |
+
