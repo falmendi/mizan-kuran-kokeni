@@ -296,7 +296,7 @@ Bu **iki yönlü keser** ve dürüstçe kaydedilmeli:
 - **Shoemaker/Dye lehine:** Mısır'a kaçış su geleneğinin Kathisma'nın kendi doğum-dinlenme geleneğiyle karışması, **~570'te sitede zaten oluyordu.** Yani mekân, iki geleneğin çekim merkezi hâline gelmişti.
 - **Aleyhine:** bu bir *hacının karıştırması*dır, sitenin *litürjisi* değil. Litürjik kaynaklar (Ermeni Lectionary, Gürcü Takvimi) bu füzyonu kaydetmiyor.
 
-**(c) Gürcü tanıkları 8. yy'a kadar ekleme taşıyor.** Bu, Dye'ın "gözde delili" olan **Tbilisi A-144'teki Yeremya Kıraati** için doğrudan bir metodolojik sorundur: **Gürcüce Kathisma malzemesindeki herhangi bir kalem otomatik olarak Kur'an-öncesi değildir.** Tbilisi A-144'ün ve içindeki Yeremya kıraatinin kendi tarihlemesini **doğrulayamadım** — `[DOĞRULANMADI]`, aşağıya bkz.
+**(c) Gürcü tanıkları 8. yy'a kadar ekleme taşıyor.** Bu, Dye'ın "gözde delili" olan **Tbilisi A-144'teki Yeremya Kıraati** için doğrudan bir metodolojik sorundur: **Gürcüce Kathisma malzemesindeki herhangi bir kalem otomatik olarak Kur'an-öncesi değildir.** Tbilisi A-144'ün ve içindeki Yeremya kıraatinin kendi tarihlemesini **doğrulayamadım** — `[DOĞRULANMADI]`, aşağıya bkz. *(Güncelleme K-071: kapandı — Dye'ın kendi metninden [Hypertextuality, s. 12 + dn. 51-52]: yazma **10. yy** Mravalt'avi tanığı; kıraatin tarihi Dye'ın hükmüyle "most probably from the first decades of the 7th century"; van Esbroeck 1972 edisyon, 1975 katalog. Metodolojik uyarı doğrulandı: tanık geç, kompozisyon tarihi olasılık hükmü.)*
 
 ## C3 · Litürji Hicaz'a ulaştı mı? — **hayır, ve bu Shoemaker'ın kendi kabulüdür**
 
@@ -345,7 +345,7 @@ Bu soruya en net cevabı **karşı tarafın kendisi** veriyor. Shoemaker, *Creat
 5. **Tesei 2023'e yayımlanmış hakemli itiraz.** Bulunamadı — ama **atıf veritabanlarına (Semantic Scholar, OpenAlex) kota nedeniyle erişemedim.** Bu, "itiraz yok" demek değildir.
 6. **Travis Zadeh'in Zülkarneyn/Neṣḥānā tarihlemesine dair konumu.** *Mapping Frontiers Across Medieval Islam* (2011) okunmadı; Tesei'ye ya da van Bladel'e itirazına dair bir iz bulunamadı. Görevde adı geçen dört itirazcıdan **yalnızca Zadeh'in konumu tespit edilemedi.**
 7. **Muriel Debié'nin Tesei'ye açık bir cevabı olup olmadığı.**
-8. **Tbilisi A-144'ün ve içindeki Yeremya Kıraati'nin tarihi.** Dye'ın "gözde delili"nin kendi tarihlemesi. Dorival'in "Maryam" bölümünün tam künyesi bulunamadı (Sinai, Blidstein aracılığıyla **yayın öncesi taslağa** eriştiğini söylüyor — yani makale Sinai yazarken henüz çıkmamıştı). **Bu, Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktasıdır.**
+8. ~~**Tbilisi A-144'ün ve içindeki Yeremya Kıraati'nin tarihi.**~~ → **KAPANDI (K-071):** Dye'ın kendi metninden — yazma **10. yy**, kıraat "most probably" erken 7. yy (Dye'ın olasılık hükmü); van Esbroeck 1972/1975. Yanlışlayıcı ("7. yy sonrası → tamamen eler") **tetiklenmedi**; kova 2 yerinde. *(Dorival'in "Maryam" bölümünün künyesi hâlâ açık — Sinai yayın öncesi taslağa erişmişti.)*
 9. **Corpus Coranicum'un Q 18:86 varyant kaydı.** Sayfa JavaScript gerektirdiği için erişilemedi. Hangi kurrânın hangi okumayı verdiği ve resm delili **doğrulanmadı.**
 10. **Neṣḥānā'nın Budge'daki beş yazmasının şahmarkları.** Tesei "en eskisi British Library'de, 18. yy başı" diyor; şahmark (muhtemelen BL Add. 25875) vermiyor. Grokipedia'nın verdiği liste (A = BM Add. 25875, 1708-09; B = AOS 1844; C = DMG 1851; D, E = 1886) **Tesei'nin tarih ve sayı bilgisiyle uyumlu ama bağımsız olarak doğrulanmadı** — grokipedia yapay zekâ üretimi bir kaynaktır, tek başına kullanılmamalı.
 11. **Mīmrō'nun (Alexanderlied) en eski yazmasının 9. yy olduğu** — Wikipedia'dan; şahmark görmedim.
@@ -424,7 +424,7 @@ Dye'ın 4. seçeneğinin (**fetih sonrası / Muhammed'den bağımsız redaksiyon
 ## Öncelikli açık iş — güncellenmiş sıra
 
 1. **Tesei 2025'in gövde metni** (8 sayfa; *RSO* XCVIII/4: 43-50). Kısa ve doğrudan; en yüksek getiri/maliyet oranı.
-2. **Tbilisi A-144 / Yeremya Kıraati'nin tarihlemesi** — Dorival'in "Maryam" bölümü üzerinden. Kathisma kaleminin **en test edilebilir ve hâlâ test edilmemiş** noktası.
+2. ~~**Tbilisi A-144 / Yeremya Kıraati'nin tarihlemesi**~~ → **KAPANDI (K-071)** — Dye'ın kendi metninden (yukarıda). Dorival "Maryam" künyesi ayrıca izlenebilir (yayımlandıysa).
 3. **Debié 2024, 3. Bölüm** (200+ sayfa, üç metnin tarihlemesi) — Tesei'ye bağımsız destek mi, ondan türev mi?
 4. **Dye 2023**, "The Qurʾanic Mary and the Chronology of the Qurʾān," 159-201 — Sinai'nin hedef aldığı en güncel formülasyon; bizde hiç yok.
 5. Corpus Coranicum Q 18:86 varyant kaydı (JavaScript'li erişim gerekiyor).

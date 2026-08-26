@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **70 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **71 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
@@ -37,7 +37,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 70 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 71 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -237,7 +237,7 @@ Terazide bu bölüm, "dönemin ortak yanlışı" ilkesi gereği doğal model leh
 
 **Bu sonucu ne çürütür?** (Peşinen ilan edilmiş yanlışlayıcılar:) Bir paralellikte gerçek **ortak hata** bulunması (H3'ü diriltir, işareti çevirebilir) · Q 19:1-63'ün **640 öncesi** bir yazmada çıkması · klasik tefsirde kilitlenmiş, **dönemde karşılığı olmayan, modern bilgiyle örtüşen** bir anlam · sansürsüz erken epigrafide **anlam düzeyinde** yinelenen ayrılık · ön-kayıtlı sayısal testte kontrol korpuslarında çıkmayan bir yapı.
 
-**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **31 tam + 2 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
+**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **21 tam + 4 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
 
 → *Arşiv: 08-10-sentez · sentez_hesap.py (yeniden üretim: tek komut) · 12c bağımsız denetim*
 
@@ -263,7 +263,7 @@ Sonuç iki yönlü ve öğretici:
 
 ## 12 · KAYNAKLAR VE DOĞRULAMA DİSİPLİNİ
 
-Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 123'ü açık; bunların **31 tam + 2 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir.
+Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 115'i açık; bunların **21 tam + 4 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir. (Dosyaların "en kritik" ilan ettiği üç künye — Galen'in cümlesi, Taberî'deki kıraat varyantı, A-144'ün tarihi — birincil kaynaklardan doğrulandı ve kapandı.)
 
 Popüler kaynakçalar bu disiplinle triyaja sokulduğunda üçe ayrılır:
 
@@ -277,7 +277,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (70 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (71 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
 
 ---
 
@@ -306,7 +306,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 70 karar, düzeltmeleriyle |
+| Hata defteri | yok | 71 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---

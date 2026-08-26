@@ -120,7 +120,7 @@ frontmatter-karari: K-063
 - **Ebers Papirüsü (~MÖ 1550)** · `11d` · Kalp-merkezli damar sistemi.
 - **Filon (Philon), *De opificio mundi* 16, 17, 19, 24** (Yonge çevirisi; `11d`'de künye düzeltmesi: mimar analojisi §§17-20, `νοητὸς κόσμος = λόγος θεοῦ` §§24-25, "*Opif.* 16-25" olarak künyelenmesi önerilir) · `11c`, `11d` · İbr 11:3'ün Platoncu arka planı; Yahudi-Helenistik köprü.
 - **Galenos, *De Semine*** · `09` · Dört evreli embriyo şeması (Musallam 1983: 54 aracılığıyla).
-- **Galenos, *De Lacy* CMG V 3,1 (1992), ss. 92-103** · `09`, `08/10` · "Kemik etten önce" cümlesi. `[DOĞRULANMADI — temin edilemedi]`
+- **Galenos, *De Lacy* CMG V 3,1 (1992), ss. 92-103** · `09`, `08/10` · "Kemik etten önce" cümlesi. **DOĞRULANDI (K-071)** — cmg.bbaw.de sayfa görüntülerinden birincil okuma: dört dönem *De sem.* I 9,2-10 (ss. 93+95); *"thus it caused flesh to grow on and around all the bones"* **I 10,13 (s. 101)**; ek I 10,16 (s. 103). Bölüm ataması I.9→I.10 düzeltildi.
 - **Geminos, *Isagoge* (*Phainomena'ya Giriş*)** (Evans & Berggren aracılığıyla) · `11d` · MÖ 1. yy giriş düzeyi astronomi ders kitabı.
 - **Gürcü Takvimi / Lectionary'si** (ed. Garitte 1958: 301-302; ayrıca Abel 1924, Capelle 1943, Garitte 1958: 23-27, Wilkinson 1977: 214-215) · `11e` · Kathisma bayramı; 8. yy'a kadar ekleme taşıdığı kaydı.
 - **Herodotos, *Historiai* II.104** · `11d` · Sünnetin Mısır'dan öğrenildiğine dair doğrudan iletim beyanı.
@@ -264,7 +264,7 @@ frontmatter-karari: K-063
 - **Kurtubî** · `00b`(*), `09` · 22:5 `ʿalaqa`; 21:33 `falak` = Batlamyus'un dokuz feleği; 86:11 `recʿ`; 18:86'da Kaʿb ve Kaffâl nakilleri; 41:11 `dukhān` = "suyun nefesi". **[künye eksik]**
 - **Mukātil (Muqātil)** · `03b`, `06/07` · Q 16:103 informant isimleri; Zeyneb kıssasını Davud–Bat-Şeva'ya bağlaması.
 - **Nazzâm** · `04b` · *Sarfe* savunucusu. **[künye eksik]**
-- **Râzî (ö. 606/1210), *Mefâtîhu'l-Gayb*** · `00b`(*), `04b`, `06/07`, `09`, `11` · 7:157 *ümmî*; 23:14 `ʿalaqa`; 86:7'de "mülhidlerin itirazı" ve ansefalo-miyelojenik cevap; 21:30 `ratq/fatq`.
+- **Râzî (ö. 606/1210), *Mefâtîhu'l-Gayb*** · `00b`(*), `04b`, `06/07`, `09`, `11` · 7:157 *ümmî*; 23:14 `ʿalaqa`; 86:7'de "mülhidlerin itirazı" ve ansefalo-miyelojenik cevap; 21:30 `ratq/fatq`; **21:32-34 tam metin okundu (K-071; tafsir.app slug `alrazi`)** — rasat/felsefe/hey'e atıfları birincil.
 - **Şerîf el-Murtazâ** · `04b`, `06/07` · *Sarfe*'yi münhasıran savunuyor; 80:1'de kaşlarını çatanın Benî Ümeyye mensubu olduğu görüşü. **[künye eksik]**
 - **Tabâtabâî** · `06/07` · 80:1 fail tartışması. **[künye eksik]**
 - **Taberî (ö. 310/923), *Câmiʿu'l-Beyân*** · `00b`(*), `06/07`, `09`, `11` · 2:78 *ümmî*; 23:14 · 96:2 · 75:38 `ʿalaqa`; 86:7 `tarāʾib`; 21:30 yağmur-bitki tercihi; 55:19-20 göğün denizi; 18:86 Kaʿb nakli; 78:7 dağlar.
@@ -575,7 +575,7 @@ frontmatter-karari: K-063
 
 - **WikiIslam** `[POLEMİK]` · `03` · Karga/PRE paralelliğinin yön sorununu kendisi de kabul ediyor.
 - **Zwemer (1921)** `[POLEMİK]` · `06/07` · *Ümmî* = "gentile". **[künye eksik — eser adı yok]**
-- **Adı verilmeyen polemik site** · `09` · Galenos'un "kemik etten önce" cümlesinin okunduğu tek kaynak — `[DOĞRULANMADI]`.
+- **Adı verilmeyen polemik site** · `09` · Galenos'un "kemik etten önce" cümlesinin okunduğu tek kaynak — **K-071: alıntı birincil metinle doğrulandı** (*De sem.* I 10,13); site artık yük taşımıyor.
 - **Karşı-literatür** `[polemik]` · `00b` · Bilimsel iddia literatürüne karşı kanat, başlangıç listesinde. **[künye eksik]**
 
 ### 5.3 · Kaynak politikasına aykırı olduğu için elenenler
@@ -642,7 +642,7 @@ frontmatter-karari: K-063
 | 26 | Wikipedia'nın Âzar maddesi | Kaynak politikasına aykırı; kontrol edildi, **hiçbir etimolojik türetme içermiyor** | Kalem askıya alındı (K-015) | SAHTE/YANLIŞ dayanak |
 | 27 | Dye'ın kendi metni (*LCdH* I: 733-846) | Okunmadı; konum yalnız Sinai'nin aktarımıyla biliniyordu | **Evet** — Dye kalemi | **KAPANDI** (`03EK`) |
 | 28 | Tesei 2025, "A Minimalist Answer" | Erişilemedi | **Evet** — D9 kalemi (`11e`'ye göre D9 **yanlış** ve silinmeli) | AÇIK (gövde metni) |
-| 29 | Q 18:86 kıraat varyantı (`ḥamiʾa`/`ḥāmiya`) hakkında hakemli tartışma | Bulunamadı — "argümanın en test edilebilir ve en az test edilmiş noktası" | **Evet** — Zülkarneyn kalemi | AÇIK |
+| 29 | Q 18:86 kıraat varyantı (`ḥamiʾa`/`ḥāmiya`) hakkında hakemli tartışma | Bulunamadı — "argümanın en test edilebilir ve en az test edilmiş noktası" | **Evet** — Zülkarneyn kalemi | **KAPANDI (K-071)** — Taberî 18:86 tam metni: Medine/Basra *ḥamiʾe* ↔ Kûfe *ḥāmiye*; Kaʿb "kara balçık" ×2 isnad; Taberî'nin tercihi ikisi birden |
 | 30 | Neṣḥānā'nın en eski yazmasının (1708) kelime düzeyi argümanlarına etkisi | Literatürde işlenmemiş | **Evet** — Zülkarneyn kalemi | **BÜYÜK ÖLÇÜDE KAPANDI** (`11e`: Zuqnin Vekayinamesi, Vat. Syr. 162, MS 775-776) |
 | 31 | Almanca/Fransızca literatür taraması (E maddesi) | Yapılmamıştı | **Evet** — Gilliot (−0.15) ve Gobillot kalemleri buradan çıktı | **KAPANDI** (`03b`) |
 
@@ -700,8 +700,8 @@ frontmatter-karari: K-063
 | 59 | Kermani, *Gott ist schön* | Doğrudan erişilemedi; Stewart'ın tanıtımı üzerinden | Yok — karşı-modelin en güçlü hâli | AÇIK |
 | 60 | Jeffery'nin madde sayısı (318) | Yalnız Kerr'in beyanı | Yok | AÇIK |
 | 61 | Mingana'nın yüzde dağılımı | Doğrulanamadı — **"kullanılmamalı"** | Yok | AÇIK |
-| 62 | Kur'an'ın kelime sayısı (Kerr: "3.000-7.000") | Standart bir sayı yok | **Evet** — ödünç kelime oranı %6-10 gibi geniş aralıkta | AÇIK |
-| 63 | `arbml/ashaar` korpusunun dönem etiketleri | Kaynakta verilmiş, **bağımsız doğrulanmadı** | **Evet** — stilometri kontrol korpusu (C/D karşılaştırması) | AÇIK |
+| 62 | Kur'an'ın kelime sayısı (Kerr: "3.000-7.000") | Standart bir sayı yok | **Evet** — ödünç kelime oranı %6-10 gibi geniş aralıkta | **KAPANDI (K-071)** — QAC/Dukes konvansiyonuyla 77.430; sayı imlâ/tanım bağımlı, konvansiyon notuyla |
+| 63 | `arbml/ashaar` korpusunun dönem etiketleri | Kaynakta verilmiş, **bağımsız doğrulanmadı** | **Evet** — stilometri kontrol korpusu (C/D karşılaştırması) | **KAPANDI (K-071, kalıcı çekinceyle)** — HF kartı: kaynak aldiwan.net, 14 etiket, doğrulama beyanı yok |
 
 ## B.10 · `06-07-biyografik-imkanlar.md` — I · açık uçlar
 
@@ -709,7 +709,7 @@ frontmatter-karari: K-063
 |---|---|---|---|---|
 | 64 | Watt, *Muhammad: Prophet and Statesman*, s. 237-240 | Okunmadı | **Evet** — C.1'deki "Watt saf H5 savunucusu değil" düzeltmesi buna bağlı | AÇIK |
 | 65 | "Creative imagination" kavramının ontolojik statüsü | Belirlenmedi | **Evet** — belirlenmeden Watt'tan H5'e destek çıkarılamaz | AÇIK |
-| 66 | *Kitâbü'l-Ayn*'ın `ummī` maddesi | Elde edilemedi | **Evet** — "dogmalaşmanın tarihlendirilmesi için **en yüksek değerli tek veri noktası**"; ümmî kalemi 0.00 | AÇIK |
+| 66 | *Kitâbü'l-Ayn*'ın `ummī` maddesi | Elde edilemedi | **Evet** — "dogmalaşmanın tarihlendirilmesi için **en yüksek değerli tek veri noktası**"; ümmî kalemi 0.00 | **KISMEN (K-071)** — dijital nüshada `أمم` maddesi okundu: **`ummī` tanımı yok**; en erken tanımlar Zeccâc/İbn Sîde hattında; tenkitli neşir teyidi insan-adımı |
 | 67 | "17 okuryazar Kureyşli" rakamı | Birincil kaynaktan doğrulanmadı; hem apolojetik hem polemik literatürde dolaşıyor | Yok | AÇIK |
 | 68 | Muallakaların beyit sayıları | Hiçbir güvenilir kaynaktan alınamadı | **Evet** — kapasite argümanının niceliksel tarafı (Međedović kalemi −0.35) | AÇIK |
 | 69 | Aleyhte/lehte pasaj sayımı | **Yapılmadı** | **Evet** — H maddesindeki yanlışlama koşulu; "uygun vahiy" kalemi −0.25 | AÇIK |
@@ -719,11 +719,11 @@ frontmatter-karari: K-063
 
 | # | Ne doğrulanamadı | Neden | Katsayı bağı | Durum |
 |---|---|---|---|---|
-| 71 | Galenos'un "kemik etten önce" cümlesi — *De Lacy* CMG V 3,1 (1992), ss. 92-103 | Yalnız `[polemik]` bir siteden okundu; edisyon temin edilemedi | **Evet** — embriyoloji kalemi **−0.30**; dosyanın kendi ifadesiyle **"en kritik tek noktası"**. *(Musallam'ın dört-dönem özeti bundan bağımsız ve sağlam.)* | AÇIK |
+| 71 | Galenos'un "kemik etten önce" cümlesi — *De Lacy* CMG V 3,1 (1992), ss. 92-103 | Yalnız `[polemik]` bir siteden okundu; edisyon temin edilemedi | **Evet** — embriyoloji kalemi **−0.30**; dosyanın kendi ifadesiyle **"en kritik tek noktası"**. *(Musallam'ın dört-dönem özeti bundan bağımsız ve sağlam.)* | **KAPANDI (K-071)** — birincil okuma: dört dönem I 9,2-10 (ss. 93+95) + *"flesh… on and around all the bones"* I 10,13 (s. 101); bölüm I.9→I.10 düzeltildi |
 | 72 | İbn Sînâ, *Kânûn* c. 2 s. 558 | Arapça metin okunmadı | **Evet** — Musallam'ın "Arap bilimi Galenik evreleri Kur'ânî terimlerle adlandırdı" tezinin **tek doğrudan dayanağı** | AÇIK |
 | 73 | Zemahşerî'nin 86:7 "kemik ve sinir erkekten" kaydının isnadı | Rivayet mi aktarım mı belirsiz | Dolaylı — Talmud paralelinin gücü | AÇIK |
 | 74 | İbn Mes'ûd kıraatindeki `ʿaẓman wa-ʿaṣaban`'ın tarikleri; şâzz mı | Kıraat literatüründe kontrol edilmedi | Dolaylı | AÇIK |
-| 75 | `و ت د` sözlük maddesi | **Veritabanı hatası** — alınamadı | **Evet** — 78:7 izostazi iddiasının **tek olası dilsel dayanağı test edilemedi** | AÇIK |
+| 75 | `و ت د` sözlük maddesi | **Veritabanı hatası** — alınamadı | **Evet** — 78:7 izostazi iddiasının **tek olası dilsel dayanağı test edilemedi** | **KAPANDI (K-071, negatif bulgu)** — tüm sözlük hattı okundu: kazık/tesbit; Zemahşerî "evtâdü'l-arz"ı **mecaz** başlığında verir; derinlik/kök anlamı yok |
 | 76 | `mūsiʿūn` için **pozitif** gramer hükmü | Sîbeveyhi/Ferrâ/Zeccâc'da aranmadı; tespit yalnız **yokluk delili** | **Evet** — 51:47 Kova C ataması | AÇIK |
 | 77 | Karşılaştırmalı kontrol (protokolün başka metinlere uygulanması) | Yapılmamıştı | **Evet** — `L₀₉`'un savunulabilirliği | **KAPANDI** (2026-08-25; `11`, `11EK`, `11b`, `11c`, `11d`) |
 
@@ -731,9 +731,9 @@ frontmatter-karari: K-063
 
 | # | Ne doğrulanamadı | Neden | Katsayı bağı | Durum |
 |---|---|---|---|---|
-| 78 | Râzî denetimi — kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | Yapılmadı (İ-06) | **Evet** — "09'un kilit adımını doğrudan sınar"; kozmoloji kalemi −0.30 | AÇIK |
+| 78 | Râzî denetimi — kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | Yapılmadı (İ-06) | **Evet** — "09'un kilit adımını doğrudan sınar"; kozmoloji kalemi −0.30 | **KAPANDI (K-071; cevap EVET)** — 21:32-34 tam metin: "rasatlarla sabit", ×2 "felâsife ve ashâb-ı hey'e", İbn Sînâ adıyla; karşı yön: "göklerin sıfatları ancak haberle bilinir" |
 | 79 | Anaksimandros'un desteksiz yer fikrinin 7. yy Hicaz'ına Süryanice bir aracıyla ulaştığı | Belgelenemedi (*Placita*'nın Arapçası 9. yy, Kustâ b. Lûkâ) | **Evet** — bu tema için (b) hükmü **BELİRSİZ** bırakıldı | AÇIK |
-| 80 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) | Protokole **hiç sokulmadı** (İ-07) | **Evet** — `L₀₉` eksik | AÇIK |
+| 80 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) | Protokole **hiç sokulmadı** (İ-07) | **Evet** — `L₀₉` eksik | **KISMEN (K-071)** — ilk koşum: Taberî+Kurtubî+Beğavî-atfen+sözlük; GEÇİCİ ön-kilit (iki kavil de dönem-içi; İbn Abbâs: direkler Kaf dağında); katsayı etkisi SIFIR (mevcut kozmoloji kalemi kapsar) |
 | 81 | Her kalem için belirsizlik bandı ön-kaydı | Post-hoc yapıldı (K-011) | **Evet** — 26 kalemin bandı | KISMEN KAPANDI (`08ÖN`, İ-05) — ama **post-hoc kusuru duruyor** |
 | 82 | Kırmızı takım geçişi (`11EK`, `11b`, `11c`) | Yapılmadı (İ-08) | **Evet (dolaylı)** — üç dosya **yayına hazır sayılmaz** | AÇIK |
 | 83 | Mezmur 104:5'in Galileo davasında kullanıldığı | 1616 nitelendiriciler raporu, Index kararnamesi, Bellarmine sertifikası ve *Christina'ya Mektup*'ta **geçmiyor**; ismen anılan tek pasaj Vaiz 1:5 | Yok — negatif bulgu olarak kaydedildi | AÇIK (negatif bulgu) |
@@ -812,8 +812,8 @@ frontmatter-karari: K-063
 | 130 | Tesei 2023'e yayımlanmış hakemli itiraz | Bulunamadı — **Semantic Scholar ve OpenAlex atıf API'leri kota nedeniyle çalışmadı**; "bu yokluk kanıtı değil" | **Evet** — yön testinin sağlamlığı | AÇIK |
 | 131 | Travis Zadeh'in Zülkarneyn/Neṣḥānā tarihlemesine dair konumu | *Mapping Frontiers* okunmadı; itirazına dair iz bulunamadı — dört itirazcıdan **yalnız Zadeh** tespit edilemedi | Dolaylı | AÇIK |
 | 132 | Debié'nin Tesei'ye açık bir cevabı olup olmadığı | Bilinmiyor; BMCR incelemesi Tesei'den hiç söz etmiyor | Dolaylı — "bağımsız yakınsama" denemiyor | AÇIK |
-| 133 | Tbilisi A-144'ün ve içindeki Yeremya Kıraati'nin **tarihi**; Dorival'in "Maryam" bölümünün künyesi | Bulunamadı (Sinai yayın öncesi taslağa erişmiş) | **Evet** — Kathisma kalemi −0.05; **"Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktası"** | AÇIK |
-| 134 | Corpus Coranicum'un Q 18:86 varyant kaydı | Sayfa **JavaScript gerektirdiği için erişilemedi** | **Evet** — Zülkarneyn kalemi | AÇIK |
+| 133 | Tbilisi A-144'ün ve içindeki Yeremya Kıraati'nin **tarihi**; Dorival'in "Maryam" bölümünün künyesi | Bulunamadı (Sinai yayın öncesi taslağa erişmiş) | **Evet** — Kathisma kalemi −0.05; **"Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktası"** | **KAPANDI (K-071)** — Dye'ın kendi metni (Hypertextuality s. 12, dn. 51-52): yazma **10. yy** (Mravalt'avi tanığı); kıraat tarihi Dye'ın hükmüyle *"most probably first decades of the 7th c."*; van Esbroeck 1972/1975. Yanlışlayıcı tetiklenmedi; kova 2 kalır. *(Dorival künyesi hâlâ açık — yayın öncesiydi.)* |
+| 134 | Corpus Coranicum'un Q 18:86 varyant kaydı | Sayfa **JavaScript gerektirdiği için erişilemedi** | **Evet** — Zülkarneyn kalemi | **KAPANDI (K-071, #29 üzerinden)** — varyant Taberî 18:86 birincil tanıklığıyla belgelendi; CC kaydına ayrıca gerek kalmadı |
 | 135 | Neṣḥānā'nın Budge'daki beş yazmasının şahmarkları | Tesei vermiyor; Grokipedia listesi **yapay zekâ üretimi**, bağımsız doğrulanmadı | Dolaylı | AÇIK |
 | 136 | Mīmrō'nun (Alexanderlied) en eski yazmasının 9. yy olduğu | Wikipedia'dan; şahmark görülmedi | Dolaylı | AÇIK |
 | 137 | Avner, IAA Reports 69'un 2-9. bölümleri | Okunmadı; 11. bölümün özetine dayanıldı | Dolaylı — Kathisma yön testi | AÇIK |
@@ -835,12 +835,12 @@ frontmatter-karari: K-063
 | | Sayı |
 |---|---|
 | **Toplam numaralı kalem** | **142** (+1 numarasız düzeltme: biblehub.com) |
-| **Hâlâ AÇIK** | **126** → **125** → **123** *(K-068/K-069: #82 ve #69 kapandı — 2026-08-26 eksik-kapatma turu)* |
-| **Sonradan KAPANDI** | **13 → 14 → 16 numaralı kalem** (+#82 K-068 kırmızı takım · +#69 K-069 pasaj sayımı) |
-| **KISMEN kapandı** | **3** (#81 bant ön-kaydı · #138 Dye-2023 ayağı, K-047 · **#115 Soranos künyesi — kitap.bölüm akademik teyit, K-070**) |
+| **Hâlâ AÇIK** | **126** → **125** → **123** → **115** *(K-068/K-069: #82/#69 · **K-071: #29, #134, #62, #63, #71, #75, #78, #133** — 2026-08-26)* |
+| **Sonradan KAPANDI** | **13 → 14 → 16 → 24 numaralı kalem** (+#82 K-068 · +#69 K-069 · **+8 K-071: #29/#134 · #62 · #63 · #71 · #75 · #78 · #133**) |
+| **KISMEN kapandı** | **5** (#81 bant ön-kaydı · #138 Dye-2023 ayağı, K-047 · #115 Soranos künyesi, K-070 · **#66 Ayn `ummī` — dijital nüshada madde yok, K-071** · **#80 Q 13:2 — GEÇİCİ ön-kilit, K-071**) |
 | **Kaynağın kendisi SAHTE/YANLIŞ çıktı → çözüldü** | **2** (#84 Calvin/Mez 93 alıntısı · #26 Wikipedia'nın Âzar maddesi) |
 | Kullanım yasağı konmuş kalem | **3** (#120 Theophrastos su döngüsü · #125 Pythagorasçı küresellik · #61 Mingana yüzde dağılımı) |
-| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** → **31 tam + 2 kısmen** *(K-070, 2026-08-26: #82/#69 kapandı, #115 kısmen; #71/#64/#66'ya erişim yolları kayıtlı)* |
+| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** → **31 tam + 2 kısmen** → **21 tam + 4 kısmen** *(K-071, 2026-08-26: 8 numaralı kalem kapandı; #66/#80 kısmene indi; "en kritik" üçlü kapandı)* |
 
 ### Kapanan kalemler (13)
 
@@ -861,21 +861,30 @@ frontmatter-karari: K-063
 | **9** | **Little 2025 Part 1 gövdesi** | **K-050** — tam metin birinci elden (`01d`) |
 | **82** | **Kırmızı takım geçişi (`11EK`/`11b`/`11c`)** | **K-068** — dört dosya geçti (13 dahil) |
 | **69** | **Aleyhte/lehte pasaj sayımı** | **K-069** — `06-07` §H.1; koşul tetiklenmedi |
+| **29 · 134** | **Q 18:86 kıraat varyantı (iki dosyada)** | **K-071** — Taberî 18:86 tam metin (tafsir.app); Medine/Basra *ḥamiʾe* ↔ Kûfe *ḥāmiye*; Taberî'nin tercihi ikisi birden |
+| **62** | **Kur'an'ın kelime sayısı** | **K-071** — QAC/Dukes 77.430 (konvansiyon notuyla) |
+| **63** | **`ashaar` dönem etiketleri** | **K-071** — HF kartı: aldiwan.net, 14 etiket, doğrulama beyanı yok (kalıcı çekince) |
+| **71** | **Galenos "kemik önce, et üzerine/çevresine"** | **K-071** — CMG V 3,1 birincil: dört dönem I 9,2-10 + *"flesh… on and around all the bones"* I 10,13 (s. 101) |
+| **75** | **`و ت د` sözlük maddesi** | **K-071** — tüm sözlük hattı: kazık/tesbit; Zemahşerî "evtâd"ı mecaz başlığında; derinlik anlamı yok |
+| **78** | **Râzî denetimi (İ-06)** | **K-071** — 21:32-34 tam metin: rasat + "felâsife ve ashâb-ı hey'e" ×2 + İbn Sînâ adıyla; cevap EVET |
+| **133** | **Tbilisi A-144'ün tarihi** | **K-071** — Dye, Hypertextuality s. 12: yazma 10. yy; kıraat "most probably" erken 7. yy; van Esbroeck 1972/1975 |
 
 > **Arşiv K-018'de dört kalemin kapandığını kaydediyor** (Firestone · Gilliot · Gobillot · Ṣanʿāʾ 1). Bu derleme, proje boyunca **toplam on üç kalemin** (on iki ayrı meselenin) kapandığını gösteriyor; K-018'in dördü bunların sonuncusu ve tek turda kapanan en büyük grup.
 
-### Katsayıya doğrudan dayanan **AÇIK** kalemler *(K-070 sonrası: 31 tam + 2 kısmen)*
+### Katsayıya doğrudan dayanan **AÇIK** kalemler *(K-071 sonrası: 21 tam + 4 kısmen)*
 
-`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `29`/`134` **Q 18:86 kıraat varyantı** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · `62` Kur'an'ın kelime sayısı · `63` `ashaar` dönem etiketleri · `64` Watt 237-240 *(K-070: archive.org'da ödünç alınabilir — `muhammadprophets00watt`; insan-adımı)* · `65` "creative imagination" *(64'e bağlı)* · `66` *Kitâbü'l-Ayn* `ummī` maddesi *(K-070: shamela.ws'de mevcut; arayüz JS-engelli, insan-adımı)* · `68` Muallaka beyit sayıları · `71` **Galenos *De Lacy* CMG V 3,1** *(K-070: **açık dijital kopya bulundu** — cmg.bbaw.de `cmg_05_03_01`; metin+çeviri bölümü tarama 64-206; ss. 92-103 tek insan-adımıyla okunabilir)* · `72` İbn Sînâ *Kânûn* c.2 s.558 · `75` `و ت د` sözlük maddesi · `76` `mūsiʿūn` için pozitif gramer hükmü · `78` Râzî denetimi · `80` Q 13:2 / 31:10 · `86` Radak *Sefer HaShorashim* kök maddeleri · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz *(K-070 hızlı taraması: 2026-08 itibarıyla hakemli itiraz bulunamadı; izlemede)* · `133` **Tbilisi A-144'ün tarihi** · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı
+`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · `64` Watt 237-240 *(K-070: archive.org'da ödünç alınabilir — `muhammadprophets00watt`; insan-adımı)* · `65` "creative imagination" *(64'e bağlı)* · `68` Muallaka beyit sayıları · `72` İbn Sînâ *Kânûn* c.2 s.558 · `76` `mūsiʿūn` için pozitif gramer hükmü · `86` Radak *Sefer HaShorashim* kök maddeleri · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz *(K-070 hızlı taraması: 2026-08 itibarıyla hakemli itiraz bulunamadı; izlemede)* · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı
 
 **K-070'te bu listeden çıkanlar:** ~~`82`~~ kırmızı takım geçişi → **KAPANDI (K-068)** · ~~`69`~~ aleyhte/lehte pasaj sayımı → **KAPANDI (K-069, `06-07` §H.1)** · `115` Soranos *Gyn.* I.39 künyesi → **KISMEN** (kitap.bölüm akademik ikincil ile teyit: Open University OpenLearn, *Gynecology* 1.39.1 = Kıbrıs tiranı/heykel pasajı; Temkin baskısının sayfası hâlâ birinci elden görülmedi)
 
-*(`28`/`126` ve `29`/`134` aynı kaynağın iki dosyadaki kaydıdır; sayılar numaralı kalemleri sayar. Güncel: **31 tam + 2 kısmen** — K-070.)*
+**K-071'de bu listeden çıkanlar:** ~~`29`/`134`~~ · ~~`62`~~ · ~~`63`~~ · ~~`71`~~ · ~~`75`~~ · ~~`78`~~ · ~~`133`~~ → **KAPANDI** (ayrıntı: kalem tabloları + K-071) · `66` *Kitâbü'l-Ayn* `ummī` → **KISMEN** (dijital nüshada madde yok; tenkitli neşir teyidi insan-adımı) · `80` Q 13:2/31:10 → **KISMEN** (ilk koşum + GEÇİCİ ön-kilit; katsayı etkisi sıfır)
 
-**Üç kalem dosyaların kendisi tarafından "en kritik" ilan edilmiş:**
-- `71` — Galenos'un "kemik etten önce" cümlesi · `09`: *"Dosyanın en kritik tek noktası budur."*
-- `133` — Tbilisi A-144'ün tarihi · `11e`: *"Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktası."*
-- `29`/`134` — Q 18:86 kıraat varyantı · `03`: *"Argümanın en test edilebilir ve en az test edilmiş noktası."*
+*(`28`/`126` aynı kaynağın iki dosyadaki kaydıdır; sayılar numaralı kalemleri sayar. Güncel: **21 tam + 4 kısmen** [kısmen: #115 · #138 · #66 · #80] — K-071.)*
+
+**Üç kalem dosyaların kendisi tarafından "en kritik" ilan edilmişti — üçü de K-071'de kapandı:**
+- ~~`71`~~ — Galenos'un "kemik etten önce" cümlesi · `09`: *"Dosyanın en kritik tek noktası budur."* → **KAPANDI** (birincil, I 10,13)
+- ~~`133`~~ — Tbilisi A-144'ün tarihi · `11e`: *"Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktası."* → **KAPANDI** (Dye'ın kendi metni)
+- ~~`29`/`134`~~ — Q 18:86 kıraat varyantı · `03`: *"Argümanın en test edilebilir ve en az test edilmiş noktası."* → **KAPANDI** (Taberî birincil)
 
 ---
 

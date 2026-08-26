@@ -119,8 +119,10 @@ Ya ikisi de test edilir, ya ikisi de edilmez. **Tek yönlü uygulama, bu projede
 
 Her biri **aynı altı adımlı protokolden** geçmeli. Bu yapılmadan `L₀₉` kesinleşmez.
 
+**K-071 eki — Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) ilk koşum + GEÇİCİ ön-kilit:** Taberî 13:2 (iki kavil + tercih) · Kurtubî 13:2 (Katâde/İyâs "direksiz" ↔ "direkleri var, görmüyoruz"; **İbn Abbâs: direkler Kaf dağı üzerinde**; Zeccâc: *amed* = görünmez kudret) · Beğavî'ye-atfen (altafsir #5) · sözlük (iki okuma da gelenekte). İki kavil de **dönem kozmografyası içinde** kalır; modern "kütleçekim" okuması anlam kilidini geçemez. Ön-kova **C/B-alt**; **katsayı etkisi SIFIR** — aşağıdaki "kilitli kozmoloji anlamları" kalemi bu lokusu kapsar, yeni kalem açılmaz. Kesin kilit ikinci koşumda (31:10 + bir müfessir daha).
+
 ## 8 · AÇIK UÇLAR (en kritik ikisi)
-1. **Galen'in kendi cümlesi doğrulanmadı.** "Etin bütün kemiklerin üzerinde ve çevresinde büyümesi" ifadesi yalnızca `[polemik]` bir siteden okundu; De Lacy CMG V 3,1 (1992) ss. 92-103 temin edilmeli. **Musallam'ın dört-dönem özeti bundan bağımsız ve akademik olarak sağlam**, ama "kemik etten önce" ifadesinin Galen'e ait olduğu **doğrulanmamıştır**. Dosyanın en kritik tek noktası budur.
+1. ~~**Galen'in kendi cümlesi doğrulanmadı.**~~ → **KAPANDI (K-071):** CMG V 3,1 (De Lacy 1992) sayfa görüntülerinden birincil okundu. Dört dönem: *De semine* **I 9,2-10** (çeviri ss. 93+95) — Musallam'ın özeti birebir doğru. Aranan cümle: **I 10,13 (s. 101)** — *"the time has come for nature to articulate the organs precisely and to bring all the parts to completion. Thus it caused **flesh to grow on and around all the bones**…"*; ek I 10,16 (s. 103) *"where (nature) caused flesh to grow on the bones themselves before it covered them with membranes"*. Kemiğin kökeni: I 8,7 (s. 93, semenin sert kısmı *"would in time be bone"*) ve I 10,10/14 (s. 101). **Bölüm ataması I.9 → I.10 olarak düzeltildi; polemik sitenin alıntısı doğru çıktı.** Kalem −0.30 [−0.45, −0.15] değişmez.
 2. **İbn Sînâ, *Kânûn* c. 2 s. 558** — Musallam'ın "Arap bilimi Galenik evreleri Kur'ânî terimlerle adlandırdı" tezinin tek doğrudan dayanağı; Arapça metin okunup eşleme lafzen teyit edilmeli.
 3. Zemahşerî'nin 86:7'deki "kemik ve sinir erkekten" kaydının isnadı — Niddah 31a ile birebir örtüşüyor. Rivayet mi, aktarım mı?
 4. İbn Mes'ûd kıraatindeki `ʿaẓman wa-ʿaṣaban` varyantı kıraat literatüründe hangi tariklerle geçiyor, şâzz mı?
@@ -185,5 +187,5 @@ Bu, i'câz-ı ilmî yöntemine karşı bilinen **en eski** itirazdır ve gelenek
 ## 13 · EN KRİTİK AÇIK UÇLAR
 1. **`و ت د` sözlük maddesi alınamadı** (veritabanı hatası). *watad*'ın **gömülü kısmına** dair modern-öncesi vurgu var mı? İzostazi iddiasının tek olası dilsel dayanağı budur ve **test edilemedi**.
 2. **`mūsiʿūn` için pozitif gramer hükmü yok.** Tespitimiz **yokluk delili** (Lane + Lisân + altı müfessirde bu anlamın bulunmaması), pozitif bir yasak değil. Sîbeveyhi/Ferrâ/Zeccâc'da aranmalı.
-3. **Galen'in "kemik etten önce" cümlesi hâlâ doğrulanmadı** (De Lacy CMG V 3,1).
+3. ~~**Galen'in "kemik etten önce" cümlesi hâlâ doğrulanmadı**~~ → **KAPANDI (K-071):** *De semine* I 10,13 (De Lacy s. 101), birincil sayfa görüntüsünden.
 4. ~~**Karşılaştırmalı kontrol yapılmadı**~~ → **KAPANDI (2026-08-25).** Aynı protokol Tanah ve Yeni Ahit'e uygulandı: `11-EK`, `11b`, `11c`, `11d` ve sentez `11-simetri-kontrolu-sentez.md`. **Kova A üç metinde de boş.** Protokolün ayırt etme gücü Tanah'ta 4 kalemin Kova A′'ya girmesiyle kanıtlandı. Sonuç: bu bloğun bulgusu **Kur'an'a özel değil**, ama protokol de **boşaltma makinesi değil**.
