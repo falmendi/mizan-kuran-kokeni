@@ -39,8 +39,8 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `11c-yeni-ahit-simetri.md` | 🟥 | Kırmızı takım geçişi bekliyor (İ-08) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **64 karar + açık iş listesi — arşivin omurgası** |
-| `13-olasilik-analizi-v2.md` | 🟥 | Okur sürümü: v1'in (GPT diyaloğu) arşiv temelli yeniden yazımı + denetimi (K-064); kırmızı takım turu görmedi (İ-08) |
+| `12-arsiv-karar-kaydi.md` | ✅ | **66 karar + açık iş listesi — arşivin omurgası** |
+| `13-okur-surumu.md` | 🟥 | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu görmedi (İ-08) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |
 
@@ -58,7 +58,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | Dosya | Durum | Not |
 |---|---|---|
 | `raporlar/sentez-raporu.html` | 📊 | K-061 sayılarıyla; kanonik = `kalemler.py` + `08-10-sentez.md` |
-| `raporlar/okur-surumu-v2.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) — kaynak 13 🟥 olduğu sürece bu da 🟥 sayılır |
+| `raporlar/okur-surumu.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) — kaynak 13 🟥 olduğu sürece bu da 🟥 sayılır |
 | `raporlar/sayisal-yapi-raporu.html` | 📊 | 04 sayısal blok görünümü |
 | `sonuclar/*.json` (4) | 📊 | Sayısal aile betiklerinin donmuş çıktıları |
 

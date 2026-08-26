@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Kur'an'ın kökenine dair kanıtların iki kefeli Bayesçi tartımı — okur sürümü v2, etkileşimli önsel hesaplayıcısıyla.">
+<meta name="description" content="Kur'an'ın kökenine dair kanıtların iki kefeli Bayesçi tartımı — okur sürümü, etkileşimli önsel hesaplayıcısıyla.">
 </head>
 <body id="ust">
 <title>Kur'an Olasılık Analizi</title>
@@ -71,7 +71,6 @@ nav#gezinti .ic{
   display:flex; align-items:center; gap:18px;
 }
 .marka{font-family:"Fraunces",serif; font-weight:600; font-size:15px; white-space:nowrap; color:var(--ink); text-decoration:none}
-.marka .v2{color:var(--h6)}
 .sekmeler{display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; -ms-overflow-style:none}
 .sekmeler::-webkit-scrollbar{display:none}
 .sekmeler a{
@@ -241,11 +240,11 @@ footer.son p{margin:0 0 12px}
 </style>
 
 <div id="ilerleme"></div>
-<div class="bayrak"><div class="ic"><b>İ-08 · TASLAK</b><span>Bu okur sürümü henüz kırmızı takım (düşmanca okuma) turundan geçmedi; bütün sayılar kanonik arşivden alınmıştır (K-061 durumu, 64 karar).</span></div></div>
+<div class="bayrak"><div class="ic"><b>İ-08 · TASLAK</b><span>Bu okur sürümü henüz kırmızı takım (düşmanca okuma) turundan geçmedi; bütün sayılar kanonik arşivden alınmıştır (K-061 durumu, 66 karar).</span></div></div>
 
 <header class="kahraman">
   <div class="saye">
-    <div class="kase">Açık araştırma arşivi · okur sürümü <b>v2</b> · 2026</div>
+    <div class="kase">Açık araştırma arşivi · <b>okur sürümü</b> · 2026</div>
     <h1 class="baslik">Kur'an'ın Kökeni ve Olasılık Analizi</h1>
     <p class="altbaslik">Altı kanıt kümesi, altı açıklama modeli, iki kefeli bir terazi. Bu sayfa nihai bir yüzde ilan etmez — <em>önsel okuyucunundur</em>; biz yalnız okun ne kadar oynadığını ölçtük.</p>
     <div class="rozetler">
@@ -295,9 +294,9 @@ footer.son p{margin:0 0 12px}
 
 <nav id="gezinti" aria-label="Bölümler">
   <div class="ic">
-    <a class="marka" href="#ust">Olasılık Analizi <span class="v2">v2</span></a>
+    <a class="marka" href="#ust">Olasılık Analizi</a>
     <div class="sekmeler" id="sekmeler">
-      <a href="#giris">Yöntem</a><a href="#b1">1 Korunmuşluk</a><a href="#b2">2 Yorum</a><a href="#b3">3 Derleme?</a><a href="#b4">4 Dil·Sayı</a><a href="#b6">6 İmkânlar</a><a href="#b7">7 Deha</a><a href="#b8">8 Model</a><a href="#b9">9 Bilim</a><a href="#b10">10 Hesap</a><a href="#b11">11 Simetri</a><a href="#b12">12 Kaynak</a><a href="#ek">EK v1→v2</a>
+      <a href="#giris">Yöntem</a><a href="#b1">1 Korunmuşluk</a><a href="#b2">2 Yorum</a><a href="#b3">3 Derleme?</a><a href="#b4">4 Dil·Sayı</a><a href="#b6">6 İmkânlar</a><a href="#b7">7 Deha</a><a href="#b8">8 Model</a><a href="#b9">9 Bilim</a><a href="#b10">10 Hesap</a><a href="#b11">11 Simetri</a><a href="#b12">12 Kaynak</a><a href="#ek">EK · Çarpım</a>
     </div>
   </div>
 </nav>
@@ -307,7 +306,7 @@ footer.son p{margin:0 0 12px}
     <span class="bnum">Giriş</span>
     <h2 class="bt">Soru aynı, motor farklı</h2>
     <p class="bozet">"Kur'an, Hz. Muhammed tarafından yazılmış olabilir mi — ve eldeki tarihsel veri hangi açıklamayı destekliyor?"</p>
-    <p>Bu sorunun ilk sürümü (v1) iki hipotez tanıyordu: "insan yapımı" ve "vahiy". Bu ikili kurgu, en önemli gerçeğin üstünü örtüyordu: <strong>"insan yapımı" tek bir model değildir.</strong> Bu çalışma altı modeli ayrı ayrı tanımlar ve her birine aynı soruyu sorar: <span class="terim">bu model neyi bekler, neyi beklemez?</span></p>
+    <p>Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı" ve "vahiy". Bu ikili kurgu, en önemli gerçeğin üstünü örter: <strong>"insan yapımı" tek bir model değildir.</strong> Bu çalışma altı modeli ayrı ayrı tanımlar ve her birine aynı soruyu sorar: <span class="terim">bu model neyi bekler, neyi beklemez?</span></p>
     <div class="modeller">
       <div class="model"><span class="ad">H1</span><h4>Tek yazar, bilinçli üretim</h4><p>"Uydurdu" iddiasının teknik adı. Beklemediği: yazarı zora sokan pasajlar, yazı kültürünün yokluğu.</p></div>
       <div class="model"><span class="ad">H2</span><h4>Sözlü sentez — Geç Antik çevre</h4><p>Ortak muhitten kulakla edinim + özgün yeniden işleme. Beklemediği: birebir kopya ilişkisi.</p></div>
@@ -329,13 +328,13 @@ footer.son p{margin:0 0 12px}
   <div class="govde">
     <span class="bnum">Bölüm 1</span>
     <h2 class="bt">Metnin korunmuşluğu</h2>
-    <p class="bozet">v1'in yönü burada doğruydu; gerekçeleri değişti ve güçlendi.</p>
+    <p class="bozet">Popüler anlatının yönü burada doğrudur — ama sağlam gerekçeler sanılandan başka yerdedir.</p>
     <p>Eldeki en sağlam kanıt zinciri: bugünkü metnin bütün kolları, imlâ düzeyindeki ortak özellikler (van Putten'in "ortak imlâ" argümanı) ve dört ata kodeksin soy ağacı (Sidky'nin stemması) üzerinden <strong>tek bir erken yazılı arketipe</strong> iner — hicrî 24-34, yani <strong>MS 644-655</strong>. Radyokarbon ölçümleri bu pencereyle uyumlu. Bağımsız bir kanal aynı şeyi söylüyor: Imbert'in derlediği <strong>~400 erken grafitide</strong> — sansürsüz, taşa kazınmış alıntılarda — <strong>anlam düzeyinde tek bir varyant yok.</strong></p>
     <p>Bunun model için anlamı: <span class="terim">"Kur'an aslında 8. yüzyılda kolektif olarak derlendi"</span> diyen radikal geç-üretim modeli (Wansbrough tipi H4) <strong>elendi</strong>. Bu, terazide H6 lehine yazan iki kümeden biridir: <span class="mono">01 = +0.170</span>.</p>
-    <p>Ama v1'in üç ifadesi düzeltildi:</p>
+    <p>Ama popüler anlatının üç yaygın ifadesi düzeltilmeli:</p>
     <ul>
       <li><strong>Ṣanʿāʾ palimpsesti "önemsiz bağlaç farkları" değildir</strong> — alt metin, Uthmânî olmayan gerçek bir hattır ve Sure 19'u kapsar. Erken kodeksler gerçekten farklıydı; standartlaşma gerçek bir olaydı; ve buna <em>rağmen</em> arketip erken ve tektir. Kanıt, abartıya muhtaç değil.</li>
-      <li><strong>"%99.8 / %0.02" tipi rakamlar</strong> hiçbir denetlenebilir kaynaktan doğrulanamadı — v2'de kullanılmazlar.</li>
+      <li><strong>"%99.8 / %0.02" tipi rakamlar</strong> hiçbir denetlenebilir kaynaktan doğrulanamadı — bu çalışmada kullanılmazlar.</li>
       <li><strong>"Tevrat'ın en eskisi MS 900" kıyası yanıltıcı</strong> — Ölü Deniz yazmaları MÖ 2. yüzyıla iner. Kur'an'ın gerçek ayrıcalığı şudur ve yeter: vahiy dönemine bitişik yazılı tanıklık + eş zamanlı çift kanal (yazı ve ezber).</li>
     </ul>
     <div class="arsivref">→ Arşiv: 01-ham-veri-metin-tarihi · 01b/01c Imbert · 01d Little 2025 · K-018, K-050</div>
@@ -361,7 +360,7 @@ footer.son p{margin:0 0 12px}
   <div class="govde">
     <span class="bnum">Bölüm 3</span>
     <h2 class="bt">Kur'an derleme midir?</h2>
-    <p class="bozet">v1'in ❌ hükmü doğrulandı — onu en sağlam gösteren, bu arşivin kendi taramaları oldu.</p>
+    <p class="bozet">"Derleme" iddiası büyük ölçüde elendi — onu en sağlam gösteren, bu arşivin kendi taramaları oldu.</p>
     <p>"Derleme" iddiasının teknik adı H3'tür. Filolojide altın standart bellidir: <strong>ortak hata</strong> — kaynaktaki bir yanlışın kopyada yinelenmesi. Dört ayrı taramada arandı: <strong>sıfır.</strong> Dahası: İslam öncesi yazılı Arapça İncil çevirisi belgelenemiyor (Tamer: <span class="terim">"genauso wenig belegt"</span>); H3'ün kilit filolojik dayanağı kesildi (Sinai, Stewart); Kathisma bağlantısının ayırt edici ayrıntısı çöktü — oradaki hurma tasviri 8. yüzyıl Emevî dönemi çıktı ve <em>Kur'an etkisinin</em> ürünü; Luxenberg alanda reddedildi (de Blois: <span class="terim">"dilettantism"</span>).</p>
     <p>Popüler listelerdeki altı paralellik de tek tek elendi: beşikte konuşan İsa'nın öncül metni (en eski yazma <strong>1299</strong>), karga/defin kıssasının kaynağı gösterilen <span class="terim">Pirke de-Rabbi Eliezer</span> (<strong>8. yüzyıl</strong> derlemesi — üstelik İsmail'in eşlerini "Ayşe" ve "Fâtıma" diye anar), Targum Şeni, yedi kat gök, Hâmân itirazı, Luxenberg'in "üzüm" okuması.</p>
     <p><strong>Ama tablo burada bitmiyor.</strong> Paralellikler gerçektir; sorun mekanizmadır. Her paralellik dört kovaya ayrıldı: genel muhit → ortak sözlü muhit → ortak üçüncü kaynak → doğrudan metinsel bağımlılık. Sonuç: <strong>kova 4 hiçbir satırda kurulamadı; hepsi kova 2-3'te.</strong> Motifler yüzyıllardır dolaşımdaydı (<span class="terim">Jubilees</span> MÖ 2. yy; Pseudo-Philo MS 1-2. yy); Yesrib'in Yahudi cemaati belgelidir (Lindstedt); "Âzar" adının İbranice <span class="terim">Eliʿezer</span>'den gelmesi baskın görüştür. Yani <strong>temas vardı; kanal kulaktı, kitap değildi.</strong> Ve metin aldığını dönüştürüyor: doğum sahnesi + hurma mucizesi füzyonu <strong>yalnız Kur'an'da</strong> (Dye'ın kendi tespiti); sistematik yeniden döküm (recasting) Zellentin ile Witztum'un ana bulgusu.</p>
@@ -379,7 +378,7 @@ footer.son p{margin:0 0 12px}
     <p class="bozet">Tablolardan ön-kayıtlı testlere.</p>
     <p>"Yawm 365 kez, şehr 12 kez geçiyor" türü iddiaların kanıt olup olmadığını anlamanın tek yolu test etmektir — ve testin hilesiz olması için iki şart gerekir: test <strong>önceden kayıtlıdır</strong> (sonucu gördükten sonra kural değiştirilemez) ve <strong>kontrol korpuslarıyla</strong> koşulur: aynı test Tanah'a, Yunanca Yeni Ahit'e, Buhârî'ye ve klasik Arap şiirine de uygulanır, çünkü sayım özgürlüğü <em>her</em> uzun metinde "desen" üretir.</p>
     <p>Sonuç iki yönde de boş: ne iddia edilen sayısal yapılar kontrollerden ayrışıyor, ne "sayısal anomali" tipi karşı iddialar. Metin <strong>%25,8 oranında bozulduğunda bile</strong> test istatistiği kayıtsız (p = 0.747) — desenler sayım yönteminin ürünü. Terazide: <span class="mono">04 sayısal = 0.000</span>, ön-kayıtlı çift yönlü bir null.</p>
-    <p><strong>Dil tarafı ayrı bir hikâye</strong> — ve v1'in sezgisi burada kısmen haklı çıktı. Metnin fonetiği erken <strong>Hicaz lehçesinin</strong> izlerini taşır ve arkaik bir katman barındırır; bu, metni iddia edilen zaman-mekânına oturtur ve geç/dış üretim modellerini zorlar. Terazide: <span class="mono">04 dil = +0.165</span>, H6 lehine ikinci küme.</p>
+    <p><strong>Dil tarafı ayrı bir hikâye</strong> — "dil olağanüstü" sezgisinin ölçülebilir çekirdeği burası. Metnin fonetiği erken <strong>Hicaz lehçesinin</strong> izlerini taşır ve arkaik bir katman barındırır; bu, metni iddia edilen zaman-mekânına oturtur ve geç/dış üretim modellerini zorlar. Terazide: <span class="mono">04 dil = +0.165</span>, H6 lehine ikinci küme.</p>
     <p>Üç metnin ham istatistikleri (kelime, ayet, kök sayıları) betimleyicidir; hiçbir köken hipotezini ayırt etmez ve bu sürümde kanıt olarak kullanılmazlar. İçerik karşılaştırması Bölüm 11'de, simetrik protokolle.</p>
     <div class="arsivref">→ Arşiv: 04-sayisal-on-kayit (değiştirilemez) · 04b · 04c · betikler: stres.py, aile_*.py</div>
   </div>
@@ -389,15 +388,15 @@ footer.son p{margin:0 0 12px}
   <div class="govde">
     <span class="bnum">Bölüm 6</span>
     <h2 class="bt">"Öğrenip yazmış olabilir mi?" — imkânlar</h2>
-    <p class="bozet">Bu bölümde v2, v1'in bir sütununu kendi eliyle söker.</p>
+    <p class="bozet">Bu bölümde çalışma, apolojetik envanterin en ünlü sütununu kendi eliyle söker.</p>
     <p><strong>"Ümmî" ne demek?</strong> Terim altı yerde geçer; dördü çoğuldur ve bir topluluğu niteler. Anlam kilidi uygulandığında ağırlık merkezi <strong>"kendisine kitap verilmemiş halktan"</strong> çıkar (Shaddel: "gentile"; Sinai: "scriptureless"). Fiilen okuma-yazma bilip bilmediği ise bu terimden türetilemeyen ve — Günther'in hükmüyle — <strong>karara bağlanamaz</strong> bir sorudur. Dolayısıyla <span class="terim">"okuma yazma bilmeyen adam bunu nasıl yazsın?"</span> argümanı bu çalışmada <strong>kullanılamaz</strong> — envanterden kendi tarafımızdan kaldırıldı.</p>
     <p>Kaldırınca geriye daha sağlamı kaldı:</p>
     <ul>
       <li><strong>Okuryazarlık zemini (Stein 2010):</strong> Hicaz'da temel-ötesi okuryazarlık <span class="terim">"büyük olasılıkla dışlanabilir"</span> — ekonomik belgeleri bile profesyonel kâtipler yazıyordu. Kitaplardan çalışan yazar modelini (H1'in güçlü biçimi, H3) zorlar; H5'e dokunmaz. <span class="mono">+0.10</span></li>
       <li><strong>Erişim kanalı vardı — ama sözlüydü:</strong> Yesrib'in Yahudi cemaati belgeli; Galen'in tıbbı 536'da (Reşaynalı Sergius) Süryanicede; motifler vaazlarda ve kervan yollarında. H2'nin ihtiyacı çokdilli kütüphane değil, <strong>kulak menzili</strong>.</li>
-      <li><strong>"İşine gelen vahiy" itirazı</strong> (33:37; 33:50 "yalnız sana mahsus"; Buhârî 4788'de Âişe'nin sözü) v1'de hiç yoktu; v2 dürüstçe tarttı. Görke'nin kaynak analizi popüler biçimi büyük ölçüde çürütüyor — "tutku" anlatısı 3./9. yüzyılda çıkar, İbn İshâk'ta yoktur, Davud–Bat-Şeva şablonundan modellenmiştir. Ama 33:50 rivayette değil, <strong>metindedir</strong>. <span class="mono">−0.25</span></li>
+      <li><strong>"İşine gelen vahiy" itirazı</strong> (33:37; 33:50 "yalnız sana mahsus"; Buhârî 4788'de Âişe'nin sözü) popüler savunmalarda genellikle hiç anılmaz; burada dürüstçe tartıldı. Görke'nin kaynak analizi popüler biçimi büyük ölçüde çürütüyor — "tutku" anlatısı 3./9. yüzyılda çıkar, İbn İshâk'ta yoktur, Davud–Bat-Şeva şablonundan modellenmiştir. Ama 33:50 rivayette değil, <strong>metindedir</strong>. <span class="mono">−0.25</span></li>
     </ul>
-    <p>v1'in <span class="terim">"çokdilli eğitim yok → ❌"</span> satırı H3'e karşı doğruydu. Yanlış olan, bu ❌'in "vahiy ✅" demek olduğu çıkarımıydı — sınavda bir şık daha vardı ve v1 onu hiç fiyatlamadı: <strong>H2</strong>.</p>
+    <p>Popüler tablolardaki <span class="terim">"çokdilli eğitim yok → ❌"</span> satırı H3'e karşı doğrudur. Yanlış olan, bu ❌'in "vahiy ✅" demek olduğu çıkarımı — sınavda bir şık daha var ve o tablolar onu hiç fiyatlamaz: <strong>H2</strong>.</p>
     <div class="arsivref">→ Arşiv: 06-07-biyografik-imkanlar §A-B, §E · K-024, K-061</div>
   </div>
 </section>
@@ -424,7 +423,7 @@ footer.son p{margin:0 0 12px}
     <p><strong>Bant:</strong> her kalemin mekanik bir belirsizlik aralığı vardır. <strong>Dört kural:</strong> kalemleri toplamanın tek meşru yolu yoktur; dördü birden koşulur (korelasyon indirimli mevcut kural · işarete göre ayrık · kaynağa göre gruplu · ham toplam) ve aralık raporlanır — ayrıcalıklı nokta tahmin <strong>yasaktır</strong>.</p>
     <p><strong>Stres:</strong> Monte Carlo (n = 200.000) bütün kalemleri bantlarında oynatır; sistematik-eğilim testi "bütün kalemlerim aynı yönde yanlıysa?" eşiğini ölçer; küme-bazlı düşmanca test her kümeyi tek tek düşman eline verir.</p>
     <div class="kutu bronz">
-      <span class="etiket">v1'in çarpım modeline ne oldu?</span>
+      <span class="etiket">1/10²³ tipi çarpım hesapları neden yanılır?</span>
       <p>Beş onarılamaz kusur: terazinin tek kefesini tartıyordu (vahiy satırında olasılık "—") · mertebeleri ölçüsüz atıyordu (tek satır 10⁷ taşırken bu arşivin 34 kalemi ~10¹ taşır) · bağımlı faktörleri bağımsızmış gibi çarpıyordu · temaları tek yönlü sayıyordu · gerçek rakibi (H2+H5) hiç fiyatlamıyordu. Tam döküm: <a href="#ek">EK</a>.</p>
     </div>
     <div class="arsivref">→ Arşiv: 08-ON-model-durumu · kalemler.py (kanonik tablo) · bayes_protokol.py · K-013, K-020, K-025, K-061</div>
@@ -434,9 +433,9 @@ footer.son p{margin:0 0 12px}
 <section class="bolum" id="b9">
   <div class="govde">
     <span class="bnum">Bölüm 9</span>
-    <h2 class="bt">Bilimsel sezgi — v1'in en güçlü katsayısı</h2>
+    <h2 class="bt">Bilimsel sezgi — hareketin en güçlü iddiası</h2>
     <p class="bozet">Aynı iddialar, bu kez kilitli anlamlarla: güçlü kova boş çıktı.</p>
-    <p>v1 burada ~40 tema sayıyor, %70-75 "paralellik" buluyor ve modele 1/10⁷–10⁹ katsayı yazıyordu. v2, sekiz "mucize" adayı + beş karşı-yön ayetini altı adımlı protokolden geçirdi. <strong>Sonuç: Kova A (güçlü) boş.</strong> Hiçbir aday, klasik sözlük + üç müfessir kilidini geçemedi:</p>
+    <p>Popüler listeler burada ~40 tema sayar, %70+ "paralellik" ilan eder ve hesaplara 1/10⁷–10⁹ tipi katsayılar yazar. Bu çalışma, sekiz "mucize" adayı + beş karşı-yön ayetini altı adımlı protokolden geçirdi. <strong>Sonuç: Kova A (güçlü) boş.</strong> Hiçbir aday, klasik sözlük + üç müfessir kilidini geçemedi:</p>
     <div class="tkap"><table>
       <thead><tr><th>Ayet</th><th>Kilitlenen klasik anlam</th><th>Modern iddia</th></tr></thead>
       <tbody>
@@ -449,7 +448,7 @@ footer.son p{margin:0 0 12px}
         <tr><td class="mono">86:11</td><td>en eski sözlük Kitâbü'l-Ayn: <span class="terim">er-recʿ</span> = "yağmurun kendisi"</td><td>iyonosfer ✗</td></tr>
       </tbody>
     </table></div>
-    <p><strong>Embriyoloji — v1'in vitrini — en öğretici vaka.</strong> Kilit: <span class="terim">ʿalaqa</span>, incelenen bütün modern-öncesi kaynaklarda (İbn Fâris, İbn Manzûr, Râgıb, Fayyûmî, Taberî, Râzî, Kurtubî) <strong>"donmuş kan"</strong>dır; "sülük/asılan şey" okumasının embriyolojik bağlamda modern-öncesi tanığı yoktur — düşer. Asıl bulgu: <span class="terim">nutfa → ʿalaqa → mudga → kemik → et</span> şeması <strong>Galen'in dört dönemiyle</strong> örtüşür (Musallam: "mükemmel biçimde uyuşuyordu"; İbn Sînâ Galenik evreleri aynı Kur'ânî terimlerle adlandırır). Kanal belgeli: Sergius, <strong>536'da</strong> — İslam'dan yaklaşık bir asır önce — Galen'in 26 tıp eserini Süryaniceye çevirmişti. Talmud paralelleri kayıtlı (ilk 40 gün: Yevamot 69b ↔ Buhârî 3208; "kemik-sinir babadan": Niddah 31a ↔ Zemahşerî). Ve metin, Aristoteles'in ters sıralaması dururken <strong>Galenik geleneği seçer</strong> — bir geleneğin içinden konuşur.</p>
+    <p><strong>Embriyoloji — hareketin vitrini — en öğretici vaka.</strong> Kilit: <span class="terim">ʿalaqa</span>, incelenen bütün modern-öncesi kaynaklarda (İbn Fâris, İbn Manzûr, Râgıb, Fayyûmî, Taberî, Râzî, Kurtubî) <strong>"donmuş kan"</strong>dır; "sülük/asılan şey" okumasının embriyolojik bağlamda modern-öncesi tanığı yoktur — düşer. Asıl bulgu: <span class="terim">nutfa → ʿalaqa → mudga → kemik → et</span> şeması <strong>Galen'in dört dönemiyle</strong> örtüşür (Musallam: "mükemmel biçimde uyuşuyordu"; İbn Sînâ Galenik evreleri aynı Kur'ânî terimlerle adlandırır). Kanal belgeli: Sergius, <strong>536'da</strong> — İslam'dan yaklaşık bir asır önce — Galen'in 26 tıp eserini Süryaniceye çevirmişti. Talmud paralelleri kayıtlı (ilk 40 gün: Yevamot 69b ↔ Buhârî 3208; "kemik-sinir babadan": Niddah 31a ↔ Zemahşerî). Ve metin, Aristoteles'in ters sıralaması dururken <strong>Galenik geleneği seçer</strong> — bir geleneğin içinden konuşur.</p>
     <p><strong>Karşı yön aynı ciddiyetle tartıldı.</strong> 18:86'daki kıraat ihtilafında İbn Abbâs ile Muâviye, hakem olarak <strong>Kaʿb el-Ahbâr'a Tevrat'ta ne yazdığını</strong> soruyor — cevap: "kara bir pınarda". "Görsel izlenim" savunması 10. yüzyılın ürünüdür (Kaffâl) ve gerekçesi Yunan astronomisidir. Gelenek içinden en eski itiraz da kayıtlı: Ḳatâde (ö. 117/735) — <span class="terim">"kim yıldızlardan başka anlam çıkarırsa kendi reyiyle konuşmuştur."</span></p>
     <div class="kutu">
       <span class="etiket">Terazi ve iki nüans</span>
@@ -561,7 +560,7 @@ footer.son p{margin:0 0 12px}
     <span class="bnum">Bölüm 11</span>
     <h2 class="bt">Tevrat ve İncil'de doğa temaları — simetri testi</h2>
     <p class="bozet">"Hangi kitap bilimsel olarak üstün?" yarışması, simetrik ölçüyle iki yönde de sıfırlanır.</p>
-    <p>v1'in tablosu tek yönlü bir sayımdı: Kur'an'a cömert, ötekilere pinti. (Belirti kendi içindeydi: Eyüp 36:27-28'in yağmur döngüsü satırın içinde dururken hüküm sütunu "tam döngü yalnız Kur'an'da" diyordu.) v2'nin cevabı sayımı düzeltmek değil, <strong>testi simetrikleştirmekti</strong>: aynı altı adımlı protokol, üç korpusa birden.</p>
+    <p>Popüler karşılaştırma tabloları tek yönlü sayımlardır: Kur'an'a cömert, ötekilere pinti. (Belirti çoğu tablonun kendi içindedir: Eyüp 36:27-28'in yağmur döngüsü satırın içinde dururken hüküm sütunu "tam döngü yalnız Kur'an'da" der.) Bu çalışmanın cevabı sayımı düzeltmek değil, <strong>testi simetrikleştirmekti</strong>: aynı altı adımlı protokol, üç korpusa birden.</p>
     <ul>
       <li><strong>Kova A üç metinde de boş</strong> — hiçbirinde "döneminde bilinemezdi" eşiğini geçen doğa ifadesi yok.</li>
       <li><strong>Protokol boşaltma makinesi değil:</strong> Tanah'ta dört kalem gevşetilmiş eşiğe (Kova A′) girdi — prosedürün ayırt etme gücü var; Kur'an sonucu bu güce <em>rağmen</em> boş.</li>
@@ -577,40 +576,40 @@ footer.son p{margin:0 0 12px}
     <h2 class="bt">Kaynaklar ve doğrulama disiplini</h2>
     <p class="bozet">Hiçbir kaynağın gücü özetinden nitelendirilmez — bu kural iki kez yanılarak öğrenildi.</p>
     <p>Her yük taşıyan iddia birincil metinden okunur; okunamayan künye <span class="mono">[DOĞRULANMADI]</span> defterine işlenir. Bugün: 142 kayıttan 125'i açık; <strong>34 tam + 1 kısmen</strong> hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir.</p>
-    <p>v1'in kaynakçası bu disiplinle üçe ayrılır: <strong>kullanılabilir zemin</strong> (Corpus Coranicum, yazma çalışmaları, Jeffery, Neuwirth, Sinai — ama her iddia sayfasından) · <strong>alanda reddedilmiş</strong> (Luxenberg) · <strong><span class="mono">[APOLOJETİK]</span> etiketli</strong> (Bucaille, El-Naggar, Moore'un Cidde eklemeleri) — bunlar veri değil, incelenecek iddia kaynaklarıdır; Bölüm 9'da incelendiler.</p>
+    <p>Popüler kaynakçalar bu disiplinle üçe ayrılır: <strong>kullanılabilir zemin</strong> (Corpus Coranicum, yazma çalışmaları, Jeffery, Neuwirth, Sinai — ama her iddia sayfasından) · <strong>alanda reddedilmiş</strong> (Luxenberg) · <strong><span class="mono">[APOLOJETİK]</span> etiketli</strong> (Bucaille, El-Naggar, Moore'un Cidde eklemeleri) — bunlar veri değil, incelenecek iddia kaynaklarıdır; Bölüm 9'da incelendiler.</p>
     <p>Arşiv açık yayındır; nihai hesabı yeniden üretmek için tek komut yeter:</p>
     <pre class="kod">cd betikler && python3 sentez_hesap.py
 # beklenen: TOPLAM L  -0.795  -0.760  -0.865  -1.250</pre>
-    <div class="arsivref">→ Arşiv: 12-arsiv-karar-kaydi (64 karar) · 12b kaynakça · 12c bağımsız denetim</div>
+    <div class="arsivref">→ Arşiv: 12-arsiv-karar-kaydi (66 karar) · 12b kaynakça · 12c bağımsız denetim</div>
   </div>
 </section>
 
 <section class="bolum" id="ek">
   <div class="govde">
     <span class="bnum">EK</span>
-    <h2 class="bt">v1'den v2'ye — ne değişti, ne ayakta kaldı</h2>
-    <p class="bozet">İki sürüm arasındaki ~25-30 mertebelik fark, tek tek gösterilebilir beş yöntem hatasının fiyatıdır.</p>
+    <h2 class="bt">Çarpım modeli neden yanılır — "1/10²³"lerin anatomisi</h2>
+    <p class="bozet">Popüler "kombine olasılık" şablonu ile bu çalışma arasındaki ~25-30 mertebelik fark, beş gösterilebilir yöntem hatasının fiyatıdır.</p>
     <div class="tkap"><table>
-      <thead><tr><th>#</th><th>v1'in hatası</th><th>v2'deki karşılığı</th></tr></thead>
+      <thead><tr><th>#</th><th>Şablonun kusuru</th><th>Bu çalışmadaki karşılığı</th></tr></thead>
       <tbody>
-        <tr><td class="mono">1</td><td><strong>Terazinin tek kefesi</strong> — vahiy satırında olasılık "—"</td><td>Her kalem iki modelde birden fiyatlanır; H6'nın yanlışlayıcısı aranır</td></tr>
-        <tr><td class="mono">2</td><td><strong>Uydurulmuş mertebeler</strong> — tek satır 10⁷ taşıyordu</td><td>Kalem başına küçük, gerekçeli, bantlı, tavanlı değerler (~10¹ toplam)</td></tr>
+        <tr><td class="mono">1</td><td><strong>Terazinin tek kefesi</strong> — rakip hipoteze olasılık hiç yazılmaz</td><td>Her kalem iki modelde birden fiyatlanır; H6'nın yanlışlayıcısı aranır</td></tr>
+        <tr><td class="mono">2</td><td><strong>Uydurulmuş mertebeler</strong> — tek satır 10⁷ taşıyabilir</td><td>Kalem başına küçük, gerekçeli, bantlı, tavanlı değerler (~10¹ toplam)</td></tr>
         <tr><td class="mono">3</td><td><strong>Bağımlıları çarpmak</strong> — deha/üslup/hafıza aynı olgunun üç adı</td><td>Küme yapısı + korelasyon indirimi</td></tr>
         <tr><td class="mono">4</td><td><strong>Tek yönlü tema sayımı</strong> — kilit, dönem taraması, simetri yok</td><td>Anlam kilidi + üç korpusa simetrik protokol; Kova A boş</td></tr>
-        <tr><td class="mono">5</td><td><strong>Rakipsiz sınav</strong> — H2+H5 hiç fiyatlanmadı</td><td>Asıl rakip fiyatlandı ve ayakta</td></tr>
+        <tr><td class="mono">5</td><td><strong>Rakipsiz sınav</strong> — H2+H5 hiç fiyatlanmaz</td><td>Asıl rakip fiyatlandı ve ayakta</td></tr>
       </tbody>
     </table></div>
-    <p>Bir turnusol: v1'in motoru aynı dört faktörle İlyada'ya ya da Vedalara uygulansa onlar için de 10²⁰⁺ üretirdi — <strong>her başyapıtı ilahî yapan bir yöntem, hiçbirini ilahî yapamaz.</strong></p>
-    <p><strong>Ayakta kalanlar:</strong> korunmuşluk hattı (yönü doğruydu; +0.170 ile doğrulandı) · "öğrenip yazdı" reddi (H3, daha güçlü gerekçeyle) · erken yazmaların geç-derlemeyi kesmesi · ve "Tanrı'nın varlığını ölçmüyoruz" ilkesi — v1'de yazılıydı ama sonuç bölümü onu ihlal ediyordu; v2 sonuna kadar uygular.</p>
+    <p>Bir turnusol: aynı şablon aynı dört faktörle İlyada'ya ya da Vedalara uygulansa onlar için de 10²⁰⁺ üretir — <strong>her başyapıtı ilahî yapan bir yöntem, hiçbirini ilahî yapamaz.</strong> Simetrisi de doğrudur: tek kefeli bir "hata listesi" hesabı da aynı şablonla her metni "insan işi ispatlar" — aynı beş kusurla yanılır.</p>
+    <p><strong>Şablonun sağlam sezgileri de var — ve bu çalışma onları doğruladı:</strong> korunmuşluk hattının yönü (+0.170 ile) · "öğrenip yazdı" reddi (H3, daha güçlü gerekçeyle) · erken yazmaların geç-derlemeyi kesmesi · ve "bu tür bir çalışma Tanrı'nın varlığını ölçmez" ilkesi — yeter ki sonuç bölümü onu ihlal etmesin.</p>
     <div class="tkap"><table>
-      <thead><tr><th></th><th>v1</th><th>v2</th></tr></thead>
+      <thead><tr><th></th><th>Çarpım şablonu</th><th>Bu çalışma</th></tr></thead>
       <tbody>
-        <tr><td>Sonuç</td><td>insanî üretim ≈ 1/10²³–10³¹</td><td>doğal model lehine 6–18× · <span class="mono">L ∈ [−1.250, −0.760]</span></td></tr>
+        <tr><td>Sonuç biçimi</td><td>tek taraflı 1/10²⁰⁺ "kesinlik"</td><td>iki kefeli aralık: <span class="mono">L ∈ [−1.250, −0.760]</span> (6–18×)</td></tr>
         <tr><td>İki kefe</td><td>hayır</td><td>evet, kalem kalem</td></tr>
         <tr><td>Simetri testi</td><td>yok</td><td>üç korpusa aynı protokol</td></tr>
         <tr><td>Yanlışlayıcı</td><td>yok</td><td>beş kayıtlı yanlışlayıcı</td></tr>
-        <tr><td>Hata defteri</td><td>yok</td><td>64 karar, düzeltmeleriyle</td></tr>
-        <tr><td>Nihai hüküm</td><td>"vahiy rasyonel zorunluluk"</td><td>nihai yüzde yok — <strong>önsel okuyucunun</strong></td></tr>
+        <tr><td>Hata defteri</td><td>yok</td><td>66 karar, düzeltmeleriyle</td></tr>
+        <tr><td>Nihai hüküm</td><td>"tek rasyonel açıklama …dır"</td><td>nihai yüzde yok — <strong>önsel okuyucunun</strong></td></tr>
       </tbody>
     </table></div>
   </div>
@@ -620,7 +619,7 @@ footer.son p{margin:0 0 12px}
   <div class="govde">
     <span class="bnum">Kapanış</span>
     <h2 class="bt">İhtimalin sınırı değil, terazinin hakkı</h2>
-    <p>v1 şöyle bitiyordu: <span class="terim">"aklın sınırını zorlamadan inancı, inancı zedelemeden aklı devreye sokmak."</span> Niyet doğruydu; v2'nin bulduğu şey, bu niyetin ancak <strong>iki kefeyi de tartmakla</strong> dürüst kalabildiğidir.</p>
+    <p>Bu türden çalışmalar çoğu zaman güzel bir niyetle yazılır: <span class="terim">"aklın sınırını zorlamadan inancı, inancı zedelemeden aklı devreye sokmak."</span> Niyet doğrudur; bu çalışmanın bulduğu şey, o niyetin ancak <strong>iki kefeyi de tartmakla</strong> dürüst kalabildiğidir.</p>
     <p>Eldeki bütün veri tartıldığında tablo şudur: bu metin kopya değildir; geç dönem kurgusu değildir; onu bilinçli sahtekârlık sayan model, verinin zayıflattığı modeldir. Ayakta kalan insanî açıklama aldatma içermez. Aşkın açıklama elenmemiştir; ama onu ayırt edecek bir iz de bulunamamıştır. Terazi hafifçe doğal tarafa eğiktir: 6'ya 1 ile 18'e 1 arasında — bir mucize reddi için çok az, bir iman ispatı için çok az.</p>
     <p><strong>Gerisi önseldir. Ve önsel, hesabın değil, okuyucunun hakkıdır.</strong></p>
   </div>
@@ -628,8 +627,8 @@ footer.son p{margin:0 0 12px}
 
 <footer class="son">
   <div class="govde">
-    <p><strong style="color:var(--ink)">Kur'an'ın Kökeni ve Olasılık Analizi — v2</strong> · Faik (çalışma adı) & Claude · 2026</p>
-    <p>Bu sayfa, açık araştırma arşivinin <span class="mono">13-olasilik-analizi-v2.md</span> belgesinden türetilmiştir. Kaynak arşiv: 31 doküman + 22 betik + 64 kararlık gerekçeli karar defteri + bağımsız denetim raporu. Dokümanlar CC BY 4.0 · betikler MIT.</p>
+    <p><strong style="color:var(--ink)">Kur'an'ın Kökeni ve Olasılık Analizi</strong> · okur sürümü · Faik (çalışma adı) & Claude · 2026</p>
+    <p>Bu sayfa, açık araştırma arşivinin <span class="mono">13-okur-surumu.md</span> belgesinden türetilmiştir. Kaynak arşiv: 31 doküman + 22 betik + 66 kararlık gerekçeli karar defteri + bağımsız denetim raporu. Dokümanlar CC BY 4.0 · betikler MIT.</p>
     <p>Durum: v0.9 erken yayın — bu okur sürümü kırmızı takım turu bekliyor (İ-08). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>

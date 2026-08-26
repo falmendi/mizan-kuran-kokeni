@@ -1624,6 +1624,23 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (istek); tasarım ve uygulama Claude.** **Durum:** uygulandı.
 
+## K-066 · 2026-08-26 · **ÇERÇEVE DÜZELTMESİ: "v1/v2" sürümleme KALDIRILDI — okur sürümü kendi başına eser; `13-okur-surumu.md`**
+
+**Bağlam:** Faik netleştirdi: oturuma yüklediği eski belge **yayımlanmamış özel bir taslaktı**; paylaşma amacı (a) istenen çıktı türünü göstermek (insanların girip okuyabileceği bir anlatım) ve (b) arşivin gücünü sınamaktı — kamusal bir "önceki sürüm" değildi. Okur sürümünün ve web sayfasının kendini o taslağa karşı ("v1'e karşı v2") tanımlaması yanlış çerçeveydi ("düzelt şunu").
+
+**Uygulanan:**
+1. Belge yeniden çerçevelendi ve adlandırıldı: `13-olasilik-analizi-v2.md` → **`13-okur-surumu.md`**; başlık "Kur'an'ın Kökeni ve Olasılık Analizi — Okur Sürümü". Bütün "v1/v2" göndermeleri (md'de 43, web'de 27 iz) kaldırıldı; taslağa özgü eleştiriler zaten ait oldukları yere — **popüler türün eleştirisine** — genelleştirildi (1/10²³ tipi "kombine olasılık" hesapları, tek yönlü tema sayımları, ikili "insan mı vahiy mi" kurgusu: hepsi yayımlanmış popüler literatürde mevcut örüntüler).
+2. EK yeniden yazıldı: "v1→v2 karşılaştırması" yerine **"Çarpım modeli neden yanılır — 1/10²³'lerin anatomisi"** — türe dönük, iki yöne de işleyen yöntem eki (aynı şablonun septik yönde de aynı beş kusurla yanıldığı notuyla).
+3. Web sayfası aynı çerçeveyle güncellendi ve artifact **aynı URL'de** yeniden yayımlandı (etiket `okur-surumu`); `yayin/index.html` yenilendi; kanonik kopya **`raporlar/okur-surumu.html`** (eski `okur-surumu-v2.html` silindi).
+4. Sayaç ve başvurular güncellendi: README · HARİTA · DURUM · CITATION.cff · .zenodo.json · DEVIR-NOTU (karar sayısı **66**; dosya adı değişimi).
+5. **K-064 ve K-065 kayıtları tarihsel olarak olduğu gibi bırakıldı** (K-021: defter, yapılandan farklısını beyan etmez); taslağın denetim bulguları geçerliliğini korur — yalnız kamusal çerçeveden çıkarıldı. Taslak arşive alınmadı (K-064'teki karar geçerli).
+
+**Doğrulama:** md ve web'de `v1`/`v2` izi **0**; artifact URL değişmedi; hesaplayıcı matematiği ve K-061 sayıları dokunulmadı.
+
+**Geri alma:** dosya adı ve çerçeve geri çevrilir; fark yalnız çerçeve katmanındadır, kanonik modele dokunulmadı.
+
+**Karar veren: Faik (çerçeve itirazı); uygulama Claude.** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1642,7 +1659,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-21 | K-013'ün "kırılganlık kural artefaktı olabilir" askısı **düştü** (K-025); `03/05/11` derinleştirmesinin önceliği buna göre yeniden değerlendirilmeli | C | yeni |
 | İ-06 | Râzî denetimi: kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | C | sıradaki |
 | İ-07 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) protokole hiç sokulmadı | C | beklemede |
-| İ-08 | 11-EK / 11b / 11c **+ 13 (okur sürümü v2, K-064)** için kırmızı takım geçişi | C | beklemede |
+| İ-08 | 11-EK / 11b / 11c **+ 13 (okur sürümü, K-064/K-066)** için kırmızı takım geçişi | C | beklemede |
 | İ-13 | Hilali 2017 *The Sanaa Palimpsest* — folyo 22-23'ü kapsıyor mu | C | erişilemedi |
 | İ-14 | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | paywall |
 | İ-15 | el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni yayınlanmamış | C | literatürde yok |
@@ -1697,4 +1714,4 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
 | İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
 
-**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi). **K-065:** okur sürümünün web sayfası üretildi — artifact + `yayin/index.html` (GitHub Pages'e hazır) + `raporlar/okur-surumu-v2.html`.
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi). **K-065:** okur sürümünün web sayfası üretildi — artifact + `yayin/index.html` (GitHub Pages'e hazır). **K-066:** "v1/v2" çerçevesi kaldırıldı — okur sürümü kendi başına eser (**`13-okur-surumu.md`**), eleştiriler popüler türe genelleştirildi, EK "Çarpım modeli neden yanılır" oldu, artifact aynı URL'de yenilendi.
