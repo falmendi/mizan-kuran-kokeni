@@ -3,10 +3,10 @@
 Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yayına-hazırlık durumu aşağıdadır. Dokümanlar (ön-kayıt dosyası hariç) K-063 gereği YAML frontmatter taşır; her dosyanın `durum` alanı **bu manifestin aynasıdır, çelişkide bu manifest esastır**. Dizin notu: `HARITA.md`. Bayraklar:
 
 - ✅ **HAZIR** — içerik güncel, K-061 sayılarıyla tutarlı, bilinen bayatlık yok.
-- 🟥 **KIRMIZI-TAKIM-BEKLİYOR** — içerik çalışır durumda ama düşmanca okuma turundan (kırmızı takım) geçmedi; yayına-hazır SAYILMAZ, ham çalışma dosyası olarak okuyunuz (İ-08).
+- 🟥 **KIRMIZI-TAKIM-BEKLİYOR** — düşmanca okuma turundan geçmemiş dosya. *(Bu sürümde boş: İ-08 turu K-068'de tamamlandı.)*
 - 📊 **TÜRETİLMİŞ** — kanonik kaynaktan üretilmiş görünüm/çıktı; çelişkide kanonik kaynak esastır.
 
-**Arşiv-geneli sınırlar** (dosya bayrağından bağımsız, `08-10-sentez.md` §6'daki "dürüst liste"): katsayılar duyarlılık parametresidir; 26 kalemin bandı post-hoc ilan edilmiştir (K-011); kaynakçada katsayıya dayanan **34 tam + 1 kısmen `[DOĞRULANMADI]`** kalemi açıktır (İ-17); bir bant-konvansiyonu gerilimi (İ-64) karara bağlanmayı beklemektedir; toplama kuralları olasılık teorisinden türetilmiş değildir (bu yüzden dördü birden raporlanır).
+**Arşiv-geneli sınırlar** (dosya bayrağından bağımsız, `08-10-sentez.md` §6'daki "dürüst liste"): katsayılar duyarlılık parametresidir; 26 kalemin bandı post-hoc ilan edilmiştir (K-011); kaynakçada katsayıya dayanan `[DOĞRULANMADI]` kalemleri açıktır (İ-17; güncel sayım 12b'de); toplama kuralları olasılık teorisinden türetilmiş değildir (bu yüzden dördü birden raporlanır).
 
 ## dokumanlar/ (31)
 
@@ -34,13 +34,13 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `08-10-sentez.md` | ✅ | Nihai sentez (rev. 3, K-061) |
 | `09-bilimsel-temalar-embriyoloji.md` | ✅ | §6 kanonik-bant dipnotlu |
 | `11-simetri-kontrolu-sentez.md` | ✅ | Simetri sentezi (kapanış hükümleri burada) |
-| `11-EK-tanah-simetri-kontrolu.md` | 🟥 | Kırmızı takım geçişi bekliyor (İ-08) |
-| `11b-tanah-karsi-yon-ayetler.md` | 🟥 | Kırmızı takım geçişi bekliyor (İ-08) |
-| `11c-yeni-ahit-simetri.md` | 🟥 | Kırmızı takım geçişi bekliyor (İ-08) |
+| `11-EK-tanah-simetri-kontrolu.md` | ✅ | Kırmızı takım turu geçti (K-068) |
+| `11b-tanah-karsi-yon-ayetler.md` | ✅ | Kırmızı takım turu geçti (K-068) |
+| `11c-yeni-ahit-simetri.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **66 karar + açık iş listesi — arşivin omurgası** |
-| `13-okur-surumu.md` | 🟥 | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu görmedi (İ-08) |
+| `12-arsiv-karar-kaydi.md` | ✅ | **70 karar + açık iş listesi — arşivin omurgası** |
+| `13-okur-surumu.md` | ✅ | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu geçti (K-068, yazar-içi) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |
 
@@ -58,7 +58,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | Dosya | Durum | Not |
 |---|---|---|
 | `raporlar/sentez-raporu.html` | 📊 | K-061 sayılarıyla; kanonik = `kalemler.py` + `08-10-sentez.md` |
-| `raporlar/okur-surumu.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) — kaynak 13 🟥 olduğu sürece bu da 🟥 sayılır |
+| `raporlar/okur-surumu.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) |
 | `raporlar/sayisal-yapi-raporu.html` | 📊 | 04 sayısal blok görünümü |
 | `sonuclar/*.json` (4) | 📊 | Sayısal aile betiklerinin donmuş çıktıları |
 
@@ -70,4 +70,4 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 
 ## v1.0 kapısı
 
-v1.0 şunlar kapanınca çıkar: 🟥 dosyaların (11-EK · 11b · 11c · 13) kırmızı takım geçişi (İ-08) · katsayıya dayanan `[DOĞRULANMADI]` kalemlerinin doğrulanması ya da ilgili kalemlerin düşürülmesi (İ-17) · İ-64 bant-konvansiyonu kararı. Sürüm geçmişi Zenodo DOI ailesinde tutulur.
+v1.0'ın kalan tek şartı: katsayıya dayanan `[DOĞRULANMADI]` kalemlerinin doğrulanması ya da ilgili kalemlerin düşürülmesi (**İ-17**). *(İ-08 kırmızı takım turu K-068'de, İ-64 bant kararı K-067'de kapandı.)* Sürüm geçmişi Zenodo DOI ailesinde tutulur.

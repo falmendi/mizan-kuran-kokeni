@@ -3,7 +3,7 @@ title: "11-EK · Simetri Kontrolü — Anlam Kilidi Protokolünün İbranice Kut
 proje: kuran-analizi
 bolum: "11"
 tur: envanter
-durum: kirmizi-takim-bekliyor
+durum: hazir
 tags: [kume-11, simetri, tanah]
 frontmatter-karari: K-063
 ---
@@ -552,7 +552,7 @@ Menahem Eyüp 38:31'i ayrı bir kategoriye koyar ama **hiçbir anlam vermez — 
 
 ### 1 · Aynı protokol ikinci metinde de aynı dağılımı üretti — yöntem yön-bağımsızdır
 
-Sekiz pozitif iddiadan **sıfırı** Kova A'ya girdi; dördü B, üçü C, biri D. Bu dağılım, 09 numaralı bölümde Kur'an ayetleri için üretilen dağılımla aynı karakterdedir. **Simetri kuralı işlemektedir:** protokol, hangi metne uygulanırsa uygulansın, "modern içeriği kilitli anlamda bulmak" için aynı eşiği dayatmakta ve o eşiği aynı sıklıkta reddetmektedir. Yöntemin taraflı olduğu itirazı, bu tabloyla **somut olarak** karşılanabilir.
+Sekiz pozitif iddiadan **sıfırı** Kova A'ya girdi; dördü B, dördü C, biri D (Vaiz ayrımıyla dokuz atama). Bu dağılım, 09 numaralı bölümde Kur'an ayetleri için üretilen dağılımla aynı karakterdedir. **Simetri kuralı işlemektedir:** protokol, hangi metne uygulanırsa uygulansın, "modern içeriği kilitli anlamda bulmak" için aynı eşiği dayatmakta ve o eşiği aynı sıklıkta reddetmektedir. Yöntemin taraflı olduğu itirazı, bu tabloyla **somut olarak** karşılanabilir.
 
 ### 2 · Modern-öncesi sözlük adımı, tefsir adımından daha keskin bir eleyicidir
 
@@ -574,4 +574,4 @@ Bu çalışmanın en verimli aleti Menahem ben Saruq'un ***Mahberet***'i (10. yy
 
 ---
 
-*Bu belge Yöntem El Kitabı v1.0 §4 (ayet yorumlama protokolü) ve §10 (kırmızı takım geçişi) uyarınca üretilmiştir. Kırmızı takım geçişi **yapılmamıştır**; yayına hazır sayılmaz.*
+*Bu belge Yöntem El Kitabı v1.0 §4 (ayet yorumlama protokolü) ve §10 (kırmızı takım geçişi) uyarınca üretilmiştir. Kırmızı takım geçişi **2026-08-26'da yapılmıştır** (K-068; bulgu: özet sayım düzeltmesi — başka içerik değişikliği gerekmedi).*

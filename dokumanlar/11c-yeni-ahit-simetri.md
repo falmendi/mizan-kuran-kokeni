@@ -3,7 +3,7 @@ title: "11-C · Yeni Ahit — Anlam Kilidi Simetri Kontrolü"
 proje: kuran-analizi
 bolum: "11"
 tur: envanter
-durum: kirmizi-takim-bekliyor
+durum: hazir
 tags: [kume-11, yeni-ahit]
 frontmatter-karari: K-063
 ---
@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 
 **Durum:** kapandı. **Kova A = 0, Kova A′ = 0.**
 **Bağlam:** Bu blok, 09 numaralı Kur'an bloğunda uygulanan altı adımlı protokolün üçüncü metne uygulanmasıdır. Amaç yöntem tarafsızlığını sınamak.
-**Metin tabanı:** SBLGNT (yerel korpus `/home/claude/korpus/sblgnt/`, MorphGNT formatı, kolon 4 = basılı metin). Tüm Yunanca alıntılar bu dosyalardan doğrudan çıkarıldı, ikinci elden değil.
+**Metin tabanı:** SBLGNT (yerel MorphGNT korpusu; kolon 4 = basılı metin). Tüm Yunanca alıntılar bu dosyalardan doğrudan çıkarıldı, ikinci elden değil.
 
 ---
 
@@ -126,7 +126,7 @@ frontmatter-karari: K-063
 
 ---
 
-### A7. Apolojetik literatürdeki diğer YA iddiaları
+### A6. Apolojetik literatürdeki diğer YA iddiaları
 
 Tarama kaynağı: *"101 Scientific Facts & Foreknowledge from the Bible"* **[APOLOJETİK KAYNAK — yalnız iddia envanteri için]**.
 

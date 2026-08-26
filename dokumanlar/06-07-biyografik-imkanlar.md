@@ -167,7 +167,27 @@ Watt ve Rodinson tarihselliği "kimse bunu uydurmazdı" gerekçesiyle kabul ediy
 
 - **H5'i çürütür:** Failin erişemeyeceği, bağımsız olarak doğrulanabilir bir dış bilginin metinde bulunması — ve bunun 09. bölümün ön-kayıt protokolünden geçmesi.
 - **H5'i güçlendirir:** Kur'an-içi delille (sîre'ye başvurmadan) kurulmuş, failin çıkarına ters bir örüntünün sistematik olduğunun gösterilmesi.
-- **"Uygun vahiy" itirazını güçlendirir:** 33:50 tipi faile-özel imtiyazların metin-içi sayımının, aleyhte pasajların sayısını belirgin biçimde aşması. **Bu sayım yapılmadı — yapılmalı.**
+- **"Uygun vahiy" itirazını güçlendirir:** 33:50 tipi faile-özel imtiyazların metin-içi sayımının, aleyhte pasajların sayısını belirgin biçimde aşması. ~~Bu sayım yapılmadı~~ → **YAPILDI (H.1, K-069): koşul tetiklenmedi** (Y1 = 5 < X = 13; Y2 ayırt edici değil).
+
+## H.1 · PASAJ SAYIMI — H maddesinin üçüncü koşulunun testi (K-069)
+
+**Ölçütler (sayımdan ÖNCE ilan edildi):** Birim **pasaj**dır (bitişik ayet öbeği), ayet değil. İki kategori:
+- **X — faili zora sokan:** metin faili azarlar, düzeltir, uyarır ya da bir hatasını/zaafını kaydeder; sîre'ye başvurmadan okunabilir.
+- **Y — faile-özel imtiyaz/statü:** metin faile diğer müminlere tanınmayan bir hak/pay/muafiyet verir (**Y1: maddî-hukukî**) ya da müminlere faile karşı özel protokol yükümlülüğü koyar (**Y2: statü**). Genel "Allah'a ve Resule itaat" formülü, tek tek pasaj olarak değil **tek toplu kayıt** olarak sayılır (elçilik makamının tanımıdır; şişirme olur).
+- Sınırda kalanlar ayrı işaretlenir ve iki sayım da (dar/geniş) verilir.
+
+**X envanteri (faili zora sokan):** 80:1-10 (azarlama; failin kimliği tefsirde tartışmalı — D.2) · 8:67-68 (esirler: "bir peygambere yakışmaz…") · 9:43 ("Allah seni affetsin, niçin izin verdin?") · 66:1 ("helâli niçin haram kılıyorsun?") · 33:37a ("içinde gizliyordun, insanlardan çekiniyordun") · 17:73-75 ("neredeyse fitneye düşüreceklerdi… kat kat tattırırdık") · 18:23-24 ("'yarın yapacağım' deme") · 10:94 ("şüphedeysen Kitap okuyanlara sor") · 20:114 + 75:16-19 (vahiyde acele etme — iki ayrı pasaj) · 68:48 ("balık sahibi gibi olma") · 28:86-88 ("Kitab'ın verileceğini ummuyordun; kâfirlere arka çıkma") · 69:44-47 (hipotetik: "uydursaydı şah damarını koparırdık"). **Dar sayım: 13.** Sınırda (geniş sayıma girer): 6:35 · 11:112 · 39:65 (hipotetik şirk uyarısı) · 4:105-107 (Tu'ma bağlamındaki uyarı) · 22:52 (elçiler-geneli). **Geniş: 18.**
+
+**Y envanteri (imtiyaz/statü):**
+- **Y1 (maddî-hukukî):** 33:50 ("yalnız sana mahsus, müminlere değil") · 33:51 (nöbet muafiyeti) · 33:37b (evlatlığın eşiyle evlilik — genel hükümle gerekçelendirilmiş fail örnekliği) · 8:41 + 59:7 (ganimet/fey payı — iki pasaj). **Y1: 5.** Karşı-yönde kayıt: **33:52** imtiyazı geri sınırlar ("bundan sonra başka kadın helâl değil") — Y1'i azaltan metin-içi fren.
+- **Y2 (statü/protokol):** 33:6 (müminlere canlarından evlâ; eşleri anneleri) · 33:53 (izin, perde, eşleriyle ebedî evlenme yasağı) · 33:56 (salavat) · 49:1-5 (ses yükseltmeme) · 24:62-63 (izinsiz ayrılmama; çağrısını sıradan çağrı sayma) · 58:12-13 (necvâ sadakası — hemen ardından hafifletilir) · 4:65 (ihtilafta hakemliği) · 33:36 (hükme itiraz hakkı yok) · 48:10 (biat = Allah'a biat) · 33:30-31 (eşlere çifte ceza/ödül) · itaat formülü (çok tekrarlı; **toplu 1**). **Y2: 11.**
+
+**Sonuç (dar sayımlarla): X = 13 · Y = 16 (Y1 = 5 + Y2 = 11).** H maddesinin üçüncü koşulu *"Y'nin X'i belirgin biçimde aşması"* idi: **aşma yok** — toplamda Y/X ≈ 1,2; asıl yük taşıyan alt kümede ise ilişki terstir: **maddî-hukukî imtiyaz (Y1 = 5), sitem pasajlarından (X = 13) azdır.** Y2 kalabalıktır ama ayırt edici değildir: bir kurucu-önder etrafında protokol hükümleri H1 altında da H5 altında da aynı ölçüde beklenir (LR ≈ 1) — D.1'deki simetrinin aynası.
+
+**Modele etkisi: "uygun vahiy" kalemi (−0.25, bant [−0.50, −0.10]) DEĞİŞMEZ.** Sayım, kalemin bandının üst yarısını (−0.25'ten sert olmayan bölgeyi) destekler ama tek başına katsayı oynatmaz (K-032/K-034 disiplini); H'nin üçüncü yanlışlama koşulu **tetiklenmedi** olarak kapanır.
+
+**Sınırlar (dürüstlük):** (1) Envanter **elle derlenmiştir** — mekanik korpus taraması değil; atlanmış pasaj olabilir ve liste eklemeye açıktır. (2) Pasaj sınırları (neyin "bitişik öbek" sayıldığı) yargı içerir; bu yüzden dar/geniş iki sayım verildi. (3) Kategoriler bağlamdan bağımsız değildir (33:37 iki kategoriye de birer parça verir; çift sayılmadı — a/b olarak bölündü).
+
 
 ## I · AÇIK UÇLAR
 
@@ -176,5 +196,5 @@ Watt ve Rodinson tarihselliği "kimse bunu uydurmazdı" gerekçesiyle kabul ediy
 3. **Kitâbü'l-Ayn'ın *ummī* maddesi** elde edilemedi — sözlük, Halîl b. Ahmed'in (ö. ~175/791) başlattığı ve öğrencisi **el-Leys b. el-Muzaffer'in tamamladığı** eserdir (yazarlık: Schoeler böl. 6; K-043/K-048); iki isim de dogmalaşma eşiğinin hemen sonrasında yazıyor, argüman etkilenmiyor; **tarihlendirme için en yüksek değerli tek veri noktası.**
 4. **"17 okuryazar Kureyşli" rakamı** birincil kaynaktan doğrulanmadı; hem apolojetik hem polemik literatürde dolaşıyor. **Sayının düşüklüğü de en az yüksekliği kadar teolojik yükle üretilmiş olabilir.**
 5. **Muallakaların beyit sayıları** hiçbir güvenilir kaynaktan alınamadı — kapasite argümanının niceliksel tarafı eksik.
-6. **Aleyhte/lehte pasaj sayımı yapılmadı** (H maddesi).
+6. ~~Aleyhte/lehte pasaj sayımı yapılmadı~~ → **YAPILDI (H.1, K-069)** — dar sayım X=13 · Y=16 (Y1=5, Y2=11); koşul tetiklenmedi; mekanik korpus taramasıyla doğrulama açık uç olarak eklendi.
 7. Rodinson'un Fransızca orijinal yılı çelişkili (1960 vs 1961); tüm Rodinson ve Watt alıntılarının sayfa numaraları ikincil kaynaklardan.

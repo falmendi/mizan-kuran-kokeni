@@ -835,12 +835,12 @@ frontmatter-karari: K-063
 | | Sayı |
 |---|---|
 | **Toplam numaralı kalem** | **142** (+1 numarasız düzeltme: biblehub.com) |
-| **Hâlâ AÇIK** | **126** → **125** *(K-050 sonrası: #9 kapandı; #138 kısmen — 2026-08-26 güncellemesi)* |
-| **Sonradan KAPANDI** | **13 → 14 numaralı kalem** (= 13 ayrı mesele; #12 ve #27 aynı meselenin iki dosyadaki kaydı; +#9 Little, K-050) |
-| **KISMEN kapandı** | **2** (#81 bant ön-kaydı — yapıldı, post-hoc kusuru duruyor · #138 — 2023 ayağı K-047'de kapandı) |
+| **Hâlâ AÇIK** | **126** → **125** → **123** *(K-068/K-069: #82 ve #69 kapandı — 2026-08-26 eksik-kapatma turu)* |
+| **Sonradan KAPANDI** | **13 → 14 → 16 numaralı kalem** (+#82 K-068 kırmızı takım · +#69 K-069 pasaj sayımı) |
+| **KISMEN kapandı** | **3** (#81 bant ön-kaydı · #138 Dye-2023 ayağı, K-047 · **#115 Soranos künyesi — kitap.bölüm akademik teyit, K-070**) |
 | **Kaynağın kendisi SAHTE/YANLIŞ çıktı → çözüldü** | **2** (#84 Calvin/Mez 93 alıntısı · #26 Wikipedia'nın Âzar maddesi) |
 | Kullanım yasağı konmuş kalem | **3** (#120 Theophrastos su döngüsü · #125 Pythagorasçı küresellik · #61 Mingana yüzde dağılımı) |
-| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** (#138'in Dye 2012 ayağı) *(2026-08-26)* |
+| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** → **31 tam + 2 kısmen** *(K-070, 2026-08-26: #82/#69 kapandı, #115 kısmen; #71/#64/#66'ya erişim yolları kayıtlı)* |
 
 ### Kapanan kalemler (13)
 
@@ -859,14 +859,18 @@ frontmatter-karari: K-063
 | **45** | **Gobillot'nun resepsiyonu** | **K-018** — resepsiyon **sıfır**; karar doğrulandı |
 | **54** | **Ṣanʿāʾ 1'in sure 19 kapsamı** | **K-018** — folyo 22A-23B, Sure 19:1-~74 **var** |
 | **9** | **Little 2025 Part 1 gövdesi** | **K-050** — tam metin birinci elden (`01d`) |
+| **82** | **Kırmızı takım geçişi (`11EK`/`11b`/`11c`)** | **K-068** — dört dosya geçti (13 dahil) |
+| **69** | **Aleyhte/lehte pasaj sayımı** | **K-069** — `06-07` §H.1; koşul tetiklenmedi |
 
 > **Arşiv K-018'de dört kalemin kapandığını kaydediyor** (Firestone · Gilliot · Gobillot · Ṣanʿāʾ 1). Bu derleme, proje boyunca **toplam on üç kalemin** (on iki ayrı meselenin) kapandığını gösteriyor; K-018'in dördü bunların sonuncusu ve tek turda kapanan en büyük grup.
 
-### Katsayıya doğrudan dayanan **AÇIK** 35 kalem
+### Katsayıya doğrudan dayanan **AÇIK** kalemler *(K-070 sonrası: 31 tam + 2 kısmen)*
 
-`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `29`/`134` **Q 18:86 kıraat varyantı** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · `62` Kur'an'ın kelime sayısı · `63` `ashaar` dönem etiketleri · `64` Watt 237-240 · `65` "creative imagination" · `66` *Kitâbü'l-Ayn* `ummī` maddesi · `68` Muallaka beyit sayıları · `69` aleyhte/lehte pasaj sayımı · `71` **Galenos *De Lacy* CMG V 3,1** · `72` İbn Sînâ *Kânûn* c.2 s.558 · `75` `و ت د` sözlük maddesi · `76` `mūsiʿūn` için pozitif gramer hükmü · `78` Râzî denetimi · `80` Q 13:2 / 31:10 · `82` kırmızı takım geçişi (`11EK`/`11b`/`11c`) · `86` Radak *Sefer HaShorashim* kök maddeleri · `115` Soranos *Gyn.* I.39 künyesi · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz · `133` **Tbilisi A-144'ün tarihi** · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı
+`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `29`/`134` **Q 18:86 kıraat varyantı** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · `62` Kur'an'ın kelime sayısı · `63` `ashaar` dönem etiketleri · `64` Watt 237-240 *(K-070: archive.org'da ödünç alınabilir — `muhammadprophets00watt`; insan-adımı)* · `65` "creative imagination" *(64'e bağlı)* · `66` *Kitâbü'l-Ayn* `ummī` maddesi *(K-070: shamela.ws'de mevcut; arayüz JS-engelli, insan-adımı)* · `68` Muallaka beyit sayıları · `71` **Galenos *De Lacy* CMG V 3,1** *(K-070: **açık dijital kopya bulundu** — cmg.bbaw.de `cmg_05_03_01`; metin+çeviri bölümü tarama 64-206; ss. 92-103 tek insan-adımıyla okunabilir)* · `72` İbn Sînâ *Kânûn* c.2 s.558 · `75` `و ت د` sözlük maddesi · `76` `mūsiʿūn` için pozitif gramer hükmü · `78` Râzî denetimi · `80` Q 13:2 / 31:10 · `86` Radak *Sefer HaShorashim* kök maddeleri · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz *(K-070 hızlı taraması: 2026-08 itibarıyla hakemli itiraz bulunamadı; izlemede)* · `133` **Tbilisi A-144'ün tarihi** · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı
 
-*(`28`/`126` ve `29`/`134` aynı kaynağın iki dosyadaki kaydıdır; 35 sayısı numaralı kalemleri sayar.)*
+**K-070'te bu listeden çıkanlar:** ~~`82`~~ kırmızı takım geçişi → **KAPANDI (K-068)** · ~~`69`~~ aleyhte/lehte pasaj sayımı → **KAPANDI (K-069, `06-07` §H.1)** · `115` Soranos *Gyn.* I.39 künyesi → **KISMEN** (kitap.bölüm akademik ikincil ile teyit: Open University OpenLearn, *Gynecology* 1.39.1 = Kıbrıs tiranı/heykel pasajı; Temkin baskısının sayfası hâlâ birinci elden görülmedi)
+
+*(`28`/`126` ve `29`/`134` aynı kaynağın iki dosyadaki kaydıdır; sayılar numaralı kalemleri sayar. Güncel: **31 tam + 2 kısmen** — K-070.)*
 
 **Üç kalem dosyaların kendisi tarafından "en kritik" ilan edilmiş:**
 - `71` — Galenos'un "kemik etten önce" cümlesi · `09`: *"Dosyanın en kritik tek noktası budur."*

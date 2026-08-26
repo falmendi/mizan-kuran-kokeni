@@ -3,7 +3,7 @@ title: "Kur'an'ın Kökeni ve Olasılık Analizi — Okur Sürümü"
 proje: kuran-analizi
 bolum: "13"
 tur: sentez
-durum: kirmizi-takim-bekliyor
+durum: hazir
 tags: [okur-surumu, sentez]
 aliases: ["okur sürümü", "tam metin"]
 frontmatter-karari: K-063
@@ -12,9 +12,9 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **66 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **70 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
-> **Durum:** Bu okur sürümü henüz kırmızı takım (düşmanca okuma) turundan geçmedi; bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
+> **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
 ---
 
@@ -37,7 +37,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 66 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 70 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -139,7 +139,7 @@ Bu bölümde çalışma, apolojetik envanterin **en ünlü sütununu kendi eliyl
 Kaldırınca geriye ne kalıyor? Daha sağlam bir şey:
 
 - **Okuryazarlık zemini (Stein, 2010):** Hicaz'da anıtsal yazıt neredeyse yoktur; ticaret için "temel okuryazarlık" vardı, ama *"bunun ötesinde bir okuryazarlık düzeyi büyük olasılıkla dışlanabilir"* — ekonomik belgeleri bile profesyonel kâtipler yazıyordu. Bu, **kitaplardan çalışan bir yazar** modelini (H1'in güçlü biçimi ve H3) zorlar; sözlü-deneyimsel modele (H5) dokunmaz. Terazide küçük bir artı: **+0.10.**
-- **Erişim kanalı vardı — ama sözlüydü.** Yesrib'in Yahudi cemaati belgelidir; Galen'in tıbbı **536'da** (Reşaynalı Sergius) Süryaniceye çevrilmişti; motifler vaazlarda, pazarda, kervan yollarında dolaşıyordu. H2'nin ihtiyacı çokdilli kütüphane değil, **kulak menzilidir.**
+- **Erişim kanalı vardı — ama sözlüydü.** Yesrib'in Yahudi cemaati belgelidir; Galen'in tıbbı, Reşaynalı Sergius'un (ö. 536) çevirileriyle Süryanicede dolaşımdaydı; motifler vaazlarda, pazarda, kervan yollarında dolaşıyordu. H2'nin ihtiyacı çokdilli kütüphane değil, **kulak menzilidir.**
 - **"İşine gelen vahiy" itirazı** (33:37 Zeyneb, 33:50 "yalnız sana mahsus", Buhârî 4788'de Âişe'nin sözü) popüler savunmalarda genellikle hiç anılmaz; burada dürüstçe tartılır. Kaynak eleştirisi itirazın popüler biçimini büyük ölçüde çürütüyor: Görke'nin analizine göre "tutku" anlatısı ancak 3./9. yüzyılda ortaya çıkar, İbn İshâk'ta yoktur ve erken müfessirler hikâyeyi Davud–Bat-Şeva şablonuna göre kurmuştur — yani rivayet, ayetin tefsirinden türemiştir, bağımsız tanık değildir. **Ama** 33:50'nin faile özel imtiyaz cümlesi rivayette değil, **metindedir.** Kalem: **−0.25.**
 
 Popüler karşılaştırma tablolarındaki *"çokdilli filolojik eğitim yok → ❌"* satırı H3'e karşı **doğrudur** ve arşiv onu daha güçlü gerekçelerle doğrular (Bölüm 3). Yanlış olan, bu ❌'in "vahiy ✅" anlamına geldiği çıkarımıdır — çünkü sınavda bir şık daha vardır ve o tablolar onu hiç fiyatlamaz: **H2.**
@@ -198,7 +198,7 @@ Popüler listeler burada ~40 tema sayar, %70-75 "paralellik" ilan eder ve hesapl
 | 21:33 / 36:40 *falak* | Kurtubî **dokuz feleği sayar** — Ay'dan "en büyük feleğe": **Batlamyus sistemi**, olduğu gibi | yörünge mekaniği ✗ |
 | 86:11 *er-recʿ* | en eski sözlük Kitâbü'l-Ayn: **"yağmurun kendisi"**; Kurtubî: "müfessirlerin geneli böyle dedi" | iyonosfer ✗ |
 
-**Embriyoloji — hareketin vitrini — en öğretici vaka.** Kilit: `ʿalaqa`, incelenen bütün modern-öncesi kaynaklarda (İbn Fâris, İbn Manzûr, Râgıb, Fayyûmî, Taberî, Râzî, Kurtubî) **"donmuş kan"**dır; popüler "sülük/asılıp-tutunan" okumasının embriyolojik bağlamda modern-öncesi tanığı **yoktur** — düşer. Ve asıl bulgu: *nutfa → ʿalaqa → mudga → kemik → et* şeması, **Galen'in dört dönemiyle** örtüşür (Musallam'ın hükmü: "mükemmel biçimde uyuşuyordu"; İbn Sînâ Galenik evreleri **aynı Kur'ânî terimlerle** adlandırır). Kanal belgelidir: Sergius **536'da** — İslam'dan yaklaşık bir asır önce — Galen'in 26 tıp eserini Süryaniceye çevirmişti. Talmud paralelleri de kayıtlıdır (ilk 40 gün: Yevamot 69b ↔ Buhârî 3208; "kemik-sinir babadan, et-kan anneden": Niddah 31a ↔ Zemahşerî). Üstelik metin, Aristoteles'in ters sıralaması dururken **Galenik geleneği seçer** — yani bir geleneğin *içinden* konuşur. Modern tarafta da içsel sorunlar var: Moore'un "üç karanlık" eşlemesi ortaçağ tefsir konsensüsüyle neredeyse aynıdır (yani "bilinemezdi" savını kendisi zayıflatır) ve Moore'un İslamî eklemeleri ana bilimsel baskılarda yer almaz (ayrı Cidde baskısı, 1983).
+**Embriyoloji — hareketin vitrini — en öğretici vaka.** Kilit: `ʿalaqa`, incelenen bütün modern-öncesi kaynaklarda (İbn Fâris, İbn Manzûr, Râgıb, Fayyûmî, Taberî, Râzî, Kurtubî) **"donmuş kan"**dır; popüler "sülük/asılıp-tutunan" okumasının embriyolojik bağlamda modern-öncesi tanığı **yoktur** — düşer. Ve asıl bulgu: *nutfa → ʿalaqa → mudga → kemik → et* şeması, **Galen'in dört dönemiyle** örtüşür (Musallam'ın hükmü: "mükemmel biçimde uyuşuyordu"; İbn Sînâ Galenik evreleri **aynı Kur'ânî terimlerle** adlandırır). Kanal belgelidir: Reşaynalı Sergius (ö. 536) Galen'in 26 tıp eserini Süryaniceye çevirmişti — İslam'dan yaklaşık bir asır önce. Talmud paralelleri de kayıtlıdır (ilk 40 gün: Yevamot 69b ↔ Buhârî 3208; "kemik-sinir babadan, et-kan anneden": Niddah 31a ↔ Zemahşerî). Üstelik metin, Aristoteles'in ters sıralaması dururken **Galenik geleneği seçer** — yani bir geleneğin *içinden* konuşur. Modern tarafta da içsel sorunlar var: Moore'un "üç karanlık" eşlemesi ortaçağ tefsir konsensüsüyle neredeyse aynıdır (yani "bilinemezdi" savını kendisi zayıflatır) ve Moore'un İslamî eklemeleri ana bilimsel baskılarda yer almaz (ayrı Cidde baskısı, 1983).
 
 **Karşı yön de aynı ciddiyetle tartıldı.** En somut belge: 18:86'daki ("güneş çamurlu pınarda batar") kıraat ihtilafında İbn Abbâs ile Muâviye, hakem olarak **Kaʿb el-Ahbâr'a Tevrat'ta ne yazdığını** soruyorlar — cevap: "kara bir pınarda". Erken okurlar bu ifadeleri coğrafi gerçeklik olarak okuyordu; "görsel izlenim" savunması **10. yüzyılın** ürünüdür (Kaffâl) ve gerekçesi Yunan astronomisidir. Ve gelenek içinden, i'câz yöntemine bilinen **en eski itiraz**: Ḳatâde (ö. 117/735) — yıldızlar üç şey içindir; *"kim bunlardan başka anlam çıkarırsa kendi reyiyle konuşmuştur."*
 
@@ -237,7 +237,7 @@ Terazide bu bölüm, "dönemin ortak yanlışı" ilkesi gereği doğal model leh
 
 **Bu sonucu ne çürütür?** (Peşinen ilan edilmiş yanlışlayıcılar:) Bir paralellikte gerçek **ortak hata** bulunması (H3'ü diriltir, işareti çevirebilir) · Q 19:1-63'ün **640 öncesi** bir yazmada çıkması · klasik tefsirde kilitlenmiş, **dönemde karşılığı olmayan, modern bilgiyle örtüşen** bir anlam · sansürsüz erken epigrafide **anlam düzeyinde** yinelenen ayrılık · ön-kayıtlı sayısal testte kontrol korpuslarında çıkmayan bir yapı.
 
-**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **34 tam + 1 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
+**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **31 tam + 2 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
 
 → *Arşiv: 08-10-sentez · sentez_hesap.py (yeniden üretim: tek komut) · 12c bağımsız denetim*
 
@@ -263,7 +263,7 @@ Sonuç iki yönlü ve öğretici:
 
 ## 12 · KAYNAKLAR VE DOĞRULAMA DİSİPLİNİ
 
-Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 125'i açık; bunların **34 tam + 1 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir.
+Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 123'ü açık; bunların **31 tam + 2 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir.
 
 Popüler kaynakçalar bu disiplinle triyaja sokulduğunda üçe ayrılır:
 
@@ -277,7 +277,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (66 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (70 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
 
 ---
 
@@ -306,7 +306,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 66 karar, düzeltmeleriyle |
+| Hata defteri | yok | 70 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---

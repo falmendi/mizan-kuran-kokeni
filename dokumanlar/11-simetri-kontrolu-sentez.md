@@ -12,6 +12,8 @@ frontmatter-karari: K-063
 
 **Durum:** kapandı. 09 numaralı bloğun "en kritik açık uç #4"ü (karşılaştırmalı kontrol yapılmadı) **giderildi**.
 
+> ⚠ **İki okuma uyarısı (K-068):** (1) **Etiket** — bu dosya, K-013 §0.2'deki düzeltmeden önceki eski konvansiyonla yazılmıştır: metindeki "H1", **aşkın kaynak** (bugünkü şemada **H6**) anlamındadır. (2) **Sayılar** — §4-§5'teki toplamlar üç-küme dönemine ait **TARİHSEL ARA DURUMDUR** (−0.845 / %87,5); güncel kanonik değerler `08-ON-model-durumu.md` §3 / `sentez_hesap.py`'dedir (dört kural: −0.795 / −0.760 / −0.865 / −1.250 · alt sınır %85,2).
+
 **Ne yapıldı:** 09'da Kur'an'a uygulanan altı adımlı anlam kilidi protokolü, aynı sertlikte iki metne daha uygulandı — İbranice Kutsal Kitap ve Yunanca Yeni Ahit — ve her ikisi için hem "mucize" iddiaları hem karşı-yön ayetleri incelendi. Ayrıca (b) koşulu (dönem bilgi ortamı) MÖ 8.–MS 2. yy için bağımsız olarak tarandı.
 
 **Alt dosyalar:** `11-EK-tanah-simetri-kontrolu.md` · `11b-tanah-karsi-yon-ayetler.md` · `11c-yeni-ahit-simetri.md` · `11d-donem-taramasi.md`
@@ -179,7 +181,7 @@ Mutlak tarihte Hristiyan zincir en erken ve en kurumsallaşmıştır. **Metnin k
 2. **Her kalem için belirsizlik bandı ön-kayda alınmalı** (§4).
 3. Anaksimandros'un desteksiz yerinin 7. yy Hicaz'ına Süryanice bir aracıyla ulaştığı **belgelenemedi** (*Placita*'nın Arapçası 9. yy, Kustâ b. Lûkâ). Kur'an'da buna karşılık gelen puanlanmış bir kalem yok; ama 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) **hiç incelenmedi** — protokole sokulmalı.
 4. 11-EK ve 11b'de toplam **17 kalem `[DOĞRULANMADI]`** — başlıcaları İbn Cenah birincil metni, Radak *Şorâşîm* İbranice kök maddeleri, Saadia'nın Eyüp/İşaya tefsirleri, Bellarmine'in Mezmur atıfları. Hiçbiri metne kanıt olarak sokulmadı.
-5. **Kırmızı takım geçişi yapılmadı** — 11-EK, 11b, 11c yayına hazır sayılmaz.
+5. ~~Kırmızı takım geçişi yapılmadı~~ → **YAPILDI (2026-08-26, K-068)** — 11-EK, 11b, 11c (ve 13) geçti; bulgular karar defterinde.
 
 ---
 

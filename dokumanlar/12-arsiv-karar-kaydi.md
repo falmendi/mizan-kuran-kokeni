@@ -1641,6 +1641,66 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (çerçeve itirazı); uygulama Claude.** **Durum:** uygulandı.
 
+## K-067 · 2026-08-26 · **İ-64 KAPANDI: bant konvansiyonu "MEVCUT HÂLİN BİLİNÇLİ KABULÜ" — saf mekanik L±h kalıcı**
+
+**Karar (Faik):** C-derece kalemlerin bant uçlarının stres testlerinde tavanı aşabilmesi (ör. Stein üst ucu +0.25) **bilinçli olarak kabul edildi**; uç-kırpma konvansiyonuna geçilmeyecek.
+
+**Gerekçe:** (1) K-028/K-047 fiilî emsali korunur — geriye dönük bant değişikliği yok. (2) Mevcut konvansiyon stres katmanında **kötümser yönde** çalışır: Stein üst ucu, 06/07 ikincil kırılganlığının sürücülerinden biridir — belirsizliği küçük göstermek yerine büyük gösterir; K-042 ruhuyla uyumlu. (3) Tavan kuralının asıl işlevi **katsayıyı** sınırlamaktır; o işlev bozulmadan sürüyor.
+
+**Etki:** sayısal hiçbir şey değişmedi (karar, K-061'in fiilî durumunu onaylar). **v1.0 kapısının üç şartından biri kapandı** — kalanlar: İ-08 (kırmızı takım) ve İ-17 (doğrulama borcu). DURUM/README'deki "bant-konvansiyonu gerilimi karara bağlanmayı bekliyor" satırları düşürülür.
+
+**Karar veren: Faik.** **Durum:** kapandı.
+
+## K-068 · 2026-08-26 · **İ-08 KAPANDI: kırmızı takım turu — 11-EK · 11b · 11c · 13 GEÇTİ (küçük düzeltmelerle)**
+
+**Tur:** dört 🟥 dosya düşmanca okumayla tarandı (bu oturum; 13 için yazar-içi tur — bağımsız değil, dosyada işaretlendi). Denetim eksenleri: sayıların kanonla tutarlılığı · kova atamalarının savunulabilirliği · Kur'an tarafıyla simetrik sertlik · yük taşıyan künyeler · çapraz referanslar.
+
+**Hüküm: DÖRDÜ DE GEÇTİ.** Üç ham dosyanın disiplini yüksek bulundu: dürüst `[DOĞRULANMADI]` listeleri (11-EK: 9 · 11b: 8 · 11c: 9 kayıt), iki taraflı "en güçlü savunma" bölümleri, şeffaf kova gerekçeleri (rakia A′'daki "B′ savunulabilir" notu dahil). Tanah/YA tarafına uygulanan sertlik ile 09'un Kur'an tarafına uyguladığı sertlik arasında **asimetri bulunamadı**; sentezle çapraz sayımlar tuttu (Tanah 0A/4B/4C/1D + 4A′/2B′ · YA 0A/3C/8D + 0A′/2B′/2C′/2D′).
+
+**Bulgular ve uygulanan düzeltmeler:**
+1. **11-EK Özet sayım hatası:** "dördü B, üçü C" → "dördü B, dördü C, biri D" (tablo ve atamalarla tutarlı; Vaiz ayrımıyla dokuz atama).
+2. **11b #6 oturum-içi ifade:** "başka bir asistanın kapsamında" → `11c` B9 çapraz referansı.
+3. **11c:** A5→A7 numara atlaması (A7→A6) ve metin-tabanı satırındaki konteyner yolu genelleştirildi.
+4. **11-simetri-sentez:** (a) eski H1-etiket konvansiyonu için okuma uyarısı (K-013 §0.2); (b) §4-§5 üç-küme toplamları "TARİHSEL ARA DURUM" olarak işaretlendi (06-07 §G emsali); (c) açık uç #5 güncellendi. *(Bu iki bulgu ✅ işaretli bir dosyada çıktı — 12c bayatlık taramasının gözünden kaçmıştı; kayda geçirildi.)*
+5. **13 + web sayfası:** Sergius tarihleme kesinliği ("536'da çevirdi" → "ö. 536"; iki yerde), web'de mertebe aralığının genelleştirilmesi (~20-30); 13'ün durum şeridi güncellendi.
+6. **08-10-sentez §6.8** ve DURUM/README/HARİTA bayrakları güncellendi; dört dosyanın frontmatter'ı `hazir`.
+
+**Sonuç: İ-08 KAPANDI → v1.0 kapısında kalan tek şart İ-17** (doğrulama borcu). **Sınır (dürüstlük):** tur arşivin kendi oturumunda yapıldı; bağımsız bir dış-okur turu hâlâ değerlidir ve opsiyonel olarak açık bırakıldı.
+
+**Karar veren/uygulayan: Claude (Faik'in cephe seçimiyle).** **Durum:** uygulandı.
+
+## K-069 · 2026-08-26 · **06/07 H MADDESİ SAYIMI YAPILDI: "uygun vahiy" yanlışlama koşulu TETİKLENMEDİ — kalem −0.25 sabit**
+
+**Ne yapıldı:** 06-07 §H'nin üçüncü yanlışlama koşulu ("faile-özel imtiyazların sayısı aleyhte pasajları belirgin biçimde aşarsa itiraz güçlenir") ilk kez test edildi. Ölçütler sayımdan önce ilan edildi (birim = pasaj; X = faili zora sokan / Y1 = maddî-hukukî imtiyaz / Y2 = statü-protokol; itaat formülü toplu tek kayıt; dar/geniş çift sayım). Tam envanter ve gerekçeler: `06-07-biyografik-imkanlar.md` §H.1.
+
+**Sonuç (dar sayım): X = 13 · Y = 16 (Y1 = 5 + Y2 = 11).** "Belirgin aşma" yok (Y/X ≈ 1,2); yük taşıyan alt kümede ilişki ters: **maddî-hukukî imtiyaz pasajları (5), sitem pasajlarından (13) az.** Y2 kalabalık ama ayırt edici değil (kurucu-önder protokolü H1 ve H5 altında eşit beklenir; LR ≈ 1 — D.1 simetrisinin aynası).
+
+**Modele etkisi: SIFIR** — "uygun vahiy" kalemi **−0.25 [−0.50, −0.10] sabit** (sayım bandın üst yarısını destekler; tek başına katsayı oynatmaz, K-032/K-034). H'nin üçüncü koşulu **tetiklenmedi** olarak kapandı; İ-listesindeki 06-07 açık ucu #6 kapandı.
+
+**Sınırlar:** envanter elle derlendi (mekanik korpus taraması değil — doğrulaması yeni açık uç olarak 06-07'ye yazıldı); pasaj sınırları yargı içerir (bu yüzden dar/geniş çift sayım); 33:37 a/b bölünerek çift sayım önlendi.
+
+**Karar veren/uygulayan: Claude (Faik'in cephe seçimiyle).** **Durum:** uygulandı.
+
+## K-070 · 2026-08-26 · **İ-17 İLK DOĞRULAMA TARAMASI: 2 kalem kapandı, 1 kısmen; üç "en kritik" kaynaktan birine AÇIK DİJİTAL ERİŞİM bulundu — sayım 31 tam + 2 kısmen**
+
+**Ne yapıldı:** 12b'nin katsayıya dayanan 35 kalemlik `[DOĞRULANMADI]` listesi triyajlandı; web/açık-erişim üzerinden kapatılabilecekler denendi.
+
+**Sonuçlar:**
+1. ~~#82~~ (kırmızı takım geçişi) → **KAPANDI** — K-068'in kendisi.
+2. ~~#69~~ (aleyhte/lehte pasaj sayımı) → **KAPANDI** — K-069, `06-07` §H.1.
+3. **#71 Galenos *De Lacy* CMG V 3,1** ("dosyanın en kritik tek noktası"): birincil baskının **açık dijital kopyası bulundu** — CMG'nin kendi sitesi (`cmg.bbaw.de`, `cmg_05_03_01`; metin+çeviri bölümü tarama 64-206; DFG-Viewer bağlantısı kayıtlı). Sayfa görüntüleri araç kısıtı gereği bu oturumda okunamadı; **ss. 92-103 tek insan-adımıyla (tarayıcıda) okunabilir.** Kalem AÇIK ama "temin edilemiyor" statüsünden "temin yolu kayıtlı" statüsüne indi.
+4. **#64/#65 Watt 237-240:** archive.org'da ödünç alınabilir kopya (`muhammadprophets00watt`); tam-metin arama ödünç-korumalı (403). İnsan-adımı: ücretsiz hesapla 1 saat ödünç → "Was Muhammad a prophet?" bölümü.
+5. **#115 Soranos *Gyn.* I.39 künyesi → KISMEN KAPANDI:** kitap.bölüm, akademik ikincil kaynakla teyit edildi (Open University OpenLearn: *Gynecology* **1.39.1** = Kıbrıs tiranı/heykel pasajı — maternal impression). Temkin baskısının sayfası birinci elden görülmedi.
+6. **#66 Kitâbü'l-Ayn `ummī`:** shamela.ws'de mevcut; arama arayüzü JS-engelli — insan-adımı notu düşüldü.
+7. **#130 Tesei 2023'e hakemli itiraz:** hızlı taramada (2026-08) hakemli itiraz **bulunamadı**; izleme notu güncellendi. **#133 Tbilisi A-144:** hızlı taramada tarihlendirme kaynağı bulunamadı; AÇIK.
+8. **İ-36 (Reynolds'ın Cuypers değerlendirmesi) → ESASEN KAPANDI:** academia.edu kopyasından **birinci elden okundu** (ss. 427-433). Hüküm: titizliğe övgüyle birlikte üç keskin yöntem eleştirisi — simetri tanımının aşırı esnekliği (*"so malleable that one wonders whether 'symmetry' could be found for any sort of text"*), bulunan-mı-dayatılan-mı sorusu, yazar/redaktör niyeti belirsizliği. **K-040'taki Sinai hattıyla ("unfalsifiable") aynı yönde; hiçbir kalemi oynatmaz, İ-33/İ-42 bağlamını güçlendirir.** Dergi adı künyede eksik kaldı (sayfalar + içerik kayıtlı) → İ-36 "kısmen: dergi künyesi" notuyla.
+
+**Yeni sayım (12b B.19): açık 123 · katsayıya dayanan 31 tam + 2 kısmen.** 13/web/README'deki sayım ifadeleri güncellendi. **v1.0 kapısı hâlâ İ-17'de** — ama borç iki kalem küçüldü ve üç kalemin temin yolu kayıtlı.
+
+**Sınır:** B bölümlerinin (dosya-bazlı listeler) tam yeniden türetilmesi yapılmadı; sayımın kaynağı B.19 + bu kayıttır.
+
+**Karar veren/uygulayan: Claude (Faik'in cephe seçimiyle).** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1659,7 +1719,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-21 | K-013'ün "kırılganlık kural artefaktı olabilir" askısı **düştü** (K-025); `03/05/11` derinleştirmesinin önceliği buna göre yeniden değerlendirilmeli | C | yeni |
 | İ-06 | Râzî denetimi: kozmolojik anlam verirken kaynağını felsefe/heyet olarak gösteriyor mu? | C | sıradaki |
 | İ-07 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) protokole hiç sokulmadı | C | beklemede |
-| İ-08 | 11-EK / 11b / 11c **+ 13 (okur sürümü, K-064/K-066)** için kırmızı takım geçişi | C | beklemede |
+| ~~İ-08~~ | 11-EK / 11b / 11c + 13 kırmızı takım geçişi | C | **KAPANDI (K-068)** — dördü de geçti; bulgular ve düzeltmeler kayıtta; dış-okur turu opsiyonel |
 | İ-13 | Hilali 2017 *The Sanaa Palimpsest* — folyo 22-23'ü kapsıyor mu | C | erişilemedi |
 | İ-14 | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | paywall |
 | İ-15 | el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni yayınlanmamış | C | literatürde yok |
@@ -1680,7 +1740,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | **İ-61** | **Little serisi izleme:** Part 2 (kanonlaşma hadislerinin ICMA'sı) + Part 3 (Ḥaccâc/ʿAbd al-Malik ek argüman) yayımlandıkça okunacak; Sidky "Radiocarbon Dating" (forthcoming) da izlemede | C | yeni (K-050) |
 | **İ-62** | **Dye, "Le corpus coranique: contexte et composition,"** *Le Coran des historiens* I (2019): 733-840 — birinci elden tam okuma; Dye kalemi (−0.15) ve `03` derleme tartışmasının ana sentez metni (elde: `temin/`) | C | **KAPANDI (K-055)** — 92 s. birinci elden tam okundu (`03-05-11-EK5`); Dye kalemi −0.15 sabit; envantere Q 55:7 mīzān satırı; +0.15 ve `01`e karşı taraftan veri teyidi |
 | **İ-63** | **Reynolds, *Christianity and the Qur'an: The Rise of Islam in Christian Arabia*** (Yale UP 2025) — kitabın temini (kütüphane/satın alma, ~$30); K-030/İ-27: "kitap okununcaya kadar uzmanlar arası açık görüş ayrılığı"; Kaltner değerlendirmesi arşivde (K-053 A) | F | temin bekliyor (K-053) |
-| **İ-64** | **C-bandı uçları ↔ tavan gerilimi (K-061/D-02):** saf mekanik konvansiyonda C-derece kalem stres testinde ±0.25 taşıyabiliyor (Stein üst ucu) — bant kuralının ruhuyla gerilim. Seçenekler: mevcut hâlin bilinçli kabulü · uç-kırpma konvansiyonu (K-028/K-047 bantlarını geriye dönük değiştirir) | F | yeni (K-061) |
+| ~~İ-64~~ | C-bandı uçları ↔ tavan gerilimi (K-061/D-02) | F | **KAPANDI (K-067)** — mevcut hâlin **bilinçli kabulü** (Faik); saf mekanik L±h kalıcı; stres katmanında kötümser yönde çalıştığı not edildi |
 | **İ-65** | **Yayının insan-adımları (K-062):** kimlik kararı (müstear/gerçek) · GitHub deposu + push · Zenodo bağlantısı + v0.9.0 sürümü → DOI · DOI'nin CITATION.cff/README'ye işlenmesi. Paket: `yayin/` · kılavuz: `YAYIN-KILAVUZU.md` (disk kökü) | F | yeni (K-062) |
 | ~~İ-47~~ | Zülkarneyn satırındaki gizli bağımlılık (K-042 #9) | C | **KAPANDI (K-048)** — hüküm "GEÇER — KOŞULLU" yapıldı, Herakleios uzlaşması tabloya yazıldı; katsayı değişmedi |
 | **İ-48** | **⚠ Psödo-Matta / hurma paralelliği (K-042 #16) — K-044'te DÜZELTİLDİ ve daraltıldı:** kaçış-bağlamlı hurma mucizesi *Liber Requiei* ile Kur'an öncesi zaten var; düşen şey **doğum-bağlamlı füzyonun** öncül tanığı — o füzyonun Kur'an öncesi HİÇBİR tanığı yok (Sinai s. 97; Dye 2023: 178 kendi tavizi). Dye kalemi kararı **İ-51**'de birleşik | C | **kapandı (K-047)** — karar verildi (−0.15); Z-i ifadesi EK2 §2'de daraltıldı |
@@ -1714,4 +1774,4 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |
 | İ-12 | `03b` ve `03c`'nin çelişen katsayı önerilerinin uzlaştırılması | C | **tamamlandı** (K-016) |
 
-**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: **İ-64** (Faik) · El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)**. Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi). **K-065:** okur sürümünün web sayfası üretildi — artifact + `yayin/index.html` (GitHub Pages'e hazır). **K-066:** "v1/v2" çerçevesi kaldırıldı — okur sürümü kendi başına eser (**`13-okur-surumu.md`**), eleştiriler popüler türe genelleştirildi, EK "Çarpım modeli neden yanılır" oldu, artifact aynı URL'de yenilendi.
+**Özet: SON OKUMA TURU TAMAM (K-060) — okuma programı eşikli izlemede (K-059, Faik kararı).** Klar böl. 1 okundu (kalem teması yok; `04` hattımıza editör-girişinden teyit); İ-59'un Q 23:50 ayağı envantere işlendi (kova 3, Dye'ın kendi "dolaylı" etiketiyle); **İ-16 18/18 ve İ-50 KAPANDI** (12b künye yamaları). K-050'den beri sıfır katsayı hareketi — **alt sınır %85,2**. Proje **rapor/denetim aşamasında**; bağımsız denetim YAPILDI (**12c**, 2026-08-26: yeniden üretim GEÇTİ) ve **K-061** uygulandı — eşitlik kuralı ilan edildi (kaynağa-göre **−0.865/%88,0**), bantlar saf mekanik konvansiyona çekildi, MC ≈%1,8, ikincil kırılganlık kaydı (06/07, yalnız kaynağa-göre); **alt sınır %85,2 değişmedi**. Açık: El Kitabı v1.1 kararı · **İ-65 yayın adımları (Faik)** · **İ-17 doğrulama borcu (v1.0'ın son şartı; K-070 ilk taraması: 31 tam + 2 kısmen, üç kaleme temin yolu kayıtlı)**. **Eksik-kapatma turu (2026-08-26): ~~İ-64~~ K-067 · ~~İ-08~~ K-068 (dört dosya geçti) · 06-07 H sayımı K-069 (koşul tetiklenmedi) · İ-17 ilk tarama K-070 · İ-36 esasen kapandı (Reynolds/Cuypers birinci elden).** Faik-tarafı opsiyonel tıklar (eşik kuralında): Klar böl. 3/6 · İ-63 Reynolds 2025. **K-062 (2026-08-26): YAYIN KARARI** — arşiv açık araştırma arşivi olarak yayımlanıyor (GitHub + Zenodo DOI · CC BY 4.0 + MIT · **v0.9 bayraklarla** · kimlik askıda); paket `yayin/`, kişisel iz taraması sıfır, yayın kopyası = kanonik kopya. **K-063:** 29 dokümana YAML frontmatter + `HARİTA.md` (Obsidian uyumu; **ön-kayıt dosyası muaf**; disk+proje+yayin üçü birden). **K-064:** v1 (GPT diyaloğu) denetlendi — beş yöntem hatası kayda geçti — ve okur sürümü **`13-olasilik-analizi-v2.md`** yazıldı (popüler üslup, 12 bölüm + EK; **kırmızı takım bekliyor**, İ-08 kapsamına eklendi). **K-065:** okur sürümünün web sayfası üretildi — artifact + `yayin/index.html` (GitHub Pages'e hazır). **K-066:** "v1/v2" çerçevesi kaldırıldı — okur sürümü kendi başına eser (**`13-okur-surumu.md`**), eleştiriler popüler türe genelleştirildi, EK "Çarpım modeli neden yanılır" oldu, artifact aynı URL'de yenilendi.

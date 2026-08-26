@@ -3,7 +3,7 @@ title: "11b — Tanah'ta Karşı-Yön Ayetler: Kozmoloji ve Biyoloji"
 proje: kuran-analizi
 bolum: "11"
 tur: envanter
-durum: kirmizi-takim-bekliyor
+durum: hazir
 tags: [kume-11, tanah]
 frontmatter-karari: K-063
 ---
@@ -269,7 +269,7 @@ Yerin dönüşünün durması, ne olursa olsun, ayette anlatıldığı gibi sonu
 
 ### 5-6. Değerlendirme
 Düz-dünya çıkarımı ne metnin kendi mantığından ne klasik şerhten desteklenir.
-**Not (talep edildiği üzere):** Matta 4:8 ("çok yüksek bir dağ... dünyanın bütün krallıklarını gösterdi") ile yapısal paralellik vardır ve aynı düz-yer argümanında kullanılır; **detaylı incelemesi başka bir asistanın kapsamındadır**, burada yalnızca not düşülmüştür.
+**Not (talep edildiği üzere):** Matta 4:8 ("çok yüksek bir dağ... dünyanın bütün krallıklarını gösterdi") ile yapısal paralellik vardır ve aynı düz-yer argümanında kullanılır; **detaylı incelemesi `11c` B9'dadır** (Origenes lafzî okumayı 3. yüzyılda imkânsız ilan eder), burada yalnızca not düşülmüştür.
 
 ### **KOVA: C′ (zayıf — rüya/alegori dili)**
 
