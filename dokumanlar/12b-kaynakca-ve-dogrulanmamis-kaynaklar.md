@@ -327,7 +327,7 @@ frontmatter-karari: K-063
 - **Anthony, Sean (2019)** · `06/07` · Garanik: akademik eğilim tarihselliği reddetmeye kaymış. **[künye eksik]**
 - **Anthony, Sean (2020)** · `06/07` · Alanın en güncel kaynak-eleştirel çalışması; rekonstrüksiyonu geleceğe bırakıyor. **[künye eksik]**
 - **Avner, Rina, *The Kathisma Church and Monastery of Mary Theotokos on the Jerusalem–Bethlehem Road: Final Report of the 1992, 1997, 1999 and 2000 Excavation Seasons*, IAA Reports 69, Jerusalem: Israel Antiquities Authority, 2022. ISBN 9789654067546** · `11e` · Kathisma'nın stratigrafisi; hurma mozaiğinin Emevî tarihi. *2-9. bölümler okunmadı — `[DOĞRULANMADI]`.*
-- **Aziz**, *Epilepsy & Behavior* 103, 2020 · `06/07`, `08ÖN`, `08/10` · Nörolojik açıdan "çok az destekleyici kanıt". **[künye eksik — başlık ve sayfa yok]**
+- **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis", *Epilepsy & Behavior* 103, Part A (Şubat 2020), makale no. 106654**, DOI `10.1016/j.yebeh.2019.106654`, PMID `31822396` · `06/07`, `08ÖN`, `08/10` · Nörolojik açıdan "çok az destekleyici kanıt". **[KÜNYE TAMAMLANDI — K-097]** *(PubMed kaydı: tek yazar Hasan Aziz, makale numarası, DOI ve PMID. **Öz okundu, metin okunmadı** — `12d` §4 kuralı gereği öz okuma sayılmaz. Öz arşivin yön hükmünü destekliyor ama arşivde bulunmayan bir ihtiyat cümlesi de taşıyor: *"Klinik verinin dikkatli çözümlemesi olmadan yanlış teşhis ihtimali epeyce yüksektir."*)* `[DOĞRULANMADI — metin]`
 - **Bacharach & Anwar**, *Der Islam* 89/2 (2012): 60-69 · `01` · 71-72 h.'de üç bölgesel şehâdet biçimi. **[künye eksik — başlık yok]**
 - **Bannister (2014)** · `04b`, `06/07` · 3-tabanlı tekrar %52,18. **[künye eksik]**
 - **Bauer** · `06/07` · Parry-Lord uygulamasına karşı. **[künye eksik]**
@@ -371,8 +371,8 @@ frontmatter-karari: K-063
 - **Farah** · `06/07` · Patolojik açıklamaların reddi. **[künye eksik]**
 - **Farès** · `03EK` · Kilwa (Hicaz'ın kuzeyindeki Hıristiyan izleri). **[künye eksik]**
 - **Firestone, Reuven, "Azar", *Encyclopaedia of the Qurʾān* I: 192-193** · `03`, `03c`, `12` · Âzar adının İbranice *Eliʿezer*'den türediği "en yaygın kabul gören görüş"; Firestone'un kendi alternatifi (ʿEzer = Terah). Proje boyunca **ters-atıf** olarak tespit edilen kalem (K-014, K-018).
-- **Flowers**, *JQS* 20/2 (2018): 19-46 · `04b` · Âl-i İmrân'da 34 sözce ve dokuz edebî tür. **[künye eksik — başlık yok]**
-- **Foley (2005)**; ***SCHS* 3-4 ve 6** · `06/07` · Avdo Međedović'in 12.311 ve 13.326 dizelik icraları. **[künye eksik]**
+- **Flowers, Adam, "Reconsidering Qurʾanic Genre", *Journal of Qurʾanic Studies* (2018): 19-46**, DOI `10.3366/jqs.2018.0336` · `04b` · Âl-i İmrân'da 34 sözce ve dokuz edebî tür. **[KÜNYE KISMEN TAMAMLANDI — K-097]** *(Başlık ve DOI teyitli — EUP DOI kaydı + yazarın kendi academia sayfasındaki liste. **Sayı numarası teyit edilemedi:** arşiv 20/2 diyor, bir JSTOR listelemesi 2018 için 20/3'ü gösteriyor; EUP sayfası 403 verdiği için ayrıştırılamadı. Sayı numarası `[DOĞRULANMADI]` kalıyor.)* `[DOĞRULANMADI — metin ve sayı no.]`
+- **Foley (2005)**; ***SCHS* 3-4 ve 6** · `06/07` · Avdo Međedović'in 12.311 ve 13.326 dizelik icraları. **[künye eksik — ADAY BULUNDU, TEYİT EDİLMEDİ (K-097)]** *(Aday: John Miles Foley, "Analogues: Modern Oral Epics", in Foley (ed.), *A Companion to Ancient Epic*, Blackwell 2005, böl. 14, DOI `10.1002/9780470996614.ch14`. **Aday olarak kaydediliyor, doğrulanmış değil** — bölümün dize sayılarını verdiği görülmedi. Asıl birincil kaynak zaten Foley değil, Milman Parry Koleksiyonu'nun **Serbo-Croatian Heroic Songs** ciltleridir: c. 3-4, *The Wedding of Smailagić Meho*, ed. Lord & Bynum, Harvard UP 1974; c. 6, *Osmanbeg Delibegović i Pavičević Luka*, ed. Bynum, Harvard UP 1980.)*
 - **Fraenkel, S., *Miscellen*, 72** (= *ZDMG* 56, 1902: 72) · `03` · Âzar/Eliʿezer türetme zincirinin başı.
 - **Freemon (1976)** · `06/07` · Patolojik açıklama, temkinli evet. **[künye eksik]**
 - **Friedländer** (çeviri) · `11b` · Rambam *Moreh Nevukhim*. **[künye eksik]**
@@ -518,8 +518,8 @@ frontmatter-karari: K-063
 - **Sinai (2017)** · `03`, `12` · Kaynak metinlerin dilleri; Gilliot'u tartışmaması. **[künye eksik]**
 - **Society for Old Testament Study, *Ecclesiastes* wiki** · `11d` · Vaiz'in tarihlemesi.
 - **Stefanidis**, *ReOrient* 9/1 (2024): 70-95 · `04b` · "Stylometry cannot produce a chronological order." **[künye eksik — başlık yok]**
-- **Stein, Peter**, *The Qur'ān in Context*, 2010: 255-280 · `06/07`, `08ÖN` · Hicaz okuryazarlık kısıtı. **[künye eksik — bölüm başlığı yok]**
-- **Stewart, Devin**, *JQS* 24/1 (2022): 1-45 · `04b` · Kur'an önceki türleri dönüştürüyor. **[künye eksik — başlık yok]**
+- **Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence", in A. Neuwirth, N. Sinai & M. Marx (eds.), *The Qurʾān in Context: Historical and Literary Investigations into the Qurʾānic Milieu*, Texts and Studies on the Qurʾān 6, Leiden/Boston: Brill 2010: 255-280** · `06/07`, `08ÖN` · Hicaz okuryazarlık kısıtı. **[KÜNYE TAMAMLANDI — K-097]** *(Yazarın kendi academia.edu yüklemesi başlığı ve 255-280 aralığını birebir doğruluyor; `01` A9'daki Heidemann künyesiyle aynı cilt olduğu da böylece bağlandı — bkz. C.1 #7.)* `[DOĞRULANMADI — metin]`
+- **Stewart, Devin J., "Approaches to the Investigation of Speech Genres in the Qurʾan", *Journal of Qurʾanic Studies* 24/1 (Şubat 2022): 1-45**, DOI `10.3366/jqs.2022.0489` · `04b` · Kur'an önceki türleri dönüştürüyor. **[KÜNYE TAMAMLANDI — K-097]** *(ScienceOpen kaydı: yazar, başlık, cilt/sayı, sayfa ve DOI birebir; öz de alındı. **İçerik hâlâ okunmadı** — K-090 gereği künye düzeltmek içerik doğrulamak değildir.)* `[DOĞRULANMADI — metin]`
 - **Stewart, Devin** (`mubīn`) · `03b` · Sinai'nin dayandığı itiraz. **[künye eksik]**
 - **Sycz** · `03` · Âzar türetme zincirinin bir halkası. **[künye eksik]**
 - **Tamer, Georges (ed.), *Die Koranhermeneutik von Günter Lüling*, De Gruyter 2019 (JCIT 9)** · `03`, `03b` · Erlangen 2015 konferansı cildi; Tamer'in hükmü ("richtungsweisend war" ama öneriler "phantasievoll überzogen"); pre-İslamî Hıristiyan-Arap edebiyatının "genauso wenig belegt" olması.
@@ -917,6 +917,18 @@ frontmatter-karari: K-063
 > |---|---|---|
 > | **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** — gövde metni | **Aciliyeti azaldı (K-094):** Faik'in yüklediği dosya yine yalnız ss. 113-114'tü, ama o iki sayfa K-033'ün gerekçesini düzeltmeye yetti. Gövde, Efkaristiya okumasının gerekçesini birinci elden değerlendirmek için hâlâ gerekli | `ÜCRETLİ` · açık erişim kopya **yok** (K-035'te dört kanal denendi) |
 > | **Sinai, "Processes of Literary Growth and Editorial Expansion", ss. 71-119** | "Ekleme ölçütleri" (K-040 Bulgu 8); elde yalnız ss. 69-70 var | `KÜTÜPHANE` · yazar deposu |
+>
+> **Güncelleme (K-097) — LİSTE ÜÇÜNCÜ KEZ DOLDU, bu sefer Faik'in kararıyla.** İ-68 (bant kuralı) için üçüncü yol seçildi: bantları genişletmek yerine **dört kaynağı okuyup kuralı düşürmek**. Dördünün de künyesi eksikti; K-097'de tespit edildi. **Erişim yolları aşağıda; içeriklerin hiçbiri henüz okunmadı, dolayısıyla dört kalem hâlâ A sınıfında.**
+>
+> | Eser | Hangi kalem | Künye | Erişim |
+> |---|---|---|---|
+> | **Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence"**, in Neuwirth/Sinai/Marx (eds.), *The Qurʾān in Context*, TSQ 6, Brill 2010: 255-280 | Okuryazarlık (Stein) **+0.10** | ✅ tam | **En kolayı.** Yazarın kendi academia.edu yüklemesi, ücretsiz PDF (academia hesabı gerekiyor). Cildin kendisi açık erişimde **değil** (Brill, OAPEN'de yok) |
+> | **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis"**, *Epilepsy & Behavior* 103 Part A (2020), no. 106654 | Patolojik model elendi **+0.10** | ✅ tam · DOI `10.1016/j.yebeh.2019.106654` · PMID `31822396` | Elsevier ücretli. ResearchGate ve academia'da yazar kopyaları listeleniyor. **Öz okundu** (yön doğrulandı), gövde okunmadı |
+> | **Stewart, Devin J., "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45 | Tür dönüşümü **−0.10** (birinci ayak) | ✅ tam · DOI `10.3366/jqs.2022.0489` | Edinburgh UP ücretli. Öz ScienceOpen'da açık. Yazarın Emory academia sayfası bakılabilir |
+> | **Flowers, Adam, "Reconsidering Qurʾanic Genre"**, *JQS* (2018): 19-46 | Tür dönüşümü **−0.10** (ikinci ayak) | ⚠ başlık+DOI tam, **sayı numarası şüpheli** | Edinburgh UP ücretli, **ama yazarın kendi academia sayfasında indirme bağlantısı var** (`chicago.academia.edu/AdamFlowers`) |
+> | **Foley 2005 / *SCHS* c. 3-4 ve c. 6** | Međedović **−0.35** | ❌ aday var, teyit yok | En zoru. Foley adayı Wiley'de ücretli; asıl birincil, Harvard UP'nin basılı *Serbo-Croatian Heroic Songs* ciltleri (1974 ve 1980). **Not: bu kalemin bandı zaten K-061'in muaf tuttuğu kayıtlı bantlardan; okunamazsa da kural onu kapsamayabilir** |
+>
+> **Öncelik sırası (katsayı etkisi × erişim kolaylığı):** Flowers *(yazar kopyası var, kalemin yarısı)* → Stein *(yazar kopyası var)* → Stewart *(kalemin diğer yarısı)* → Aziz → Foley/SCHS.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 

@@ -2444,6 +2444,64 @@ Hiçbir `L` oynatılmadı. Bant kuralının uygulanıp uygulanmayacağı **hâl�
 
 **Karar veren: Faik.** **Uygulayan: Claude.** **Durum:** kapandı; katsayı hareketi sıfır.
 
+## K-097 · 2026-08-27 · **FAİK'İN KARARI: bant genişletmek yerine ÜÇÜNCÜ YOL — dört kaynak okunacak. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları çıkarıldı; içerik okunmadı, dört kalem A sınıfında kalıyor**
+
+**Karar (Faik):** *"evet o kaynaklara erişip açıp emin olalım"* — İ-68 için bantları genişletmek yerine **kaynakları okuyup kuralı düşürmek** seçildi.
+
+**Neden bu doğru seçim.** Bant genişletmek belirsizliği **kaydeder**, okumak **giderir**. Arşivin kendi geçmişi bunu destekliyor: Zahniser'de (K-090) okuma, bir alıntının hiç var olmadığını gösterdi; van Putten'de (K-083) sayıları düzeltti; Sidky'de (K-087) kaynağın arşivden **daha sağlam** olduğunu gösterdi. Genişletilmiş bir bant bunların hiçbirini söyleyemezdi.
+
+### 1 · Beş künyenin dördü tespit edildi — ve beşi de `[künye eksik]` idi
+
+**Bu başlı başına bir bulgu.** Bant kuralının değdiği dört kalemin arkasındaki beş kaynağın **hiçbirinin başlığı** arşivde yoktu. `12b`'de yalnız yazar adı, dergi ve sayfa aralığı vardı. Yani bu kalemler için "kaynağa bakalım" demek bile mümkün değildi; önce kaynağın **ne olduğunu** bulmak gerekti. K-081'in kör noktası ile aynı aile: sayaç açık borcu gösteriyordu ama borcun **adresi** yazılı değildi.
+
+| Kaynak | Kalem | Sonuç |
+|---|---|---|
+| **Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence"**, in Neuwirth/Sinai/Marx (eds.), *The Qurʾān in Context*, TSQ 6, Brill 2010: 255-280 | Okuryazarlık **+0.10** | ✅ **TAM** — yazarın kendi academia yüklemesi başlığı ve sayfa aralığını birebir veriyor |
+| **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis"**, *Epilepsy & Behavior* 103 Part A (2020), no. 106654, DOI `10.1016/j.yebeh.2019.106654`, PMID `31822396` | Patolojik model **+0.10** | ✅ **TAM** — PubMed kaydı; tek yazar |
+| **Stewart, Devin J., "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45, DOI `10.3366/jqs.2022.0489` | Tür dönüşümü **−0.10** | ✅ **TAM** — ScienceOpen kaydı yazar, başlık, cilt/sayı, sayfa ve DOI'yi birlikte veriyor |
+| **Flowers, Adam, "Reconsidering Qurʾanic Genre"**, *JQS* (2018): 19-46, DOI `10.3366/jqs.2018.0336` | Tür dönüşümü **−0.10** | ⚠ **KISMEN** — başlık ve DOI teyitli; **sayı numarası şüpheli**: arşiv 20/2 diyor, bir JSTOR listelemesi 2018 için 20/3 gösteriyor, EUP sayfası 403 verdiği için ayrıştırılamadı. `[DOĞRULANMADI]` bırakıldı |
+| **Foley (2005)** · ***SCHS* c. 3-4 ve c. 6** | Međedović **−0.35** | ❌ **ADAY** — Foley, "Analogues: Modern Oral Epics", in *A Companion to Ancient Epic*, Blackwell 2005, böl. 14. **Teyit edilmedi**; bölümün dize sayılarını verdiği görülmedi |
+
+**Foley hakkında bir netleştirme.** Asıl birincil kaynak Foley değil, Milman Parry Koleksiyonu'nun **Serbo-Croatian Heroic Songs** ciltleridir (c. 3-4, *The Wedding of Smailagić Meho*, Lord & Bynum, Harvard UP 1974; c. 6, *Osmanbeg Delibegović i Pavičević Luka*, Bynum, Harvard UP 1980). Foley ikincil bir aktarımdır ve arşiv onu birincilmiş gibi anmıştı.
+
+### 2 · K-090 KURALI UYGULANIYOR: künye düzeltmek içerik doğrulamak DEĞİLDİR
+
+> Bu turda **hiçbir kalem kapanmadı**. Dört kalem **A sınıfında kalıyor**, bant kuralı hâlâ onlara değiyor, ve K-095'in sayısal tablosu geçerli. Değişen tek şey: artık **nereye bakılacağı yazılı**.
+
+K-090'ın dersi tam buydu: D6'nın alıntısı iki kez "düzeltilmiş", kimse alıntının **var olup olmadığına** bakmamıştı. Aynı hatayı burada yapmamak için künye satırlarına `[DOĞRULANMADI — metin]` etiketi ayrıca kondu.
+
+### 3 · Aziz'in özü — bir önizleme, okuma değil
+
+PubMed özü arşivin yön hükmünü **destekliyor**: *"tarihçilerin ve edebiyatçıların Peygamber'i saralı diye etiketlemelerine dayanak olan özelliklerin dikkatli bir çözümlemesi, nörolojik açıdan bakıldığında **çok az destekleyici kanıt** sunuyor."*
+
+**Ama öz, arşivde bulunmayan bir ihtiyat cümlesi de taşıyor:** *"Klinik verinin dikkatli çözümlemesi olmadan yanlış teşhis ihtimali epeyce yüksektir."* Bu, yazarın kendi yöntem uyarısı ve iki yöne birden çalışıyor.
+
+**Kayda geçirilme biçimi:** `12d` §4 kuralı gereği **öz okuma sayılmaz** ve kaleme hiçbir ağırlık taşımaz (K-015). Burada yalnızca **desenin sekizinci muhtemel örneği** olarak not düşülüyor: kaynağın kendi ihtiyat kaydı arşivde yok. Gövde okunmadan bu bir tespit değil, bir **beklenti**; öyle yazılıyor.
+
+### 4 · Erişim tablosu ve iş bölümü
+
+| Öncelik | Eser | Erişim | Kim |
+|---|---|---|---|
+| 1 | Flowers 2018 | Yazarın academia sayfasında **indirme bağlantısı var** (`chicago.academia.edu/AdamFlowers`) | **F** |
+| 2 | Stein 2010 | Yazarın academia yüklemesi, ücretsiz PDF; cilt açık erişimde değil (Brill, OAPEN'de yok) | **F** |
+| 3 | Stewart 2022 | Edinburgh UP ücretli; öz ScienceOpen'da açık; Emory academia sayfası bakılabilir | **F** |
+| 4 | Aziz 2020 | Elsevier ücretli; ResearchGate/academia'da yazar kopyaları listeleniyor | **F** |
+| 5 | Foley / *SCHS* | En zoru; Wiley bölümü ücretli, *SCHS* ciltleri basılı (Harvard UP) | **F** |
+
+Sıra **katsayı etkisi × erişim kolaylığı** çarpımına göre. Flowers ve Stewart aynı kalemin iki ayağı; ikisi birden gelmeden Tür dönüşümü kalemi kapanmaz.
+
+**Erişim etiği (K-049).** Ücretli üç kaynak için hiçbir engel dolanılmadı; EUP ve ScienceDirect sayfaları erişim reddi verdi ve öyle kaydedildi. Yazarların kendi yüklemeleri meşru kanaldır ve öyle işaretlendi.
+
+### 5 · Međedović için bir çıkış notu
+
+Bu kalemin bandı **K-061'in muaf tuttuğu üç kayıtlı banttan** biri. Yani *SCHS* ciltleri hiç gelmese bile, kural onu kapsamayabilir; K-095'in hesabı bunu zaten ölçtü ve **sayısal fark çıkmadı** (üç kalem %6,33 · dört kalem %6,27). Dolayısıyla en zor kaynak, aynı zamanda **en az gerekli** olanı.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,2**.
+
+**Uygulama:** `12b`'de beş künye satırı güncellendi (dördü tamamlandı, biri aday olarak işaretlendi) ve B.20 temin listesi üçüncü kez dolduruldu; `12d` §6'ya bekleme satırı eklendi; İ-68 "üçüncü yol seçildi" olarak güncellendi.
+
+**Karar veren: Faik.** **Uygulayan: Claude.** **Durum:** künye turu tamam; **temin Faik'te**; hiçbir kalem kapanmadı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2514,7 +2572,8 @@ Hiçbir `L` oynatılmadı. Bant kuralının uygulanıp uygulanmayacağı **hâl�
 | ~~İ-66~~ | ~~Portal tasarım yönü seçimi~~ | F | **kapandı — K-074 (A · Mizan)** |
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
-| **İ-68** | **Bant kuralı (K-086/K-093/K-094) uygulansın mı?** Sayım yapıldı (K-095): dört kalem, manşet oynamıyor, P(işaret döner) %1,8 → %6,3 | **F** | **Faik'te** |
+| **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
+| **İ-70** | **Temin (K-097):** Flowers 2018 · Stein 2010 · Stewart 2022 · Aziz 2020 · Foley/*SCHS* — sırasıyla | **F** | yeni |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |

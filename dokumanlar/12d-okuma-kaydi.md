@@ -145,6 +145,18 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 
 `temin/` klasörü, Faik'in sağladığı PDF'leri taşır (yayın paketine **girmez**, telifli). K-053 envanteri bunları üç sınıfa ayırdı: işlenmiş arşiv kopyası, yeni okunacak, önizleme/fragman. Okunmamış olanlar burada durur ve okundukça §1-§3'e taşınır.
 
+### 6b · KÜNYESİ TESPİT EDİLDİ, TEMİN BEKLİYOR (K-097)
+
+Bant kuralının değdiği dört kalemin arkasındaki beş kaynak. **Hiçbiri okunmadı**; künyeleri K-097'de tespit edildi ve erişim yolları çıkarıldı. **Künye tespiti içerik doğrulaması değildir (K-090)** — bu satırlar bir okuma iddiası taşımaz.
+
+| Kaynak | Hangi kalem | Künye | Erişim |
+|---|---|---|---|
+| **Stein, "Literacy in Pre-Islamic Arabia"**, *The Qurʾān in Context*, Brill 2010: 255-280 | Okuryazarlık **+0.10** | tam | yazarın academia yüklemesi |
+| **Aziz, "Did Prophet Mohammad (PBUH) have epilepsy?"**, *Epilepsy & Behavior* 103A (2020) no. 106654 | Patolojik model **+0.10** | tam · PMID `31822396` | Elsevier ücretli; **özü okundu, gövdesi değil** |
+| **Stewart, "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45 | Tür dönüşümü **−0.10** | tam · DOI `10.3366/jqs.2022.0489` | EUP ücretli; öz açık |
+| **Flowers, "Reconsidering Qurʾanic Genre"**, *JQS* (2018): 19-46 | Tür dönüşümü **−0.10** | başlık+DOI tam, **sayı no. şüpheli** | yazarın academia sayfasında indirme |
+| **Foley 2005** · ***SCHS* c. 3-4, c. 6** | Međedović **−0.35** | **aday, teyit yok** | Wiley ücretli; *SCHS* basılı (Harvard UP 1974, 1980) |
+
 ---
 
 ## 7 · BU KAYDIN SINIRLARI
@@ -171,6 +183,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
 | Katsayı taşıyan kalem, dayanağı hiç açılmamış | **4 / 24** *(K-095 taraması; ayrıntı `12` K-095)* |
+| Bunların künyesi tespit edildi, temin bekliyor | **5 kaynak** — 4 tam künye, 1 aday *(§6b, K-097)* |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
 
