@@ -899,7 +899,9 @@ frontmatter-karari: K-063
 >
 > **Güncelleme (K-086):** **Dye 2012 okundu, `138` tam kapandı.**
 >
-> **Güncelleme (K-087):** **Sidky okundu, `144` kapandı.** Öncelikli sıra **ikiye** indi: **Tesei 2025 · Klar cildi**.
+> **Güncelleme (K-087):** **Sidky okundu, `144` kapandı.**
+>
+> **Güncelleme (K-088):** **Tesei 2025 okundu, `28` ve `126` kapandı.** Öncelikli sırada **tek kalem** kaldı: **Klar cildi, ss. 134 ve 137**.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -909,7 +911,7 @@ frontmatter-karari: K-063
 
 | # | Eser | Dokunduğu kalem | Erişim |
 |---|---|---|---|
-| **`126`/`28`** | **Tesei, Tommaso, "'And they Ask you about Dhū-l-Qarnayn'. A Minimalist Answer", *Rivista degli Studi Orientali* n.s. XCVIII/4 (2025): 43-50. DOI `10.19272/202503804005`** — gövde metni (elde yalnız öz var) | Zülkarneyn kalemi **−0.15** + `03`'teki D9 satırının silinmesi | `ÜCRETLİ` (Fabrizio Serra / LibraWeb, tek makale). **Arşivin kendi değerlendirmesi: en yüksek getiri/maliyet oranı** |
+| ~~**`126`/`28`**~~ | ~~Tesei 2025~~ **KAPANDI (K-088)** — Faik temin etti (yazar preprint'i), birinci elden okundu | — | — |
 | ~~**`144`**~~ | ~~Sidky 2020~~ **KAPANDI (K-087)** — Faik temin etti, birinci elden okundu | — | — |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest*, Oxford UP, 2017** — folyo 22-23 kapsamı | ~~F.6 zayıflık (iii)~~ **ÖNCELİĞİ DÜŞTÜ (K-085):** tezi bağımsız iki kaynak (Déroche, Cellard) reddetti; kalem hüküm için gerekli değil, yalnız kayıt bütünlüğü için açık | `KÜTÜPHANE` · `ÜCRETLİ` |
 | **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |

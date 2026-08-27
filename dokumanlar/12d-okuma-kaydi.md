@@ -40,6 +40,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+| **Tesei, "'And they ask you about Dhū-l-Qarnayn.' A minimalist answer", *RSO* 98/4 (2025): 43-50** | tamamı (yazar preprint'i) | Faik temin etti | K-088 | K-061'in özetten yaptığı D9 düzeltmesi **doğrulandı**; iki katmanlı tarihleme (Justinianos kompozisyonu + Herakleios revizyonu) eklendi; **Batı Arabistan açıkça açık bırakılıyor** |
 | **Sidky, "On the Regionality of Qurʾānic Codices", *JIQSA* 5 (2020): 133-210** | tamamı (78 s.) | Faik temin etti | K-087 | Dört ata kodeks doğrulandı; **iki kendi-sınırı arşivde yoktu**: coğrafî atıf stemmatikten çıkmıyor, örneklem "altmışı biraz aşkın" varyant |
 | **Dye, "Lieux saints communs, partagés ou confisqués : aux sources de quelques péricopes coraniques (Q 19:16-33)", in *Partage du sacré*, EME 2012: 55-121** | tamamı (67 s., Fransızca) | Faik temin etti | K-086 | Üç Kathisma temas noktası ve redaktör profili doğrulandı; **Dye'ın kendi ihtiyat kayıtları arşivde eksikti** (Hicaz'da bilinmiş olmasında "imkânsız hiçbir şey yok") |
 | **Cellard, "The Ṣanʿāʾ Palimpsest: Materializing the Codices", *JNES* 80/1 (2021): 1-30** | tamamı | Faik temin etti | K-085 | Kodeks statüsü kanıtlandı; Hilali'nin "öğretim halkası" tezi düştü; sure dizisi sahabe kodeksleriyle bağlantılı |
@@ -142,7 +143,7 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **21** |
+| Tam okunan modern makale/bölüm | **22** |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **10** |
 | Yalnız özet/önizleme/fragman | **4** |

@@ -2153,6 +2153,28 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; katsayı hareketi sıfır.
 
+## K-088 · 2026-08-27 · **TESEI 2025 GÖVDE METNİ OKUNDU: `28` ve `126` kapandı; K-061'in özetten yaptığı D9 okuması DOĞRULANDI — ve Tesei de Dye gibi Batı Arabistan'ı açıkça açık bırakıyor**
+
+**Temin:** Faik, **Tesei, Tommaso, "'And they ask you about Dhū-l-Qarnayn.' A minimalist answer", *Rivista degli Studi Orientali* 98/4 (2025): 43-50** metnini (yazarın preprint'i) yükledi. Arşivin *"en yüksek getiri/maliyet oranı"* dediği kalem buydu. Okundu, **`28` ve `126` kapandı.**
+
+**Künye zenginleşti:** cilt, Angelo Arioli anısına bir armağan sayısı (*A Wondrous Arabist / Un arabista mirabile*), editörler **Benigni, Guazzone ve Tesei**. Yazarın kurumu **Duke Kunshan University**.
+
+**K-061'İN ÖZETTEN YAPTIĞI OKUMA DOĞRULANDI.** D9 satırı bir kez yanlış yazılmış (Tesei 2025 "geri çekilme" sanılmış), K-061'de yalnız **öz** düzeyinde düzeltilmişti. Gövde metni o düzeltmeyi **birebir onaylıyor**: (a) "minimalist", iddianın küçültülmesi değil, kimlik sorusuna en tutumlu cevap — Tesei bunu açıkça *"abdüktif akıl yürütme"* ve **ördek testi** ("ördeğe benziyorsa, ördek gibi yüzüyorsa…") üzerinden kuruyor; (b) Neṣḥānā, Zülkarneyn tasvirinin *"ilham kaynağı"*, ve Tesei *"iki metin arasındaki yakın bağı yadsımak giderek zorlaşıyor"* diyor. **Bir özetten yapılan düzeltmenin gövde metniyle onaylanması, bu turda ilk kez oluyor.**
+
+**TARİHLEME — arşivin taşımadığı iki katmanlı açıklama.** Arşiv, Tesei'nin 6. yy tarihlemesini *"uzlaşmaya karşı bir tez"* diye kaydediyordu ve haklıydı; ama Tesei'nin **iki katmanlı** çözümünü taşımıyordu. Gövde metninde şöyle: Neṣḥānā **6. yy Roma-Fars çatışmaları** zemininde yazıldı ve yazar, idealize edilmiş Hıristiyan hükümdar İskender ile örtük bir karşıtlık kurarak **Justinianos'u (527-565) beceriksizlikle suçluyor**. Metin daha sonra **Herakleios (610-641) döneminde anonim bir editör tarafından revize edildi**: yeni ögeler eklendi, bazıları çıkarıldı. **Yani Tesei, yerleşik görüşün dayandığı Herakleios malzemesini reddetmiyor — onu 6. yy'lık bir metnin sonraki katmanı sayıyor.** Arşivin K-048'deki koşulu (*"yalnız 6. yy tarihlemesi kabul edilirse"*) bu açıklamayla birlikte okunmalı.
+
+**YENİ VE ÖNEMLİ — Tesei de Batı Arabistan'ı açıkça açık bırakıyor.** Sonuç bölümünde iki cümle:
+- *"Neṣḥānā'nın hangi yollarla — yazılı mı sözlü mü — Kur'ânî külliyatı üreten çevrelere aktarıldığı **belirsiz kalıyor**."*
+- *"Kur'ân yazar(lar)ı bu edebî geleneğe **ya Batı Arabistan'da** — Neṣḥānā kaynaklı hikâyelerin çeşitli insanî etkileşim biçimleriyle ulaşabileceği yerde — **ya da erken Arap fetihleri sırasında eski Roma eyaletlerinde** rastlamış olabilir."*
+
+> **İKİ MAKALE, AYNI YAPI.** Dün-bugün okunan iki kaynak, arşivin iki ayrı paralellik kalemini besliyor ve **ikisi de aynı şeyi yapıyor**: bağı güçlü kuruyorlar, ama temasın **nerede** olduğunu açık bırakıyorlar ve Hicaz'ı elemiyorlar. Dye 2012 (K-086): *"Mekke'de ve Medine'de bilinmiş olmasında imkânsız hiçbir şey yok."* Tesei 2025 (K-088): *"ya Batı Arabistan'da ya da fetihler sırasında."* **Arşivin `03/05/11` bloku bu ikisini geç/Filistin kökeni yönünde daha kesin taşıyordu.** İkisi de düzeltildi.
+
+**KATSAYI OYNATILMADI, gerekçesi ayrıntılı:** kalemin ölçtüğü şey **türetme** (Kur'ân anlatısının Neṣḥānā'dan besleniyor olması), **geç kompozisyon değil**. Tesei bu turda türetmeyi **güçlendiriyor** (ördek testi, çoklu motif örtüşmesi, 6. yy önceliği). Batı Arabistan'ı açık bırakması türetmeyi zayıflatmaz; tersine, 6. yy'lık bir kaynağın geleneksel pencerede ulaşabilir olduğunu söyler. **Yani bu kalem için iki etki birbirini götürüyor.** Kaydedilen: kalem artık **geç kompozisyon argümanı olarak kullanılamaz**; yalnız türetme olarak durur.
+
+**Temin listesinde tek kalem kaldı: Klar (ed.), *Structural Dividers in the Qurʾan*, ss. 134 ve 137.**
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği metinle).** **Durum:** uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
