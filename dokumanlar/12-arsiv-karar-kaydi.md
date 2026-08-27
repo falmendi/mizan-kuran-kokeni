@@ -1829,6 +1829,30 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı önerisi Faik'in onayını bekliyor.
 
+*(Ek, aynı gün — **Faik'in ikinci sorusu: "bu iddia yer konum belirtmeden mi verilmiş?"**. Doğrulandı ve §14.7 olarak eklendi. `البحرين` Kur'an'da **beş yerde** geçiyor (18:60 · 25:53 · 27:61 · 35:12 · 55:19-20) ve **hiçbirinde deniz, boğaz, ırmak, şehir ya da bölge adı yok**. İki yan bulgu: **18:60**'ta "iki denizin birleştiği yer" küresel bir ilke değil, Musa'nın **ulaşmaya niyetlendiği tek bir mevki** — metin kavramı böyle kuruyor, ve klasik müfessirlerin o mevkiyi tartışması tam da metin söylemediği içindir. **35:12**'de ise *berzah* **hiç geçmiyor**, yalnızca iki suyun eşit olmadığı söyleniyor. **Protokol açısından belirleyici:** ayırt edici öngörü **yanlışlanabilir** olmalıdır; referansı belirtilmemiş ifade yanlışlanamaz, dolayısıyla ayırt edemez. Nitekim mevkiyi hem modern savunucular (Cebelitarık, Basra Körfezi, Ümit Burnu, Amazon ağzı — farklı savunucu farklı yer) hem klasik müfessirler (beş ayrı cevap) **kendileri ekliyor**; belirlilik metinde değil, dışarıdan geliyor. **Hüküm:** yer belirtmeyen ve gözlemlenebilir bir ifade iki modelde de aynı ölçüde beklenir, yani **kanıt oranı ≈ 1**, gözlem **atıl**. **Yapısal emsal kaydedildi:** bu, `06/07`'deki "aleyhte pasajlar" bulgusuyla aynı yapıdadır — çarpıcı ama ayırt etmeyen gözlem; delilin gücü hangi rakibe karşı kullanıldığına bağlıdır. Ek, §14.6'daki **Kova B hükmünü değiştirmiyor, gerekçesine yanlışlanabilirlik ayağını ekliyor**. Portalın 9. bölümündeki derin bloğa da işlendi.)*
+
+## K-077 · 2026-08-27 · **BAKIM TURU: yayın kopyasındaki yerel yol izi kaldırıldı; devir notu ve arşiv yapısı belgesi K-075/K-076 sonrası bayat konum tablolarından temizlendi**
+
+**Nasıl çıktı.** K-076 senkronunu kapatırken yayın ağacına rutin **kişisel iz taraması** koşuldu; bu kez desen listesine `Downloads/` de eklendi (K-061'deki tarama yalnız soyad · e-posta · `/Users/…` deseniyle koşmuştu). Tarama iki şey buldu.
+
+**Bulgu 1 — yayın kopyasında yerel yol izi.** `04c-sayisal-betikler.md` §giriş: *"Betikler ayrıca `Downloads/quran/analiz-arsivi/betikler/` altında çalıştırılabilir hâlde duruyor."* Kimlik taşımıyor (kullanıcı adı yok) ama **okur için anlamsız bir yerel makine yolu** ve "kişisel iz sıfır" beyanıyla dar anlamda çelişiyor. Düzeltildi: *"…yayın paketinin `betikler/` klasöründe…"*. **Yayın kopyası = kanonik kopya** ilkesi gereği düzeltme önce `dokumanlar/`da yapıldı, sonra `yayin/`e kopyalandı.
+
+**Bulgu 2 — bayat konum tabloları.** K-075 (tek kapı) ve K-076'dan sonra iki **operasyon** belgesi hâlâ eski dünyayı tarif ediyordu:
+
+| Yer | Ne diyordu | Gerçek |
+|---|---|---|
+| `DEVIR-NOTU.md` §1 disk satırı | `raporlar/` (2 HTML) · "K-061 durumunda" | `raporlar/` **boş**; `portal/portal.html` var; durum **K-076** |
+| `DEVIR-NOTU.md` §1 + §1 altı liste | "Yayınlanmış raporlar: sayısal yapı · sentez · okur sürümü" (üç eski artifact URL'si) | **Tek kapı: Mizan portalı**; o üçü + prototip emekli (galeriden kaldırma Faik'te) |
+| `DEVIR-NOTU.md` §2/§5/§6/§8 | "K-001'den **K-061**'e" · "kalanlar (K-071 sonrası)" · "rev. 18" | K-077 · güncel açık liste (**İ-67**, **K-076 katsayı kararı**) |
+| `00-ARSIV-YAPISI…md` §1 + ağaç | `raporlar/ 2 HTML`, `yayin/` içinde raporlar kopyası | `portal/` + `_emekli/` (8 HTML, silinmedi); `yayin/index.html` = portal |
+| `12` açık iş listesi, İ-17 satırı | "126 açık … 35'i" (açılış sayımı, tarihsiz) | açılış sayımı olarak **etiketlendi**; güncel: **115 açık · 21 tam + 4 kısmen** |
+
+**Neden mesele.** Bu, K-072 (bayat "İ-08 bekliyor" dipnotu) ve K-075 (sentez raporundaki "126/35") ile **aynı hata sınıfı**: içerik ilerlerken *"nerede ne var"* tabloları geride kalıyor ve arşiv kendi durumu hakkında yanlış konuşuyor. Bu turda üçüncü kez yakalandığı için kural açıkça yazılıyor: **bir tur kapanırken konum/sayım tabloları da turun parçasıdır** — `DEVIR-NOTU §0/§1`, `00-ARSIV-YAPISI` ağacı, `DURUM/HARITA/README` sayaçları ve portalın altbilgisi birlikte güncellenir.
+
+**Sayısal etki: SIFIR.** Hiçbir kalem, katsayı, bant ya da kural değişmedi. Değişen yalnız konum/sayım beyanları ile bir cümlelik yol ifadesi. `04c`'nin betik gövdeleri (kanonik kaynak `kalemler.py` dahil) **dokunulmadı**.
+
+**Karar veren/uygulayan: Claude (rutin yayın-öncesi tarama).** **Durum:** uygulandı; disk + `yayin/` + proje senkron.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -1898,7 +1922,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 | İ-26 | Al-Jallad, *JSS* 70/2 (2025): 693-748 · Al-Jallad & Sidky *JNES* 83 (2024) · Goudarzi *Der Islam* 101/1 (2024) · Sinai 2019 (AOS) — K-027'de görüldü, okunmadı | C | yeni |
 | ~~İ-66~~ | ~~Portal tasarım yönü seçimi~~ | F | **kapandı — K-074 (A · Mizan)** |
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
-| İ-17 | 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — K-070 + K-071: kalan **21 tam + 4 kısmen**; "en kritik" üçlü kapandı |
+| İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — K-070 + K-071: kalan **21 tam + 4 kısmen**; güncel açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |

@@ -10,7 +10,7 @@ frontmatter-karari: K-063
 
 # 04c · Sayısal ve Analiz Betikleri — tam arşiv
 **Amaç:** oturum konteyneri geçicidir; bu dosya bütün analiz betiklerini kalıcı olarak taşır.
-Betikler ayrıca `Downloads/quran/analiz-arsivi/betikler/` altında çalıştırılabilir hâlde duruyor.
+Betikler ayrıca yayın paketinin `betikler/` klasöründe çalıştırılabilir hâlde duruyor.
 Korpusun nasıl yeniden kurulacağı: `DEVIR-NOTU.md` §3.
 
 ---

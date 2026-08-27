@@ -243,3 +243,37 @@ Tatlı suyun tuzlu suya hemen karışmadan üstünde durması **herhangi bir ır
 > **HATA KAYDI.** Önceki kayıt Taberî'ye "berzah = kara" okumasını yakıştırıyordu; oysa Taberî o okumayı **25:53'te gerekçesiyle reddediyor**. "Kara" okuması İbn Kesîr'in ve Taberî'nin *aktardığı* bazı selefindir, Taberî'nin kendi hükmü değil. **Bu düzeltme sonucu iddia lehine yumuşatıyor** — iki yönlü titizlik yalnız karşı tarafa uygulansaydı satır olduğu gibi kalırdı.
 
 **Katsayı etkisi.** `09` kümesindeki *"Kilitli kozmoloji anlamları dönemin Yakın Doğu kozmografyasını paylaşıyor"* kalemi (**−0.30** [−0.45, −0.15]) birden çok lokusu kapsıyor (18:86, 65:12, 67:5, 88:20, 21:30, 13:2 ve bu lokus). Bu lokusun C'den B'ye taşınması, kalemi destekleyen lokuslardan birini **kısmen** çıkarıyor — ama tamamen değil, çünkü **55:19-20 Taberî'nin tercih ettiği okumada hâlâ dönem kozmografyasıdır** (gök denizi). **Öneri: merkez değer −0.30 korunsun, bulgu bandın zayıf ucuna (−0.15) doğru bir argüman olarak kaydedilsin.** Nihai söz Faik'te (Sözleşme).
+
+### 14.7 · "Nerede?" sorusu (Faik, 2026-08-27) — ve neden belirleyici
+
+Kur'an'da `البحرين` (*el-bahreyn*, iki deniz) **beş yerde** geçiyor:
+
+| Ayet | Ne diyor | Yer adı? |
+|---|---|---|
+| **18:60** | *mecmaʿu'l-bahreyn* — Musa'nın **ulaşmaya niyetlendiği bir mevki** | **yok** |
+| **25:53** | tatlı / tuzlu; *berzah* + *hicran mahcûrâ* | **yok** |
+| **27:61** | iki deniz arasında *hâciz* (engel) | **yok** |
+| **35:12** | tatlı / tuzlu, "eşit olmazlar"; **berzah hiç geçmiyor** | **yok** |
+| **55:19-20** | buluşurlar; *berzah*, "haddi aşmazlar" | **yok** |
+
+Beşinde de bir deniz, boğaz, ırmak, şehir ya da bölge adı **geçmiyor**.
+
+**18:60 ayrıca öğretici.** Orada "iki denizin birleştiği yer" küresel bir oşinografik ilke değil, **gidilebilen tek bir mevki**: *"لا أبرح حتى أبلغ مجمع البحرين"*. Metin kavramı kendi çerçevesinde böyle kuruyor. Klasik müfessirlerin bu mevkinin neresi olduğunu uzun uzun tartışması da tam bundan: **metin söylemiyor.**
+
+**35:12'de berzah hiç yok.** Yalnızca iki suyun "eşit olmadığı", birinin içilebilir öbürünün acı olduğu söyleniyor. Bu, herhangi bir ırmak ağzında yapılabilecek gündelik bir gözlem.
+
+#### Neden belirleyici
+
+Protokolün aradığı şey **ayırt edici öngörü**dür ve bir öngörünün kanıt sayılabilmesi için **yanlışlanabilir** olması gerekir. Referansı belirtilmemiş bir ifade yanlışlanamaz, dolayısıyla ayırt edemez. Sonuçları:
+
+1. **Modern savunucular mevkiyi kendileri ekliyor** ve farklı savunucular **farklı** mevkiler veriyor: Cebelitarık, Basra Körfezi, Ümit Burnu, Amazon ağzı. Metinde bunların hiçbiri yok.
+2. **Klasik müfessirler de kendileri eklemişti** ve **beş farklı** cevap üretmişti (§14.2). Bu çoğulluk, metnin bir referans sabitlemediğinin doğrudan kanıtı.
+3. Yani iddiayı etkileyici kılan **belirlilik metinde bulunmuyor, dışarıdan getiriliyor.**
+
+#### Asıl hüküm
+
+Genel bir ifade yanlış olmak zorunda değil; kutsal metin coğrafya kitabı da değil. Ama protokolün sorusu *"doğru mu?"* değil, *"modelleri ayırıyor mu?"*. **Yer belirtmeyen, gözlemlenebilir bir ifade, hem aşkın kaynak hem 7. yüzyıl insanı varsayımında aynı ölçüde beklenir.** İki modelde de eşit beklenirlik demek, **kanıt oranı ≈ 1** demek: gözlem **atıl**.
+
+> **Yapısal emsal.** Bu, `06/07` blokundaki **"aleyhte pasajlar"** bulgusuyla birebir aynı yapıda: çarpıcı ama ayırt etmeyen bir gözlem. Bir delilin gücü, hangi rakibe karşı kullanıldığına bağlıdır. Orada delil H1'e karşı iş görüyor ama asıl rakip H5'e karşı atıl kalıyordu; burada gözlem "hiç bilmeyen bir çağ" varsayımına karşı iş görürdü, ama asıl rakip olan "gözleyen 7. yüzyıl insanı"na karşı atıl.
+
+**Bu ek, §14.6'daki Kova B hükmünü değiştirmiyor, güçlendiriyor:** lokus B'de kalır, ve B'de kalmasının gerekçesine artık *yanlışlanabilirlik* ayağı da eklenmiştir.
