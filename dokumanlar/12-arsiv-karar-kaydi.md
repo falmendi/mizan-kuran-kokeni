@@ -2175,6 +2175,30 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği metinle).** **Durum:** uygulandı; katsayı hareketi sıfır.
 
+## K-089 · 2026-08-27 · **BAYAT ATIF ÜÇ YERDE HÂLÂ DURUYORMUŞ — ve onu benim yeni yazdığım temin listesi de taşımış. Kaynak zaten elimizdeydi**
+
+**Faik'in sorusu: "bu diğer olan mı?"** Yüklenen dosya `9781003010456_previewpdf.pdf`, yani Routledge'ın *Structural Dividers in the Qurʾan* önizlemesi.
+
+**Cevap: hayır, bu zaten elimizdeydi** (`temin/`, K-053 envanteri, K-057'de incelendi) ve **aradığımız sayfaları taşımıyor**: önizleme s. 43 civarında bitiyor, bize gereken 134 ve 137.
+
+**Ama boşa gitmedi — üç şeyi ortaya çıkardı.**
+
+**1 · Hedef zaten kesinleşmişti, ben bilmeden bayat hâlini yazmışım.** Cildin içindekiler tablosu: **böl. 4, A. H. Mathias Zahniser, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)", ss. 92-140.** Yani 134 ve 137 **tartışmasız Zahniser'in bölümünde**. Bu tespit arşivde **K-037'de zaten yapılmıştı** ve `03` D6 satırı düzeltilmiş künyeyi taşıyor. Ben dün B.20 temin listesini yazarken *"hangi bölüm ve hangi yazar olduğu belirsiz"* diye not düşmüştüm — **yanlış**. Listeyi kanonik kayıttan (karar defteri) değil, bayat bir yüzeyden (`12b` tabloları) kurmuşum.
+
+**2 · Bayat atıf üç yerde daha duruyormuş.** K-037 düzeltmesi `03`'e işlenmiş, `08/10`'a işlenmiş (*"Zahniser (eski 'Klar') 2021"*), ama şu üç yerde **hâlâ "Klar 2020: 134, 137"** yazıyordu: `12b` künye listesi · `12b` B.19 kalem tablosu (`51`) · `03c` §8. Üçü de düzeltildi. *(Not: `03c` bir kırmızı takım çıktısıdır ve tarihsel kayıttır; oraya düzeltme **eklendi**, satır silinmedi.)*
+
+**3 · Ders, ve bu turda üçüncü kez aynı sınıf hata.** K-085'te kalem numarası çakıştırmıştım, K-084'te portalın okuma kaydı bayat kalmıştı, şimdi temin listesi bayat atıf taşıyor. Ortak sebep tek: **türetilmiş bir yüzeyi başka bir türetilmiş yüzeyden kurmak.** Kural yazılıyor:
+
+> **KURAL (K-089).** Yeni bir liste, tablo ya da sayfa üretilirken kaynak **karar defteri** olmalıdır; `12b`, `12d`, portal ve okur sürümü **türetilmiş yüzeylerdir** ve birbirlerinden beslenemezler. Bir künye düzeltmesi yapıldığında düzeltmenin **bütün türetilmiş yüzeylere** işlendiği aynı turda doğrulanır.
+
+**Temin hedefi netleşti ve daraldı:** aranan şey cildin tamamı değil, **Zahniser'in 4. bölümü (ss. 92-140), özellikle 134 ve 137**. Erişim: Routledge bölüm satışı, kütüphane, ya da yazarın kendi deposu. Cildin açık erişim olan iki bölümü (böl. 3 Zellentin, böl. 6 Klar) bu sayfaları içermiyor.
+
+**Yıl notu:** cildin künye sayfası *"First published 2021"* diyor; Routledge kataloğu bazı yerlerde 2020 veriyor. Arşivin `03` D6 künyesi **"2021 [2020]"** diye zaten iki yılı birden taşıyor — doğru çözüm bu, korundu.
+
+**Sayısal etki: SIFIR.** Kalem `51` hâlâ açık; yalnız hedefi ve künyesi netleşti.
+
+**Karar veren/uygulayan: Claude (Faik'in yüklemesiyle).** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

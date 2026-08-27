@@ -428,7 +428,7 @@ frontmatter-karari: K-063
 - **Kilâbî (1995)** · `01b` · Badâ külliyatı (210 grafiti). **[künye eksik]**
 - **King**, *JLARC* 2009 · `03` · Luxenberg'in bazı okumalarını onaylıyor, meta-teoriyi reddediyor. **[künye eksik — başlık ve sayfa yok]**
 - **Klar**, *JQS* 19/1 (2017): 102-121 · `04b`, `06/07` · Bannister eleştirisi; kontrol korpusu yok. **[künye eksik — başlık yok]**
-- **Klar (2020): 134, 137** · `03`, `03c` · "Doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır." `[DOĞRULANMADI — D6'nın tek dayanağı]` **[künye eksik — başlık, dergi yok]**
+- **Zahniser, A. H. Mathias, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19): An Exercise in a Discourse Grammar of the Qurʾan", in Marianna Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge Studies in the Qurʾān, Abingdon/New York: Routledge, 2021 [2020]: 92-140** — burada ss. 134 ve 137 · `03`, `03c` · "Doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır." **[K-037'de yanlış atıf düzeltildi: Klar cildin EDİTÖRÜ, bölümün yazarı Zahniser. K-089: bu düzeltme `12b`ye ilk kez işlendi.]** `[DOĞRULANMADI — bölüm metni okunmadı; önizleme s. 43'te bitiyor]`
 - **Klar** · `11e` · Zülkarneyn bağımlılığını reddediyor; Tesei ikna edici bulmuyor. **[künye eksik]**
 - **Kropp, Manfred (2015)** · `03b` · Geʿez üzerinden somut aktarım mekanizmaları; Sinai: "I find none of this remotely compelling." `[DOĞRULANMADI — yalnız Sinai'nin aktarımı üzerinden]`
 - **Lane** (sözlük) · `09` · `ṣulb`; `mūsiʿūn`de sürekli/geçişsiz anlamın kayıtlı olmaması. **[künye eksik]**
@@ -683,7 +683,7 @@ frontmatter-karari: K-063
 
 | # | Ne doğrulanamadı | Neden | Katsayı bağı | Durum |
 |---|---|---|---|---|
-| 51 | Klar 2020: 134, 137 | Doğrulanamadı | **Evet** — D6'nın **tek dayanağı**; paralellik kaleminin tavanı | AÇIK |
+| 51 | **Zahniser** (Klar ed. cildinde böl. 4), ss. 134 ve 137 *(K-089: "Klar 2020" bayat atfıydı, K-037'de düzeltilmişti)* | Doğrulanamadı — elimizdeki önizleme s. 43'te bitiyor | **Evet** — D6'nın **tek dayanağı**; paralellik kaleminin tavanı | AÇIK |
 | 52 | C2'nin nüsha iddiası (Yeruşalmi + Kahire Genizası + Münih 95) | Doğrulanamadı | **Evet** — C2 kalemi; ayrıca `03c`'ye göre C2 "savunma kırıcı", `L_j`'ye katkı vermez | AÇIK |
 | 53 | Urbach, *Tarbiz* 40 (1971) | Doğrulanamadı | Yok | AÇIK |
 | 54 | Ṣanʿāʾ 1 alt metninin sure 19 kapsamı | Test edilmemişti | **Evet** — Dye kalemi | **KAPANDI (K-018)** — folyo 22A-23B, Sure 19:1-~74 **var**; kalem −0.30 → −0.20 |
@@ -901,7 +901,9 @@ frontmatter-karari: K-063
 >
 > **Güncelleme (K-087):** **Sidky okundu, `144` kapandı.**
 >
-> **Güncelleme (K-088):** **Tesei 2025 okundu, `28` ve `126` kapandı.** Öncelikli sırada **tek kalem** kaldı: **Klar cildi, ss. 134 ve 137**.
+> **Güncelleme (K-088):** **Tesei 2025 okundu, `28` ve `126` kapandı.**
+>
+> **Güncelleme (K-089):** Son kalemin hedefi netleşti: cildin tamamı değil, **Zahniser'in 4. bölümü (ss. 92-140)**. Elde bulunan 109 sayfalık önizleme s. 43'te bittiği için işe yaramıyor.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -914,7 +916,7 @@ frontmatter-karari: K-063
 | ~~**`126`/`28`**~~ | ~~Tesei 2025~~ **KAPANDI (K-088)** — Faik temin etti (yazar preprint'i), birinci elden okundu | — | — |
 | ~~**`144`**~~ | ~~Sidky 2020~~ **KAPANDI (K-087)** — Faik temin etti, birinci elden okundu | — | — |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest*, Oxford UP, 2017** — folyo 22-23 kapsamı | ~~F.6 zayıflık (iii)~~ **ÖNCELİĞİ DÜŞTÜ (K-085):** tezi bağımsız iki kaynak (Déroche, Cellard) reddetti; kalem hüküm için gerekli değil, yalnız kayıt bütünlüğü için açık | `KÜTÜPHANE` · `ÜCRETLİ` |
-| **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |
+| **`51`** | **Zahniser, A. H. Mathias, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)", in Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge 2021 [2020]: 92-140** — gereken ss. **134 ve 137** *(K-089'da netleşti; cildin tamamı değil, bu bölüm)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `ÜCRETLİ` (Routledge bölüm satışı) · `KÜTÜPHANE` · yazar deposu. **Elimizdeki önizleme s. 43'te bitiyor, işe yaramıyor** |
 | ~~**`138`**~~ | ~~Dye 2012~~ **KAPANDI (K-086)** — Faik temin etti, birinci elden okundu | — | — |
 
 ### İkinci sıra

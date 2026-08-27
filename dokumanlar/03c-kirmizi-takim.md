@@ -240,7 +240,7 @@ Diğer ikisi: **+0.25 epigrafik sessizlik aşırı değerli** (EK zaten +0.10'a 
 
 **Doğrulandı:** Berkes & Nocchi Macedo, *ZPE* 229 (2024): 68-74 · Tesei, "A Minimalist Answer", *RSO* 98/4 (2025) · Griffith, *JIQSA* 6/1 (2021): 137-166 (**yalnız sure 18**) · Sinai, "The Christian Elephant in the Meccan Room", *JIQSA* (2024) · van Putten, *BSOAS* (arketip 644-655) · Dye, "The Qurʾān and its Hypertextuality" · Firestone, "Azar", *EQ* I: 192-193 · Mişna Sanhedrin 4:5 vokalize metni · Kiel (TheTorah.com — Kur'an'dan söz etmiyor) · Birmingham Mingana 1572a içerik dökümü.
 
-**`[DOĞRULANMADI]`:** Klar 2020: 134, 137 (D6'nın tek dayanağı) · C2'nin nüsha iddiası (Yeruşalmi + Geniza + Münih 95) · Urbach, *Tarbiz* 40 (1971) · Ṣanʿāʾ 1 alt metninin sure 19 kapsamı · Apocalypse of Abraham'ın kesin tarihi · EK'in kendi açık uçları (Villeneuve 227-228, Munt, Meyer, Powers).
+**`[DOĞRULANMADI]`:** ~~Klar 2020: 134, 137~~ **→ doğrusu Zahniser, böl. 4, ss. 134 ve 137** *(atıf K-037'de düzeltildi; bu satıra K-089'da işlendi — kırmızı takım çıktısı tarihsel kayıttır, satır silinmedi)* (D6'nın tek dayanağı) · C2'nin nüsha iddiası (Yeruşalmi + Geniza + Münih 95) · Urbach, *Tarbiz* 40 (1971) · Ṣanʿāʾ 1 alt metninin sure 19 kapsamı · Apocalypse of Abraham'ın kesin tarihi · EK'in kendi açık uçları (Villeneuve 227-228, Munt, Meyer, Powers).
 
 ---
 
