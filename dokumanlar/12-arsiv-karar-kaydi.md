@@ -2239,6 +2239,30 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği ciltle).** **Durum:** bulgu kayıtlı; **D6 kararı beklemede**.
 
+## K-091 · 2026-08-27 · **FAİK'İN KARARI: D6 korundu ama artık bir alıntı değil, ARŞİVİN KENDİ YÖNTEM İLKESİ. Katsayı hareketi sıfır**
+
+**Karar (Faik):** K-090'da sunulan üç seçenekten **ikincisi**. D6'nın içeriği doğru ve gerekli; sorun tezde değil, **var olmayan bir alıntıya dayandırılmasındaydı**. Satır kaynaksız bir yöntem ilkesi olarak yeniden yazıldı.
+
+**D6'nın yeni hâli:**
+
+> **Benzerlik fark etmek ile o benzerliği açıklayacak makul bir tarihsel model kurmak ayrı şeylerdir.** İki metin arasında biçimsel ya da içeriksel bir örtüşme göstermek, aralarında **doğrudan türev bir ilişki** olduğunu göstermez; türetme iddiası ayrıca kurulmak zorundadır: **aktarım kanalı, tarihleme, yön.** Bu, bloğun bütün paralellik kalemlerine uygulanan bir **tavan kuralıdır** — bir paralellik ne kadar çarpıcı olursa olsun, aktarım modeli kurulmadıkça kalem üst bandına yaklaşamaz.
+
+**Kaynak yok, ve bu bilinçli.** Satır artık dış bir otoriteye değil arşivin kendi yöntemine dayanıyor. Bir ilkeyi otoriteye dayandırma ihtiyacı, tam da bu vakanın gösterdiği gibi, olmayan bir otorite icat etmeye kadar gidebiliyor.
+
+**Ama ilke havada değil — bugün okunan üç kaynak onu bağımsız olarak destekliyor:**
+
+1. **K-044 · Sinai** (birinci elden, *JIQSA* 9/1: 103-104): Dye'ın "hyper-erudite okuma" kurgusunu tam bu gerekçeyle **döngüsel** buluyor — sofistike okuma varsayılıyor, sonra sofistikasyon Hicaz aleyhine delil sayılıyor.
+2. **K-086 · Dye'ın kendisi**: temasın *"hangi anda ve hangi koşullarda"* olduğunu açık bırakıyor ve *"Mekke'de ve Medine'de bilinmiş olmasında imkânsız hiçbir şey yok"* diyor.
+3. **K-088 · Tesei'nin kendisi**: aktarımın *"yazılı mı sözlü mü"* olduğunun belirsiz kaldığını, temasın *"ya Batı Arabistan'da ya da fetihler sırasında"* olabileceğini yazıyor.
+
+**Yani ilke, paralellik iddialarını taşıyan iki ana kaynağın kendi ihtiyat kayıtlarıyla doğrulanıyor.** Bu, bir alıntıdan daha güçlü bir zemindir: alıntı tek bir yazarın hükmüdür, buradaki ise iki kaynağın kendi metinlerinden çıkan ortak sınırdır.
+
+**Künye tarihi silinmedi (K-021).** D6 satırı üç aşamayı da taşıyor: önce "Klar'ın hükmü" diye yanlış atıf (K-037'de Zahniser'e düzeltildi), sonra alıntının hiç var olmadığının tespiti (K-090, cildin 419 sayfası tarandı), şimdi kaynaksız ilke olarak yeniden yazım (K-091). Defter kendi seyrini gösteriyor.
+
+**KATSAYI HAREKETİ: SIFIR.** Tavan kuralı içerik olarak korunduğu için `03/05/11` kümesinin bandı değişmedi. **Bu, K-090'da uyardığım riskin gerçekleşmediği anlamına gelir:** dayanağı çürüyen bir satırın düşmesi kümeyi daha negatife itecekti ve manşeti güçlendirecekti; Faik'in kararı bunu **yapmadı**. Karar, çalışmanın kendi sonucunu güçlendirme yönünde değil, **kaydın doğruluğu** yönünde verildi.
+
+**Karar veren: Faik · uygulayan: Claude.** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

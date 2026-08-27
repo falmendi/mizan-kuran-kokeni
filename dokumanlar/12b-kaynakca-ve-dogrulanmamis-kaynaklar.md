@@ -1034,7 +1034,7 @@ Görev tanımı "üç ters-atıf ve bir uydurma künye" diyor. Dosyalarda buluna
 | 6 | *(Ek)* **Sahte alıntı:** "Kim Kopernik'in otoritesini Kutsal Ruh'unkinin üstüne koymaya cüret eder?" (Calvin / Mez 93) — Edward Rosen uydurma olduğunu gösterdi; kaynağı F. W. Farrar'ın hatalı hafızası | `11b` §6a · `11` §10 | **Kullanım yasağı** |
 | 7 | *(Ek)* **Yanlış ikincil bilgi:** biblehub.com'un "SBLGNT 2010 Luka 17:36'yı içerir" beyanı | `11c` A4 | Yerel birincil dosyayla düzeltildi |
 | 8 | *(Ek)* **Hatalı genelleme:** "grafitilerde Kur'an alıntısı ~sıfır" — site düzeyi gözlemin bölgeler üstü genellemesi | `01c` D-1 | Kalem silindi, yerine üç yeni kalem |
-| **9** | *(Ek)* **VAR OLMAYAN ALINTI:** D6'nın tek dayanağı olan *"iki gelenek arasında doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır"* cümlesi, atfedildiği sayfalarda (Zahniser ss. 134, 137) **yok**; s. 134 yapı çözümlemesi, s. 137 dipnot sayfası. Bölümün tamamında da yok (*borrow* 0 · *derivat* 0 · *assume* 0), **cildin 419 sayfasının tamamında da yok** | `03` D6 · **K-090** | **Çürütüldü.** Künye iki kez düzeltilmişti (K-023, K-037) ama içerik hiç sorgulanmamıştı. D6 kararı Faik'te |
+| **9** | *(Ek)* **VAR OLMAYAN ALINTI** — **çözüldü: K-091'de D6 kaynaksız yöntem ilkesi olarak yeniden yazıldı, katsayı değişmedi.** D6'nın tek dayanağı olan *"iki gelenek arasında doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır"* cümlesi, atfedildiği sayfalarda (Zahniser ss. 134, 137) **yok**; s. 134 yapı çözümlemesi, s. 137 dipnot sayfası. Bölümün tamamında da yok (*borrow* 0 · *derivat* 0 · *assume* 0), **cildin 419 sayfasının tamamında da yok** | `03` D6 · **K-090** | **Çürütüldü.** Künye iki kez düzeltilmişti (K-023, K-037) ama içerik hiç sorgulanmamıştı. D6 kararı Faik'te |
 
 ---
 
