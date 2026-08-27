@@ -32,5 +32,5 @@ abstract: >-
   source). 34 graded evidence items, four aggregation rules reported as a
   range with no privileged point estimate: log10 likelihood ratio in
   [-1.250, -0.760] favouring natural models (break-even prior 85.2-94.7%),
-  with declared falsifiers, a 75-entry decision log, and a single
+  with declared falsifiers, a 76-entry decision log, and a single
   dependency-free reproduction script.

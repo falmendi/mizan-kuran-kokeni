@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **75 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **76 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
@@ -53,7 +53,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 75 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 76 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -209,7 +209,7 @@ Popüler listeler burada ~40 tema sayar, %70-75 "paralellik" ilan eder ve hesapl
 | 51:47 *mūsiʿūn* | kudret/genişlik-sahipliği (altı büyük müfessirde; "genişletmekteyiz" okumasının modern-öncesi tanığı yok) | genişleyen evren ✗ |
 | 21:30 *ratq/fatq* | Taberî'nin kendi tercihi: **yağmur-bitki döngüsü**; yapışık gök-yer motifi Sümer'den Rigveda'ya yaygın | Big Bang ✗ |
 | 57:25 "demiri indirdik" | Hasan-ı Basrî: **"yarattık"** (aynı fiil davar ve giysi için de kullanılır: 39:6, 7:26) | yıldız çekirdeği ✗ |
-| 55:19-20 iki deniz | Taberî: göğün denizi + yerin denizi; *berzah* = **kara** (İbn Kesîr, haliç senaryosunu açıkça dışlar) | haloklin ✗ |
+| 55:19-20 iki deniz | Klasik gelenek **beş rakip okuma** taşıyor (Taberî'nin tercihi göğün + yerin denizi; Kurtubî ayrıca Fars/Rum denizi, tuzlu deniz/tatlı ırmaklar, aradaki kara=Hicaz; İbn Kesîr: tatlı bir *deniz* yoktur). "Karışmazlar" okuması gelenekte **var** (Sâhib b. Abbâd, Mücâhid), ama olgu ırmak ağzında gözlemlenebilir | haloklin: **kova B** (K-076) |
 | 78:7 dağlar kazık | işlev: yerin **sallanmaması** (Taberî'nin benzetmesi gemi sallantısı) — üstelik dağ kuşakları en aktif deprem bölgeleridir | izostazi ✗ |
 | 21:33 / 36:40 *falak* | Kurtubî **dokuz feleği sayar** — Ay'dan "en büyük feleğe": **Batlamyus sistemi**, olduğu gibi | yörünge mekaniği ✗ |
 | 86:11 *er-recʿ* | en eski sözlük Kitâbü'l-Ayn: **"yağmurun kendisi"**; Kurtubî: "müfessirlerin geneli böyle dedi" | iyonosfer ✗ |
@@ -293,7 +293,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (75 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (76 karar) · 12b-kaynakca · 12c-bagimsiz-denetim*
 
 ---
 
@@ -322,7 +322,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 75 karar, düzeltmeleriyle |
+| Hata defteri | yok | 76 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---

@@ -99,7 +99,9 @@ Ya ikisi de test edilir, ya ikisi de edilmez. **Tek yönlü uygulama, bu projede
 
 ---
 
-## 6 · KATSAYI — küme "09 bilimsel temalar" (**GEÇİCİ**)
+## 6 · KATSAYI — küme "09 bilimsel temalar" (**GEÇİCİ — AŞILDI**)
+
+> ⚠ **BAYAT BÖLÜM (K-076 tespiti).** Bu bölüm blok yalnız embriyoloji ayağıyken yazılmıştı. Kesin katsayı ve kanonik değer **§12**'dedir; çelişkide §12 esastır. Bölüm tarihsel kayıt olarak duruyor.
 
 | Kalem | L | Gerekçe |
 |---|---|---|
@@ -113,11 +115,11 @@ Ya ikisi de test edilir, ya ikisi de edilmez. **Tek yönlü uygulama, bu projede
 
 ---
 
-## 7 · BU BLOK EKSİK
+## 7 · BU BLOK EKSİK — **AŞILDI**
 
-**İncelenmedi:** 51:47 (genişleyen evren), 57:25 (demirin "indirilmesi"), 21:30 (*ratq/fatq* ve "her canlı sudan"), 55:19-20 & 25:53 (iki denizin berzahı), 78:7 (dağların kazık olması), 21:33 (yörüngeler), 18:86 (güneşin çamurlu pınarda batması — karşı yön), 88:20 (yerin döşenmesi — karşı yön).
+> ⚠ **BAYAT BÖLÜM (K-076 tespiti).** Bu liste yazıldığında sayılan iddialar gerçekten incelenmemişti; **§9'daki üç kova tablosu hepsini kapsıyor** ve §12 kesin katsayıyı veriyor. Aşağıdaki liste tarihsel kayıttır.
 
-Her biri **aynı altı adımlı protokolden** geçmeli. Bu yapılmadan `L₀₉` kesinleşmez.
+**O tarihte incelenmemiş olanlar:** 51:47 (genişleyen evren), 57:25 (demirin "indirilmesi"), 21:30 (*ratq/fatq* ve "her canlı sudan"), 55:19-20 & 25:53 (iki denizin berzahı), 78:7 (dağların kazık olması), 21:33 (yörüngeler), 18:86 (güneşin çamurlu pınarda batması — karşı yön), 88:20 (yerin döşenmesi — karşı yön). **Hepsi §9'da kovalanmıştır.**
 
 **K-071 eki — Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) ilk koşum + GEÇİCİ ön-kilit:** Taberî 13:2 (iki kavil + tercih) · Kurtubî 13:2 (Katâde/İyâs "direksiz" ↔ "direkleri var, görmüyoruz"; **İbn Abbâs: direkler Kaf dağı üzerinde**; Zeccâc: *amed* = görünmez kudret) · Beğavî'ye-atfen (altafsir #5) · sözlük (iki okuma da gelenekte). İki kavil de **dönem kozmografyası içinde** kalır; modern "kütleçekim" okuması anlam kilidini geçemez. Ön-kova **C/B-alt**; **katsayı etkisi SIFIR** — aşağıdaki "kilitli kozmoloji anlamları" kalemi bu lokusu kapsar, yeni kalem açılmaz. Kesin kilit ikinci koşumda (31:10 + bir müfessir daha).
 
@@ -143,12 +145,12 @@ Her biri **aynı altı adımlı protokolden** geçmeli. Bu yapılmadan `L₀₉`
 | **51:47** `mūsiʿūn` | **kudret / güç / varlıklılık** (Taberî, Zemahşerî, Râzî, Kurtubî, İbn Kesîr, Beğavî); Lisân'daki tek "genişlik" vechi **tamamlanmış fiil** = statik boşluk. Lane'de sürekli/geçişsiz anlam **kayıtlı değil** | genişleyen evren ✗ |
 | **21:30** `ratq/fatq` | **Taberî'nin kendi tercihi: yağmur–bitki döngüsü** ("en doğrusu budur"); Râzî: "**çoğunluk bu vechi tercih etti**". Yapışık gök/yer motifi Sümer'den Rigveda'ya yaygın | Big Bang ✗ |
 | **57:25** `anzalnā l-ḥadīd` | **Hasan-ı Basrî (Zemahşerî'de): "yarattık"** — açıkça 39:6 "size davarlardan **indirdi**" ile kıyaslayarak. Kur'an aynı fiili **giysi** için de kullanıyor (7:26). Alternatif: Âdem'le inen demirci aletleri | yıldız nükleosentezi ✗ |
-| **55:19-20 / 25:53** | **Taberî'nin kendi tercihi: göğün denizi + yerin denizi.** *Barzah* = **kara** (Katâde: "bu ada, bu kuru toprak"; İbn Zeyd; İbn Kesîr). **İbn Kesîr: "var olanda duran tatlı deniz yoktur"** — modern iddianın dayandığı haliç senaryosunu dışlıyor | haloklin ✗ |
 | **78:7** `awtād` | Kökün Kur'an'daki 3 kullanımından ikisi **Firavun'un işkence kazıkları**. Dağların işlevi: yerin **sallanmasını** önlemek — Taberî'nin benzetmesi **gemi sallantısı / deniz tutması** | izostazi ✗ (üstelik jeolojiyle çelişir: dağ kuşakları en aktif sismik bölgeler) |
 | **21:33 / 36:40** `falak` | **Kurtubî: dokuz felek — ay, Utarit, Zühre, Güneş, Merih, Müşteri, Zuhal, burçlar feleği, en büyük felek.** Yani **Batlamyus sistemi**, olduğu gibi tefsire alınmış. Kurtubî'nin etimolojisi: kelime **dönme**den, iğ çıkrığı gibi | yörünge mekaniği ✗ |
 | **86:11** `dhāti l-rajʿ` | ***Kitâbü'l-ʿAyn*** — Halîl b. Ahmed'in (ö. 170/786 veya 175/791; kaynaklar ayrışıyor, K-023) başlattığı, öğrencisi **el-Leys b. el-Muzaffer'in tamamladığı** en eski Arapça sözlük (yazarlık: Schoeler böl. 6; K-043/K-048): **"er-recʿ: yağmurun kendisi."** Kurtubî: "**müfessirlerin geneli böyle dedi**" | iyonosferik yansıma ✗ |
 
 ### KOVA B (tartışmalı — zayıf-orta)
+- **55:19-20 / 25:53 `barzakh`** — **K-076'da Kova C'den buraya taşındı; ayrıntılı gerekçe §14'te.** Özet: "buluşurlar ama karışmazlar" okuması klasik gelenekte **vardır** (Sâhib b. Abbâd, *el-Muhît*, ayet üzerine: *"قد مَرِجا فالتَقَيا لا يَخْتَلِطُ أحَدُهما بالآخَرِ"*; Mücâhid, Taberî 25:53'te: *"لا تختلط ملوحة هذا بعذوبة هذا"*). Dolayısıyla "klasik anlam iddiayı **doğrudan dışlıyor**" hükmü fazla sertti. Ama Kova A'ya da giremez: olgu ırmak ağzında **gözlemlenebilir** ve iki katmanlı akıntı antik çağda biliniyordu (§14 dönem taraması).
 - **41:11 `dukhān`**: Taberî mahiyetine hiç girmiyor; Kurtubî'nin "**suyun nefesi**" (İbn Mes'ûd'a nispetle) izahı bir **buhar→yoğuşma** modeli. Yapısal benzerlik var ama kaynağı Yakın Doğu su-kozmogonisi.
 - **21:30 `min al-māʾi kulla shayʾin ḥayy`**: Zemahşerî'nin "her **canlıyı** sudan" okuması doğru bir gözlemle örtüşüyor — ama Kurtubî'nin üç şıkkından biri bunu **meniye** indirgiyor, Zemahşerî bir diğerini **mecaz** sayıyor. Çevresel gözlemle açıklanabilir.
 
@@ -189,3 +191,55 @@ Bu, i'câz-ı ilmî yöntemine karşı bilinen **en eski** itirazdır ve gelenek
 2. **`mūsiʿūn` için pozitif gramer hükmü yok.** Tespitimiz **yokluk delili** (Lane + Lisân + altı müfessirde bu anlamın bulunmaması), pozitif bir yasak değil. Sîbeveyhi/Ferrâ/Zeccâc'da aranmalı.
 3. ~~**Galen'in "kemik etten önce" cümlesi hâlâ doğrulanmadı**~~ → **KAPANDI (K-071):** *De semine* I 10,13 (De Lacy s. 101), birincil sayfa görüntüsünden.
 4. ~~**Karşılaştırmalı kontrol yapılmadı**~~ → **KAPANDI (2026-08-25).** Aynı protokol Tanah ve Yeni Ahit'e uygulandı: `11-EK`, `11b`, `11c`, `11d` ve sentez `11-simetri-kontrolu-sentez.md`. **Kova A üç metinde de boş.** Protokolün ayırt etme gücü Tanah'ta 4 kalemin Kova A′'ya girmesiyle kanıtlandı. Sonuç: bu bloğun bulgusu **Kur'an'a özel değil**, ama protokol de **boşaltma makinesi değil**.
+
+---
+
+## 14 · İKİ DENİZİN BERZAHI (55:19-20 · 25:53) — TAM İNCELEME
+
+**K-076, 2026-08-27.** Bu lokus daha önce §9'da tek satırlık bir Kova C kaydıydı ve o kayıt **tek yanlıydı**. Altı adım birincil kaynaklardan baştan koşuldu.
+
+### 14.1 · Sözlük katmanı (adım 2)
+
+**`ب ر ز خ`** — bütün sözlük hattı aynı: *el-berzah*, "iki şey arasındaki her ne varsa" (`Kitâbü'l-Ayn`: **"البَرْزَخُ: ما بين كل شيئين"**), "iki şeyi ayıran" (`Sıhâh`, `Muhtâru's-Sıhâh`: **"الحاجز بين الشيئين"**), aynı ifade `Lisân` ve `Tâcü'l-Arûs`ta; `Ta'rîfât`: **"الحائل بين الشيئين"**. **Hiçbir maddede su, deniz ya da tuzluluk geçmiyor.** Terim tamamen genel.
+
+**`م ر ج`** — gelenek **iki anlamı birden** taşıyor. "Salıvermek": Zemahşerî, `Esâsü'l-Belâga`: *"أمرج الدوابّ ومرجها: أرسلها في المرج"*. "Karıştırmak": Fettenî, `Mecmau Bihâri'l-Envâr`: *"والمرج: الخلط"*; Fayyûmî: *"أمر مَرِيج مُخْتَلِط"*.
+
+> ### **AYET ÜZERİNE DOĞRUDAN KAYIT**
+> **Sâhib b. Abbâd (ö. ~385/995), *el-Muhît fi'l-Luga*:** *"لاقى بينهما قد مَرِجا فالتَقَيا لا يَخْتَلِطُ أحَدُهما بالآخَرِ"* — "aralarını buluşturdu; salıverildiler, karşılaştılar, biri diğerine karışmıyor."
+> **İbn Manzûr, *Lisân*:** *"خَلَطَهما حتى التقيا"* — "buluşuncaya kadar onları karıştırdı."
+
+**Bu, önceki kaydın atladığı şeydi:** "buluşurlar, karışmazlar" okuması klasik gelenekte **vardır** ve 10. yüzyıla kadar iner.
+
+### 14.2 · Müfessirler (adım 3)
+
+| Kaynak | Söylediği |
+|---|---|
+| **Taberî 55:19-20** | Görüşleri sıralıyor: *"بحر في السماء، وبحر في الأرض"* · *"بحر فارس، وبحر الروم"* · berzah için *"حاجز من الله"* ve *"الأرض التي بينهما"*. **Kendi tercihi:** *"وأولى الأقوال في ذلك عندي بالصواب قول من قال: عُني به بحر السماء، وبحر الأرض"* — gerekçesi inci ve mercanın yağmur suyuyla beslenen kabuklulardan oluştuğu inancı |
+| **Taberî 25:53** | **"Berzah karadır" görüşünü açıkça REDDEDİYOR:** *"لو كان البرزخ أرضا أو يبسا لم يكن هناك مرج"* — "berzah kara ya da kuruluk olsaydı, ortada bir *merc* olmazdı". Kendi izahı: *"حاجزا يمنع كل واحد منهما من إفساد الآخر"*. Mücâhid'den: *"لا تختلط ملوحة هذا بعذوبة هذا"* |
+| **Kurtubî 55:19-20** | **Beş görüş:** göğün suyu / yerin suyu · *"بَحْرُ فَارِسَ وَالرُّومِ"* · *"الْبَحْرُ الْمَالِحُ وَالْأَنْهَارُ الْعَذْبَةُ"* · inci denizi / mercan denizi · **kara: *"الْأَرْضُ الَّتِي بَيْنَهُمَا وَهِيَ الْحِجَازُ"*** |
+| **Kurtubî 25:53** | Berzah = *"البرزخ الحاجز"*; *hicran mahcûrâ* = *"الحجر المانع"*, karışmayı engelleyen |
+| **İbn Kesîr 25:53** | Berzah = **kuru kara**. Belirleyici cümle: **yeryüzünde tatlı ve içilebilir bir *deniz* yoktur**; tatlı su yalnız ırmak, pınar ve kuyudadır. *Hicran mahcûrâ* = birinin diğerine ulaşmasını önleyen engel |
+
+### 14.3 · Kilit ilanı (adım 4)
+
+Dönem-içi anlam **tek değil, en az beş rakip okuma**. Biri gerçekten "buluşurlar, karışmazlar" diyor. Ama iki en yetkili isim iki ayrı yöne gidiyor: **Taberî'nin tercihi kozmolojik** (gök denizi / yer denizi), **İbn Kesîr'inki kıyı temelli** ve tatlı bir *denizin* varlığını açıkça yadsıyor. Beş rakip okuma taşıyan bir lokus, tek ve belirli bir fiziksel iddiada bulunmuyor.
+
+### 14.4 · Modern iddia (adım 5)
+
+Fizik tartışmalı değil: haloklin, tuz kaması, Cebelitarık yoğunluk sınırı gerçek olgular. İki çekince: (a) sınır geçirimsiz duvar değil, yoğunluk geçişi; karışma **olur**, yavaş olur. (b) İddianın "sonradan keşfedildi" ayağı tutmuyor — bkz. §14.5.
+
+**Cousteau künyesi.** "Cousteau keşfetti ve Müslüman oldu" cümlesi **belgeli uydurma**: Fondation Cousteau, **2 Kasım 1991** tarihli yazısında (Didier Cerceau imzalı) komutanın Müslüman olmadığını ve söylentinin temelsiz olduğunu bildiriyor. Cenaze 1997'de Notre Dame'da kaldırıldı. `[doğrulandı — answering-islam.org üzerinden vakıf yazısının fotokopisi ve çevirisi]`
+
+### 14.5 · Dönem taraması (adım 6) — belirleyici
+
+Tatlı suyun tuzlu suya hemen karışmadan üstünde durması **herhangi bir ırmak ağzında çıplak gözle görülür**. Dahası iki katmanlı akıntı antik çağda **biliniyor ve kullanılıyordu**: İstanbul Boğazı'nda balıkçılar ağlarını derine indirince iki karşıt akıntının ağı **S biçimine** soktuğunu görüyorlardı; denizciler yüzey akıntısına karşı ilerlemek için **15-20 metreye ağırlık sarkıtıp** alttaki ters akıntıdan yararlanıyordu. En eski iz: **Mandrokles**'in **MÖ 512**'de Darius'un köprüsünü kurarken aynı derinliğe konik sepetler indirmesi. `[kaynak: Istikbal 2015, ancientportsantiques.com]`
+
+**→ "O çağda bilinemezdi" eşiği GEÇİLMEDİ.**
+
+### 14.6 · Hüküm ve düzeltme kaydı
+
+**Kova A'ya giremez** (olgu dönemde gözlemlenebilirdi). **Kova C de fazla sertti** — "klasik anlam iddiayı doğrudan dışlıyor" demek Sâhib b. Abbâd'ın ve Mücâhid'in kaydını görmezden gelmekti. **Doğru yer: KOVA B.**
+
+> **HATA KAYDI.** Önceki kayıt Taberî'ye "berzah = kara" okumasını yakıştırıyordu; oysa Taberî o okumayı **25:53'te gerekçesiyle reddediyor**. "Kara" okuması İbn Kesîr'in ve Taberî'nin *aktardığı* bazı selefindir, Taberî'nin kendi hükmü değil. **Bu düzeltme sonucu iddia lehine yumuşatıyor** — iki yönlü titizlik yalnız karşı tarafa uygulansaydı satır olduğu gibi kalırdı.
+
+**Katsayı etkisi.** `09` kümesindeki *"Kilitli kozmoloji anlamları dönemin Yakın Doğu kozmografyasını paylaşıyor"* kalemi (**−0.30** [−0.45, −0.15]) birden çok lokusu kapsıyor (18:86, 65:12, 67:5, 88:20, 21:30, 13:2 ve bu lokus). Bu lokusun C'den B'ye taşınması, kalemi destekleyen lokuslardan birini **kısmen** çıkarıyor — ama tamamen değil, çünkü **55:19-20 Taberî'nin tercih ettiği okumada hâlâ dönem kozmografyasıdır** (gök denizi). **Öneri: merkez değer −0.30 korunsun, bulgu bandın zayıf ucuna (−0.15) doğru bir argüman olarak kaydedilsin.** Nihai söz Faik'te (Sözleşme).

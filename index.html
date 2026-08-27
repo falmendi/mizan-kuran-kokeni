@@ -184,6 +184,8 @@ blockquote cite{display:block;font-style:normal;font-family:var(--f-mono);font-s
   color:var(--sonuk);margin-top:9px}
 .arapca{font-size:19px;line-height:1.95;direction:rtl;text-align:right;font-style:normal;
   font-family:"IBM Plex Mono",Georgia,serif}
+span.arapca{display:block;font-size:18px;line-height:1.85;margin:10px 0;padding:10px 14px;
+  background:var(--yuzey2);border-radius:8px}
 
 /* ── grafik ── */
 .grafik{margin:30px 0;border:1px solid var(--cizgi);border-radius:10px;background:var(--yuzey);padding:20px 20px 16px}
@@ -361,7 +363,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 75 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 76 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -922,23 +924,23 @@ S.b09 = {
   baslik:"\"Bunu 7. yüzyılda kimse bilemezdi\"",
   deck:"Kur'an'da modern bilimin keşiflerinin önceden haber verildiği söylenir. Bu bölüm, en çok anılan sekiz iddiayı tek tek ele alıyor: önce ayetin kendi çağında ne anlaşıldığını en eski sözlük ve tefsirlerden sabitliyor, ancak ondan sonra modern okumayla karşılaştırıyor.",
   kisaca:[
-    "Sekiz adayın <strong>hiçbiri</strong> sınavı geçemedi. Her birinde klasik kaynaklar ayete, dönemin bilgisiyle uyumlu bir anlam veriyor; modern okumanın çağdaş öncesi tanığı yok.",
+    "Sekiz adayın <strong>hiçbiri</strong> güçlü kovaya giremedi. Her birinde klasik kaynaklar ayete, dönemin bilgisiyle uyumlu bir anlam veriyor; modern okumanın çağdaş öncesi tanığı yok.",
     "Vitrindeki örnek olan <strong>embriyoloji</strong>, bölümün en öğretici vakası çıktı: aynı gelişim sırası Galen'de var ve İslam'dan yaklaşık bir asır önce Süryaniceye çevrilmişti.",
     "Bu, \"Kur'an yanlış\" demek <strong>değil</strong>. \"Ayırt edici bir öngörü bulunamadı\" demek. Aynı sınav Tevrat ile İncil'e de uygulandığında sonuç değişmiyor."
   ],
-  sayilar:[["0 / 8","aday sınavı geçti","d"],["6","adımlı anlam kilidi",""],["5","karşı yön ayeti de tartıldı",""],["−0.420","kümenin terazideki ağırlığı","d"]],
+  sayilar:[["0 / 8","aday güçlü kovaya girdi","d"],["6","adımlı anlam kilidi",""],["5","karşı yön ayeti de tartıldı",""],["−0.420","kümenin terazideki ağırlığı","d"]],
   govde:`
 <h2 id="sinav">Sınav nasıl işliyor</h2>
 <p class="alt">Kural basit: önce ayet, sonra iddia.</p>
 <p>Bir ayete "genişleyen evren" ya da "kıta kayması" anlamı vermeden önce şu soruyu cevaplamak gerekir: <em>bu kelime, bu cümle indiği çağda ne anlıyordu?</em> Çalışma bu soruyu tahminle değil belgeyle cevaplıyor: en eski Arapça sözlükler ve klasik tefsirler ne diyorsa, ayetin dönem-içi anlamı odur. Modern okuma ancak bu kilidin üstüne oturabiliyorsa "ayırt edici" sayılıyor.</p>
-<p>Sekiz adayın hiçbirinde oturmadı.</p>
+<p>Sekiz adayın hiçbirinde oturmadı. Biri (iki deniz) klasik gelenekte kısmî bir karşılık buldu ve <strong>kova B'ye</strong> alındı; ayrıntısı aşağıda.</p>
 <div class="tablo-sar"><table>
 <thead><tr><th>Ayet</th><th>7. yüzyılda ne anlaşılıyordu</th><th>Modern iddia</th><th>Sonuç</th></tr></thead>
 <tbody>
 <tr><td><span class="ayet">51:47</span><span class="terim">mūsiʿūn</span></td><td>Kudret ve genişlik sahipliği, altı büyük müfessirde. "Genişletmekteyiz" okumasının modern öncesi tanığı yok.</td><td>Genişleyen evren</td><td><span class="cip dusuk">geçemedi</span></td></tr>
 <tr><td><span class="ayet">21:30</span><span class="terim">ratq / fatq</span></td><td>Taberî'nin kendi tercihi: yağmur–bitki döngüsü. Yapışık gök–yer motifi Sümer'den Rigveda'ya kadar yaygın.</td><td>Büyük Patlama</td><td><span class="cip dusuk">geçemedi</span></td></tr>
 <tr><td><span class="ayet">57:25</span><span class="terim">"demiri indirdik"</span></td><td>Hasan-ı Basrî: "yarattık". Aynı fiil davar (39:6) ve giysi (7:26) için de kullanılıyor.</td><td>Yıldız çekirdeğinde sentez</td><td><span class="cip dusuk">geçemedi</span></td></tr>
-<tr><td><span class="ayet">55:19-20</span><span class="terim">iki deniz</span></td><td>Taberî: göğün denizi ile yerin denizi. Ara sınır = kara. İbn Kesîr haliç senaryosunu açıkça dışlıyor.</td><td>Haloklin</td><td><span class="cip dusuk">geçemedi</span></td></tr>
+<tr><td><span class="ayet">55:19-20</span><span class="terim">iki deniz</span></td><td>Klasik gelenek <strong>tek bir okumada birleşmiyor</strong>: göğün denizi ile yerin denizi (Taberî'nin kendi tercihi), Fars ile Rum denizi, tuzlu deniz ile tatlı ırmaklar, aradaki kara. İbn Kesîr: yeryüzünde tatlı bir <em>deniz</em> yoktur. <a href="#derin-ikideniz">Tam inceleme aşağıda.</a></td><td>Haloklin</td><td><span class="cip acik">kova B</span></td></tr>
 <tr><td><span class="ayet">78:7</span><span class="terim">dağlar kazık</span></td><td>İşlev: yerin sallanmaması. Taberî'nin benzetmesi gemi sallantısı. Sözlükte kazık tesbit içindir; derinlik anlamı yok.</td><td>İzostazi</td><td><span class="cip dusuk">geçemedi</span></td></tr>
 <tr><td><span class="ayet">21:33</span><span class="terim">falak</span></td><td>Kurtubî dokuz feleği tek tek sayıyor: Ay'dan en büyük feleğe. Batlamyus sistemi, olduğu gibi tefsire alınmış.</td><td>Yörünge mekaniği</td><td><span class="cip dusuk">geçemedi</span></td></tr>
 <tr><td><span class="ayet">86:11</span><span class="terim">er-recʿ</span></td><td>En eski sözlük: "yağmurun kendisi". Kurtubî: "müfessirlerin geneli böyle dedi".</td><td>İyonosferik yansıma</td><td><span class="cip dusuk">geçemedi</span></td></tr>
@@ -985,6 +987,28 @@ S.b09 = {
 <tr><td>Kurtubî 22:5</td><td>"Donmuş kandır… taze kan… kızıllığı şiddetli olan."</td></tr>
 </tbody></table></div>
 <p><strong>Kilit ilanı:</strong> "Asılan şey" kökün asıl anlamı, fakat hiçbir klasik müfessir ayeti bu soyut anlamla açıklamıyor. Sülük okuması, protokolün üçüncü adımında düşüyor: modern öncesi tanığı yok.</p>`},
+    {b:"İki deniz: iddianın tam incelemesi", et:"düzeltme kaydı · 2026-08", g:`
+<p id="derin-ikideniz">Bu iddia uzun süre tek satırlık bir tablo kaydıydı ve o kayıt <strong>tek yanlıydı</strong>. Altı adım baştan koşuldu; sonuç hem iddiayı güçlü kovaya sokmadı hem de arşivin kendi hükmünü düzeltti.</p>
+
+<p><strong>Sözlük katmanı.</strong> İki kelime kilitleniyor. <em>Berzah</em> için bütün sözlük hattı aynı şeyi söylüyor ve suyla hiçbir ilgisi yok: <span class="arapca">البَرْزَخُ: ما بين كل شيئين</span><em>Yani:</em> "iki şey arasındaki her ne varsa" (Kitâbü'l-Ayn), "iki şeyi ayıran" (Sıhâh, Lisân, Tâcü'l-Arûs). Terim tamamen genel; deniz, tuzluluk ya da sınır tabakası gibi bir içerik taşımıyor.</p>
+<p><em>Merece</em> fiilinde ise gelenek <strong>iki anlamı birden</strong> taşıyor: "karıştırmak" ve "salıvermek". Ve tam bu ayet üzerine Sâhib b. Abbâd (ö. 995 dolayları) şunu kaydediyor: <span class="arapca">قد مَرِجا فالتَقَيا لا يَخْتَلِطُ أحَدُهما بالآخَرِ</span><em>Yani:</em> "salıverildiler, karşılaştılar, biri diğerine karışmıyor". Buna karşılık İbn Manzûr aynı fiili <span class="arapca">خَلَطَهما حتى التقيا</span> "buluşuncaya kadar onları karıştırdı" diye açıklıyor.</p>
+<p><strong>Arşivin ilk kaydının atladığı şey buydu:</strong> "buluşurlar ama karışmazlar" okuması klasik gelenekte <em>vardır</em>. İddianın işaret ettiği çekirdek gözlem uydurma değil.</p>
+
+<p><strong>Müfessirler.</strong> Ama gelenek tek bir fiziksel tabloda birleşmiyor. Kurtubî 55:19-20'de <strong>beş ayrı görüş</strong> sıralıyor: göğün suyu ile yerin suyu, Fars denizi ile Rum denizi, tuzlu deniz ile tatlı ırmaklar, inci denizi ile mercan denizi, ve aradaki kara, ki onu da <span class="arapca">الأرض التي بينهما وهي الحجاز</span> "aralarındaki kara, yani Hicaz" diye tanımlıyor.</p>
+<p>Taberî'nin 55:19-20'deki <strong>kendi tercihi</strong> ise oşinografi değil, kozmoloji: <span class="arapca">وأولى الأقوال في ذلك عندي بالصواب قول من قال: عُني به بحر السماء، وبحر الأرض</span><em>Yani:</em> "bence en doğrusu, göğün denizi ile yerin denizi diyenlerin görüşüdür". Gerekçesi de dönemin doğa bilgisi: inci ile mercanın, yağmur suyuyla beslenen kabuklulardan oluştuğu inancı.</p>
+<p><strong>Arşivin düzeltmesi gereken asıl nokta:</strong> Taberî, 25:53'te "berzah karadır" görüşünü <em>açıkça reddediyor</em>. Gerekçesi şu: <span class="arapca">لو كان البرزخ أرضا أو يبسا لم يكن هناك مرج</span><em>Yani:</em> "berzah kara ya da kuruluk olsaydı, ortada bir salıverme olmazdı". Kendi görüşü, ikisinin birbirini bozmasını engelleyen ilahî bir engel. Mücâhid'den de şunu aktarıyor: <span class="arapca">لا تختلط ملوحة هذا بعذوبة هذا</span> "bunun tuzluluğu şunun tatlılığına karışmaz".</p>
+<p>İbn Kesîr 25:53'te tersi yöne gidiyor ve berzahı <strong>kuru kara</strong> sayıyor. Onun cümlesi iddia için belirleyici: yeryüzünde tatlı ve içilebilir bir <strong>deniz</strong> yoktur; tatlı su yalnız ırmaklarda, pınarlarda ve kuyulardadır. Yani ona göre ayet iki denizden değil, ırmaklar ile denizden söz ediyor, aralarındaki şey de kıyıdır.</p>
+
+<p><strong>Kilit ilanı.</strong> Dönem-içi anlam tek değil, <strong>en az beş rakip okuma</strong>. İçlerinden biri gerçekten "buluşurlar, karışmazlar" diyor. Ama en yetkili iki isim iki ayrı yöne gidiyor: Taberî'nin tercihi kozmolojik, İbn Kesîr'inki kıyı temelli ve tatlı bir denizin varlığını açıkça yadsıyor. Beş rakip okuma taşıyan bir lokus, tek ve belirli bir fiziksel iddiada bulunmuyor demektir.</p>
+
+<p><strong>Modern iddiayla karşılaştırma.</strong> Fizik tarafında itiraz yok: haloklin gerçek, tuz kaması gerçek, Cebelitarık'taki yoğunluk sınırı gerçek. İki not gerekiyor. Birincisi, bu sınır geçirimsiz bir duvar değil, bir yoğunluk geçişi; karışma olur, yavaş olur. İkincisi ve belirleyicisi, <strong>"sonradan keşfedildi" kısmı tutmuyor</strong>.</p>
+
+<p><strong>Dönem taraması.</strong> Tatlı suyun tuzlu suya hemen karışmadan üstünde durması herhangi bir ırmak ağzında <em>çıplak gözle görülür</em>. Dahası iki katmanlı akıntı antik çağda biliniyor ve kullanılıyordu: İstanbul Boğazı'nda balıkçılar ağlarını derine indirince iki karşıt akıntının ağı S biçimine soktuğunu görüyorlardı; denizciler yüzey akıntısına karşı ilerlemek için 15-20 metreye ağırlık sarkıtıp alttaki ters akıntıdan yararlanıyordu. En eski iz, Mandrokles'in MÖ 512'de Darius'un köprüsünü kurarken aynı derinliğe konik sepetler indirmesi sayılıyor. Yani olgu "o çağda bilinemezdi" eşiğini geçmiyor.</p>
+
+<p><strong>Cousteau künyesi.</strong> İddiaya sık eklenen "Cousteau bunu keşfetti ve Müslüman oldu" cümlesi belgeli bir uydurmadır. Cousteau Vakfı 2 Kasım 1991 tarihli yazısında komutanın Müslüman olmadığını ve söylentinin temelsiz olduğunu bildirmiştir. Cenazesi 1997'de Notre Dame'da kaldırılmıştır.</p>
+
+<p><strong>Hüküm ve düzeltme.</strong> İddia <strong>Kova A'ya giremiyor</strong>, çünkü olgu dönemde gözlemlenebilirdi. Ama arşivin önceki hükmü olan <strong>Kova C de fazla sertti</strong>: "klasik anlam iddiayı doğrudan dışlıyor" demek, Sâhib b. Abbâd'ın ve Mücâhid'in "karışmazlar" kaydını görmezden gelmek olurdu. Doğru yer <strong>Kova B</strong>: gözlem klasik gelenekte var, ama gözlenebilir bir olgu, beş rakip okumadan yalnız biri, ve klasik çerçevesi fiziksel değil teolojik.</p>
+<div class="uyari n"><b>KAYIT</b><div>Bu düzeltme sonucu <strong>iddia lehine</strong> yumuşatıyor. İki yönlü titizlik yalnız karşı tarafa uygulansaydı bu satır olduğu gibi kalırdı. Arşivin önceki kaydı Taberî'ye "berzah karadır" okumasını yakıştırıyordu; oysa Taberî o okumayı 25:53'te gerekçesiyle reddediyor. Hata kaydedildi ve düzeltildi.</div></div>`},
     {b:"Galen'in dört dönemi, birincil metinden", et:"doğrulandı 2026-08", g:`
 <p>Uzun süre yalnız ikincil kaynaktan bilinen bu pasaj, tenkitli baskının kendisinden okundu: <em>Corpus Medicorum Graecorum</em> V 3,1, De Lacy baskısı (1992). Dört dönem <span class="mono">De semine</span> I 9,2–10'da (ss. 93 ve 95):</p>
 <blockquote>

@@ -32,14 +32,14 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `06-07-biyografik-imkanlar.md` | ✅ | §G "tarihsel ara durum" işaretli |
 | `08-ON-model-durumu.md` | ✅ | Tam kalem tablosu; tek devir noktası (rev. 3, K-061) |
 | `08-10-sentez.md` | ✅ | Nihai sentez (rev. 3, K-061) |
-| `09-bilimsel-temalar-embriyoloji.md` | ✅ | §6 kanonik-bant dipnotlu |
+| `09-bilimsel-temalar-embriyoloji.md` | ✅ | §14 iki deniz tam incelemesi (K-076); **§6 ve §7 bayat işaretli** — kanonik olan §9 ve §12 |
 | `11-simetri-kontrolu-sentez.md` | ✅ | Simetri sentezi (kapanış hükümleri burada) |
 | `11-EK-tanah-simetri-kontrolu.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11b-tanah-karsi-yon-ayetler.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11c-yeni-ahit-simetri.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **75 karar + açık iş listesi — arşivin omurgası** |
+| `12-arsiv-karar-kaydi.md` | ✅ | **76 karar + açık iş listesi — arşivin omurgası** |
 | `13-okur-surumu.md` | ✅ | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu geçti (K-068); kodsuz özet + SÖZLÜK katmanı (K-072) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |
