@@ -11,6 +11,7 @@
   --dogal:#00836B; --dogal-zayif:#00836B26; --dogal-hafif:#00836B12;
   --askin:#9A6316; --askin-zayif:#9A631626; --askin-hafif:#9A631612;
   --notr:#8A9391;
+  --vurgu-renk:rgba(0,131,107,.22);
   --zemin:#F7F8F7; --yuzey:#FFFFFF; --yuzey2:#EFF2F0;
   --cizgi:#DEE3E0; --cizgi-koyu:#C3CBC7;
   --murekkep:#16191C; --sonuk:#59625F;
@@ -26,6 +27,7 @@
     --dogal:#2A9A89; --dogal-zayif:#2A9A8930; --dogal-hafif:#2A9A8916;
     --askin:#C4863A; --askin-zayif:#C4863A30; --askin-hafif:#C4863A16;
     --notr:#78827F;
+    --vurgu-renk:rgba(42,154,137,.28);
     --zemin:#14171A; --yuzey:#1A1E21; --yuzey2:#202528;
     --cizgi:#2C3236; --cizgi-koyu:#3E4649;
     --murekkep:#E9EDEB; --sonuk:#98A29E;
@@ -36,6 +38,7 @@
   --dogal:#2A9A89; --dogal-zayif:#2A9A8930; --dogal-hafif:#2A9A8916;
   --askin:#C4863A; --askin-zayif:#C4863A30; --askin-hafif:#C4863A16;
   --notr:#78827F;
+  --vurgu-renk:rgba(42,154,137,.28);
   --zemin:#14171A; --yuzey:#1A1E21; --yuzey2:#202528;
   --cizgi:#2C3236; --cizgi-koyu:#3E4649;
   --murekkep:#E9EDEB; --sonuk:#98A29E;
@@ -88,6 +91,9 @@ a{color:inherit}
 .menu a{display:flex;gap:10px;align-items:baseline;padding:8px 11px;border-radius:8px;
   text-decoration:none;font-size:14px;line-height:1.35;color:var(--murekkep)}
 .menu a:hover{background:var(--yuzey2)}
+.menu-grup{grid-column:1/-1;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--chrome);padding:12px 11px 4px;border-top:1px solid var(--cizgi)}
+.menu-grup:first-child{border-top:0;padding-top:4px}
 .menu a i{font-family:var(--f-mono);font-style:normal;font-size:11px;color:var(--chrome);flex:none}
 .menu a small{display:block;color:var(--sonuk);font-size:11.5px;font-family:var(--f-mono)}
 
@@ -226,6 +232,15 @@ details.derin[open]>summary::before{content:"–"}
 details.derin>summary:hover{background:var(--yuzey2)}
 details.derin>summary em{margin-inline-start:auto;font-style:normal;font-family:var(--f-mono);
   font-size:10.5px;color:var(--sonuk);text-align:end;line-height:1.3}
+details.derin{scroll-margin-top:92px}
+details.derin>summary .capa{flex:none;margin-inline-start:auto;font-family:var(--f-mono);font-size:13px;
+  font-weight:400;color:var(--cizgi);text-decoration:none;padding:0 2px;transition:color .15s}
+details.derin>summary em ~ .capa{margin-inline-start:9px}
+details.derin>summary:hover .capa{color:var(--chrome)}
+details.derin>summary .capa:hover,details.derin>summary .capa:focus-visible{color:var(--dogal)}
+.vurgu{animation:vurgula 2.2s ease-out}
+[id]{scroll-margin-top:92px}
+@keyframes vurgula{0%,55%{box-shadow:0 0 0 3px var(--vurgu-renk)}100%{box-shadow:0 0 0 3px transparent}}
 .derin-govde{padding:2px 17px 20px;border-top:1px solid var(--cizgi)}
 .derin-govde>*:first-child{margin-top:16px}
 .derin-govde table{font-size:13px}
@@ -363,7 +378,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 78 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 79 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -395,7 +410,8 @@ D.tr = {
     {ad:"Kaynağa göre gruplu", L:-0.865, bb:88.0},
     {ad:"Ham toplam", L:-1.250, bb:94.7}
   ],
-  sira: ["ana","yontem","b01","b02","b03","b04","b05","b06","b07","b08","b09","b10","b11","b12","hesap","sozluk"],
+  sira: ["ana","yontem","b02","b01","b03","b05","b04","b06","b07","b09","b11","b08","b10","b12","hesap","sozluk"],
+  gruplar: [["b02","Ölçme kuralı"],["b01","Kanıt kümeleri"],["b11","Denetim ve sonuç"]],
   s: {}
 };
 
@@ -728,7 +744,7 @@ S.b05 = {
 <h2 id="kelime">Kelime sayısı meselesi</h2>
 <p>Kur'an'ın kelime sayısı için popüler kaynaklarda çok farklı rakamlar dolaşıyor. Bunun sebebi hata değil, <strong>tanım</strong>: neyin tek kelime sayılacağı imlâya ve ayrıştırma yöntemine bağlı. Bu çalışma, açıkça belirtilmiş bir konvansiyona bağlı kalıyor (Kur'an dil işleme külliyatının ayrıştırmasıyla 77.430 kelime) ve rakamı yalnız oran hesaplarının paydası olarak kullanıyor, kanıt olarak değil.</p>
 
-<h2 id="icerik">İçerik karşılaştırması ayrı iş</h2>
+<h2 id="icerik-karsilastirma">İçerik karşılaştırması ayrı iş</h2>
 <p>Asıl tartışmalı alan sayılar değil, "hangi kitapta kaç bilimsel tema var" karşılaştırmaları. Orada tek yönlü sayım riski çok yüksek olduğu için ayrı bir bölüm ve <strong>simetrik bir protokol</strong> gerekti: aynı altı adım, üç korpusa birden. Bulgular <a href="#/tr/b11">11. bölümde</a>.</p>`,
   derin:[
     {b:"Betimleyici ile ayırt edici arasındaki fark", et:"tanım", g:`
@@ -987,7 +1003,7 @@ S.b09 = {
 <tr><td>Kurtubî 22:5</td><td>"Donmuş kandır… taze kan… kızıllığı şiddetli olan."</td></tr>
 </tbody></table></div>
 <p><strong>Kilit ilanı:</strong> "Asılan şey" kökün asıl anlamı, fakat hiçbir klasik müfessir ayeti bu soyut anlamla açıklamıyor. Sülük okuması, protokolün üçüncü adımında düşüyor: modern öncesi tanığı yok.</p>`},
-    {b:"İki deniz: iddianın tam incelemesi", et:"düzeltme kaydı · 2026-08", g:`
+    {b:"İki deniz: iddianın tam incelemesi", id:"iki-deniz", et:"düzeltme kaydı · 2026-08", g:`
 <p id="derin-ikideniz">Bu iddia uzun süre tek satırlık bir tablo kaydıydı ve o kayıt <strong>tek yanlıydı</strong>. Altı adım baştan koşuldu; sonuç hem iddiayı güçlü kovaya sokmadı hem de arşivin kendi hükmünü düzeltti.</p>
 
 <p><strong>Sözlük katmanı.</strong> İki kelime kilitleniyor. <em>Berzah</em> için bütün sözlük hattı aynı şeyi söylüyor ve suyla hiçbir ilgisi yok: <span class="arapca">البَرْزَخُ: ما بين كل شيئين</span><em>Yani:</em> "iki şey arasındaki her ne varsa" (Kitâbü'l-Ayn), "iki şeyi ayıran" (Sıhâh, Lisân, Tâcü'l-Arûs). Terim tamamen genel; deniz, tuzluluk ya da sınır tabakası gibi bir içerik taşımıyor.</p>
@@ -1411,10 +1427,13 @@ function sayfa(s){ return veri().s[s]; }
 
 /* ── bölüm menüsü ── */
 function menuKur(){
-  var m = el("menu"), h = "";
-  veri().sira.forEach(function(k){
+  var m = el("menu"), h = "", v = veri();
+  var grup = {};
+  (v.gruplar || []).forEach(function(g){ grup[g[0]] = g[1]; });
+  v.sira.forEach(function(k){
     if (k.charAt(0) !== "b") return;
     var p = sayfa(k);
+    if (grup[k]) h += '<b class="menu-grup">'+grup[k]+'</b>';
     h += '<a href="#/'+DIL+'/'+k+'" role="menuitem"><i>'+p.no+'</i><span>'+p.kisa+'<small>'+p.ozet+'</small></span></a>';
   });
   m.innerHTML = h;
@@ -1617,8 +1636,10 @@ function ciz(slug){
     if (p.derin && p.derin.length){
       h += '<div class="derin-bas"><h2>Derine in</h2><hr></div>';
       p.derin.forEach(function(d){
-        h += '<details class="derin"><summary>'+d.b+(d.et?'<em>'+d.et+'</em>':'')+'</summary>' +
-             '<div class="derin-govde">'+d.g+'</div></details>';
+        var sl = d._sl || "";
+        h += '<details class="derin"'+(sl?' id="d-'+sl+'"':'')+'><summary>'+d.b+(d.et?'<em>'+d.et+'</em>':'') +
+             (sl?'<a class="capa" href="#/'+DIL+'/'+slug+'/'+sl+'" title="Bu bloğa doğrudan bağlantı" aria-label="Bu bloğa doğrudan bağlantı">§</a>':'') +
+             '</summary><div class="derin-govde">'+d.g+'</div></details>';
       });
     }
     if (p.arsiv){
@@ -1650,18 +1671,78 @@ function ciz(slug){
   });
 }
 
+/* ── çapalar: derin bloklara ve gövde içindeki id'lere doğrudan bağlantı ── */
+function slugla(t){
+  var tr = {"ç":"c","ğ":"g","ı":"i","İ":"i","ö":"o","ş":"s","ü":"u","Ç":"c","Ğ":"g","Ö":"o","Ş":"s","Ü":"u","â":"a","î":"i","û":"u"};
+  var x = String(t).replace(/<[^>]*>/g,"").replace(/[çğıİöşüÇĞÖŞÜâîû]/g, function(c){ return tr[c] || c; }).toLowerCase();
+  if (x.normalize) x = x.normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  return x.replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").split("-").slice(0,4).join("-");
+}
+var _capa = {};
+function capaHarita(){
+  if (_capa[DIL]) return _capa[DIL];
+  var v = veri(), m = {};
+  v.sira.forEach(function(k){
+    var p = v.s[k]; if (!p) return;
+    var alinan = {};
+    function tara(str, di){
+      if (!str) return;
+      var re = /id="([^"]+)"/g, x;
+      while ((x = re.exec(str))) if (!m[x[1]]) m[x[1]] = {sayfa:k, derin:di};
+    }
+    tara(p.govde, null);
+    (p.derin || []).forEach(function(d, i){
+      var sl = d.id || slugla(d.b) || ("blok-"+(i+1));
+      if (alinan[sl]) sl = sl + "-" + (i+1);
+      alinan[sl] = 1; d._sl = sl;
+      if (!m[sl]) m[sl] = {sayfa:k, derin:i};
+      tara(d.g, i);
+    });
+  });
+  _capa[DIL] = m; return m;
+}
+function capayaGit(id){
+  var t = document.getElementById(id) || document.getElementById("d-"+id);
+  if (!t){ window.scrollTo(0,0); return; }
+  var d = t.closest ? t.closest("details.derin") : null;
+  if (d) d.open = true;
+  var hedef = d || t;
+  setTimeout(function(){
+    t.scrollIntoView({block:"start"});
+    hedef.classList.add("vurgu");
+    setTimeout(function(){ hedef.classList.remove("vurgu"); }, 2300);
+  }, 50);
+}
+
 /* ── adresleme ── */
 function yonlendir(){
-  var h = (location.hash || "#/tr/ana").replace(/^#\//,"").split("/");
+  var ham = (location.hash || "").replace(/^#/,"");
+  if (ham && ham.charAt(0) !== "/"){          /* çıplak çapa: #derin-ikideniz */
+    var t = capaHarita()[ham];
+    if (t){
+      ham = "/" + DIL + "/" + t.sayfa + "/" + ham;
+      try { history.replaceState(null, "", "#" + ham); }
+      catch(e){ location.hash = ham; return; }
+    }
+  }
+  var h = (ham || "/tr/ana").replace(/^\//,"").split("/");
   var dil = D[h[0]] ? h[0] : "tr";
   var slug = h[1] || "ana";
+  var capa = h[2] || "";
   if (dil !== DIL){ DIL = dil; menuKur(); }
   if (!veri().s[slug]) slug = "ana";
   ciz(slug);
   el("menu").classList.remove("acik");
   el("menu-dugme").setAttribute("aria-expanded","false");
   window.scrollTo(0,0);
+  if (capa) capayaGit(capa);
 }
+el("icerik").addEventListener("click", function(e){
+  var a = e.target.closest ? e.target.closest("a.capa") : null;
+  if (!a) return;
+  e.preventDefault(); e.stopPropagation();
+  location.hash = a.getAttribute("href").replace(/^#/,"");
+});
 window.addEventListener("hashchange", yonlendir);
 
 /* ── menü aç/kapa ── */
@@ -1700,6 +1781,7 @@ document.addEventListener("mouseout", function(e){
   if (e.target.closest && e.target.closest("[data-ipucu]")) ip.classList.remove("acik");
 });
 
+capaHarita();
 menuKur();
 yonlendir();
 </script>

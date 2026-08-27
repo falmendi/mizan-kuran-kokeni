@@ -1881,6 +1881,44 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı hareketi sıfır; K-076 kararı hâlâ Faik'te.
 
+## K-079 · 2026-08-27 · **PORTALDA OKUMA SIRASI YENİDEN KURULDU (Faik'in kararı) + derin bloklara doğrudan bağlantı hatası düzeltildi**
+
+**Tespit (Faik'in sorusu):** *"Bölüm sıralaması hiyerarşik olarak doğru mu?"* İnceleme dört sorun buldu:
+
+1. **Yöntem bölümleri kanıtların arasına serpilmişti.** 00, 02 ve 08 üçü de yöntem; ama 02 kanıtların ortasında, 08 neredeyse sonda duruyordu.
+2. **En sert tutarsızlık:** motor 08'de anlatılıyor, sonra 09'da bir kanıt bölümü daha geliyor, sonra 10'da sonuç. Arşivin kendi dosya adı (`08-10-sentez.md`) 08 ile 10'u tek birim sayıyor; portal aralarına 09'u koymuştu.
+3. **Simetri testi (11) sonuçtan (10) sonra geliyordu.** Çalışmanın kendini kayırmadığının en güçlü güvencesi, hükümden sonra gelince ek gibi okunuyordu.
+4. **Model kümeleriyle sayfa sırası çelişiyordu:** `03/05/11` modelde tek kümedir ama 3., 5. ve 11. sırada duruyordu. (`06/07` zaten yan yanaydı.)
+
+**İki seçenek sunuldu:** (A) kanıt bölümlerini artıdan eksiye dizmek, okuması kolay ama **kurgulanmış görünme riski** taşır; (B) kümeleri bitişik tutup numara sırasını korumak, daha nötr.
+
+**Faik'in kararı: (B).** *"Kurgulanmadığı kesin sıralaman iyi."*
+
+**Yeni okuma yolu (numaralar DEĞİŞMEDİ):**
+
+| Grup | Sıra |
+|---|---|
+| Nasıl ölçüyoruz | ana · **00** yöntem · **02** anlam kilidi |
+| Kanıt kümeleri | **01** · **03** · **05** · **04** · **06** · **07** · **09** |
+| Denetim ve sonuç | **11** simetri · **08** motor · **10** nihai hesap · **12** kaynaklar |
+| Araçlar | hesaplayıcı · sözlük |
+
+**Numaralar neden değişmedi.** 00-12 arşivin **adresleme sistemi**: dosya adları (`03-05-11-…`, `06-07-…`, `08-10-…`), 79 karar kaydı ve ön-kayıt dosyası ona bağlı. Yeniden numaralandırma bütün çapraz göndermeleri kırardı. Değişen yalnız portalın okuma yolu ve menü gruplaması. **`13-okur-surumu.md` tek-belge anlatısı olduğu için dokunulmadı.**
+
+**Aynı turda bulunan hata: derin bloklara bağlantı çalışmıyordu.** Faik `index.html#derin-ikideniz` bağlantısını tıkladı, portal 9. bölüm yerine **ana sayfayı** açtı. Sebep: yönlendirici yalnız `#/dil/sayfa` kalıbını tanıyordu, eşleşmeyen her hash ana sayfaya düşüyordu. Yapılanlar:
+
+- **Üç parçalı rota:** `#/tr/b09/iki-deniz` sayfayı açar, bloğu açar, ona kaydırır ve kısa süre vurgular.
+- **Çıplak çapa desteği:** `#derin-ikideniz` gibi rotasız hash'ler, bütün sayfa gövdelerindeki `id` değerlerinden kurulan bir haritada aranır ve tam rotaya çevrilir. **Faik'in tıkladığı bağlantı artık çalışıyor.**
+- **§ düğmesi:** her derin bloğun başlığında, o bloğun kalıcı adresini veren bir bağlantı.
+- **Kalıcı kimlikler:** slug'lar başlıktan üretiliyor, sayfa başına benzersizleştiriliyor (bir blok eklenince eski bağlantılar kırılmıyor); iki deniz bloğuna elle kısa kimlik verildi: `#/tr/b09/iki-deniz`.
+- **Yan hata:** gövde içindeki `<h2 id="icerik">`, `<main id="icerik">` ile çakışıyordu; yeniden adlandırıldı.
+
+**Doğrulama:** 16 sayfa, iki temada, sıfır JS hatası; çapa testleri (çıplak · tam rota · olmayan çapa · olmayan hash) dördü de beklenen davranışı verdi.
+
+**Sayısal etki: SIFIR.** Hiçbir kalem, katsayı, bant ya da kural değişmedi.
+
+**Karar veren: Faik (sıra seçimi) · uygulayan: Claude (sıra + hata düzeltmesi).** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
