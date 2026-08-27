@@ -72,7 +72,7 @@ Beklenen ilk satırlar: `TOPLAM L  -0.795 -0.760 -0.865 -1.250` · `Basabas onse
 | 08/10 · Model ve sentez | `08-ON-model-durumu.md` · `08-10-sentez.md` |
 | 09 · Bilimsel temalar | `09-bilimsel-temalar-embriyoloji.md` |
 | 11 · Simetri kontrolleri | `11-simetri-kontrolu-sentez.md` · `11-EK` · `11b` · `11c` · `11d` · `11e` |
-| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**95 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
+| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**96 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
 | Okur sürümü | `13-okur-surumu.md` — çalışmanın tek-belge okur anlatımı |
 | Betikler ve çıktılar | `betikler/` (22) · `sonuclar/` (4 JSON) |
 | Web | `index.html` — **Mizan portalı**, arşivin tek web kapısı (16 sayfa; K-074/K-075) |

@@ -246,6 +246,13 @@ Tatlı suyun tuzlu suya hemen karışmadan üstünde durması **herhangi bir ır
 
 > **K-078 GÜNCELLEMESİ (aynı gün).** Bandın **güçlü** ucuna da belgeli bir argüman eklendi (§14.8: Tesei 2015 + Taberî'nin kendi tercihi). Öneri değişmedi ama gerekçesi değişti: merkez −0.30 artık **tek yönlü bir yumuşatma beklentisiyle değil, iki ucunda da tutulan bir denge olarak** korunuyor.
 
+> ### ✅ **KARAR VERİLDİ — K-096 (Faik, 2026-08-27): merkez −0.30 KORUNUYOR.**
+> Öneri onaylandı. **Katsayı hareketi sıfır**, kalem [−0.45, −0.15] bandında ve −0.30 merkezinde kalıyor; alt sınır %85,2 değişmedi. Kararın dayanağı, K-076 ve K-078'in bandın iki ucuna koyduğu iki ayrı belgeli argümandır:
+> - **Zayıf uç (−0.15):** "buluşurlar ama karışmazlar" okuması klasik gelenekte **vardır** (Sâhib b. Abbâd, *el-Muhît*; Mücâhid, Taberî 25:53'te). Arşivin "klasik anlam iddiayı doğrudan dışlıyor" hükmü fazla sertti ve düzeltildi.
+> - **Güçlü uç (−0.45):** `mecmaʿu'l-bahreyn` Geç Antik Çağ'ın kozmolojik kavramıdır ve dört lokus doğrudan Efrem hattına bağlanır (Tesei, *JAOS* 135/1, birinci elden); bağımsız ikinci tanık olarak Taberî'nin 55:19-20'deki **kendi tercihi** "gök denizi ve yer denizi"dir.
+>
+> **Bu satır artık "askıda öneri" değil, kapanmış bir karardır.** Yeniden açılması için yeni birincil veri gerekir; K-076/K-078'in bulguları bu kararın içine sayılmıştır ve tekrar gerekçe olarak kullanılamaz.
+
 ### 14.7 · "Nerede?" sorusu (Faik, 2026-08-27) — ve neden belirleyici
 
 Kur'an'da `البحرين` (*el-bahreyn*, iki deniz) **beş yerde** geçiyor:

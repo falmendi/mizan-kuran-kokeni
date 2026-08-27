@@ -1827,7 +1827,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Uygulama:** `09` dosyasına **§14** olarak tam inceleme eklendi (sözlük, beş müfessir kaydı, kilit, modern karşılaştırma, dönem taraması, hüküm, hata kaydı). Portalın 9. bölümüne aynı içerik **derin blok** olarak girdi; tablo satırı ve "0/8" kutusunun ifadesi düzeltildi.
 
-**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı önerisi Faik'in onayını bekliyor.
+**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; ~~katsayı önerisi Faik'in onayını bekliyor~~ → **ONAYLANDI (K-096): merkez −0.30 korunuyor, katsayı hareketi sıfır.**
 
 *(Ek, aynı gün — **Faik'in ikinci sorusu: "bu iddia yer konum belirtmeden mi verilmiş?"**. Doğrulandı ve §14.7 olarak eklendi. `البحرين` Kur'an'da **beş yerde** geçiyor (18:60 · 25:53 · 27:61 · 35:12 · 55:19-20) ve **hiçbirinde deniz, boğaz, ırmak, şehir ya da bölge adı yok**. İki yan bulgu: **18:60**'ta "iki denizin birleştiği yer" küresel bir ilke değil, Musa'nın **ulaşmaya niyetlendiği tek bir mevki** — metin kavramı böyle kuruyor, ve klasik müfessirlerin o mevkiyi tartışması tam da metin söylemediği içindir. **35:12**'de ise *berzah* **hiç geçmiyor**, yalnızca iki suyun eşit olmadığı söyleniyor. **Protokol açısından belirleyici:** ayırt edici öngörü **yanlışlanabilir** olmalıdır; referansı belirtilmemiş ifade yanlışlanamaz, dolayısıyla ayırt edemez. Nitekim mevkiyi hem modern savunucular (Cebelitarık, Basra Körfezi, Ümit Burnu, Amazon ağzı — farklı savunucu farklı yer) hem klasik müfessirler (beş ayrı cevap) **kendileri ekliyor**; belirlilik metinde değil, dışarıdan geliyor. **Hüküm:** yer belirtmeyen ve gözlemlenebilir bir ifade iki modelde de aynı ölçüde beklenir, yani **kanıt oranı ≈ 1**, gözlem **atıl**. **Yapısal emsal kaydedildi:** bu, `06/07`'deki "aleyhte pasajlar" bulgusuyla aynı yapıdadır — çarpıcı ama ayırt etmeyen gözlem; delilin gücü hangi rakibe karşı kullanıldığına bağlıdır. Ek, §14.6'daki **Kova B hükmünü değiştirmiyor, gerekçesine yanlışlanabilirlik ayağını ekliyor**. Portalın 9. bölümündeki derin bloğa da işlendi.)*
 
@@ -1879,7 +1879,7 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Uygulama:** `09`'a §14.8 eklendi; kova B satırına ve §14.6 katsayı paragrafına çapraz gönderme kondu; `12b`'ye Tesei 2015 künyesi girildi; portalın 9. bölüm derin katmanına blok eklendi.
 
-**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı hareketi sıfır; K-076 kararı hâlâ Faik'te.
+**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı hareketi sıfır; ~~K-076 kararı hâlâ Faik'te~~ → **KAPANDI (K-096).**
 
 ## K-079 · 2026-08-27 · **PORTALDA OKUMA SIRASI YENİDEN KURULDU (Faik'in kararı) + derin bloklara doğrudan bağlantı hatası düzeltildi**
 
@@ -2420,6 +2420,29 @@ Hiçbir `L` oynatılmadı. Bant kuralının uygulanıp uygulanmayacağı **hâl�
 **Uygulama:** `12b` B.19 sayacı düzeltildi (16 tam + 3 kısmen) ve `142`/`144` numara hatası giderildi · `12d`'ye §1b eklendi (sekiz okuma), §7 sınır 1 ve §8 sayımı güncellendi · `bant_senaryo.py` betiği yazıldı (yeniden üretilebilir).
 
 **Karar veren/uygulayan: Claude (Faik'in isteğiyle).** **Durum:** sayım tamam; **bant kuralı kararı Faik'te**; iki düzeltme uygulandı; katsayı hareketi sıfır.
+
+## K-096 · 2026-08-27 · **FAİK'İN KARARI: iki deniz kaleminin merkezi −0.30'da KORUNUYOR. K-076'dan beri açık duran öneri kapandı; katsayı hareketi sıfır**
+
+**Karar (Faik):** *"1- ortada ok"* — K-076'nın açtığı ve K-078'in gerekçesini değiştirdiği öneri onaylandı.
+
+**Ne kapandı.** `09` kümesindeki *"kilitli kozmoloji anlamları dönemin Yakın Doğu kozmografyasını paylaşıyor"* kalemi **−0.30 [−0.45, −0.15]** değerinde kalıyor. Öneri K-076'dan (2026-08-27) beri açıktı ve iki tur boyunca taşındı.
+
+**Kararın dayanağı — bandın iki ucunda birer belge.** Bu kalemin bugünkü hâli, tek yönlü bir tartışmanın sonucu değil; iki ayrı turda iki ayrı yöne belge girdi ve ikisi de kayda geçti:
+
+| Uç | Belge | Nereden | Yön |
+|---|---|---|---|
+| **Zayıf (−0.15)** | *"salıverildiler, karşılaştılar, biri diğerine karışmıyor"* — Sâhib b. Abbâd, *el-Muhît*, 55:19-20 üzerine; ayrıca Mücâhid (Taberî 25:53'te): *"bunun tuzluluğu şununun tatlılığına karışmaz"* | K-076, birincil metin | **İddia lehine.** "Buluşurlar ama karışmazlar" okuması klasik gelenekte **vardır**; arşivin *"klasik anlam iddiayı doğrudan dışlıyor"* hükmü fazla sertti |
+| **Güçlü (−0.45)** | `mecmaʿu'l-bahreyn` coğrafi mevki değil **kozmolojik kavram**; dört lokus (25:53 · 27:61 · 35:12 · 55:19) doğrudan Efrem'in *"alt sular tuzlandı, üst sular tatlı kaldı"* hattına bağlanıyor | K-078 · Tesei, *JAOS* 135/1 (2015): 19-32, hakemli, birinci elden | **İddia aleyhine.** Bağımsız ikinci tanık: Taberî'nin 55:19-20'deki **kendi tercihi** *"gök denizi ve yer denizi"* — 9. yy tefsiri ile 21. yy araştırması aynı yeri gösteriyor |
+
+**Neden önemli (K-042 kaydı).** İki bulgu **aynı gün** ve **zıt yönlerde** kaydedildi. K-076 arşivin kendi hatasını düzeltti ve **iddia lehine** işledi; K-078 Faik'in sorusundan çıktı ve sorunun beklediği yönün **tersine** işledi. Merkezin korunması, bu ikisinin dengede kalmasının sonucudur, hareketsizliğin değil. **Bir kalemin yerinde kalması ile hiç sınanmamış olması aynı şey değildir**; bu satır artık sınanmış olarak yerinde duruyor.
+
+**Kapanış kaydı.** Satır **askıdaki öneri** olmaktan çıkıp **kapanmış karar** oldu. K-076 ve K-078'in bulguları bu kararın **içine sayıldı** ve gelecekte kalemi yeniden açmak için gerekçe olarak tekrar kullanılamaz (K-021: defter tarihi yeniden yazmaz, ama kapanan gerekçe de ikinci kez harcanmaz). Yeniden açılış için **yeni birincil veri** gerekir.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,2** değişmedi. K-050'den beri hiçbir katsayı oynamadı.
+
+**Uygulama:** `09` §14.6'ya karar kutusu eklendi; K-076'nın "Faik'in onayını bekliyor" durumu kapatıldı.
+
+**Karar veren: Faik.** **Uygulayan: Claude.** **Durum:** kapandı; katsayı hareketi sıfır.
 
 ## Açık iş listesi
 
