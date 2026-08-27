@@ -1943,6 +1943,8 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (talep ve gerekçe) · uygulayan: Claude.** **Durum:** uygulandı.
 
+*(Ek, aynı gün — **Faik'in itirazı: "neden tıklanınca açılabilen bir sayfa değil bu, md olarak değil bizim portalımızda?"** İtiraz yerinde ve K-075'in kendi kuralını ihlal ediyordu: portal **tek kapıdır**, okuru bir dosya adına yönlendirmek o kapıyı deler. Portalda okur `dokumanlar/12d-okuma-kaydi.md` yazısını tıklayamaz, açamaz, indiremez. Üstelik doğrulanabilirlik için üretilmiş bir belgeyi erişilemez bir yere göndermek, belgenin kendi amacıyla çelişir. **Düzeltme:** okuma kaydı portalda **kendi sayfası** oldu (`#/tr/b12d`, "Ne okuduk, nereye kadar?"), menüde "Denetim ve sonuç" grubunda 12'nin ardında, ileri geri gezinme zincirine dahil. Sayfa dört tabloyu taşıyor (tam okunanlar · tefsir, sözlük ve korpus · yarım kalanlar · erişilemedi) ve her satırın sonunda **karar numarası** var, yani okur beyanı kendi kaydından denetleyebiliyor; iki derin blok erişim etiğini ve kaydın sınırlarını anlatıyor. `12`nin gövdesindeki dosya adı göndermesi sayfa bağlantısına çevrildi. **Üç küçük düzeltme daha:** sayfa istatistik kutuları yanlışlıkla veri renkleriyle boyanmıştı (arşivin kuralı: yalnız kanıt renklenir), nötre çekildi; karar numarası sütunu iki satıra bölünüyordu, sarma kapatıldı; sayfa gövdesindeki bir başlık kimliği derin bloğun kimliğiyle çakışıyordu, ayrıştırıldı. Doğrulama: 17 sayfa, iki tema, sıfır JS hatası.)*
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
