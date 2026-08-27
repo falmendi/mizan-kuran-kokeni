@@ -2199,6 +2199,8 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in yüklemesiyle).** **Durum:** uygulandı.
 
+*(Ek, aynı gün — **erişim etiği kuralı son kalemde sınandı ve tutuldu.** Faik, aynı cildin bir **Scribd sayfa yakalaması**nı (FireShot çıktısı, 19 MB) yükleyip "bu olur mu?" diye sordu. **Kullanılmadı ve içeriği açılmadı.** Gerekçe: Scribd, telifli kitapların kullanıcı yüklemelerini barındırır; bu, arşivin K-049'da yazıp K-057, K-082 ve K-087'de üç kez uyguladığı kuralın tam olarak dışladığı kanaldır — o üç turda görülen paylaşım aynaları da aynı sebeple kullanılmamıştı. **Asıl mesele tutarlılık değil, doğruluktur:** `12d` okuma kaydı yayımlanmış hâliyle *"kapalı bir kaynak hiçbir zaman teknik yollarla dolanılmadı"* diyor. Bu dosya kullanılsaydı o cümle **yalan** olurdu ve arşivin bütün değeri kaydının güvenilirliğinde. Kalem `51` açık kalıyor. **Meşru yollar:** Routledge/Taylor & Francis bölüm satışı · üniversite kütüphanesi veya kütüphaneler arası ödünç · yazarın kendisinden istemek. Açık erişim kopya arandı, **bulunamadı**; cildin açık erişimli iki bölümü (Zellentin böl. 3, Klar böl. 6) gereken sayfaları taşımıyor.)*
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

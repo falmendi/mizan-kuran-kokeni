@@ -118,7 +118,7 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 
 *(K-082'de bu tabloda duran iki satır **kapandı**: van Putten 2022 Faik'in temin etmesiyle okundu, van Putten 2020'nin kaynağı bulundu ve okundu. İkisi de §1'e taşındı — K-083.)*
 
-> **Erişim etiği kaydı.** Engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve K-057'de bir kez daha uygulandı.
+> **Erişim etiği kaydı.** Engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve **dört kez uygulandı**: K-057 (üç akademik uç hız sınırı verdi, dolaşılmadı), K-082 ve K-087 (iki paylaşım aynası görüldü, kullanılmadı), **K-089 Ek** (telifli bir cildin Scribd yakalaması sunuldu, kullanılmadı ve içeriği açılmadı). Kuralın bedeli görünür: aşağıdaki "erişilemedi" tablosu o bedelin kendisidir.
 
 ---
 
