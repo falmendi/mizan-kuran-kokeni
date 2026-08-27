@@ -1853,6 +1853,34 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren/uygulayan: Claude (rutin yayın-öncesi tarama).** **Durum:** uygulandı; disk + `yayin/` + proje senkron.
 
+## K-078 · 2026-08-27 · **"YEREL GÖZLEM" SORUSU (Faik): cevap hakemli bir kaynağa götürdü ve bulgu sorunun beklediği yönün TERSİNE çıktı; merkez −0.30 iki uçtan da tutuldu**
+
+**Soru (Faik):** *"Eğer Kur'an birisi tarafından yazılmışsa ya da Muhammed bunu uydurmuşsa, bu bilgiyi bulunduğu coğrafyada gözlemlemiş olması beklenmez miydi?"* Soru meşru ve keskin: Hicaz'da sürekli akan ırmak, dolayısıyla gözlenebilir bir haliç yoktur. İnsanî model doğruysa gözlem nereden geliyor?
+
+**Tarama.** Aramada `09` §14'ün kapsamadığı bir kaynak çıktı: **Tommaso Tesei, "Some Cosmological Notions from Late Antiquity in Q 18:60-65: The Quran in Light of Its Cultural Context", *JAOS* 135/1 (2015): 19-32.** Tam metin açık erişimde okundu; künye üç bağımsız listelemeyle (PhilPapers, JAOS dergi sayfası, academia.edu) teyit edildi. Tesei arşivde zaten kullanılan bir yazar (`11e`, İskender Kapısı kitabı), ama bu makalesi kayıtlı değildi.
+
+**Tesei'nin söyledikleri (s. 26, 28, dn. 55/s. 30):**
+1. `mecmaʿu'l-bahreyn` coğrafi bir mevki değil, **kozmolojik bir kavram**: göksel ve yersel okyanusların buluştuğu, tatlı suyun kaynaklanıp yeraltı geçitleriyle yeryüzüne aktığı nokta.
+2. Bağlantı hatları: Efrem, Narsai, Süryani İskender Şarkısı, İskender Romansı'nın hayat suyu epizodu, Bavlî ve Bereşit Rabba, Gılgamış'ın *"ırmakların ağzı"*, Tekvin'in dört ırmağı.
+3. **Bizim dört lokusumuzu doğrudan ele alıyor:** 25:53 · 27:61 · 35:12 · 55:19'daki tatlı/tuzlu ayrımını Efrem'in *"alt sular tuzlandı, üst sular tatlı kaldı"* hattına bağlıyor.
+4. Müfessirlerin tipik coğrafi cevabının **Bahr al-Rūm / Bahr Fâris** buluşması olduğunu kaydediyor.
+
+**Çakışma.** 4. madde `09` §14.2'de birincil metinden çıkardığımız kayıtla birebir örtüşüyor (Taberî ve Kurtubî: *"بحر فارس وبحر الروم"*; Kurtubî aradaki karayı *"وَهِيَ الْحِجَازُ"* diye adlandırıyor). Daha önemlisi Taberî'nin **kendi tercihi** *"gök denizi ve yer denizi"* idi; bu, Tesei'nin kozmolojik okumasıyla aynı yere düşüyor. **9. yüzyıl tefsiri ile 21. yüzyıl Geç Antik Çağ araştırması, birbirinden bağımsız iki tanık olarak aynı yönü gösteriyor.**
+
+**Faik'in sorusuna cevap.** İnsanî modelin gözlem beklentisi üç yoldan karşılanıyor ve metin en zorunu gerektirmiyor: (1) ifade zaten bölgede dolaşan bir kozmoloji sözlüğünden geliyor, gözlem gerekmiyor; (2) sıradan gözlem herhangi bir ırmak ağzında mümkün ve iki katmanlı akıntı antik çağda biliniyordu (§14.5), taşıyıcı ağ `06/07`de zaten fiyatlı; (3) müfessirlerin verdiği coğrafi cevap zaten yerel bir zihin haritası (Fars denizi, Rum denizi, arada Hicaz). Hicaz'da ırmak olmaması doğru bir tespit ve kaydedildi, ama iddiayı kurtarmıyor.
+
+**Çifte sayım engellendi.** Bulgu içerik paralelliği niteliğinde ve `03/05/11` bloku bunu zaten fiyatlıyor. **Oraya yeni kalem açılmadı**; `09`'un mevcut kalemine yazıldı. Küme arası korelasyon indirimi (`ρ`) zaten uygulanıyor.
+
+**Katsayı.** K-076 bandın zayıf ucuna (−0.15) bir argüman koymuştu; K-078 bandın **güçlü** ucuna (−0.45) hakemli bir argüman koyuyor. **Merkez −0.30 korunuyor, hareket sıfır.** Fark şu: merkez artık tek yönlü bir yumuşatma beklentisiyle değil, iki ucunda da belgeli birer argümanla tutuluyor. Faik'in K-076'da bekleyen kararı bu satırla birlikte değerlendirilmeli.
+
+**İki yönlü titizlik (K-042).** Bulgu Faik'in sorusundan çıktı ve sorunun beklediği yönün tersine işledi; kayda böyle geçirildi. K-076'daki düzeltme iddia lehineydi, bu bulgu aleyhine, ikisi de aynı gün ve aynı titizlikle kaydedildi.
+
+**Açılmayan hat (kayıt için).** "el-Bahreyn"in 7. yüzyılda Doğu Arabistan'ın bölge adı olması ve adın tatlı su pınarlarıyla ilişkilendirilmesi ilgi çekici görünüyor, ama hakemli kaynak bulunamadı; **hat açılmadı, kanıt olarak kaydedilmedi.** Sonraki oturumlar yeniden keşfedip delil sanmasın diye yazılıyor.
+
+**Uygulama:** `09`'a §14.8 eklendi; kova B satırına ve §14.6 katsayı paragrafına çapraz gönderme kondu; `12b`'ye Tesei 2015 künyesi girildi; portalın 9. bölüm derin katmanına blok eklendi.
+
+**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı; katsayı hareketi sıfır; K-076 kararı hâlâ Faik'te.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

@@ -39,7 +39,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `11c-yeni-ahit-simetri.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **77 karar + açık iş listesi — arşivin omurgası** |
+| `12-arsiv-karar-kaydi.md` | ✅ | **78 karar + açık iş listesi — arşivin omurgası** |
 | `13-okur-surumu.md` | ✅ | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu geçti (K-068); kodsuz özet + SÖZLÜK katmanı (K-072) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |

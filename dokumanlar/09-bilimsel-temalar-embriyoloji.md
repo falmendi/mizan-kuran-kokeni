@@ -150,7 +150,7 @@ Ya ikisi de test edilir, ya ikisi de edilmez. **Tek yönlü uygulama, bu projede
 | **86:11** `dhāti l-rajʿ` | ***Kitâbü'l-ʿAyn*** — Halîl b. Ahmed'in (ö. 170/786 veya 175/791; kaynaklar ayrışıyor, K-023) başlattığı, öğrencisi **el-Leys b. el-Muzaffer'in tamamladığı** en eski Arapça sözlük (yazarlık: Schoeler böl. 6; K-043/K-048): **"er-recʿ: yağmurun kendisi."** Kurtubî: "**müfessirlerin geneli böyle dedi**" | iyonosferik yansıma ✗ |
 
 ### KOVA B (tartışmalı — zayıf-orta)
-- **55:19-20 / 25:53 `barzakh`** — **K-076'da Kova C'den buraya taşındı; ayrıntılı gerekçe §14'te.** Özet: "buluşurlar ama karışmazlar" okuması klasik gelenekte **vardır** (Sâhib b. Abbâd, *el-Muhît*, ayet üzerine: *"قد مَرِجا فالتَقَيا لا يَخْتَلِطُ أحَدُهما بالآخَرِ"*; Mücâhid, Taberî 25:53'te: *"لا تختلط ملوحة هذا بعذوبة هذا"*). Dolayısıyla "klasik anlam iddiayı **doğrudan dışlıyor**" hükmü fazla sertti. Ama Kova A'ya da giremez: olgu ırmak ağzında **gözlemlenebilir** ve iki katmanlı akıntı antik çağda biliniyordu (§14 dönem taraması).
+- **55:19-20 / 25:53 `barzakh`** — **K-076'da Kova C'den buraya taşındı; ayrıntılı gerekçe §14'te. K-078 (§14.8) ile bandın güçlü ucuna bir karşı-argüman eklendi: Tesei 2015 lokusu Geç Antik kozmoloji sözlüğünün içine yerleştiriyor ve Taberî'nin kendi tercihiyle çakışıyor.** Özet: "buluşurlar ama karışmazlar" okuması klasik gelenekte **vardır** (Sâhib b. Abbâd, *el-Muhît*, ayet üzerine: *"قد مَرِجا فالتَقَيا لا يَخْتَلِطُ أحَدُهما بالآخَرِ"*; Mücâhid, Taberî 25:53'te: *"لا تختلط ملوحة هذا بعذوبة هذا"*). Dolayısıyla "klasik anlam iddiayı **doğrudan dışlıyor**" hükmü fazla sertti. Ama Kova A'ya da giremez: olgu ırmak ağzında **gözlemlenebilir** ve iki katmanlı akıntı antik çağda biliniyordu (§14 dönem taraması).
 - **41:11 `dukhān`**: Taberî mahiyetine hiç girmiyor; Kurtubî'nin "**suyun nefesi**" (İbn Mes'ûd'a nispetle) izahı bir **buhar→yoğuşma** modeli. Yapısal benzerlik var ama kaynağı Yakın Doğu su-kozmogonisi.
 - **21:30 `min al-māʾi kulla shayʾin ḥayy`**: Zemahşerî'nin "her **canlıyı** sudan" okuması doğru bir gözlemle örtüşüyor — ama Kurtubî'nin üç şıkkından biri bunu **meniye** indirgiyor, Zemahşerî bir diğerini **mecaz** sayıyor. Çevresel gözlemle açıklanabilir.
 
@@ -244,6 +244,8 @@ Tatlı suyun tuzlu suya hemen karışmadan üstünde durması **herhangi bir ır
 
 **Katsayı etkisi.** `09` kümesindeki *"Kilitli kozmoloji anlamları dönemin Yakın Doğu kozmografyasını paylaşıyor"* kalemi (**−0.30** [−0.45, −0.15]) birden çok lokusu kapsıyor (18:86, 65:12, 67:5, 88:20, 21:30, 13:2 ve bu lokus). Bu lokusun C'den B'ye taşınması, kalemi destekleyen lokuslardan birini **kısmen** çıkarıyor — ama tamamen değil, çünkü **55:19-20 Taberî'nin tercih ettiği okumada hâlâ dönem kozmografyasıdır** (gök denizi). **Öneri: merkez değer −0.30 korunsun, bulgu bandın zayıf ucuna (−0.15) doğru bir argüman olarak kaydedilsin.** Nihai söz Faik'te (Sözleşme).
 
+> **K-078 GÜNCELLEMESİ (aynı gün).** Bandın **güçlü** ucuna da belgeli bir argüman eklendi (§14.8: Tesei 2015 + Taberî'nin kendi tercihi). Öneri değişmedi ama gerekçesi değişti: merkez −0.30 artık **tek yönlü bir yumuşatma beklentisiyle değil, iki ucunda da tutulan bir denge olarak** korunuyor.
+
 ### 14.7 · "Nerede?" sorusu (Faik, 2026-08-27) — ve neden belirleyici
 
 Kur'an'da `البحرين` (*el-bahreyn*, iki deniz) **beş yerde** geçiyor:
@@ -277,3 +279,42 @@ Genel bir ifade yanlış olmak zorunda değil; kutsal metin coğrafya kitabı da
 > **Yapısal emsal.** Bu, `06/07` blokundaki **"aleyhte pasajlar"** bulgusuyla birebir aynı yapıda: çarpıcı ama ayırt etmeyen bir gözlem. Bir delilin gücü, hangi rakibe karşı kullanıldığına bağlıdır. Orada delil H1'e karşı iş görüyor ama asıl rakip H5'e karşı atıl kalıyordu; burada gözlem "hiç bilmeyen bir çağ" varsayımına karşı iş görürdü, ama asıl rakip olan "gözleyen 7. yüzyıl insanı"na karşı atıl.
 
 **Bu ek, §14.6'daki Kova B hükmünü değiştirmiyor, güçlendiriyor:** lokus B'de kalır, ve B'de kalmasının gerekçesine artık *yanlışlanabilirlik* ayağı da eklenmiştir.
+
+---
+
+### 14.8 · "İnsan yazdıysa bunu kendi coğrafyasında görmüş olması gerekmez miydi?" (Faik, 2026-08-27)
+
+**Sorunun gücü kabul ediliyor.** İnsanî model doğruysa, tarif edilen şeyin yazarın erişebildiği bir gözleme dayanması beklenir. Hicaz kıyısında sürekli akan bir ırmak yoktur; Mekke ve Medine'de bir haliç gözlenemez. Bu tespit doğrudur ve burada kayda geçiriliyor.
+
+Ama beklentinin karşılanması için tek yol birinci elden haliç gözlemi değil. Üç yol var ve metin en zorunu gerektirmiyor.
+
+**Yol 1 (en iyi belgeli): ifade, bölgede zaten dolaşan bir kozmoloji sözlüğünden geliyor.**
+
+Tommaso Tesei, *"Some Cosmological Notions from Late Antiquity in Q 18:60-65: The Quran in Light of Its Cultural Context"*, **JAOS 135/1 (2015): 19-32**, `mecmaʿu'l-bahreyn`'i coğrafi bir mevki değil **kozmolojik bir kavram** olarak okuyor: göksel ve yersel okyanusların buluştuğu, tatlı suyun kaynaklandığı ve yeraltı geçitleriyle yeryüzüne aktığı nokta (s. 28). Bağladığı hatlar: Süryani Hıristiyan yazını (Efrem, Narsai, Süryani İskender Şarkısı), İskender Romansı'nın hayat suyu epizodu, Yahudi kozmolojisi (Bavlî, Bereşit Rabba), Mezopotamya arkaplanı (Gılgamış'ın *"ırmakların ağzı"*), Tekvin'in dört ırmağı. `[doğrulandı — makalenin tam metni; künye PhilPapers, JAOS ve academia.edu listelemeleriyle bağımsız teyitli]`
+
+**Tesei doğrudan bizim lokuslarımızı da ele alıyor.** s. 28: 18:60-65 dışındaki **dört** pasajda (25:53 · 27:61 · 35:12 · 55:19) Kur'an tatlı ve tuzlu iki denizden söz eder; Tesei bunu Efrem'in şerhindeki *"alt sular tuzlandı, üst sular tatlı kaldı"* hattına bağlıyor. `berzah` için (dn. 55, s. 30) iki denizi ayıran bölme diyor; terimin ölülerin ardında tutulduğu perde anlamına da geldiğini not ediyor.
+
+> **İki bağımsız hattın çakışması.** §14.2'de Taberî'nin **kendi tercihi** *"بحر في السماء، وبحر في الأرض"* (gök denizi ve yer denizi) idi. 9. yüzyıl tefsirinin tercihi ile 21. yüzyıl Geç Antik Çağ araştırmasının okuması aynı yere düşüyor. Birbirinden bağımsız iki tanık, **aynı yön**: lokus bir oşinografi gözlemi değil, **dönemin kozmografyası**.
+
+**Yol 2: sıradan gözlem.** §14.5'te kayıtlı. Tatlı suyun tuzlu su üstünde bir süre karışmadan durması herhangi bir ırmak ağzında çıplak gözle görülür; iki katmanlı akıntı antik çağda biliniyor ve kullanılıyordu. Hicaz'da ırmak yok, ama `06/07` blokunda zaten fiyatlanmış olan ticaret ve seyahat ağı (Şam hattı, Yemen hattı, Kızıldeniz ve Körfez limanları) bu gözlemi taşıyan bir ağdır.
+
+**Yol 3: bölgesel zihin haritası.** Müfessirlerin coğrafi cevabı zaten yereldi. §14.2: Taberî ve Kurtubî'de tekrarlanan aday **"بحر فارس وبحر الروم"** (Fars denizi ve Rum denizi); Kurtubî bir okumada aradaki karayı doğrudan **"وَهِيَ الْحِجَازُ"** diye adlandırıyor. Tesei de bağımsız olarak (s. 26) müfessirlerin en sık verdiği cevabın Bahr al-Rūm ile Bahr Fâris'in buluşması olduğunu kaydediyor. Yani sorulan "gözlem", 7. yüzyıl Arabistan'ının kendi haritası kadar yerel.
+
+**Yan not: yer adı vermemek üsluptur.** Metin yer adını bütünüyle reddetmiyor (Bedir 3:123 · Huneyn 9:25 · Yesrib 33:13 · Bekke 3:96 geçiyor). Ama anlatı ve tabiat pasajlarında mevki belirtmemek olağan üsluptur; 55:19-20'de ad bulunmaması bu lokusa özgü bir nitelik değil.
+
+#### Çifte sayım uyarısı
+
+Bu bulgu **içerik paralelliği** niteliğinde ve `03/05/11` bloku zaten Geç Antik Çağ içerik paralelliklerini fiyatlıyor. Bulgu oraya **yeni kalem olarak eklenmedi**, `09`'un mevcut *"kilitli kozmoloji anlamları"* kalemine yazıldı. İki küme arasındaki korelasyon indirimi (`ρ`, `08-ON` §4.2) zaten uygulanıyor. Aynı gözlemi iki kümede birden saymak toplamı yapay olarak şişirirdi.
+
+#### Katsayı etkisi
+
+| Tur | Argüman | Yön |
+|---|---|---|
+| K-076 | 55:19-20 kova C'den B'ye taşındı; "buluşurlar ama karışmazlar" okuması klasiktir (Sâhib b. Abbâd, Mücâhid) | bandın **zayıf** ucuna (−0.15) |
+| **K-078** | Tesei 2015 (hakemli) + Taberî'nin kendi tercihi: lokus dönemin kozmografyasının içinde | bandın **güçlü** ucuna (−0.45) |
+
+**Net: merkez −0.30 korunuyor, artık iki ucunda da belgeli birer argüman var. Katsayı hareketi sıfır.** Faik'in K-076'da bekleyen kararı bu satırla birlikte değerlendirilmeli: tek yönlü bir yumuşatma gerekçesi kalmadı.
+
+> **İki yönlü titizlik kaydı (K-042).** Bu bulgu Faik'in sorusundan çıktı ve sorunun **beklediği yönün tersine** işledi. Kayda böyle geçiriliyor. K-076'daki düzeltme iddia lehineydi, bu bulgu aleyhine; ikisi de aynı gün, aynı titizlikle kaydedildi.
+
+**Açılmayan hat.** "el-Bahreyn" adının 7. yüzyılda Doğu Arabistan'ın bölge adı olması ve adın tatlı su pınarlarıyla ilişkilendirilmesi ilgi çekici bir hat, ama **hakemli kaynak bulunamadığı için açılmadı** ve kanıt olarak kaydedilmedi. Sonraki bir oturum bunu yeniden keşfedip delil sanmasın diye buraya yazılıyor.
