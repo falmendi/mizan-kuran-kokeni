@@ -145,7 +145,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
-| Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların 21 tamı + 4 kısmı katsayıya dayanıyor |
+| Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **20 tamı + 4 kısmı** katsayıya dayanıyor *(K-084 sonrası)* |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
 
