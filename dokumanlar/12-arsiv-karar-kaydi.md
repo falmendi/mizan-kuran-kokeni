@@ -2016,6 +2016,38 @@ Künye zaten tamdı. Meşru açık erişim kanalı bulunamadı; bir paylaşım a
 
 **Karar veren: Faik (tur kararı) · uygulayan: Claude.** **Durum:** tur koşuldu; **bir kalem için dondurma önerisi beklemede**; iki kaynak için okuma borcu açık (`141`, `142`).
 
+> **SONRADAN ÇÜRÜTÜLDÜ — bkz. K-083.** Faik kitabı aynı gün temin etti; "van Putten (2020)" kaynağı kitabın kendi kaynakçasından çıktı (Language Science Press 2020, açık erişim), okundu ve **arşivin kaydı doğrulandı**. Dondurma önerisi geri çekildi. Bu satır kaldırılmıyor: hüküm o an eldeki taramaya göre doğruydu ve defter kendi seyrini gösterir (K-021).
+
+## K-083 · 2026-08-27 · **KİTAP OKUNDU: K-082'nin "kaynak bulunamadı" hükmü ÇÜRÜTÜLDÜ; kalem dayandı ama arşivin özeti iki yerde fazla sıkıydı**
+
+**Temin:** Faik, van Putten 2022'yi OAPEN'den indirip yükledi (374 s., açık erişim, CC BY-NC-ND 4.0, DOI `10.1163/9789004506251`). Kitap birinci elden okundu.
+
+**1 · K-082'nin en sert bulgusu ÇÜRÜDÜ.** "van Putten (2020)" kaynağı kitabın **kendi kaynakçasından** çıktı: 2022 kitabı s. 7812 civarında *"As the Aramaic loanwords in the Quran consistently show exceptionally archaic phonology (see van Putten 2020a, 69 ff.)"* diyor. Yani:
+
+> **van Putten, Marijn, "Classical and Modern Standard Arabic", in Christopher Lucas & Stefano Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Berlin: Language Science Press, 2020. DOI `10.5281/zenodo.3744505`. Açık erişim.**
+
+Kaynak açık erişimde, ss. 69 vd. birinci elden okundu ve **arşivin kaydı doğru çıktı**: Jeffery'nin *"undoubtedly the most copious source"* nitelemesi anılıp reddediliyor (*"the Aramaic vocabulary in the Quran seems not to be Syriac at all"*, s. 69); örnek listesi (*malakūt · malik · masǧid · zakariyā · mīkāʔīl*) ve tarihleme ölçütleri (*bəḡaḏkəp̄aṯ* lenisyonunun yokluğu, senkopun korunması) arşivdekiyle **birebir aynı**. **Dondurma önerisi geri çekildi; kalem yerinde kalıyor.**
+
+Ders: "kaynak bulunamadı" hükmü **bir tarama sonucuydu, bir olgu değil**. K-082 bunu zaten *"uydurma denmiyor"* diye kayıtlamıştı; iyi ki öyle kayıtlanmış. Bir kaynağı bulmanın en iyi yolu, o kaynağı anan başka bir kaynağı okumakmış.
+
+**2 · Kafiye kanıtı DOĞRULANDI ve genişledi.** §5.2'deki kafiye tablosu hemze kaybını **altı lokusta** belgeliyor; arşivin andığı Q 55:29 (*šān*) ve Q 19:74 (*wa-riyyā*) bunlardan ikisi. Öbürleri: Q 69:9 · Q 96:16 · Q 19:9,42,60,67 · Q 19:30 vd. Argümanın birincil kaynağı ayrıca **van Putten (2018), "Hamzah in the Quranic Consonantal Text", *Orientalia* n.s. 87** olarak künyelendi.
+
+**3 · DÜZELTME — sayılar yanlıştı.** Arşiv *"on bir morfolojik + dokuz fonolojik izoglos"* diyordu. Tablolar **on iki** (§4.17) ve **on üç** (§5.14) satır taşıyor.
+
+**4 · DÜZELTME — "hepsi Hicaz'a işaret ediyor" fazla sertti.** Fonolojik tabloda `iii-y -ē` **Necd'e** atfediliyor; `*āy > āʔ` ile emfatiklerin farenjealizasyonu **genel ʕarabiyye**; `*Caʔaya > Cāʔa` ise *"Hicaz, ama Kureyş değil"*. van Putten kendi hükmünü yine de net veriyor ve istisnaları kendisi anıyor, ama arşivin özeti bu ayrımları düşürmüştü.
+
+**5 · NÜANS — Ferrâ.** Arşiv *"Ferrâ'nın Hicaz'a nispet ettiği durumlar QCT ile birebir örtüşüyor"* diyordu. van Putten Ferrâ'yı yoğun kullanıyor (286 atıf) **ama** en ünlü özellik olan hemze kaybı için açıkça yazıyor: *"neither Sībawayh nor al-Farrāʔ are very explicit in attributing this loss to the Hijaz"*. Niteleme yumuşatıldı.
+
+**6 · NÜANS — istisna.** Kelime sonu *-āʔ* genel hemze kaybından muaf görünüyor; *ʔ*'in fonetik izini koruyor.
+
+**HÜKÜM.** Kalem (**+0.15, A derece**) **dayandı** ve A derecesini artık gerçekten hak ediyor: hakemli monografi, birinci elden okundu. Ama arşivin ikinci elden özeti iki yerde fazla sıkıydı ve düzeltildi. **Katsayı hareketi yok.**
+
+**ÜÇÜNCÜ KEZ AYNI DESEN.** Bu turda birinci elden okuma üç kez hem çekirdeği doğruladı hem özeti düzeltti: Galenos'ta bölüm numarası (K-071, I.9 → I.10), van Putten 2019'da iki istisna (K-082, Q 16:114 · Q 37:57), şimdi izoglos sayıları ve "hepsi" nitelemesi. **İkinci elden özet, çekirdeği doğru taşıyor ama kenarları törpülüyor** ve törpülenen kenarlar hep aynı yöne gidiyor: iddiayı olduğundan daha düzgün gösteriyor.
+
+**Kalan borç:** Sidky, *JIQSA* 5 (2020): 133-210 hâlâ okunmadı (`142`); van Putten 2018 künyelendi ama okunmadı.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği kitapla).** **Durum:** uygulandı; `04b` ve `12b` düzeltildi; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

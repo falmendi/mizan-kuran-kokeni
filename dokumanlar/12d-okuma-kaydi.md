@@ -41,6 +41,8 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
 | **van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", *BSOAS* 82/2 (2019): 271-288** | tamamı | açık erişim, CC BY 4.0 | K-082 | 14 yazma, *niʿmat* 23 geçiş, **iki istisna (Q 16:114 · Q 37:57)**; tek yazılı arketip hükmü dayandı |
+| **van Putten, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Brill 2022, 374 s.** | tamamı; kullanılan yerler §5.2 kafiye tablosu, §4.17 ve §5.14 izoglos tabloları | OAPEN açık erişim, CC BY-NC-ND 4.0; **Faik temin etti** | K-083 | Kafiye kanıtı doğrulandı (6 lokus); **arşivin izoglos sayıları (11+9 → 12+13) ve "hepsi Hicaz" nitelemesi düzeltildi**; Ferrâ nüansı eklendi |
+| **van Putten, "Classical and Modern Standard Arabic", in Lucas & Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Language Science Press 2020** | ss. 69 vd. | açık erişim, DOI `10.5281/zenodo.3744505` | K-083 | **K-082'nin "kaynak bulunamadı" hükmünü çürüttü;** arkaik Aramîce argümanı ve örnek listesi arşivdekiyle birebir aynı çıktı |
 
 ---
 
@@ -107,9 +109,9 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 | **Sinai, böl. 10 (s. 365-402)** | ResearchGate | Yalnız "yazardan tam metin iste"; açık bölümler 3 ve 6 ile sınırlı | K-039 |
 | **Stefanidis, "The Qur'an Made Linear", *JQS* (2008)** | Semantic Scholar, OpenAlex, scholar.archive.org | Üçü de 429 (hız sınırı); **etik gereği curl ile dolaşılmadı** | K-057 |
 | **Firestone *EQ* maddesi (ilk tur)** | Brill | Paywall; sonra archive.org'dan okundu (K-018) | K-015 |
-| **van Putten, *Quranic Arabic*, Brill 2022** | Brill PDF (403), Leiden deposu (500), iki değerlendirme yazısı (405 / robots) | Künye tamamlandı, metin okunmadı; bir paylaşım aynası görüldü ve **kullanılmadı** | K-082 |
-| **Sidky, *JIQSA* 5 (2020): 133-210** | açık erişim araması | Meşru kanal bulunamadı; paylaşım aynası **kullanılmadı** | K-082 |
-| **van Putten (2020)** | başlık, dergi ve kitap bölümü araması | **Kaynağın kendisi konumlandırılamadı.** `04b` §E'deki doğrudan alıntının kaynağı belirsiz | K-082 |
+| **Sidky, *JIQSA* 5 (2020): 133-210** | açık erişim araması | Meşru kanal bulunamadı; paylaşım aynası **kullanılmadı**. Temin listesinde (B.20, 2. sıra) | K-082 |
+
+*(K-082'de bu tabloda duran iki satır **kapandı**: van Putten 2022 Faik'in temin etmesiyle okundu, van Putten 2020'nin kaynağı bulundu ve okundu. İkisi de §1'e taşındı — K-083.)*
 
 > **Erişim etiği kaydı.** Engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve K-057'de bir kez daha uygulandı.
 
@@ -136,11 +138,11 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **15** |
+| Tam okunan modern makale/bölüm | **17** |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **10** |
 | Yalnız özet/önizleme/fragman | **4** |
-| Erişilemedi (denenen yollarla) | **7** (biri *kaynağın kendisi konumlandırılamadı* sınıfında) |
+| Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların 21 tamı + 4 kısmı katsayıya dayanıyor |
 

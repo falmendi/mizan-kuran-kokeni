@@ -97,7 +97,9 @@ Delil: *malakūt, malik, masǧid, zakariyā, mīkāʔīl* — hiçbiri Süryanic
 
 **Habeşçe katmanı fonetik olarak kesin:** *jahannam* < Ge'ez *gähännäm* (İbranice/Süryanice biçimlerden değil), *šayṭān* < Ge'ez *śäyṭan*, *ḥawāriyyūn*, *muṣḥaf*, *al-injīl*.
 
-**van Putten (2022) — Hicaz için bağımsız delil:** hemze kaybı hem imlâda hem **kafiyede** doğrulanıyor (Q 55:29 *šān*; Q 19:74 *wa-riyya*), ve Ferrâ'nın Hicaz'a nispet ettiği durumlar QCT ile **birebir örtüşüyor**. On bir morfolojik + dokuz fonolojik izoglos, hepsi Hicaz'a işaret ediyor, hiçbiri Kuzey Eski Arapçasında yok. Sonucu: *"Kur'an'ın biçimlendiği yer için **güçlü ve bağımsız bir delil**: Hicaz."* Durie'nin Güney Levant önerisini ve Vollers'i açıkça reddediyor.
+**van Putten (2022) — Hicaz için bağımsız delil.** *(Bu paragraf K-083'te birincil metinden düzeltildi; önceki hâli sayıları ve "hepsi" nitelemesini fazla sıkı veriyordu.)* Hemze kaybı hem imlâda hem **kafiyede** doğrulanıyor: kitabın §5.2 kafiye tablosu **altı lokus** veriyor ve bunlardan ikisi arşivin andığı Q 55:29 (*šān*) ile Q 19:74 (*wa-riyyā*)'dır; öbürleri Q 69:9 · Q 96:16 · Q 19:9,42,60,67 · Q 19:30 vd. Kafiye argümanının birincil kaynağı ayrıca **van Putten (2018), "Hamzah in the Quranic Consonantal Text", *Orientalia* n.s. 87**'dir.
+
+**Düzeltme 1 — sayılar.** İzoglos tabloları **on iki morfolojik** (§4.17) ve **on üç fonolojik** (§5.14) satır taşıyor, yani 11+9 değil **12+13**. **Düzeltme 2 — "hepsi" fazla sert.** Fonolojik tabloda `iii-y -ē` **Necd'e** atfediliyor; `*āy > āʔ` ve emfatiklerin farenjealizasyonu **genel ʕarabiyye** olarak işaretli; `*Caʔaya > Cāʔa` ise *"Hicaz, ama Kureyş değil"*. van Putten kendi hükmünü yine de net veriyor ("Kur'an morfolojik ve fonolojik olarak Hicazîdir") ve istisnaları kendisi anıyor. **Düzeltme 3 — Ferrâ.** Arşiv "Ferrâ'nın Hicaz'a nispet ettiği durumlar QCT ile birebir örtüşüyor" diyordu; van Putten Ferrâ'nın *Luġât*'ını yoğun kullanıyor (286 atıf) **ama** en ünlü özellik olan hemze kaybı için açıkça şunu yazıyor: *"ne Sîbeveyhi ne Ferrâ bu kaybı Hicaz'a atfetmekte açık"*. **Düzeltme 4 — istisna.** Kelime sonu *-āʔ* bu genel kayıptan muaf görünüyor, *ʔ*'in fonetik izini koruyor. Sonucu: *"Kur'an'ın biçimlendiği yer için **güçlü ve bağımsız bir delil**: Hicaz."* Durie'nin Güney Levant önerisini ve Vollers'i açıkça reddediyor.
 
 **Karşı taraf:** Kerr — *Allāh*'ın morfo-fonetiği "Hicaz'dan ziyade **Suriye-Filistin**'e işaret ediyor"; *zayt, ḫamr, zuǧāǧ* Suriye teması gösteriyor; Eski Güney Arabî ödünç kelimeler **şaşırtıcı derecede az**. **Not: Kerr Inârah çevresinden, van Putten'le doğrudan çelişiyor.** Rippin'in mekanizma itirazı duruyor: *"bütün bu sözvarlığı nasıl sızdı?"*
 
@@ -109,7 +111,7 @@ Delil: *malakūt, malik, masǧid, zakariyā, mīkāʔīl* — hiçbiri Süryanic
 
 | Kalem | L | Gerekçe |
 |---|---|---|
-| van Putten: Hicazî lehçe delili | **+0,15** | E; hemze kaybı kafiyeyle teyitli, 20 izoglos |
+| van Putten: Hicazî lehçe delili | **+0,15** | E; hemze kaybı kafiyeyle teyitli (6 lokus), 12+13 izoglos; **K-083'te birincil metinden okundu ve düzeltildi** |
 | Aramîce katman **arkaik**, Süryanice değil | **+0,15** | E; Süryani-bağımlılık tezinin dilsel ayağını zayıflatıyor |
 | Stilometri | **0,00** | A; **ayırt edici gücü olmadığını kendimiz ölçtük** |
 | İ'câz doktrini geç | **0,00** | D; argüman kaldırıldı, veri eklenmedi |

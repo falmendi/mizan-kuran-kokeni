@@ -535,8 +535,9 @@ frontmatter-karari: K-063
 - **Urbach**, *Tarbiz* 40 (1971) · `03c` · `[DOĞRULANMADI]` **[künye eksik — başlık ve sayfa yok]**
 - **van Bladel, Kevin, "The Alexander Legend in the Qur'ān 18:83-102" (2008)** · `03`, `11e` · *saryā* / `ḥamiʾa` eşanlamlı denkliği; `ḥāmiya` varyantını hiç tartışmıyor. **[künye eksik — yayın yeri ve sayfa yok]**
 - **van Putten, Marijn, "'The Grace of God' as evidence for a written Uthmanic archetype: the importance of shared orthographic idiosyncrasies", *BSOAS* 82/2 (2019): 271-288. DOI `10.1017/S0041977X19000338`. CC BY 4.0** · `00a`, `00b`, `01`, `03c`, `08ÖN` · **K-082'de birinci elden okundu:** 14 el yazması; *niʿmat* Kur'an'da 23 kez geçiyor; imlâ her konumda bütün nüshalarda aynı, **iki istisna dışında (Q 16:114 ve Q 37:57)**; hüküm: tek yazılı arketip, ʿUthmân dönemine (24-34 h.) atıf makul. **Künye tamamlandı.**
-- **van Putten (2020)** · `04b` · Kur'ânî Aramîce sözvarlığı Süryanice değil, arkaik Aramîce. **[KAYNAK BULUNAMADI — K-082]** Bu tarife uyan bir yayın taramada bulunamadı; `04b` §E'deki doğrudan alıntının kaynağı belirsiz. **Kalem K-015/K-033 gereği donduruldu (öneri, Faik'te).**
-- **van Putten, Marijn, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Studies in Semitic Languages and Linguistics 106, Leiden: Brill, 2022. ISBN 978-90-04-50624-4** · `01`, `04b` · Hicaz için bağımsız delil: hemze kaybı, izoglos hattı. **Künye K-082'de tamamlandı; metin OKUNMADI** (Brill PDF 403, Leiden deposu 500, iki değerlendirme yazısı 405/robots).
+- **van Putten, Marijn, "Classical and Modern Standard Arabic", in Christopher Lucas & Stefano Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Berlin: Language Science Press, 2020. DOI `10.5281/zenodo.3744505`. Açık erişim** · `04b` · **K-083'te bulundu ve birinci elden okundu.** Kaynak van Putten'in kendi 2022 kitabının kaynakçasından çıktı (2020a). ss. 69 vd.: Jeffery'nin *"undoubtedly the most copious source"* nitelemesi anılıp reddediliyor; *"the Aramaic vocabulary in the Quran seems not to be Syriac at all"*; örnekler *malakūt · malik · masǧid · zakariyā · mīkāʔīl*; tarihleme ölçütleri *bəḡaḏkəp̄aṯ* lenisyonunun yokluğu ve senkopun korunması. **Arşivin kaydı doğru çıktı; K-082'nin "kaynak bulunamadı" hükmü ÇÜRÜTÜLDÜ ve dondurma önerisi geri çekildi.**
+- **van Putten, Marijn, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Studies in Semitic Languages and Linguistics 106, Leiden: Brill, 2022. ISBN 978-90-04-50624-4 (basılı) / 978-90-04-50625-1 (e-kitap). DOI `10.1163/9789004506251`. Açık erişim, CC BY-NC-ND 4.0** · `01`, `04b` · **K-083'te birinci elden okundu** (374 s.; Faik OAPEN'den temin etti). Kafiye tablosu §5.2; izoglos tabloları §4.17 (12 satır) ve §5.14 (13 satır); Ferrâ kaydı §5.2. **Arşivin özeti iki yerde düzeltildi** (sayılar ve "hepsi" nitelemesi), çekirdek hüküm dayandı.
+- **van Putten, Marijn, "Hamzah in the Quranic Consonantal Text", *Orientalia* n.s. 87 (2018)** · `04b` · Kafiye kanıtının birincil kaynağı; 2022 kitabı buraya gönderiyor. **K-083'te künyelendi, kendisi okunmadı.**
 - **Villeneuve, "La résistance aux cultes bétyliques", s. 227-228** · `03EK` · Dye'ın maddî yokluk iddiasının tek dayanağı. `[DOĞRULANMADI]` **[künye eksik]**
 - **von Rad** · `11b`, `11d` · Gök kubbesinin sertliğe dövülmesi (İşa 42:5, Mez 136:6). **[künye eksik]**
 - **Wallace, Daniel B., "Errors in the Greek Text Behind Modern Translations?", bible.org** · `11c` · Lk 23:45 varyant tanıkları.
@@ -888,6 +889,45 @@ frontmatter-karari: K-063
 - ~~`71`~~ — Galenos'un "kemik etten önce" cümlesi · `09`: *"Dosyanın en kritik tek noktası budur."* → **KAPANDI** (birincil, I 10,13)
 - ~~`133`~~ — Tbilisi A-144'ün tarihi · `11e`: *"Kathisma kaleminin en test edilebilir ve hâlâ en az test edilmiş noktası."* → **KAPANDI** (Dye'ın kendi metni)
 - ~~`29`/`134`~~ — Q 18:86 kıraat varyantı · `03`: *"Argümanın en test edilebilir ve en az test edilmiş noktası."* → **KAPANDI** (Taberî birincil)
+
+
+## B.20 · TEMİN LİSTESİ (K-083, Faik'in isteğiyle)
+
+**Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
+
+**Maliyet sınıfları:** `ÜCRETSİZ` tek tık · `ÖDÜNÇ` archive.org hesabıyla · `ÜCRETLİ` makale/kitap satın alma · `KÜTÜPHANE` kurum erişimi ya da kütüphaneler arası ödünç · `DİJİTAL` açık dijital külliyat, aranması gerek.
+
+### Öncelikli altı
+
+| # | Eser | Dokunduğu kalem | Erişim |
+|---|---|---|---|
+| **`126`/`28`** | **Tesei, Tommaso, "'And they Ask you about Dhū-l-Qarnayn'. A Minimalist Answer", *Rivista degli Studi Orientali* n.s. XCVIII/4 (2025): 43-50. DOI `10.19272/202503804005`** — gövde metni (elde yalnız öz var) | Zülkarneyn kalemi **−0.15** + `03`'teki D9 satırının silinmesi | `ÜCRETLİ` (Fabrizio Serra / LibraWeb, tek makale). **Arşivin kendi değerlendirmesi: en yüksek getiri/maliyet oranı** |
+| **`142`** | **Sidky, Hythem, "On the Regionality of Quranic Codices", *JIQSA* 5 (2020): 133-210** | `01` B2 ve B3; **+0.20** kaleminin (tek yazılı arketip) iki ayağından biri | `ÜCRETLİ` (Lockwood, makale başına ~30 USD) · `KÜTÜPHANE` |
+| **`64`/`65`** | **Watt, W. Montgomery, *Muhammad: Prophet and Statesman*, Oxford UP, ss. 237-240** | `06/07`: "Watt saf H5 savunucusu değil" düzeltmesi buna bağlı | `ÖDÜNÇ` archive.org, kimlik `muhammadprophets00watt` (ücretsiz hesap, saatlik ödünç) |
+| **`140`** | **Hilali, Asma, *The Sanaa Palimpsest: The Transmission of the Qurʾan in the First Centuries AH*, Oxford UP, 2017** — özellikle folyo 22-23 kapsamı | `03/05/11` F.6'daki dördüncü zayıflık: Ṣanʿāʾ 1'in "okul alıştırması" tezi | `KÜTÜPHANE` · `ÜCRETLİ` |
+| **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |
+| **`138`** | **Dye, Guillaume, "Lieux saints communs, partagés ou confisqués…", in Dépret & Dye (éds.), *Partage du sacré*, 2012: 55-121** | Dye kalemi **−0.15**'in 2012 ayağı (2023 ayağı K-047'de kapandı) | `KÜTÜPHANE` · muhtemelen `ÜCRETSİZ` (yazar deposu aranmalı) |
+
+### İkinci sıra
+
+| # | Eser | Dokunduğu kalem | Erişim |
+|---|---|---|---|
+| **`32`** | **Villeneuve, "La résistance aux cultes bétyliques…", ss. 227-228** *(künye eksik: cilt, editör, yıl yok)* | Dye'ın maddî yokluk iddiasının **tek dayanağı** | Önce **künye tespiti**, sonra `KÜTÜPHANE` |
+| **`72`** | **İbn Sînâ, *el-Kânûn fi't-tıbb*, c. 2, s. 558** (Arapça metin) | Musallam'ın "Arap tıbbı Galenik evreleri Kur'ânî terimlerle adlandırdı" tezinin **tek doğrudan dayanağı** | `DİJİTAL` (Arapça külliyatlarda aranabilir) |
+| **`115`** | **Soranos, *Gynaecia*, Temkin çevirisi** — I.39'un basılı sayfa numarası | Kategori C'nin en temiz örneği ("dönemin ortak yanlışı") | `KÜTÜPHANE` (Johns Hopkins baskısı) |
+| **`66`** | **Halîl b. Ahmed, *Kitâbü'l-Ayn*** — basılı tenkitli baskı, `ummī` maddesi *(dijital nüshada madde yok, K-071)* | Ümmî kalemi; "dogmalaşmanın tarihlenmesi için en yüksek değerli tek veri noktası" | `KÜTÜPHANE` · `DİJİTAL` (başka nüsha) |
+| **`86`** | **Radak (David Kimhi), *Sefer HaShorashim*** — `חוג` · `בלם` · `נבך` · `עדן` · `גרע` kök maddeleri *(Sefaria'da yalnız giriş ve ek var)* | `11b`/`11EK` kova atamaları | `DİJİTAL` (HebrewBooks ve benzeri) |
+| **`—`** | **Yonah ibn Cenah, *Kitāb al-Uṣūl / Sefer HaShorashim*** | Protokolün istediği sözlük; **hiçbir görüşü kullanılamadı** | `DİJİTAL` |
+| **`127`** | **Debié, Muriel, *Alexandre le Grand en syriaque*, Les Belles Lettres, 2024, 656 s. ISBN 9782251454900** *(şu an yalnız Jouanno'nun BMCR incelemesi üzerinden biliniyor)* | `11e` yön testi | `ÜCRETLİ` (pahalı) · `KÜTÜPHANE` |
+| **`68`** | **Muallakât'ın tenkitli bir baskısı** — beyit sayıları için | Kapasite argümanının niceliksel tarafı (Međedović kalemi **−0.35**) | `DİJİTAL` |
+| **`76`** | **Sîbeveyhi · Ferrâ · Zeccâc** — `mūsiʿūn` için **pozitif** gramer hükmü aranacak | 51:47'nin kova ataması | `DİJİTAL` (tefsir ve gramer külliyatları) |
+| **`—`** | **van Putten, "Hamzah in the Quranic Consonantal Text", *Orientalia* n.s. 87 (2018)** | Kafiye kanıtının birincil kaynağı (K-083'te künyelendi) | `KÜTÜPHANE` · yazar deposu |
+
+### Listeye girmeyenler
+
+B.19'daki şu kalemler **temin işi değil, araştırma işidir** ve satın almayla kapanmaz: `17` (parşömen gecikmesinin ampirik ölçümü) · `19` `21` `22` (Imbert'in paydaları) · `24` (ters-etki testinin tasarımı) · `39` (Dye'ın "formation" argümanının test edilebilirliği) · `52` (C2'nin nüsha iddiasının denetimi) · `58` (Sadeghi'nin yönteminin kendi tasarımıyla sınanması) · `130` (Tesei 2023'e hakemli itiraz taraması, izlemede) · `80` (Q 13:2 protokol koşumu, kısmen).
+
+> **Yöntem hatırlatması.** Bir dosya elde edildiğinde yol şudur: birinci elden okunur, ne diyorsa yazılır (aleyhe çıkan dahil), künye tamamlanır, `12b` ve `12d` güncellenir, kalemin derecesi yeniden bakılır ve bir K kararı düşülür. Telifli dosyalar `temin/` klasöründe kalır, **yayın paketine girmez**.
 
 ---
 
