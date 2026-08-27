@@ -2288,6 +2288,36 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı.
 
+## K-093 · 2026-08-27 · **DYE'IN KANONLAŞMA BÖLÜMÜ OKUNDU: karşı kanadın merkezî metni ilk kez birinci elden. ALTINCI kez aynı desen, ve bu sefer en önemli yerde**
+
+**Temin:** Faik, *Le Coran des historiens* cildini temin etti (kendi beyanı: **e-posta ile gönderildi**; PDF 100 MB olduğu için metin sürümü istemiş). K-092'de "gerçek eksik" diye işaretlenen üç kalemden biri buydu.
+
+**Künye (birincil metinden doğrulandı):** **Dye, Guillaume, "Le corpus coranique. Questions autour de sa canonisation", in M. A. Amir-Moezzi & G. Dye (dir.), *Le Coran des historiens*, I, Paris: Cerf, 2019: 847-918.** Bölümün **1 numaralı dipnotu** önemli bir bilgi veriyor ve arşivde yoktu: bu bölüm, Dye'ın *"Pourquoi et comment se fait un texte canonique"* çalışmasının **kısaltılmış, yeniden düzenlenmiş ve güncellenmiş** bir sürümüdür. Yani argümanın en dolu hâli değil.
+
+**Metin sürümü yeterli oldu ve sebebi kayda değer:** düz metin dökümü **sayfa numaralarını koruyor** (tek sayfalarda *"Questions autour de sa canonisation 851"*, çift sayfalarda *"850 Le corpus coranique"*, ayrıca dizgi dosyası işaretleri *"…indd 847"*). Dolayısıyla **sayfa düzeyinde atıf yapılabiliyor** ve PDF gerekmedi.
+
+**BÖLÜMÜN YAPISI:** Canon et canonisation · La datation des témoins matériels anciens · Retour sur la « collecte ‘uthmānienne » · Du statut du Coran dans les débuts de l'islam · Une déclaration d'al-Ḥajjāj · **La genèse du Coran : quelques réflexions** (s. 898 vd., numaralı tezler).
+
+**ALTINCI KEZ AYNI DESEN — VE BU SEFER KARŞI KANADIN MERKEZİNDE.** Dye'ın kendi sonuç bölümü şu cümleyle **açılıyor**:
+
+> *"İlk sorulara dönersek — ne zaman, nasıl, neden? — **kesinliklerden çok kuşkularımız ve sorularımız olduğunu** fark ederiz."*
+
+Devamı: modelini *"genellikle önerilenlerden **biraz daha inandırıcı**"* diye niteliyor; sunacaklarını *"bir dizi **tez ya da gözlem**"* diyor; ve kapatıyor: *"Bu hipotezleri doğrulamak, geliştirmek ya da nüanslamak için **çok sayıda ayrıntı çalışması gerekli olmaya devam ediyor**."*
+
+**Arşiv bu epistemik kaydı taşımıyordu.** Dye kalemi ikinci elden (Sinai'nin aktarımı + `03EK`) kurulmuştu ve tezler daha yerleşik görünüyordu.
+
+**İÇERİK (numaralı tezler):** (1) Kur'an hem *composite* hem *composé*; "bloklar"dan kurulu, Dye bunlara Pohlmann'dan ödünç **Textgut / "metinsel mallar"** diyor. (2) Metinsel malların türleri farklı, aktarım kanalları da farklı. (3) İlk mü'minūn kuşaklarının elindeki metinsel mallar yalnız sonradan Kur'an'a girenler değildi; bazıları hadis külliyatına gitti. (4) Kur'an'ın tekrarlılığı yeniden yazım ve yeniden kullanım ilkesiyle açıklanıyor. (5) **Muhammed'in "vahyi" bir kitap hâlinde yayımlama niyeti taşıdığı görünmüyor**; kendisini (ya da yakın çevresi onu) *nabī l-malḥama*, yaklaşan bir kıyameti duyuran peygamber olarak görmüş olabilir. (6) **'Abd al-Malik'in saltanatı** metnin yayılmasında ve İslamî ideoloji ile kolektif belleğin oluşumunda kritik dönem.
+
+> **Kayda değer bir nüans.** Dye'ın "metinsel mal" çerçevesi, kendi ifadesiyle, *"mezhepsel kimlik sorusunu baştan karara bağlamamayı"* sağlıyor ve *"yazar sorusunu ikinci plana atıyor"*. Yani çerçeve **geç yazarlık iddia etmek için değil, yazarlık sorusunu ertelemek için** kurulmuş. Arşivin karşı kanat özeti bunu bir geç-köken tezi gibi taşıyordu; metin daha temkinli.
+
+**KATSAYI OYNATILMADI.** Dye kalemi K-047'de zaten −0.20'den **−0.15**'e çekilmişti. Bu bölümün epistemik kaydı o yumuşatmayla **tutarlı**, hatta onu destekliyor; yeni bir hareket için gerekçe yok. **`01` kümesine de dokunulmadı:** bölüm o kümenin karşı kanadını besliyor ve karşı kanat zaten `01`'in C bölümünde en güçlü hâliyle duruyor.
+
+**DESENİN GÜNCEL SAYIMI — altı kaynak, altısında da aynı yön:** Galenos'ta bölüm numarası (K-071) · van Putten 2019'da iki istisna (K-082) · van Putten 2022'de izoglos sayıları ve "hepsi" nitelemesi (K-083) · Watt'ta cümlenin ikinci yarısı (K-084) · Dye 2012'de ihtiyat kayıtları (K-086) · **şimdi Dye 2019'da "kesinlikten çok kuşku" beyanı**. Tek istisna Sidky'ydi (K-087), o da ters yönde. **K-086'nın bant kuralı önerisi bu altıncı örnekle daha da güçlendi; uygulama kararı hâlâ Faik'te.**
+
+**Temin listesinde iki kalem kaldı:** Goudarzi'nin Efkaristiya makalesinin gövdesi · Sinai'nin edisyon süreçleri bölümü ss. 71-119.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği metinle).** **Durum:** uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

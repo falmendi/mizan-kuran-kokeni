@@ -40,6 +40,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+| **Dye, "Le corpus coranique. Questions autour de sa canonisation", *Le Coran des historiens* I (2019): 847-918** | bölümün tamamı; sonuç bölümü s. 898 vd. | Faik temin etti (e-posta; metin sürümü, sayfa numaraları korunmuş) | K-093 | Karşı kanadın merkezî metni ilk kez birinci elden. **Dye'ın kendi epistemik kaydı arşivde yoktu:** *"kesinliklerden çok kuşkularımız var"* |
 | **Imbert, grafiti yayınları** (CRAI 2013 · REMMM 2011 · Arabica 2000) | üçü de tamamı | `temin/` (Faik) | K-023 | **K-092: bu satır yanlışlıkla "kısmî okumalar" tablosundaydı; okunmayan kısmı yok, buraya taşındı** |
 | **Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı** | yazının tamamı (fotokopi + çeviri) | answering-islam.org üzerinden | K-076 | **K-092: aynı sebeple buraya taşındı.** Cousteau uydurmasının belgesi |
 | **Zahniser, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)", in Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge 2021 [2020]: 92-140** — cildin tamamı (419 s.) elde | hedef sayfalar (134, 137) + bölümün tamamı + cilt geneli tarandı | Faik temin etti | K-090 | **Alıntı bulunamadı:** ne sayfalarda, ne bölümde, ne ciltte. D6'nın tek dayanağı çürüdü |
@@ -90,7 +91,7 @@ Okumanın nerede bittiği açıkça yazılıdır. **Okunmayan kısım, okunmuş 
 | **Galenos, *De semine*, CMG V 3,1 (De Lacy 1992)** | I 9,2-10 (çeviri ss. 93 ve 95) ve I 10,13 | cildin gerisi | **Hayır.** Gereken pasajlar okundu; cildin gerisi bu çalışmayla ilgisiz. **Amaç için tam** | K-070, K-071  |
 | **Soranos, *Gynaecia* 1.39.1** | ilgili pasajın künyesi | Temkin baskısının sayfa numarası doğrulanmadı | **Çok düşük.** Kitap.bölüm doğrulandı; yalnız basılı sayfa numarası eksik | K-070 (**kısmen**)  |
 | **Dye, "The Qur'ān and its Hypertextuality in Light of Redaction Criticism"** | s. 12 + dn. 51-52 | gerisi bu tur için gerekmedi | **Hayır.** O turda gereken yer okundu. **Amaç için tam** | K-071  |
-| **Dye, "Le corpus coranique : contexte et composition", *Le Coran des historiens* I (2019): 735-826** | bölüm okundu | Kanonlaşma bölümü (XIX) **elde yok** | **Evet.** Dye'ın aynı ciltteki **ikinci** bölümü (XIX, ss. 847-918, kanonlaşma) elde yok; `01` kümesine doğrudan dokunur | K-055  |
+| **Dye, "Le corpus coranique : contexte et composition", *Le Coran des historiens* I (2019): 735-826** | bölüm okundu | ~~Kanonlaşma bölümü (XIX)~~ | ~~Evet~~ → **KAPANDI (K-093):** Faik cildi temin etti, XIX. bölüm de birinci elden okundu | K-055, K-093 |
 
 ---
 
@@ -119,7 +120,7 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 
 *(K-082'de bu tabloda duran iki satır **kapandı**: van Putten 2022 Faik'in temin etmesiyle okundu, van Putten 2020'nin kaynağı bulundu ve okundu. İkisi de §1'e taşındı — K-083.)*
 
-> **Erişim etiği kaydı.** Engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve **dört kez uygulandı**: K-057 (üç akademik uç hız sınırı verdi, dolaşılmadı), K-082 ve K-087 (iki paylaşım aynası görüldü, kullanılmadı), **K-089 Ek** (telifli bir cildin Scribd yakalaması sunuldu, kullanılmadı ve içeriği açılmadı). Kuralın bedeli görünür: aşağıdaki "erişilemedi" tablosu o bedelin kendisidir.
+> **Erişim etiği kaydı — kapsamı açıkça.** Bu kural **Claude'un kendi yöntemine** ilişkindir: engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Faik'in temin ettiği kaynaklar kendi kanallarından (satın alma, kütüphane, meslektaş ya da yazar eliyle e-posta) geldi ve **beyan edildiği gibi** kaydedilmiştir; bir kez sunulan bir paylaşım-servisi yakalaması **kullanılmadı** (K-089 Ek). Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve **dört kez uygulandı**: K-057 (üç akademik uç hız sınırı verdi, dolaşılmadı), K-082 ve K-087 (iki paylaşım aynası görüldü, kullanılmadı), **K-089 Ek** (telifli bir cildin Scribd yakalaması sunuldu, kullanılmadı ve içeriği açılmadı). Kuralın bedeli görünür: aşağıdaki "erişilemedi" tablosu o bedelin kendisidir.
 
 ---
 
@@ -144,9 +145,9 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **25** *(K-092: Imbert ve Cousteau yanlış tablodaydı, buraya taşındı)* |
+| Tam okunan modern makale/bölüm | **26** *(K-092: Imbert ve Cousteau yanlış tablodaydı, buraya taşındı)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
-| Sayfa aralığı beyanlı kısmî okuma | **8** — bunların **üçü** gerçek eksik (Goudarzi gövdesi · Dye LCdH böl. XIX · Sinai ss. 71-119), ikisi amaç için tam, ikisi önemsiz *(K-092)* |
+| Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
