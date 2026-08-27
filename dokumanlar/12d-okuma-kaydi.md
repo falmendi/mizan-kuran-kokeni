@@ -40,6 +40,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+| **Dye, "Lieux saints communs, partagés ou confisqués : aux sources de quelques péricopes coraniques (Q 19:16-33)", in *Partage du sacré*, EME 2012: 55-121** | tamamı (67 s., Fransızca) | Faik temin etti | K-086 | Üç Kathisma temas noktası ve redaktör profili doğrulandı; **Dye'ın kendi ihtiyat kayıtları arşivde eksikti** (Hicaz'da bilinmiş olmasında "imkânsız hiçbir şey yok") |
 | **Cellard, "The Ṣanʿāʾ Palimpsest: Materializing the Codices", *JNES* 80/1 (2021): 1-30** | tamamı | Faik temin etti | K-085 | Kodeks statüsü kanıtlandı; Hilali'nin "öğretim halkası" tezi düştü; sure dizisi sahabe kodeksleriyle bağlantılı |
 | **Watt, *Muhammad: Prophet and Statesman*, Oxford UP 1961, ss. 237-240 ("Was Muhammad a prophet?")** | bölümün tamamı | Faik temin etti | K-084 | Yaratıcı muhayyilenin **üç aday kaynağı**, Hitler örneğiyle doğruluk garantisinin reddi, Kur'an'da adıyla bir sağlamsızlık; C.1 düzeltmesi doğrulandı |
 | **van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", *BSOAS* 82/2 (2019): 271-288** | tamamı | açık erişim, CC BY 4.0 | K-082 | 14 yazma, *niʿmat* 23 geçiş, **iki istisna (Q 16:114 · Q 37:57)**; tek yazılı arketip hükmü dayandı |
@@ -140,7 +141,7 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **19** |
+| Tam okunan modern makale/bölüm | **20** |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **10** |
 | Yalnız özet/önizleme/fragman | **4** |

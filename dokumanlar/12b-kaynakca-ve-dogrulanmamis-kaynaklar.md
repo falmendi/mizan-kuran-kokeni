@@ -821,7 +821,7 @@ frontmatter-karari: K-063
 | 135 | Neṣḥānā'nın Budge'daki beş yazmasının şahmarkları | Tesei vermiyor; Grokipedia listesi **yapay zekâ üretimi**, bağımsız doğrulanmadı | Dolaylı | AÇIK |
 | 136 | Mīmrō'nun (Alexanderlied) en eski yazmasının 9. yy olduğu | Wikipedia'dan; şahmark görülmedi | Dolaylı | AÇIK |
 | 137 | Avner, IAA Reports 69'un 2-9. bölümleri | Okunmadı; 11. bölümün özetine dayanıldı | Dolaylı — Kathisma yön testi | AÇIK |
-| 138 | Dye'ın 2012 ve 2023 metinlerinin kendileri | Okunmadı; Sinai'nin aktarımı + `03EK`'in LCdH 2019 okuması üzerinden | **Evet** — Dye kalemi (K-047'den beri −0.15) | **KISMEN KAPANDI** — 2023 K-047'de tam okundu (`EK2`); 2012 (*Partage du sacré*) açık |
+| 138 | Dye'ın 2012 ve 2023 metinlerinin kendileri | ~~Okunmadı~~ **İKİSİ DE BİRİNCİ ELDEN OKUNDU** (2023: K-047 · 2012: K-086, Faik temin etti) | **Evet** — Dye kalemi (−0.15) | **TAM KAPANDI (K-086)** — 2023 K-047'de tam okundu (`EK2`); 2012 (*Partage du sacré*) açık |
 
 ## B.18 · `08-10-sentez.md` ve `12-arsiv-karar-kaydi.md` — kalan engelli kaynaklar
 
@@ -895,7 +895,9 @@ frontmatter-karari: K-063
 
 > **Güncelleme (K-084):** Watt satırı listeden **çıktı** — Faik temin etti, okundu, `64` ve `65` kapandı. Öncelikli sıra beşe indi.
 >
-> **Güncelleme (K-085):** Cellard okundu (`141` kapandı) ve **Hilali'nin önceliği düştü**. Öncelikli sıra fiilen dörde indi: **Tesei 2025 · Sidky · Klar cildi · Dye 2012**.
+> **Güncelleme (K-085):** Cellard okundu (`141` kapandı) ve **Hilali'nin önceliği düştü**.
+>
+> **Güncelleme (K-086):** **Dye 2012 okundu, `138` tam kapandı.** Öncelikli sıra üçe indi: **Tesei 2025 · Sidky · Klar cildi**.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -909,7 +911,7 @@ frontmatter-karari: K-063
 | **`144`** | **Sidky, Hythem, "On the Regionality of Quranic Codices", *JIQSA* 5 (2020): 133-210** | `01` B2 ve B3; **+0.20** kaleminin (tek yazılı arketip) iki ayağından biri | `ÜCRETLİ` (Lockwood, makale başına ~30 USD) · `KÜTÜPHANE` |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest*, Oxford UP, 2017** — folyo 22-23 kapsamı | ~~F.6 zayıflık (iii)~~ **ÖNCELİĞİ DÜŞTÜ (K-085):** tezi bağımsız iki kaynak (Déroche, Cellard) reddetti; kalem hüküm için gerekli değil, yalnız kayıt bütünlüğü için açık | `KÜTÜPHANE` · `ÜCRETLİ` |
 | **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |
-| **`138`** | **Dye, Guillaume, "Lieux saints communs, partagés ou confisqués…", in Dépret & Dye (éds.), *Partage du sacré*, 2012: 55-121** | Dye kalemi **−0.15**'in 2012 ayağı (2023 ayağı K-047'de kapandı) | `KÜTÜPHANE` · muhtemelen `ÜCRETSİZ` (yazar deposu aranmalı) |
+| ~~**`138`**~~ | ~~Dye 2012~~ **KAPANDI (K-086)** — Faik temin etti, birinci elden okundu | — | — |
 
 ### İkinci sıra
 

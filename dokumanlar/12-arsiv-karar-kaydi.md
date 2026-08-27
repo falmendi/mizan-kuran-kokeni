@@ -2092,6 +2092,35 @@ Ders: "kaynak bulunamadı" hükmü **bir tarama sonucuydu, bir olgu değil**. K-
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; katsayı hareketi sıfır.
 
+## K-086 · 2026-08-27 · **DYE 2012 OKUNDU: `138` TAM KAPANDI. Argüman doğrulandı ama Dye kendi metninde arşivin aktardığından çok daha temkinli — ve Hicaz ihtimalini kendisi açıkça açık bırakıyor**
+
+**Temin:** Faik, **Dye, Guillaume, "Lieux saints communs, partagés ou confisqués : aux sources de quelques péricopes coraniques (Q 19:16-33)", in I. Dépret & G. Dye (éds.), *Partage du sacré*, Bruxelles-Fernelmont: EME, 2012: 55-121** makalesini yükledi (67 s., Fransızca). Birinci elden okundu.
+
+**`138` TAM KAPANDI.** Kalem *"Dye'ın 2012 ve 2023 metinlerinin kendileri"* idi ve K-047'den beri **kısmen** açıktı: 2023 ayağı o turda okunmuştu, 2012 ayağı okunmamıştı. Artık ikisi de birinci elden okundu. **Künye de birincil metinden doğrulandı** (başlık birebir; iç sayfa işaretleri 56'dan 113'e, yani 55-121 aralığıyla tutarlı). K-023'te düzeltilen "Dye 2015" hatası da böylece birincil kaynakla teyitli.
+
+**Argümanın kendisi doğrulandı.** Kathisma ile üç temas noktası: (1) Kathisma kilisesinin *"Meryem'in Anısı"* bayramı, sure 19'un hem içeriği hem edebî türüyle örtüşüyor — *"kendi başına pek bir şey kanıtlamasa da"* (Dye'ın kendi ifadesi); (2) Shoemaker'ın ardından, Kathisma'ya bağlı halk gelenekleriyle Kur'ânî Nativite anlatısı arasındaki *"son derece anlamlı"* yakınlık; (3) Meryem'in Anısı bayramının tarihinin 15 Ağustos'tan 13'e kayması ve kıraatler. Redaktör profili de arşivdeki gibi: Luka 1:5-25 ve 1:26-37, *Protevangelium*, hurma mucizesi, *Yeremya Kıraati*, tipolojik tefsir, İbrahim çevrimi, ve sureyi açan **hurûf-ı mukattaa'nın "büyük olasılıkla Süryanice bir litürjik formülün kısaltması" olması**.
+
+**AMA — KALİBRASYON. Dye kendi metninde arşivin aktardığından belirgin biçimde daha temkinli.**
+
+| Arşivin (ikinci elden) aktardığı | Dye'ın kendi cümlesi |
+|---|---|
+| Sure 19 fetih sonrası Filistin'de yazıldı | *"Q 19:1-63*'ün fetihlerden sonra yazılmış olduğu hipotezi **ciddiye alınmayı hak ediyor**"* — ve öncesinde: *"kendini ifade etmek açıkça çok zor"* |
+| Kathisma bağı köken sorusunu çözüyor | *"Geriye şunu bilmek kalıyor: bu gelenekler redaktöre **hangi anda ve hangi koşullarda** ulaşmış olabilir"* |
+| — | *"Kur'an üzerine geleneksel bir bakış benimsenirse (her şey 610-632 arasında yazıldı), Kathisma gelenekleriyle temas **en az iki biçimde** açıklanabilir"*: Mekke kervanlarının Suriye-Filistin seferleri; Arabistan'a yerleşmiş Hıristiyan gruplarla temas |
+| — | ***"Kathisma geleneklerinin şu ya da bu biçimde Mekke'de ve Medine'de bilinmiş olmasında imkânsız hiçbir şey yok."*** |
+
+Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı net koyuyor: *"Hicaz'da bilinmiş olması, Q 19:1-63* gibi bir metnin orada **yazılmış** olabileceği anlamına gelmez."* Yani argümanı bir **kümülatif olasılık** argümanı; bir zorunluluk iddiası değil. Makalenin kendisi de girişinde *"birkaç çalışma hipotezi"* olarak sunuluyor.
+
+**KATSAYI OYNATILMADI, gerekçesi:** kalem K-047'de tam olarak bu sebeple −0.20'den **−0.15'e** çekilmişti (Dye 2023'ün birinci elden okunmasıyla). 2012 metni o değerle **tutarlı**: hipotezler temkinli ama kümülatif dosya ciddi (üç temas noktası + redaktör profili + Süryanice litürjik formül). Yeni bir hareket için gerekçe yok.
+
+> **YÖN KAYDI (K-042).** Bu bulgu da **doğal açıklama tarafındaki** bir kalemi yumuşatıyor, yani manşetin tersine çalışıyor. Bugün ikinci kez (Cellard, K-085). Aynı gün K-082 tam ters yöndeydi.
+
+**BEŞİNCİ KEZ AYNI DESEN — ve artık kural olarak yazılıyor.** Bu turda birinci elden okuma beş kez çekirdeği doğrulayıp **özetin kenarını düzeltti**: Galenos'ta bölüm numarası (K-071), van Putten 2019'da iki istisna (K-082), van Putten 2022'de izoglos sayıları ve "hepsi" nitelemesi (K-083), Watt'ta cümlenin ikinci yarısı (K-084), şimdi Dye'ın kendi ihtiyat kayıtları. **Düzeltmenin yönü her seferinde aynı: ikinci elden özet, kaynağın kendisinden daha KESİN konuşuyor.** Bu artık tesadüf sayılamaz ve arşivin kuralı olarak ilan ediliyor:
+
+> **KURAL (K-086).** Bir kalem ikinci elden bir özete dayanıyorsa, kalemin **bandı** o kaynağın birinci elden okunmasına kadar **dar tutulamaz**. Özetler sistematik olarak keskinleştiriyor; bant bu keskinleşmeyi soğurmalı. *(Uygulama önerisi Faik'te: hâlâ ikinci elden duran kalemlerin bantlarına bir yarım-genişlik eklenmesi.)*
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; `138` kapandı; katsayı hareketi sıfır; **bant kuralı önerisi Faik'in kararını bekliyor**.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
