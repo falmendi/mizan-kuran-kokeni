@@ -40,6 +40,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+| **Watt, *Muhammad: Prophet and Statesman*, Oxford UP 1961, ss. 237-240 ("Was Muhammad a prophet?")** | bölümün tamamı | Faik temin etti | K-084 | Yaratıcı muhayyilenin **üç aday kaynağı**, Hitler örneğiyle doğruluk garantisinin reddi, Kur'an'da adıyla bir sağlamsızlık; C.1 düzeltmesi doğrulandı |
 | **van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", *BSOAS* 82/2 (2019): 271-288** | tamamı | açık erişim, CC BY 4.0 | K-082 | 14 yazma, *niʿmat* 23 geçiş, **iki istisna (Q 16:114 · Q 37:57)**; tek yazılı arketip hükmü dayandı |
 | **van Putten, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Brill 2022, 374 s.** | tamamı; kullanılan yerler §5.2 kafiye tablosu, §4.17 ve §5.14 izoglos tabloları | OAPEN açık erişim, CC BY-NC-ND 4.0; **Faik temin etti** | K-083 | Kafiye kanıtı doğrulandı (6 lokus); **arşivin izoglos sayıları (11+9 → 12+13) ve "hepsi Hicaz" nitelemesi düzeltildi**; Ferrâ nüansı eklendi |
 | **van Putten, "Classical and Modern Standard Arabic", in Lucas & Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Language Science Press 2020** | ss. 69 vd. | açık erişim, DOI `10.5281/zenodo.3744505` | K-083 | **K-082'nin "kaynak bulunamadı" hükmünü çürüttü;** arkaik Aramîce argümanı ve örnek listesi arşivdekiyle birebir aynı çıktı |
@@ -138,7 +139,7 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **17** |
+| Tam okunan modern makale/bölüm | **18** |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **10** |
 | Yalnız özet/önizleme/fragman | **4** |

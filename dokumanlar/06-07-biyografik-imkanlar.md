@@ -76,10 +76,25 @@ Günther'in kendi hükmü: *"ummī ve ummiyyūn terimlerinin Kur'an'daki anlamı
 
 **Donner (2010):** hareketin birincil motivasyonu **dinî**; Kur'an "otuz yılı geçmeyen bir süre içinde" toplandı. H5'in **önkoşulunu** (metnin faile aidiyeti) güvenceye alıyor.
 
-### C.1 ÖNEMLİ DÜZELTME — **Watt saf bir H5 savunucusu değil**
-İki ifade bunu gösteriyor: *"Muhammed'de **yaratıcı muhayyilenin** bir kabarışı vardı ve böylece üretilen fikirler **büyük ölçüde doğru ve sağlamdır**"*; ve (tek kaynaklı, doğrulanmadı) *"sağlam bilim bu iddianın kabul edilmesini gerektirir."*
+### C.1 ÖNEMLİ DÜZELTME — **Watt saf bir H5 savunucusu değil** · **K-084'te birincil metinden DOĞRULANDI**
 
-**Watt'ın konumu "samimi + kaynak beşerî" değil, "samimi + kaynağın niteliği tarihçinin yargı alanı dışında" biçiminde okunmalı.** H5'i Watt'a dayandırmak onu yanlış temsil etme riski taşıyor. **"Creative imagination" kasten belirsiz bırakılmış bir kategori.**
+*(Bu bölüm K-084'te Watt'ın kendi metninden yeniden yazıldı: Faik kitabı temin etti, "Was Muhammad a prophet?" bölümü, ss. 237-240, Oxford UP 1961, birinci elden okundu. Önceki hâli iki alıntıya dayanıyordu ve biri doğrulanamamıştı.)*
+
+**Watt'ın kendi kurgusu, sırasıyla:**
+
+1. **Soruyu tarihçilikten çıkarıyor.** *"Was Muhammad a prophet?"* sorusunun *"bir teolojik yargı da gerektirdiğini"* söylüyor ve teolojiye girmeyi açıkça reddediyor: kendini *"ne Hıristiyan ne İslam teolojisinde özel bilgisi olan eğitimli bir insan"* düzeyine yerleştiriyor (s. 238).
+2. **"Creative imagination" tanımı.** *"En azından bazı insanlarda bulunan"* bir yeti; örnekleri sanatçılar, şairler, muhayyileli yazarlar. Ürünleri *"hayalî değildir, çünkü gerçek şeylerle uğraşırlar"*, ama *"insanın kavramsal düşüncesinin erişemediğini ifade etmek için imgeler kullanırlar"*. Peygamberler bu yetiyi **paylaşır** (s. 238).
+3. **Ontolojik statü: KASTEN BELİRSİZ, ve üç aday sayılıyor** (ss. 238-239). *"Bu fikirler nereden gelir?"* → **(a)** *"bilinçdışından"*; **(b)** *"Tanrı'dan"*; **(c)** *"insandaki, kendisinden büyük olan ve büyük ölçüde bilinç eşiğinin altında kalan hayattan"*. Watt üçü arasında **seçim yapmıyor**.
+4. **Doğruluk garantisi YOK, ve örneği sert.** *"Yaratıcı muhayyile Tanrı ya da Hayat tarafından kullanılabilecek bir araç olsa bile, bu onun bütün fikirlerinin doğru ya da sağlam olduğu anlamına gelmez."* Verdiği örnek: ***Adolf Hitler'de yaratıcı muhayyile iyi gelişmişti ve fikirlerinin geniş bir çekiciliği vardı***, ama nevrotik sayıldığı ve ona en sadık bağlananların bu nevrozdan etkilendiği kabul edilir (s. 239).
+5. **Muhammed hakkındaki hükmü.** *"Muhammed'de, kanaatimce, yaratıcı muhayyilenin bir kabarışı vardı ve böylece üretilen fikirler büyük ölçüde doğru ve sağlamdır."* **Arşivin alıntısı birebir doğrulandı.** Ama cümle **burada bitmiyor**: *"Bununla birlikte, bütün Kur'ânî fikirlerin doğru ve sağlam olduğu sonucu çıkmaz."*
+6. **Watt bir sağlamsızlığı ADIYLA söylüyor** (ss. 239-240): *"en azından bir noktada sağlam görünmüyorlar: 'vahyin' ya da yaratıcı muhayyile ürününün, çıplak tarihsel olgu kaynağı olarak normal insan geleneklerinden üstün olduğu fikri."* Somut örnek olarak çarmıhın inkârını veriyor ve *"onu çıplak olgu kaynağı yapmak bir abartıdır ve yanlıştır"* diyor.
+7. **Bitirişi teolojik, tarihsel değil** (s. 240): *"Peygamber miydi? … İlan ettiği fikirlerin hepsi doğru ve sağlam değildir, ama **Tanrı'nın lütfuyla** milyonlarca insana, önceki dinlerinden daha iyi bir din sağlayabilmiştir."*
+
+**Sonuç: Watt'ı iki taraf da kullanamaz.** Konumu *"samimi + kaynak beşerî"* (H5) değil; ama *"samimi + kaynak ilâhî"* (H1) da değil. Kendi kurgusunda **kaynak sorusu tarihçinin yargı alanı dışına konmuş**, üç aday sayılmış, hiçbirine karar verilmemiş ve yaratıcı muhayyileye **doğruluk garantisi tanınmamıştır** (Hitler örneği bunu bilerek yapıyor). H5'i Watt'a dayandırmak onu yanlış temsil eder; H1'i dayandırmak da öyle.
+
+> **İki yönlü kayıt (K-042).** Aynı sayfalar arşivin *aleyhine* de bir şey veriyor: Watt, dost tanık sayılan bir isim olarak, Kur'an'da **adıyla bir sağlamsızlık** tespit ediyor (vahyin çıplak tarihsel olgu kaynağı sayılması; çarmıh inkârı). Bu, doğal açıklama tarafına yazılabilecek bir gözlemdir ve **kaydedilmiştir**. Yeni kalem açılmadı: `D` bölümündeki *"aleyhte pasajlar"* kalemi (0.00, H5 karşısında atıl) aynı yapıdadır ve ikinci kez saymak çifte sayım olurdu.
+
+**Doğrulanamayan alıntı.** Arşivin ikinci alıntısı — *"sağlam bilim bu iddianın kabul edilmesini gerektirir"* — **ss. 237-240'ta yoktur**. Kitabın başka bir yerinde ya da *Muhammad at Mecca*'da olabilir; **doğrulanmamış olarak kalıyor ve kullanılmıyor.**
 
 ### C.2 Patolojik açıklamalar — elendi
 Theophanes (~815) → ortaçağ polemiği → Weil → Howden (1873, psikiyatriye giriş) → Freemon (1976, temkinli evet). **Reddedenler:** Andrae (*"kesinlikle reddedilmelidir"*), Watt, Rodinson (*"mistiklerdekiyle aynı tür"*), Farah. **Nöroloji:** Aziz (*Epilepsy & Behavior* 103, 2020): *"nörolojik açıdan çözümlendiğinde çok az destekleyici kanıt sunuyor."* **Muramoto (2014)** retrospektif teşhis ölçütü: kaynak yakınlığı şartı — en erken *sîre* 125-170 yıl sonra — **sistematik olarak ihlal ediliyor.** Kent (2025) tartışmanın kökenini Hıristiyan polemiğine kadar sürüyor.

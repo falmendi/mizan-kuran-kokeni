@@ -542,7 +542,7 @@ frontmatter-karari: K-063
 - **von Rad** · `11b`, `11d` · Gök kubbesinin sertliğe dövülmesi (İşa 42:5, Mez 136:6). **[künye eksik]**
 - **Wallace, Daniel B., "Errors in the Greek Text Behind Modern Translations?", bible.org** · `11c` · Lk 23:45 varyant tanıkları.
 - **Wansbrough, John, *Quranic Studies* (1977)** · `00a`, `00b`, `01` · Kanonik versiyon h. 3./m. 9. yy'dan erken değil; "sectarian milieu" Mezopotamya'da. *Birinci elden alıntı `[DOĞRULANMADI]`.*
-- **Watt, W. Montgomery, *Muhammad: Prophet and Statesman*, s. 237-240 ("Was Muhammad a prophet?")** · `06/07` · Üç ayaklı abduktif argüman; "creative imagination". `[DOĞRULANMADI — okunmadı]` **[künye eksik — yıl, yayıncı yok]**
+- **Watt, W. Montgomery, *Muhammad: Prophet and Statesman*, Oxford University Press, 1961 — "Was Muhammad a prophet?", ss. 237-240** · `06/07` · **K-084'te birinci elden okundu** (Faik temin etti). Yaratıcı muhayyilenin üç aday kaynağı, Hitler örneğiyle doğruluk garantisinin reddi, Kur'an'da adıyla bir sağlamsızlık tespiti, teolojik bitiriş. **Arşivin C.1 düzeltmesi doğrulandı.** *(İkinci alıntı — "sağlam bilim bu iddianın kabul edilmesini gerektirir" — bu sayfalarda **yok**; doğrulanmamış kalıyor.)* **[künye eksik — yıl, yayıncı yok]**
 - **Watt** · `06/07` · Medine Sahifesi'nin otantikliği; Garanik'in tarihselliği. **[künye eksik]**
 - **Weil** · `06/07` · Patolojik açıklama zinciri. **[künye eksik]**
 - **Welch** · `01`, `06/07` · Fudge'a göre Shoemaker'ca çarpıtılmış; Garanik gerekçesini "yetersiz" buluyor. **[künye eksik]**
@@ -844,7 +844,7 @@ frontmatter-karari: K-063
 | **KISMEN kapandı** | **5** (#81 bant ön-kaydı · #138 Dye-2023 ayağı, K-047 · #115 Soranos künyesi, K-070 · **#66 Ayn `ummī` — dijital nüshada madde yok, K-071** · **#80 Q 13:2 — GEÇİCİ ön-kilit, K-071**) |
 | **Kaynağın kendisi SAHTE/YANLIŞ çıktı → çözüldü** | **2** (#84 Calvin/Mez 93 alıntısı · #26 Wikipedia'nın Âzar maddesi) |
 | Kullanım yasağı konmuş kalem | **3** (#120 Theophrastos su döngüsü · #125 Pythagorasçı küresellik · #61 Mingana yüzde dağılımı) |
-| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** → **31 tam + 2 kısmen** → **21 tam + 4 kısmen** *(K-071, 2026-08-26: 8 numaralı kalem kapandı; #66/#80 kısmene indi; "en kritik" üçlü kapandı)* |
+| **Bir katsayıya doğrudan dayanan AÇIK kalem** | **35** → **34 tam + 1 kısmen** → **31 tam + 2 kısmen** → **21 tam + 4 kısmen** → **20 tam + 4 kısmen** *(K-081 `141`/`142` ekledi → 23; K-083 `141`i kapattı → 22; K-084 `64`/`65`i kapattı → 20)* *(K-071, 2026-08-26: 8 numaralı kalem kapandı; #66/#80 kısmene indi; "en kritik" üçlü kapandı)* |
 
 ### Kapanan kalemler (13)
 
@@ -875,15 +875,15 @@ frontmatter-karari: K-063
 
 > **Arşiv K-018'de dört kalemin kapandığını kaydediyor** (Firestone · Gilliot · Gobillot · Ṣanʿāʾ 1). Bu derleme, proje boyunca **toplam on üç kalemin** (on iki ayrı meselenin) kapandığını gösteriyor; K-018'in dördü bunların sonuncusu ve tek turda kapanan en büyük grup.
 
-### Katsayıya doğrudan dayanan **AÇIK** kalemler *(K-071 sonrası: 21 tam + 4 kısmen)*
+### Katsayıya doğrudan dayanan **AÇIK** kalemler *(K-084 sonrası: **20 tam + 4 kısmen**)*
 
-`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · `64` Watt 237-240 *(K-070: archive.org'da ödünç alınabilir — `muhammadprophets00watt`; insan-adımı)* · `65` "creative imagination" *(64'e bağlı)* · `68` Muallaka beyit sayıları · `72` İbn Sînâ *Kânûn* c.2 s.558 · `76` `mūsiʿūn` için pozitif gramer hükmü · `86` Radak *Sefer HaShorashim* kök maddeleri · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz *(K-070 hızlı taraması: 2026-08 itibarıyla hakemli itiraz bulunamadı; izlemede)* · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı · **`141` van Putten (2019/2020/2022) — üç A dereceli artı kalemin (+0.50 ham) dayanağı, hiçbiri birinci elden okunmadı, ikisi künyesiz (K-081)** · **`142` Sidky, *JIQSA* 5/1 (2020): 133-210 — filogenetik stemma; `01` B2/B3'ün dayanağı, birinci elden okunmadı (K-081)**
+`17` parşömen↔yazım gecikmesi · `19` Thesaurus taban oranı · `21` Qārat Nīṣa toplam metin sayısı · `22` Kuzey Ürdün %8'in yüzyıllara dağılımı · `24` ters-etki hipotezinin testi · `28`/`126` **Tesei 2025 gövde metni** · `32` Villeneuve 227-228 · `39` "formation"ın test edilebilirliği · `51` Klar 2020: 134,137 · `52` C2'nin nüsha iddiası · `58` Sadeghi'nin yönteminin sınanması · ~~`64`~~ ~~`65`~~ **KAPANDI (K-084)** · `68` Muallaka beyit sayıları · `72` İbn Sînâ *Kânûn* c.2 s.558 · `76` `mūsiʿūn` için pozitif gramer hükmü · `86` Radak *Sefer HaShorashim* kök maddeleri · `127` Debié 2024'ün kendisi · `130` Tesei 2023'e hakemli itiraz *(K-070 hızlı taraması: 2026-08 itibarıyla hakemli itiraz bulunamadı; izlemede)* · `138` Dye 2012 metni (2023 ayağı K-047'de kapandı) · `140` Hilali 2017'nin folyo kapsamı · ~~**`141`**~~ **KAPANDI (K-083)** — van Putten 2019 · 2020 · 2022 üçü de künyelendi, 2019 ve 2020 ve 2022 birinci elden okundu · **`142` Sidky, *JIQSA* 5/1 (2020): 133-210 — filogenetik stemma; `01` B2/B3'ün dayanağı, birinci elden okunmadı (K-081)**
 
 **K-070'te bu listeden çıkanlar:** ~~`82`~~ kırmızı takım geçişi → **KAPANDI (K-068)** · ~~`69`~~ aleyhte/lehte pasaj sayımı → **KAPANDI (K-069, `06-07` §H.1)** · `115` Soranos *Gyn.* I.39 künyesi → **KISMEN** (kitap.bölüm akademik ikincil ile teyit: Open University OpenLearn, *Gynecology* 1.39.1 = Kıbrıs tiranı/heykel pasajı; Temkin baskısının sayfası hâlâ birinci elden görülmedi)
 
 **K-071'de bu listeden çıkanlar:** ~~`29`/`134`~~ · ~~`62`~~ · ~~`63`~~ · ~~`71`~~ · ~~`75`~~ · ~~`78`~~ · ~~`133`~~ → **KAPANDI** (ayrıntı: kalem tabloları + K-071) · `66` *Kitâbü'l-Ayn* `ummī` → **KISMEN** (dijital nüshada madde yok; tenkitli neşir teyidi insan-adımı) · `80` Q 13:2/31:10 → **KISMEN** (ilk koşum + GEÇİCİ ön-kilit; katsayı etkisi sıfır)
 
-*(`28`/`126` aynı kaynağın iki dosyadaki kaydıdır; sayılar numaralı kalemleri sayar. Güncel: **21 tam + 4 kısmen** [kısmen: #115 · #138 · #66 · #80] — K-071.)*
+*(`28`/`126` aynı kaynağın iki dosyadaki kaydıdır; sayılar numaralı kalemleri sayar. Güncel: **20 tam + 4 kısmen** [kısmen: #115 · #138 · #66 · #80] — K-084. Hesap: 21 (K-071) + 2 (K-081: `141` van Putten, `142` Sidky) − 1 (K-083: `141` okundu) − 2 (K-084: `64`, `65` kapandı) = 20.)*
 
 **Üç kalem dosyaların kendisi tarafından "en kritik" ilan edilmişti — üçü de K-071'de kapandı:**
 - ~~`71`~~ — Galenos'un "kemik etten önce" cümlesi · `09`: *"Dosyanın en kritik tek noktası budur."* → **KAPANDI** (birincil, I 10,13)
@@ -892,6 +892,8 @@ frontmatter-karari: K-063
 
 
 ## B.20 · TEMİN LİSTESİ (K-083, Faik'in isteğiyle)
+
+> **Güncelleme (K-084):** Watt satırı listeden **çıktı** — Faik temin etti, okundu, `64` ve `65` kapandı. Öncelikli sıra beşe indi.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -903,7 +905,6 @@ frontmatter-karari: K-063
 |---|---|---|---|
 | **`126`/`28`** | **Tesei, Tommaso, "'And they Ask you about Dhū-l-Qarnayn'. A Minimalist Answer", *Rivista degli Studi Orientali* n.s. XCVIII/4 (2025): 43-50. DOI `10.19272/202503804005`** — gövde metni (elde yalnız öz var) | Zülkarneyn kalemi **−0.15** + `03`'teki D9 satırının silinmesi | `ÜCRETLİ` (Fabrizio Serra / LibraWeb, tek makale). **Arşivin kendi değerlendirmesi: en yüksek getiri/maliyet oranı** |
 | **`142`** | **Sidky, Hythem, "On the Regionality of Quranic Codices", *JIQSA* 5 (2020): 133-210** | `01` B2 ve B3; **+0.20** kaleminin (tek yazılı arketip) iki ayağından biri | `ÜCRETLİ` (Lockwood, makale başına ~30 USD) · `KÜTÜPHANE` |
-| **`64`/`65`** | **Watt, W. Montgomery, *Muhammad: Prophet and Statesman*, Oxford UP, ss. 237-240** | `06/07`: "Watt saf H5 savunucusu değil" düzeltmesi buna bağlı | `ÖDÜNÇ` archive.org, kimlik `muhammadprophets00watt` (ücretsiz hesap, saatlik ödünç) |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest: The Transmission of the Qurʾan in the First Centuries AH*, Oxford UP, 2017** — özellikle folyo 22-23 kapsamı | `03/05/11` F.6'daki dördüncü zayıflık: Ṣanʿāʾ 1'in "okul alıştırması" tezi | `KÜTÜPHANE` · `ÜCRETLİ` |
 | **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |
 | **`138`** | **Dye, Guillaume, "Lieux saints communs, partagés ou confisqués…", in Dépret & Dye (éds.), *Partage du sacré*, 2012: 55-121** | Dye kalemi **−0.15**'in 2012 ayağı (2023 ayağı K-047'de kapandı) | `KÜTÜPHANE` · muhtemelen `ÜCRETSİZ` (yazar deposu aranmalı) |

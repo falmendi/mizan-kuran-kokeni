@@ -2048,6 +2048,26 @@ Ders: "kaynak bulunamadı" hükmü **bir tarama sonucuydu, bir olgu değil**. K-
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği kitapla).** **Durum:** uygulandı; `04b` ve `12b` düzeltildi; katsayı hareketi sıfır.
 
+## K-084 · 2026-08-27 · **WATT OKUNDU (ss. 237-240): C.1 düzeltmesi doğrulandı, "creative imagination"ın statüsü belirlendi, ve Watt aleyhimize de konuştu — `64` ve `65` KAPANDI**
+
+**Temin:** Faik, *Muhammad: Prophet and Statesman* (Oxford UP, 1961) taramasını yükledi. "Was Muhammad a prophet?" bölümü (ss. 237-240) birinci elden okundu. İki numaralı kalem birden bu bölüme bağlıydı.
+
+**`64` KAPANDI — C.1 düzeltmesi doğrulandı.** Arşivin alıntısı birebir çıktı: *"In Muhammad, I should hold, there was a welling up of the creative imagination, and the ideas thus produced are to a great extent true and sound."* **Ama cümle orada bitmiyor:** *"It does not follow, however, that all the Qurʾānic ideas are true and sound."* Arşiv ikinci yarıyı taşımıyordu.
+
+**`65` KAPANDI — "creative imagination"ın ontolojik statüsü belirlendi: kasten belirsiz, ve üç aday sayılı.** Watt soruyu kendisi soruyor (*"Where do such ideas come from?"*) ve üç cevap sıralıyor: **bilinçdışı** · **Tanrı** · *"insandaki, kendisinden büyük olan ve büyük ölçüde bilinç eşiğinin altında kalan hayat"*. **Hiçbirini seçmiyor.** Dahası doğruluk garantisini açıkça reddediyor: *"Even if the creative imagination is an instrument which may be used by God or Life, that does not necessarily imply that all its ideas are true or sound"* — ve örneği **Adolf Hitler**: onda da yaratıcı muhayyile gelişmişti, fikirleri geniş yankı buldu, ama nevrotik sayılır. Yani kavram, tasarımı gereği **hiçbir yöne kanıt taşımaz.**
+
+**HÜKÜM: Watt'ı iki taraf da kullanamaz.** Konumu H5 (*samimi + kaynak beşerî*) değil, ama H1 (*samimi + kaynak ilâhî*) da değil. Soruyu *"bir teolojik yargı da gerektirir"* diyerek tarihçiliğin dışına koyuyor ve kendini *"ne Hıristiyan ne İslam teolojisinde özel bilgisi olan eğitimli bir insan"* düzeyine yerleştiriyor. Bitirişi ise açıkça teolojik: *"Tanrı'nın lütfuyla milyonlarca insana daha iyi bir din sağlayabilmiştir."* **Arşivin C.1'de sezdiği şey doğruydu ve artık birincil metne dayanıyor.**
+
+**İKİ YÖNLÜ KAYIT — aynı sayfalar arşivin aleyhine de konuşuyor.** Watt, dost tanık sayılan bir isim olarak, Kur'an'da **adıyla bir sağlamsızlık** tespit ediyor: *"vahyin ya da yaratıcı muhayyile ürününün, çıplak tarihsel olgu kaynağı olarak normal insan geleneklerinden üstün olduğu fikri"* sağlam değil; çarmıhın inkârı için *"onu çıplak olgu kaynağı yapmak bir abartıdır ve yanlıştır"* diyor. Bu doğal açıklama tarafına yazılabilecek bir gözlemdir ve **kaydedildi**. **Yeni kalem AÇILMADI:** `06/07` D bölümündeki *"aleyhte pasajlar"* kalemi (0.00, H5 karşısında atıl) aynı yapıdadır; ikinci kez saymak çifte sayım olurdu.
+
+**Bir alıntı doğrulanamadı.** Arşivin C.1'deki ikinci alıntısı — *"sağlam bilim bu iddianın kabul edilmesini gerektirir"* — ss. 237-240'ta **yok**. Kitabın başka yerinde ya da *Muhammad at Mecca*'da olabilir. **Doğrulanmamış olarak işaretlendi ve kullanılmıyor.** *(Arşivin kendisi bu alıntıyı zaten "tek kaynaklı, doğrulanmadı" diye işaretlemişti — işaret doğru konmuş.)*
+
+**Sayım (açık, çünkü üç turda oynadı):** 21 (K-071) **+2** (K-081: `141` van Putten, `142` Sidky) **−1** (K-083: `141` okundu) **−2** (K-084: `64`, `65`) = **20 tam + 4 kısmen**. Temin listesinin (B.20) öncelikli sırası altıdan **beşe** indi.
+
+**Sayısal etki: SIFIR.** C.1 düzeltmesi zaten uygulanmıştı; bu tur onu doğruladı ve gerekçesini birincil metne bağladı. Watt'ın kendi tespit ettiği sağlamsızlık kaydedildi ama çifte sayım olmaması için kalemleştirilmedi.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği kitapla).** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
