@@ -39,7 +39,7 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | `11c-yeni-ahit-simetri.md` | ✅ | Kırmızı takım turu geçti (K-068) |
 | `11d-donem-taramasi.md` | ✅ | |
 | `11e-tesei-kathisma.md` | ✅ | Tesei 2025 düzeltme kaydı |
-| `12-arsiv-karar-kaydi.md` | ✅ | **74 karar + açık iş listesi — arşivin omurgası** |
+| `12-arsiv-karar-kaydi.md` | ✅ | **75 karar + açık iş listesi — arşivin omurgası** |
 | `13-okur-surumu.md` | ✅ | Okur sürümü — çalışmanın tek-belge anlatımı (K-064/K-066); kırmızı takım turu geçti (K-068); kodsuz özet + SÖZLÜK katmanı (K-072) |
 | `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` | ✅ | Konsolide kaynakça; `[DOĞRULANMADI]` sayımı açıkça işli |
 | `12c-bagimsiz-denetim-2026-08-26.md` | ✅ | Bağımsız denetim raporu + uygulama kaydı |
@@ -53,14 +53,14 @@ Bu arşiv **durum bayraklı erken yayındır** (karar K-062). Her dosyanın yay�
 | Hesap (korpussuz koşar) | `sentez_hesap.py` · `model_durumu.py` · `kural_karsilastirma.py` · `uzlastirma_03.py` · `tani_i19.py` | ✅ hepsi `kalemler.py`'yi import eder, kopya tutmaz |
 | Korpus gerektirir | `parse.py` · `aile_abc.py` · `aile_a_duzeltme.py` · `aile_d.py` · `aile_d3.py` · `stilo.py` · `stilo2.py` · `stilo3.py` · `stres.py` · `surum.py` · `norm_test.py` · `ek.py` · `ek2.py` · `tani.py` | ✅ `corpora.pkl` README'deki kamu kaynaklarından yeniden kurulur |
 
-## raporlar/ ve sonuclar/
+## Web ve sonuclar/
 
 | Dosya | Durum | Not |
 |---|---|---|
-| `raporlar/sentez-raporu.html` | 📊 | K-061 sayılarıyla; kanonik = `kalemler.py` + `08-10-sentez.md` |
-| `raporlar/okur-surumu.html` · depo kökünde `index.html` | 📊 | 13'ün web görünümü (K-065; GitHub Pages girişi) |
-| `raporlar/sayisal-yapi-raporu.html` | 📊 | 04 sayısal blok görünümü |
+| `index.html` | 📊 | **Mizan portalı — arşivin tek web kapısı** (K-075). 16 sayfa: ana · yöntem · 12 bölüm · hesaplayıcı · sözlük. GitHub Pages girişi. Kanonik = `kalemler.py` + `08-10-sentez.md` |
 | `sonuclar/*.json` (4) | 📊 | Sayısal aile betiklerinin donmuş çıktıları |
+
+> **K-075 (2026-08-27):** üç ayrı HTML görünüm (okur sürümü, sentez raporu, sayısal yapı raporu) ve tasarım prototipi **emekliye ayrıldı**; içerikleri portalın ilgili bölümlerine ve derin katmanlarına taşındı. Dosyalar arşiv kökündeki `_emekli/` klasöründe duruyor, yayın paketine girmiyorlar. Gerekçe: aynı içeriğin dört ayrı adreste, farklı güncellik seviyelerinde durması bakım riskiydi (sentez raporunda bayat doğrulama sayıları tespit edildi).
 
 ## Bu yayında OLMAYANLAR
 
