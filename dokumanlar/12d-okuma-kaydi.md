@@ -40,6 +40,8 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
 | **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
 | **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+| **Imbert, grafiti yayınları** (CRAI 2013 · REMMM 2011 · Arabica 2000) | üçü de tamamı | `temin/` (Faik) | K-023 | **K-092: bu satır yanlışlıkla "kısmî okumalar" tablosundaydı; okunmayan kısmı yok, buraya taşındı** |
+| **Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı** | yazının tamamı (fotokopi + çeviri) | answering-islam.org üzerinden | K-076 | **K-092: aynı sebeple buraya taşındı.** Cousteau uydurmasının belgesi |
 | **Zahniser, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)", in Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge 2021 [2020]: 92-140** — cildin tamamı (419 s.) elde | hedef sayfalar (134, 137) + bölümün tamamı + cilt geneli tarandı | Faik temin etti | K-090 | **Alıntı bulunamadı:** ne sayfalarda, ne bölümde, ne ciltte. D6'nın tek dayanağı çürüdü |
 | **Tesei, "'And they ask you about Dhū-l-Qarnayn.' A minimalist answer", *RSO* 98/4 (2025): 43-50** | tamamı (yazar preprint'i) | Faik temin etti | K-088 | K-061'in özetten yaptığı D9 düzeltmesi **doğrulandı**; iki katmanlı tarihleme (Justinianos kompozisyonu + Herakleios revizyonu) eklendi; **Batı Arabistan açıkça açık bırakılıyor** |
 | **Sidky, "On the Regionality of Qurʾānic Codices", *JIQSA* 5 (2020): 133-210** | tamamı (78 s.) | Faik temin etti | K-087 | Dört ata kodeks doğrulandı; **iki kendi-sınırı arşivde yoktu**: coğrafî atıf stemmatikten çıkmıyor, örneklem "altmışı biraz aşkın" varyant |
@@ -79,18 +81,16 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 
 Okumanın nerede bittiği açıkça yazılıdır. **Okunmayan kısım, okunmuş gibi kullanılmadı.**
 
-| Kaynak | Okunan | Okunmayan | Erişim | Karar |
+| Kaynak | Okunan | Okunmayan | Eksik olan önemli mi? | Karar |
 |---|---|---|---|---|
-| **Bell, *The Origin of Islam in its Christian Environment* (1926), 238 s.** | s. 1-106 (Lecture I-IV), OCR ile birinci elden | Lecture V-VII | `temin/` taraması | K-030 |
-| **Bell 1926** (ikinci tur) | Lecture V, kitap s. 134-154 (PDF 145-165) | Lecture VI-VII **hâlâ okunmadı** | aynı tarama | K-031 |
-| **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** | s. 113-114 + özet | s. 115-133 | academia.edu fragmanı | K-034, K-035 |
-| **Sinai, "Processes of Literary Growth and Editorial Expansion"** | yalnız s. 69-70 | s. 71-119 dosyada yok | Faik'in sağladığı 3 sayfalık PDF | K-040, K-041 |
-| **Galenos, *De semine*, CMG V 3,1 (De Lacy 1992)** | I 9,2-10 (çeviri ss. 93 ve 95) ve I 10,13 | cildin gerisi | `cmg.bbaw.de` sayfa görüntüleri (tarama no = basılı sayfa no) | K-070, K-071 |
-| **Soranos, *Gynaecia* 1.39.1** | ilgili pasajın künyesi | Temkin baskısının sayfa numarası doğrulanmadı | Open University OpenLearn üzerinden | K-070 (**kısmen**) |
-| **Dye, "The Qur'ān and its Hypertextuality in Light of Redaction Criticism"** | s. 12 + dn. 51-52 | gerisi bu tur için gerekmedi | almuslih.org PDF | K-071 |
-| **Imbert, "Le Coran dans les graffiti des deux premiers siècles de l'Hégire"** | birinci elden PDF okuması | yok | `temin/` (CRAI 2013 · REMMM 2011 · Arabica 2000) | K-023, `01b`, `01c` |
-| **Dye, "Le corpus coranique : contexte et composition", *Le Coran des historiens* I (2019): 735-826** | bölüm okundu | Kanonlaşma bölümü (XIX) **elde yok** | `temin/` | K-055 |
-| **Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı** | yazının tamamı (fotokopi + çeviri) | yok | answering-islam.org üzerinden | K-076 |
+| **Bell, *The Origin of Islam in its Christian Environment* (1926), 238 s.** | s. 1-106 (Lecture I-IV), OCR ile birinci elden | Lecture V-VII | **Düşük.** 1926 tarihli, arşivde yalnız Bell-Reynolds yazarlık ayrımı için kullanılıyor | K-030  |
+| **Bell 1926** (ikinci tur) | Lecture V, kitap s. 134-154 (PDF 145-165) | Lecture VI-VII **hâlâ okunmadı** | **Düşük.** Aynı sebep | K-031  |
+| **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** | s. 113-114 + özet | s. 115-133 | **EVET, EN ÖNEMLİSİ.** Kalem K-015/K-033 gereği **donmuş durumda**, hiçbir yöne ağırlık taşımıyor; gövde metni gelirse kalem değerlendirilebilir hâle gelir | K-034, K-035  |
+| **Sinai, "Processes of Literary Growth and Editorial Expansion"** | yalnız s. 69-70 | s. 71-119 dosyada yok | **Evet.** Sinai'nin "ekleme ölçütleri" (K-040 Bulgu 8) redaksiyon eleştirisi hattına dokunuyor | K-040, K-041  |
+| **Galenos, *De semine*, CMG V 3,1 (De Lacy 1992)** | I 9,2-10 (çeviri ss. 93 ve 95) ve I 10,13 | cildin gerisi | **Hayır.** Gereken pasajlar okundu; cildin gerisi bu çalışmayla ilgisiz. **Amaç için tam** | K-070, K-071  |
+| **Soranos, *Gynaecia* 1.39.1** | ilgili pasajın künyesi | Temkin baskısının sayfa numarası doğrulanmadı | **Çok düşük.** Kitap.bölüm doğrulandı; yalnız basılı sayfa numarası eksik | K-070 (**kısmen**)  |
+| **Dye, "The Qur'ān and its Hypertextuality in Light of Redaction Criticism"** | s. 12 + dn. 51-52 | gerisi bu tur için gerekmedi | **Hayır.** O turda gereken yer okundu. **Amaç için tam** | K-071  |
+| **Dye, "Le corpus coranique : contexte et composition", *Le Coran des historiens* I (2019): 735-826** | bölüm okundu | Kanonlaşma bölümü (XIX) **elde yok** | **Evet.** Dye'ın aynı ciltteki **ikinci** bölümü (XIX, ss. 847-918, kanonlaşma) elde yok; `01` kümesine doğrudan dokunur | K-055  |
 
 ---
 
@@ -144,9 +144,9 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **23** |
+| Tam okunan modern makale/bölüm | **25** *(K-092: Imbert ve Cousteau yanlış tablodaydı, buraya taşındı)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
-| Sayfa aralığı beyanlı kısmî okuma | **10** |
+| Sayfa aralığı beyanlı kısmî okuma | **8** — bunların **üçü** gerçek eksik (Goudarzi gövdesi · Dye LCdH böl. XIX · Sinai ss. 71-119), ikisi amaç için tam, ikisi önemsiz *(K-092)* |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |

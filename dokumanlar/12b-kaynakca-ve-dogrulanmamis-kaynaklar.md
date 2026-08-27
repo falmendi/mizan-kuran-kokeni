@@ -905,7 +905,15 @@ frontmatter-karari: K-063
 >
 > **Güncelleme (K-089):** Son kalemin hedefi netleşti: cildin tamamı değil, **Zahniser'in 4. bölümü (ss. 92-140)**.
 >
-> **Güncelleme (K-090): TEMİN LİSTESİ BOŞALDI.** Faik cildin tamamını temin etti; alıntı **çürütüldü** ve `51` kapandı. Öncelikli sırada kalem kalmadı. *(B.19'daki diğer açık kalemler temin işi değil, araştırma işidir.)*
+> **Güncelleme (K-090):** Faik cildin tamamını temin etti; alıntı **çürütüldü** ve `51` kapandı.
+>
+> **Güncelleme (K-092) — LİSTE YENİDEN DOLDU, ve sebebi öğretici.** Liste yalnız `[DOĞRULANMADI]` işaretli kalemleri sayıyordu; **`12d` §3'teki kısmî okumaların eksik kısımları buraya hiç girmemişti.** Üç gerçek eksik eklendi:
+>
+> | Eser | Neden önemli | Erişim |
+> |---|---|---|
+> | **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** — gövde metni (elde s. 113-114 + özet) | Kalem **donmuş durumda**, hiçbir yöne ağırlık taşımıyor (K-015/K-033). Gövde gelirse değerlendirilebilir | `ÜCRETLİ` · açık erişim kopya **yok** (K-035'te dört kanal denendi) |
+> | **Dye, "Le corpus coranique. Questions autour de sa canonisation", *Le Coran des historiens* I (2019): 847-918** | Dye'ın aynı ciltteki **ikinci** bölümü; `01` kümesine doğrudan dokunur | `KÜTÜPHANE` · LCdH I elde ama bu bölüm yok |
+> | **Sinai, "Processes of Literary Growth and Editorial Expansion", ss. 71-119** | "Ekleme ölçütleri" (K-040 Bulgu 8); elde yalnız ss. 69-70 var | `KÜTÜPHANE` · yazar deposu |
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 

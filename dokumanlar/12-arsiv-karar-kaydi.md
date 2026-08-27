@@ -2263,6 +2263,31 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren: Faik · uygulayan: Claude.** **Durum:** uygulandı.
 
+## K-092 · 2026-08-27 · **OKUMA KAYDI DÜZELTMESİ (Faik'in sorusu üzerine): iki satır yanlış tabloda duruyordu, ve "eksik olan önemli mi?" sütunu eklendi**
+
+**Faik sordu:** *"Yarım kalanlar — bunlar nedir?"* Tabloyu satır satır açıklarken iki kusur çıktı.
+
+**1 · İki satır yanlış tablodaydı.** `12d` §3 *"kısmî okumalar"* tablosunda **Imbert'in grafiti yayınları** ve **Cousteau Vakfı yazısı** duruyordu, ama ikisinin de "okunmayan" hücresi **"yok"** diyordu. Yani ikisi de **tam okunmuştu**. §1'e taşındılar. *(Sebep: tablo kurulurken satırlar erişim biçimine göre gruplanmış, okuma kapsamına göre değil.)*
+
+**2 · Asıl eksik: okur "eksik olan önemli mi?" sorusunun cevabını bulamıyordu.** Tablo neyin okunmadığını söylüyordu ama **bunun ne kadar önemli olduğunu** söylemiyordu. Sekiz satırın hepsi aynı ağırlıktaymış gibi duruyordu, oysa değiller. Yeni sütun eklendi:
+
+| Satır | Hüküm |
+|---|---|
+| **Goudarzi, Efkaristiya makalesi** | **EN ÖNEMLİSİ.** Kalem K-015/K-033 gereği **donmuş** — hiçbir yöne ağırlık taşımıyor. Gövde metni gelirse kalem değerlendirilebilir hâle gelir |
+| **Dye, LCdH I, kanonlaşma bölümü (XIX, ss. 847-918)** | **Önemli.** Dye'ın aynı ciltteki **ikinci** bölümü; `01` kümesine doğrudan dokunur, elde yok |
+| **Sinai, edisyon süreçleri bölümü (ss. 71-119)** | **Önemli.** "Ekleme ölçütleri" (K-040 Bulgu 8) redaksiyon eleştirisi hattına dokunuyor |
+| **Bell 1926, Lecture VI-VII** | **Düşük.** 1926 tarihli; arşivde yalnız Bell-Reynolds yazarlık ayrımı için kullanılıyor |
+| **Soranos, Temkin baskısının sayfa no** | **Çok düşük.** Kitap.bölüm doğrulandı, yalnız basılı sayfa eksik |
+| **Galenos, cildin gerisi** · **Dye, hipermetinsellik makalesinin gerisi** | **Hayır — amaç için tam.** Gereken pasajlar okundu, gerisi bu çalışmayla ilgisiz |
+
+**Yani sekiz satırın üçü gerçek bir eksik, ikisi önemsiz, ikisi zaten tamamlanmış, biri yanlış yerdeydi.**
+
+**Temin listesi (B.20) bu üçüyle yeniden doldu** — dünkü liste boşalmıştı ama o liste yalnız `[DOĞRULANMADI]` işaretli kalemleri sayıyordu; **kısmî okumaların eksik kısımları o listeye hiç girmemişti.** Bu, K-089'un yakaladığı hatanın kardeşi: bir liste, beslendiği tablonun göremediğini göremiyor.
+
+**Sayısal etki: SIFIR.** Düzeltme tamamen editoryal ve sınıflandırmayla ilgili.
+
+**Karar veren/uygulayan: Claude (Faik'in sorusuyla).** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
