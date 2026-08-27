@@ -1774,6 +1774,8 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (yön) · uygulayan: Claude.** **Durum:** yayımlandı, içerik derinleştirme sürüyor.
 
+*(Ek, 2026-08-27: Faik'in tespiti üzerine portalın bütün metinlerinde **uzun çizgi (—) temizliği** yapıldı. Gerekçe: vurgu duraklaması için boşluklu tire, Türkçede yerleşik bir kullanım değil ve yapay metin izlenimi veriyor. **155 uzun çizginin tamamı** kaldırıldı; her biri işlevine göre yeniden noktalandı: bağlaç öncesi virgül (çünkü, ama, yani), açıklama açan iki nokta, bağımsız iki yargı arasında noktalı virgül, ara söz için parantez, uzayan yerlerde cümle bölme. Anlam değişmedi, sayı değişmedi. **Aynı tik kanonik `13-okur-surumu.md` dosyasında 111, eski web sayfasında 99 yerde duruyor** — portal onların yerini aldığı için bu turda dokunulmadı; istenirse ayrı bir geçişle temizlenir.)*
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
