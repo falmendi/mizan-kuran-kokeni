@@ -1945,6 +1945,77 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 *(Ek, aynı gün — **Faik'in itirazı: "neden tıklanınca açılabilen bir sayfa değil bu, md olarak değil bizim portalımızda?"** İtiraz yerinde ve K-075'in kendi kuralını ihlal ediyordu: portal **tek kapıdır**, okuru bir dosya adına yönlendirmek o kapıyı deler. Portalda okur `dokumanlar/12d-okuma-kaydi.md` yazısını tıklayamaz, açamaz, indiremez. Üstelik doğrulanabilirlik için üretilmiş bir belgeyi erişilemez bir yere göndermek, belgenin kendi amacıyla çelişir. **Düzeltme:** okuma kaydı portalda **kendi sayfası** oldu (`#/tr/b12d`, "Ne okuduk, nereye kadar?"), menüde "Denetim ve sonuç" grubunda 12'nin ardında, ileri geri gezinme zincirine dahil. Sayfa dört tabloyu taşıyor (tam okunanlar · tefsir, sözlük ve korpus · yarım kalanlar · erişilemedi) ve her satırın sonunda **karar numarası** var, yani okur beyanı kendi kaydından denetleyebiliyor; iki derin blok erişim etiğini ve kaydın sınırlarını anlatıyor. `12`nin gövdesindeki dosya adı göndermesi sayfa bağlantısına çevrildi. **Üç küçük düzeltme daha:** sayfa istatistik kutuları yanlışlıkla veri renkleriyle boyanmıştı (arşivin kuralı: yalnız kanıt renklenir), nötre çekildi; karar numarası sütunu iki satıra bölünüyordu, sarma kapatıldı; sayfa gövdesindeki bir başlık kimliği derin bloğun kimliğiyle çakışıyordu, ayrıştırıldı. Doğrulama: 17 sayfa, iki tema, sıfır JS hatası.)*
 
+## K-081 · 2026-08-27 · **KENDİ KURALIMIZI ASİMETRİK UYGULAMIŞIZ: terazinin artı tarafı, hiç açılmamış kaynaklara dayanıyor**
+
+**Soru (Faik):** *"Biz sadece bu kadar kaynak okuyarak mı bu çıkarımı yaptık, bu kadar kaynak böyle bir çalışma için yeterli mi?"*
+
+Soru, `12d` okuma kaydı açıldığı için sorulabilir hâle geldi. Cevabı aramak, arşivin kendi hakkında bugüne kadarki en sert bulgusuna götürdü.
+
+**BULGU: K-015 kuralı yalnız bir tarafa uygulanmış.**
+
+K-015'in kuralı şudur ve K-033'te harfiyen uygulanmıştır: *"birincil metin okunana kadar kalem hiçbir yöne ağırlık taşımaz."* Goudarzi'nin Efkaristiya makalesi yalnız özetten bilindiği için kalem **donduruldu**.
+
+Aynı kural terazinin artı tarafına uygulanmamış. Model tablosunda **A dereceli** üç kalem:
+
+| Kalem | Katsayı | Derece | Dayandığı kaynak | `12d`'de var mı |
+|---|---|---|---|---|
+| C14 + rasm istikrarı / tek yazılı arketip | **+0.20** | A | van Putten (`01` B1) · Sidky, *JIQSA* 5/1 (2020): 133-210 (`01` B2) | **hayır** |
+| van Putten: Hicazî lehçe delili | **+0.15** | A | van Putten (2022) | **hayır** |
+| Aramîce katman arkaik, Süryanice değil | **+0.15** | A | van Putten (2020) | **hayır** |
+
+Üçü toplam **+0.50** ham ağırlık taşıyor. Korelasyon indirimi sonrası artı tarafın tamamı **+0.335**'tir (`01` = +0.170, `04` dil = +0.165). Yani **bu üç kalem, terazinin artı tarafının kendisidir** ve üçünün arkasındaki metinler hiç açılmamıştır.
+
+**Üstelik ikisi künyelenemiyor.** `12b`'de van Putten (2020) ve van Putten (2022) **`[künye eksik]`** etiketli: başlık yok, dergi yok, sayfa yok. van Putten *BSOAS* 82/2 (2019): 271-288 dergi ve sayfa taşıyor ama **başlığı yok**. Bir okur bu kalemleri kontrol etmek istese, gideceği yeri arşivden öğrenemez.
+
+**Defterin kör noktası.** `12b` B.19'un *"katsayıya doğrudan dayanan açık kalemler"* listesi (21 tam + 4 kısmen) bu üçünü **içermiyor**. Sebep mekanik: o liste, dosyaların içinde `[DOĞRULANMADI]` diye işaretlenmiş kalemleri sayar; bu üç kalem hiç işaretlenmemiş, çünkü dosyalar onları **yerleşik** kabul edip yazmış. Yani sayaç doğru çalışıyordu, ama sayacın göremediği bir sınıf varmış.
+
+**ASIL MESELE: emek asimetrisi.** Birinci elden okumanın tamamı **eksi** tarafa gitti. `09`'da tenkitli baskıdan Galenos, tefsir ve sözlük hatları; `03/05/11`'de Dye 2023, Sinai 2024, Zellentin 2025, Goudarzi 2023, Tesei 2015 tam metin; `06/07`'de kaynak taramaları. Eksi taraftaki kalemler **sınandı ve sınavdan geçti** (K-071'de Galenos ve Taberî birincil metinden doğrulandı). Artı taraftaki kalemler **hiç sınanmadı**.
+
+Bu, K-042'nin (iki yönlü titizlik) ihlalidir ve alışılmışın **tersi** yönde bir ihlaldir: çalışma kendi sonucunu destekleyen tarafı sıkı denetlemiş, kendi sonucuna karşı çalışan tarafı ucuza kabul etmiş.
+
+**Yönü de yazalım, çünkü rahatsız edici.** Kuralı simetrik uygulamak artı tarafı zayıflatır, yani toplam `L` **daha negatif** olur ve başabaş önseli %85,2'nin **üstüne** çıkar. Yani düzeltme, çalışmanın manşetini **güçlendirir**. Tam da bu yüzden Claude tek başına uygulamaz: kendi sonucunu güçlendiren bir düzeltmeyi kendi kararıyla yapan bir çalışma, güvenilirliğini kaybeder.
+
+**ÖNERİ (Faik'in kararına):**
+
+1. **Hedefli okuma turu** *(önerilen)*. van Putten 2019/2020/2022 ve Sidky 2020 birinci elden okunur. Sonuç ne çıkarsa yazılır: kalemler doğrulanırsa A derecesi hak edilmiş olur ve künyeler tamamlanır; doğrulanmazsa katsayı düşer. **Mekanik indirim yerine gerçek okuma.** K-071'in eksi tarafta yaptığı şeyin artı tarafta yapılması.
+2. Ya da **mekanik simetri:** üç kalem, okunana kadar B derecesine (bant ±0.25) indirilir ya da K-033 emsaliyle dondurulur.
+3. Her hâlükârda **mekanik ve kararsız olan kısım hemen yapıldı:** üç kalem `12b` B.19'un katsayıya dayanan açık kalemler listesine eklendi ve künye eksikleri işaretlendi.
+
+**Sayısal etki şimdilik SIFIR.** Hiçbir katsayı, bant ya da derece bu kararla oynatılmadı.
+
+**Karar veren: bulgu Claude'un (Faik'in sorusu üzerine) · sonuç kararı Faik'te.** **Durum:** bulgu kayıtlı; katsayı ve derece sonucu **beklemede**.
+
+## K-082 · 2026-08-27 · **ARTI TARAF OKUMA TURU (Faik'in kararı): dört kaynaktan biri okundu ve doğrulandı, biri künyelendi ama okunamadı, biri erişilemedi, biri HİÇ BULUNAMADI**
+
+**Karar (Faik, K-081 üzerine):** mekanik indirim değil, **hedefli okuma turu**. *"K-071'in eksi tarafta yaptığını artı tarafta yapmak."* Sonuç ne çıkarsa yazılacak.
+
+**Tur sonucu, dört kaynak:**
+
+**1 · van Putten 2019 → OKUNDU ve DOĞRULANDI (künye tamamlandı).**
+Künye artık tam: **"'The Grace of God' as evidence for a written Uthmanic archetype: the importance of shared orthographic idiosyncrasies", *BSOAS* 82/2 (2019): 271-288, DOI `10.1017/S0041977X19000338`, CC BY 4.0.** Arşivde başlıksız duruyordu.
+İçerik birinci elden doğrulandı: **14 el yazması**, *niʿmat* Kur'an'da **23 kez** geçiyor, imlâ tercihi her konumda bütün nüshalarda aynı, hüküm **tek yazılı arketip** ve ʿUthmân dönemine (24-34 h.) atıf makul.
+**Ama okuma bir şey ekledi:** tutarlılığın **iki istisnası var (Q 16:114 ve Q 37:57)**. Arşivin kaydı istisnaları anmıyordu. Argümanı yıkmıyor (van Putten hükmünü istisnalara rağmen veriyor) ama tam da birinci elden okumanın kazandırdığı türden bir nüans, ve ikinci elden özetin neyi düşürdüğünün örneği. `01` B1'e işlendi.
+
+**2 · van Putten 2022 → KÜNYE TAMAMLANDI, METİN OKUNMADI.**
+Eser tespit edildi: ***Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Studies in Semitic Languages and Linguistics 106, Leiden: Brill, 2022, ISBN 978-90-04-50624-4.** Arşivde yalnız "van Putten (2022)" yazıyordu.
+Metne bu turda ulaşılamadı: Brill PDF **403**, Leiden deposu **500**, *Der Islam* değerlendirmesi **405**, MIDÉO değerlendirmesi **robots**. Bir dosya paylaşım aynası görüldü ve **kullanılmadı** (K-049 erişim etiği). Kalem okunmamış olarak duruyor.
+
+**3 · Sidky, *JIQSA* 5 (2020): 133-210 → ERİŞİLEMEDİ.**
+Künye zaten tamdı. Meşru açık erişim kanalı bulunamadı; bir paylaşım aynası çıktı, **kullanılmadı**. `01` B2 ve B3 okunmamış kaynağa dayanmaya devam ediyor.
+
+**4 · van Putten (2020) → KAYNAK BULUNAMADI. Turun en ciddi bulgusu.**
+`04b` §E, bu kaynağa **doğrudan alıntı** atfediyor: *"Süryanice'nin 'kuşkusuz Kur'ânî ödünçlemelerin en bereketli kaynağı' olmak şöyle dursun, Kur'an'daki Aramîce sözvarlığı hiç de Süryanice görünmemektedir."* Bu tarife uyan bir van Putten yayını **taramada bulunamadı**: ne başlık, ne dergi, ne kitap bölümü.
+
+> **Dikkatli olalım: "uydurma" denmiyor.** Kaynak var olabilir (bir kitap bölümü, bir konferans bildirisi, hatta 2022 kitabının bir kısmı) ve bu oturumun araçları bulamamış olabilir. Kayda geçen şey şudur: **kaynak bu turda konumlandırılamadı**, dolayısıyla alıntı doğrulanamadı. Arşivde bir sahte alıntı vakası zaten var (#84, Calvin'e yakıştırılan Kopernik cümlesi, K-018'de yakalandı), o yüzden bu sınıf bir bulgu ciddiye alınır.
+
+**ÖNERİ (Faik'in kararına):** *"Aramîce katman arkaik, Süryanice değil"* kalemi (**+0.15, A derece**) **K-015/K-033 emsaliyle dondurulsun** — birincil metin bulunup okunana kadar hiçbir yöne ağırlık taşımasın. Goudarzi'ye uygulanan kural budur; simetri bunu gerektirir.
+
+**BİLANÇO.** Dört kaynaktan biri okundu ve dayandı; üçü hâlâ açık, biri konumlandırılamadı bile. **Yani K-081'in tespiti doğrulandı: terazinin artı tarafı, eksi tarafla aynı sıkılıkta sınanmamış.** Fark şimdi ölçülü ve kayıtlı.
+
+**Sayısal etki: SIFIR.** Hiçbir katsayı oynatılmadı; dondurma önerisi Faik'in kararını bekliyor. Künye tamamlamaları ve `01` B1'e eklenen iki istisna **editoryaldir**.
+
+**Karar veren: Faik (tur kararı) · uygulayan: Claude.** **Durum:** tur koşuldu; **bir kalem için dondurma önerisi beklemede**; iki kaynak için okuma borcu açık (`141`, `142`).
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

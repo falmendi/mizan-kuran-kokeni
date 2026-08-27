@@ -35,7 +35,7 @@ frontmatter-karari: K-063
 
 | # | Bulgu | Kaynak | Not |
 |---|---|---|---|
-| B1 | **van Putten'in ortak imlâ argümanı:** 14 erken el yazmasında *niʿmat allāh* imlâsı, iki seçenek varken **aynı konumlarda tutarlı biçimde aynı** → tek bir **yazılı arketip** zorunlu; kopyalama en baştan yazılı örnekten | van Putten, *BSOAS* 82/2 (2019): 271-288 | A · **kilit** |
+| B1 | **van Putten'in ortak imlâ argümanı:** 14 erken el yazmasında *niʿmat allāh* imlâsı, iki seçenek varken **aynı konumlarda tutarlı biçimde aynı** → tek bir **yazılı arketip** zorunlu; kopyalama en baştan yazılı örnekten. **K-082 birinci elden okuma:** *niʿmat* Kur'an'da **23 kez** geçiyor; tutarlılık **iki istisna taşıyor (Q 16:114 · Q 37:57)** — arşivin önceki kaydı istisnaları anmıyordu; van Putten hükmünü yine de arketip lehine veriyor ve 24-34 h. atfını makul buluyor | van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", *BSOAS* 82/2 (2019): 271-288, DOI `10.1017/S0041977X19000338`, CC BY 4.0 | A · **kilit** · **birinci elden doğrulandı (K-082)** |
 | B2 | **Sidky'nin filogenetik stemması:** bütün nüshaların altında **dört ata kodeks**; dağılım coğrafyası (Ḥimṣ, Medine, Basra, Kûfe) geleneksel rivayetle örtüşüyor | Sidky, *JIQSA* 5/1 (2020): 133-210 | A |
 | B3 | **Sidky'nin kısıtlayıcı bulgusu:** bölgesel varyant *bilgisi* kanonlaşma anına ait değil, **zamanla birikmiş** | aynı | A · aleyhte |
 | B4 | **Motzki'nin isnâd-cum-matn'i:** hem Ebû Bekir hem Uthmân derleme rivayeti **al-Zuhrī'de (ö. 124/742) kesişiyor**; h. 2. yy ilk çeyreğine, muhtemelen 1. yy sonuna tarihlenir → "3. yy uydurması" tezi düşer | Motzki, *Der Islam* 78 (2001): 1-34 | A |
