@@ -683,7 +683,7 @@ frontmatter-karari: K-063
 
 | # | Ne doğrulanamadı | Neden | Katsayı bağı | Durum |
 |---|---|---|---|---|
-| 51 | **Zahniser** (Klar ed. cildinde böl. 4), ss. 134 ve 137 *(K-089: "Klar 2020" bayat atfıydı, K-037'de düzeltilmişti)* | Doğrulanamadı — elimizdeki önizleme s. 43'te bitiyor | **Evet** — D6'nın **tek dayanağı**; paralellik kaleminin tavanı | AÇIK |
+| ~~51~~ | **Zahniser** (Klar ed. cildinde böl. 4), ss. 134 ve 137 | **ÇÜRÜTÜLDÜ (K-090)** — cildin tamamı okundu; alıntı ne o sayfalarda, ne bölümde, ne ciltte var | **Evet** — D6'nın tek dayanağıydı; paralellik kaleminin tavanı | **KAPANDI (olumsuz)** |
 | 52 | C2'nin nüsha iddiası (Yeruşalmi + Kahire Genizası + Münih 95) | Doğrulanamadı | **Evet** — C2 kalemi; ayrıca `03c`'ye göre C2 "savunma kırıcı", `L_j`'ye katkı vermez | AÇIK |
 | 53 | Urbach, *Tarbiz* 40 (1971) | Doğrulanamadı | Yok | AÇIK |
 | 54 | Ṣanʿāʾ 1 alt metninin sure 19 kapsamı | Test edilmemişti | **Evet** — Dye kalemi | **KAPANDI (K-018)** — folyo 22A-23B, Sure 19:1-~74 **var**; kalem −0.30 → −0.20 |
@@ -903,7 +903,9 @@ frontmatter-karari: K-063
 >
 > **Güncelleme (K-088):** **Tesei 2025 okundu, `28` ve `126` kapandı.**
 >
-> **Güncelleme (K-089):** Son kalemin hedefi netleşti: cildin tamamı değil, **Zahniser'in 4. bölümü (ss. 92-140)**. Elde bulunan 109 sayfalık önizleme s. 43'te bittiği için işe yaramıyor.
+> **Güncelleme (K-089):** Son kalemin hedefi netleşti: cildin tamamı değil, **Zahniser'in 4. bölümü (ss. 92-140)**.
+>
+> **Güncelleme (K-090): TEMİN LİSTESİ BOŞALDI.** Faik cildin tamamını temin etti; alıntı **çürütüldü** ve `51` kapandı. Öncelikli sırada kalem kalmadı. *(B.19'daki diğer açık kalemler temin işi değil, araştırma işidir.)*
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -916,7 +918,7 @@ frontmatter-karari: K-063
 | ~~**`126`/`28`**~~ | ~~Tesei 2025~~ **KAPANDI (K-088)** — Faik temin etti (yazar preprint'i), birinci elden okundu | — | — |
 | ~~**`144`**~~ | ~~Sidky 2020~~ **KAPANDI (K-087)** — Faik temin etti, birinci elden okundu | — | — |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest*, Oxford UP, 2017** — folyo 22-23 kapsamı | ~~F.6 zayıflık (iii)~~ **ÖNCELİĞİ DÜŞTÜ (K-085):** tezi bağımsız iki kaynak (Déroche, Cellard) reddetti; kalem hüküm için gerekli değil, yalnız kayıt bütünlüğü için açık | `KÜTÜPHANE` · `ÜCRETLİ` |
-| **`51`** | **Zahniser, A. H. Mathias, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)", in Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge 2021 [2020]: 92-140** — gereken ss. **134 ve 137** *(K-089'da netleşti; cildin tamamı değil, bu bölüm)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `ÜCRETLİ` (Routledge bölüm satışı) · `KÜTÜPHANE` · yazar deposu. **Elimizdeki önizleme s. 43'te bitiyor, işe yaramıyor** |
+| ~~**`51`**~~ | ~~Zahniser bölümü~~ **KAPANDI (K-090)** — Faik cildin tamamını temin etti; **alıntı çürütüldü** | — | — |
 | ~~**`138`**~~ | ~~Dye 2012~~ **KAPANDI (K-086)** — Faik temin etti, birinci elden okundu | — | — |
 
 ### İkinci sıra
@@ -1032,6 +1034,7 @@ Görev tanımı "üç ters-atıf ve bir uydurma künye" diyor. Dosyalarda buluna
 | 6 | *(Ek)* **Sahte alıntı:** "Kim Kopernik'in otoritesini Kutsal Ruh'unkinin üstüne koymaya cüret eder?" (Calvin / Mez 93) — Edward Rosen uydurma olduğunu gösterdi; kaynağı F. W. Farrar'ın hatalı hafızası | `11b` §6a · `11` §10 | **Kullanım yasağı** |
 | 7 | *(Ek)* **Yanlış ikincil bilgi:** biblehub.com'un "SBLGNT 2010 Luka 17:36'yı içerir" beyanı | `11c` A4 | Yerel birincil dosyayla düzeltildi |
 | 8 | *(Ek)* **Hatalı genelleme:** "grafitilerde Kur'an alıntısı ~sıfır" — site düzeyi gözlemin bölgeler üstü genellemesi | `01c` D-1 | Kalem silindi, yerine üç yeni kalem |
+| **9** | *(Ek)* **VAR OLMAYAN ALINTI:** D6'nın tek dayanağı olan *"iki gelenek arasında doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır"* cümlesi, atfedildiği sayfalarda (Zahniser ss. 134, 137) **yok**; s. 134 yapı çözümlemesi, s. 137 dipnot sayfası. Bölümün tamamında da yok (*borrow* 0 · *derivat* 0 · *assume* 0), **cildin 419 sayfasının tamamında da yok** | `03` D6 · **K-090** | **Çürütüldü.** Künye iki kez düzeltilmişti (K-023, K-037) ama içerik hiç sorgulanmamıştı. D6 kararı Faik'te |
 
 ---
 

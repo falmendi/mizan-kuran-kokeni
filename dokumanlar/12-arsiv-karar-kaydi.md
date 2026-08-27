@@ -2201,6 +2201,44 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 *(Ek, aynı gün — **erişim etiği kuralı son kalemde sınandı ve tutuldu.** Faik, aynı cildin bir **Scribd sayfa yakalaması**nı (FireShot çıktısı, 19 MB) yükleyip "bu olur mu?" diye sordu. **Kullanılmadı ve içeriği açılmadı.** Gerekçe: Scribd, telifli kitapların kullanıcı yüklemelerini barındırır; bu, arşivin K-049'da yazıp K-057, K-082 ve K-087'de üç kez uyguladığı kuralın tam olarak dışladığı kanaldır — o üç turda görülen paylaşım aynaları da aynı sebeple kullanılmamıştı. **Asıl mesele tutarlılık değil, doğruluktur:** `12d` okuma kaydı yayımlanmış hâliyle *"kapalı bir kaynak hiçbir zaman teknik yollarla dolanılmadı"* diyor. Bu dosya kullanılsaydı o cümle **yalan** olurdu ve arşivin bütün değeri kaydının güvenilirliğinde. Kalem `51` açık kalıyor. **Meşru yollar:** Routledge/Taylor & Francis bölüm satışı · üniversite kütüphanesi veya kütüphaneler arası ödünç · yazarın kendisinden istemek. Açık erişim kopya arandı, **bulunamadı**; cildin açık erişimli iki bölümü (Zellentin böl. 3, Klar böl. 6) gereken sayfaları taşımıyor.)*
 
+## K-090 · 2026-08-27 · **D6'NIN TEK DAYANAĞI ÇÜRÜDÜ: alıntı, atfedildiği sayfalarda da, bölümde de, cildin tamamında da YOK**
+
+**Temin:** Faik cildin **tamamını** temin etti (419 s.; kendi beyanı: e-posta ile gönderildi). Bugünün son açık kalemi (`51`) bu cilde bağlıydı. Okundu.
+
+**BULGU: alıntı yok.**
+
+`03` D6 satırı şu hükmü taşıyor ve tek dayanağı **"Zahniser, ss. 134 ve 137"** olarak kayıtlı: *"İki gelenek arasında doğrudan türev bir ilişki kurulmuş değil, varsayılmıştır."* Sayfalar açıldı:
+
+| Sayfa | Gerçekte ne var |
+|---|---|
+| **s. 134** | Sûre Meryem'in eşmerkezli yapısının çözümlemesi: A, B, C bölümleri, Lund'un dördüncü yasası, 58 ve 73. ayetlerin karşıtlığı. **Gelenekler arası türetme konusu geçmiyor.** |
+| **s. 137** | **Dipnotlar sayfası** (Zahniser'in bölümünün 12-36 numaralı notları: Meynet, Cuypers, Girard, Lund, Robinson künyeleri). |
+
+**Bölümün tamamı da taşımıyor.** Zahniser'in bölümü (ss. 92-140) baştan sona bir **söylem grameri / yapı çözümlemesidir**. Bölüm metninde geçiş sayıları: *borrow* **0** · *derivat* **0** · *assume/assumption* **0** · *tradition* **1** (o da "yerli İslam geleneği"nin Medenî eklemeleri işaretlemesi hakkında).
+
+**Cildin tamamı da taşımıyor.** 419 sayfanın tamamında arandı: *"directly derivative"* · *"derivative relationship"* · *"not been established"* · *"assumed rather than"* · *"taken for granted"* — **hiçbiri yok**. Kavram düzeyinde de arandı (aynı cümlede *assum\** ile *relationship/influence/dependen\*/derivat/borrow* birlikte): üç eşleşme çıktı, üçü de başka konularda (Nöldeke'nin sure başlangıçları, ek argümanı, Bell'in redaksiyon yaklaşımı).
+
+**HÜKÜM: kalem `51` artık "doğrulanmadı" değil, ÇÜRÜTÜLDÜ.** Alıntı atfedildiği yerde yok ve cildin hiçbir yerinde yok. **D6'nın tek dayanağı düşmüştür.**
+
+**Bu, arşivin ÜÇÜNCÜ belgelenmiş var-olmayan atfıdır.** Öncekiler: Calvin'e yakıştırılan Kopernik cümlesi (#84, K-018'de yakalandı) ve bir özetleyicinin uydurduğu Zellentin künyesi (C bölümü, madde 4). `C.1` hata listesine **9. madde** olarak eklendi.
+
+**Disiplin çalıştı, ama yarım çalıştı.** Kalem başından beri `[DOĞRULANMADI]` işaretliydi ve K-015 kuralı gereği hiçbir yöne ağırlık taşımıyordu — **yani model bu alıntının üstüne bir sayı koymamıştı**. Çalışmayan taraf şu: alıntı **iki kez düzeltildi** (K-023 künye, K-037 yazar atfı) ve her seferinde daha güvenilir görünür hâle geldi, ama **içeriği hiç sorgulanmadı**. Künyeyi düzeltmek, alıntının var olduğunu doğrulamaz. Kural yazılıyor:
+
+> **KURAL (K-090).** Bir künyenin düzeltilmesi, o künyeye atfedilen **içeriğin** doğrulanması değildir. `[DOĞRULANMADI]` etiketi künye düzeltmeleriyle **hafiflemez**; yalnız birinci elden okuma kaldırır.
+
+**SONUÇ VE FAİK'İN KARARI.** D6, `03/05/11` paralellik kaleminin **tavanını** tutan argümandı, yani kümenin (−0.345) daha negatife gitmesini sınırlıyordu. Dayanağı düştüğüne göre **tavanın gerekçesi yeniden kurulmalı**. Yönü açıkça yazıyorum çünkü rahatsız edici: **D6'nın düşmesi kümeyi daha negatife, yani çalışmanın manşetini güçlendirme yönüne iter.** Tam bu yüzden tek başıma uygulamıyorum.
+
+**Üç seçenek (Faik'te):**
+1. **D6 satırı silinsin**, tavan başka bir gerekçeyle kurulsun ya da tavan kalksın. *(En temiz ama katsayıya dokunur.)*
+2. **D6 içerik olarak korunsun, kaynaksız bir yöntem ilkesi olarak yeniden yazılsın** — "benzerlik fark etmek ile etkiyi açıklayacak tarihsel model kurmak ayrı şeylerdir" tezi kendi başına savunulabilir ve arşivin başka yerlerinde de destekleniyor (Sinai'nin Dye eleştirisi, K-044). *(Katsayı değişmez; dayanak "alıntı" değil "arşivin kendi ilkesi" olur.)*
+3. Doğru kaynak aransın: bu tezi gerçekten söyleyen bir yayın bulunup D6 ona bağlansın. *(Yeni bir temin işi açar.)*
+
+**Önerim: 2.** Tez doğru ve arşivin başka yerlerinde bağımsız desteği var; sorun tezde değil, **var olmayan bir alıntıya dayandırılmasında**. Ama karar Faik'in.
+
+**Sayısal etki: SIFIR** (bugün). Kalem zaten ağırlık taşımıyordu; tavanın gerekçesi Faik'in kararını bekliyor.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği ciltle).** **Durum:** bulgu kayıtlı; **D6 kararı beklemede**.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
