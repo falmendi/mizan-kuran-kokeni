@@ -2462,7 +2462,12 @@ Hiçbir `L` oynatılmadı. Bant kuralının uygulanıp uygulanmayacağı **hâl�
 | **Flowers, Adam, "Reconsidering Qurʾanic Genre"**, *JQS* (2018): 19-46, DOI `10.3366/jqs.2018.0336` | Tür dönüşümü **−0.10** | ⚠ **KISMEN** — başlık ve DOI teyitli; **sayı numarası şüpheli**: arşiv 20/2 diyor, bir JSTOR listelemesi 2018 için 20/3 gösteriyor, EUP sayfası 403 verdiği için ayrıştırılamadı. `[DOĞRULANMADI]` bırakıldı |
 | **Foley (2005)** · ***SCHS* c. 3-4 ve c. 6** | Međedović **−0.35** | ❌ **ADAY** — Foley, "Analogues: Modern Oral Epics", in *A Companion to Ancient Epic*, Blackwell 2005, böl. 14. **Teyit edilmedi**; bölümün dize sayılarını verdiği görülmedi |
 
-**Foley hakkında bir netleştirme.** Asıl birincil kaynak Foley değil, Milman Parry Koleksiyonu'nun **Serbo-Croatian Heroic Songs** ciltleridir (c. 3-4, *The Wedding of Smailagić Meho*, Lord & Bynum, Harvard UP 1974; c. 6, *Osmanbeg Delibegović i Pavičević Luka*, Bynum, Harvard UP 1980). Foley ikincil bir aktarımdır ve arşiv onu birincilmiş gibi anmıştı.
+**Foley hakkında bir netleştirme — ve *SCHS* künyesi doğrulandı.** Asıl birincil kaynak Foley değil, Milman Parry Koleksiyonu'nun **Serbo-Croatian Heroic Songs** ciltleridir. Foley ikincil bir aktarımdır ve **arşiv onu birincilmiş gibi anmıştı.** İki cildin künyesi bağımsız hakemli değerlendirmelerden doğrulandı:
+
+- **c. III:** Avdo Međedović, *The Wedding of Smailagić Meho*, coll. Milman Parry, ed. Albert B. Lord & David E. Bynum, Cambridge MA: Harvard UP 1974, xii+326 s., ISBN `9780674801639` — künye *Classical Review*'daki değerlendirmeden. c. IV aynı eserin İngilizce çevirisi.
+- **c. VI:** *Ženidba Vlahinjić Alije · Osmanbeg Delibegović i Pavičević Luka*, coll. Milman Parry, ed. David E. Bynum, Publications of the Milman Parry Collection, Texts and Translations Series no. 4, Cambridge MA: Harvard UP 1980, 334 s., ISBN `9780674801660` — künye *Slavic Review*'daki değerlendirmeden.
+
+**Dize sayıları (12.311 ve 13.326) bu ciltlerden okunmadı ve hâlâ ikinci eldendir.** Bu, kalemin en zayıf noktasıdır: sayı iki kez aktarılmış hâliyle taşınıyor.
 
 ### 2 · K-090 KURALI UYGULANIYOR: künye düzeltmek içerik doğrulamak DEĞİLDİR
 
@@ -2501,6 +2506,70 @@ Bu kalemin bandı **K-061'in muaf tuttuğu üç kayıtlı banttan** biri. Yani *
 **Uygulama:** `12b`'de beş künye satırı güncellendi (dördü tamamlandı, biri aday olarak işaretlendi) ve B.20 temin listesi üçüncü kez dolduruldu; `12d` §6'ya bekleme satırı eklendi; İ-68 "üçüncü yol seçildi" olarak güncellendi.
 
 **Karar veren: Faik.** **Uygulayan: Claude.** **Durum:** künye turu tamam; **temin Faik'te**; hiçbir kalem kapanmadı; katsayı hareketi sıfır.
+
+## K-098 · 2026-08-27 · **FLOWERS OKUNDU: çekirdek dayandı, sayı numarası tartışması kapandı — ama yazar arşivin ondan çıkardığı sonuca DİPNOTLA ŞERH DÜŞMÜŞ. Sekizinci desen örneği, ve bu sefer en keskini**
+
+**Temin:** Faik, **Flowers, Adam, "Reconsidering Qurʾanic Genre", *Journal of Qurʾanic Studies* 20.2 (2018): 19-46**, DOI `10.3366/jqs.2018.0336` makalesini yükledi (28 s.). K-097'nin temin listesindeki **1. sıradaki** kalem. Baştan sona birinci elden okundu.
+
+### 1 · Önce küçük bir kapanış: sayı numarası
+
+K-097 bir tutarsızlık bulmuştu — arşiv **20/2** diyordu, bir JSTOR listelemesi 2018 için **20/3** gösteriyordu, ve EUP sayfası 403 verdiği için ayrıştırılamamıştı. **Makalenin kendi künye satırı (s. 19) meseleyi kapatıyor: *"Journal of Qur'anic Studies 20.2 (2018): 19–46"*.** Arşivin özgün kaydı doğruymuş. `[DOĞRULANMADI]` etiketi kaldırıldı.
+
+> **Kayıt:** bu, ikinci elden bir listelemeden gelen şüphenin **birincil metinle çözüldüğü** bir vaka. Şüphe meşruydu ve öyle kaydedilmişti; çözümü de birincil metinden geldi.
+
+### 2 · Olgusal çekirdek DAYANDI
+
+Arşivin `04b` C'deki cümlesi: *"Kur'an tek tür değil; Âl-i İmrân tek başına 34 ayrı sözce ve dokuz edebî tür içeriyor."*
+
+Flowers'ın kendi sonuç cümlesi (s. 42): *"Âl-i İmrân'ın karşılaştırmalı tematik ve sözdizimsel yapısal çözümlemesi **34 ayrı sözce ve dokuz farklı edebî tür** vermiştir."* **Birebir.**
+
+### 3 · AMA ÜÇ KENAR DÜZELTİLDİ
+
+**(a) Sayı, Flowers'ın kendisinde daha yumuşak.** Aynı sonuç cümlesinin devamı: *"**sözcelerin bazılarının tam sınırları tartışılabilir olsa da**…"*. Yapısal dökümde en az **altı** bölünme yazarın kendi eliyle şüpheli işaretlenmiş: *"v. 116-117 ek bir sözce olabilir"* · *"ya v. 70 ya v. 71 bir ekleme, ya da birbirinin varyantı"* · *"belki iki sözce"* · *"v. 95 önceki sözcenin sonuna ait olabilir"* · *"sonraki sözceye bağlanabilir"* · v. 200 *"(ekleme)"*. **34, kesin bir sayım değil, gerekçeli bir bölümlemedir.** Arşiv onu düz bir rakam gibi taşıyordu.
+
+**(b) Dokuz tür DÜZ DEĞİL, ÜÇ KATMANLI.** Dört **birincil** (creed · dinî-siyasî yorum · peygamber anlatısı · nasihat) + dört **ikincil** (monografi · anlatı tefsiri · proem · epilog) + bir **üçüncül** (risale = surenin kendisi) = 9. Bunlar paralel dokuz tür değil, birbirini besleyen üç düzey. Arşivin ifadesi hiyerarşiyi düzleştiriyordu.
+
+**(c) Makale bir sonuç değil, bir yöntem önerisi.** Flowers'ın kendi ifadesi (s. 19): *"Bu makale, Kur'ânî türe yaklaşmak için edebî bir çerçeve formüle etme yolunda **ilk bir deneme** niteliğindedir."* Âl-i İmrân da *"çerçevenin etkinliği için bir **vaka çalışması**"* (s. 32). **Tek sureye uygulanmış bir ilk deneme.**
+
+### 4 · ⚠ ASIL BULGU: YAZAR, ARŞİVİN ÇIKARIMINA ÖNCEDEN ŞERH DÜŞMÜŞ
+
+Kalem `04`'te **−0.10** olarak duruyor, yani doğal modeller lehine, ve gerekçesi şu: *"benzersizlik iddiası karşılaştırmada erimiyor ama zayıflıyor."*
+
+**Flowers'ın 45 numaralı dipnotu tam bu çıkarıma karşı yazılmış:**
+
+> *"Kur'ânî derlemenin çok katmanlı olduğu yolundaki bu argüman, Kur'ânî türün üç düzeyinden hiçbirinin edebî ya da teolojik önemini **zayıflatmayı hiçbir biçimde amaçlamamaktadır**. Aksine, Kur'an külliyatının daha küçük türsel biçimlere ayrılması, **Kur'an'ın karmaşık edebî başarısının daha iyi takdir edilmesini** sağlar."*
+
+Ve s. 43'te, derleme sürecini tartışırken:
+
+> *"Derlemeyi kimin denetlediği, ne zaman ve neden derlendiği belirsizdir, ve surelerin ve/veya Kur'an külliyatının edebî üretimi ile düzenlenmesinde **Peygamber'in payı dışlanamaz**."*
+
+**İki yönlü okuma (K-042).** Dürüst olmak gerekirse dn. 45 bir **çürütme değil, bir çıkarım uyarısıdır**: yazarın eserinin nasıl kullanılmasını istediğine dair bir kayıt, olgusal bulgusuna karşı bir delil değil. Bir yazarın "bundan şu sonucu çıkarmayın" demesi, o sonucun yanlış olduğunu göstermez. **Bu yüzden katsayı oynatılmadı.** Ama kayda geçirilmesi zorunlu, çünkü arşiv bu kaynağı tam da yazarın dışladığı hatta kullanıyor ve okur bunu bilerek okumalı.
+
+**İkinci alıntı ise daha ağır basıyor** ve arşivin **manşetinin tersine** çalışıyor: `04`'te kullanılan bir kaynak, `03/05/11` ve `01`'in fiyatladığı redaksiyon-ağırlıklı okumaya karşı bir ihtiyat taşıyor. Çifte sayım yapılmadı, oraya yeni kalem açılmadı; not olarak kaydedildi.
+
+### 5 · SEKİZİNCİ DESEN ÖRNEĞİ — ve niteliksel olarak farklı
+
+Önceki yedi örnekte özet, kaynağın **ihtiyat kayıtlarını** düşürüyordu (Galenos'ta bölüm numarası, van Putten'de iki istisna, Watt'ta cümlenin ikinci yarısı, Dye'da "imkânsız hiçbir şey yok", Sidky'de iki kendi-sınırı, Dye'da "kesinliklerden çok kuşku", Goudarzi'de "uzlaşı yok").
+
+**Burada düşen şey bir ihtiyat kaydı değil, yazarın kendi kullanım şerhi.** Yani desen bir adım ileri gitti: özet yalnız kaynağı keskinleştirmiyor, kaynağın **kendi çıkarım sınırını** da siliyor. K-094'ün teşhisi bunu zaten öngörüyordu: *ihtiyat kayıtları özetlenemez* — bir dipnot da özetlenemez.
+
+### 6 · KALEM KAPANMADI, ve bu önemli
+
+*"Tür dönüşümü"* kaleminin **iki ayağı** var:
+- **Flowers** (Kur'an tek tür değil) → ✅ **okundu**
+- **Stewart** (önceki türleri dönüştürüyor) → ❌ **hâlâ okunmadı**
+
+Ve kalemin adı zaten *"önceki türlerin dönüştürülmesi"*, yani **yükü taşıyan ayak Stewart'ta**. Flowers "çok türlü" ayağını verir, "dönüşüm" ayağını vermez.
+
+> **Dolayısıyla kalem **A sınıfında kalıyor** ve bant kuralı hâlâ ona değiyor.** K-095'in dört kalemi üçe inmedi. Stewart gelmeden bu kalem kapanmaz.
+
+### 7 · Katsayı hareketi: SIFIR
+
+Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı.
+
+**Uygulama:** `04b` C'ye dört maddelik birinci-elden kaydı ve F tablosuna not eklendi; `12b` künyesi tam kapandı (`[DOĞRULANMADI]` kalktı); `12d`'de Flowers §6b'den §1'e taşındı, tam okuma sayısı **34 → 35**; B.20 temin listesi beşten dörde indi.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; kalem kapanmadı (Stewart bekliyor); katsayı hareketi sıfır.
 
 ## Açık iş listesi
 
@@ -2573,7 +2642,7 @@ Bu kalemin bandı **K-061'in muaf tuttuğu üç kayıtlı banttan** biri. Yani *
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
-| **İ-70** | **Temin (K-097):** Flowers 2018 · Stein 2010 · Stewart 2022 · Aziz 2020 · Foley/*SCHS* — sırasıyla | **F** | yeni |
+| **İ-70** | **Temin (K-097):** ~~Flowers 2018~~ **✅ K-098'de okundu** · Stein 2010 · **Stewart 2022 (öncelik: "Tür dönüşümü" kaleminin yükü burada)** · Aziz 2020 · Foley/*SCHS* | **F** | **4 kaldı** |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |

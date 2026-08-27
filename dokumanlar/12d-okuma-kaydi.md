@@ -52,6 +52,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", *BSOAS* 82/2 (2019): 271-288** | tamamı | açık erişim, CC BY 4.0 | K-082 | 14 yazma, *niʿmat* 23 geçiş, **iki istisna (Q 16:114 · Q 37:57)**; tek yazılı arketip hükmü dayandı |
 | **van Putten, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Brill 2022, 374 s.** | tamamı; kullanılan yerler §5.2 kafiye tablosu, §4.17 ve §5.14 izoglos tabloları | OAPEN açık erişim, CC BY-NC-ND 4.0; **Faik temin etti** | K-083 | Kafiye kanıtı doğrulandı (6 lokus); **arşivin izoglos sayıları (11+9 → 12+13) ve "hepsi Hicaz" nitelemesi düzeltildi**; Ferrâ nüansı eklendi |
 | **van Putten, "Classical and Modern Standard Arabic", in Lucas & Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Language Science Press 2020** | ss. 69 vd. | açık erişim, DOI `10.5281/zenodo.3744505` | K-083 | **K-082'nin "kaynak bulunamadı" hükmünü çürüttü;** arkaik Aramîce argümanı ve örnek listesi arşivdekiyle birebir aynı çıktı |
+| **Flowers, Adam, "Reconsidering Qurʾanic Genre", *JQS* 20.2 (2018): 19-46**, DOI `10.3366/jqs.2018.0336` | tamamı (28 s.); kullanılan yerler ss. 19, 32, 35-36, 42-43 ve dn. 45 | Faik temin etti (yazarın academia yüklemesi) | K-098 | 34 sözce ve dokuz tür **doğrulandı**, ama sayı Flowers'ın kendisinde daha yumuşak, dokuz tür **üç katmanlı**, makale bir **yöntem önerisi**; ve **dn. 45 arşivin çıkarımına açıkça şerh düşüyor**. Sayı numarası tartışması kapandı: **20.2** |
 
 ### 1b · `03b` TARAMASINDA TAM METİN OKUNAN SEKİZ KAYNAK — **K-095'te bu kayda eklendi**
 
@@ -154,7 +155,6 @@ Bant kuralının değdiği dört kalemin arkasındaki beş kaynak. **Hiçbiri ok
 | **Stein, "Literacy in Pre-Islamic Arabia"**, *The Qurʾān in Context*, Brill 2010: 255-280 | Okuryazarlık **+0.10** | tam | yazarın academia yüklemesi |
 | **Aziz, "Did Prophet Mohammad (PBUH) have epilepsy?"**, *Epilepsy & Behavior* 103A (2020) no. 106654 | Patolojik model **+0.10** | tam · PMID `31822396` | Elsevier ücretli; **özü okundu, gövdesi değil** |
 | **Stewart, "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45 | Tür dönüşümü **−0.10** | tam · DOI `10.3366/jqs.2022.0489` | EUP ücretli; öz açık |
-| **Flowers, "Reconsidering Qurʾanic Genre"**, *JQS* (2018): 19-46 | Tür dönüşümü **−0.10** | başlık+DOI tam, **sayı no. şüpheli** | yazarın academia sayfasında indirme |
 | **Foley 2005** · ***SCHS* c. 3-4, c. 6** | Međedović **−0.35** | **aday, teyit yok** | Wiley ücretli; *SCHS* basılı (Harvard UP 1974, 1980) |
 
 ---
@@ -175,7 +175,7 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **34** — sayfa aralığı beyanlı **26** *(K-092)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
+| Tam okunan modern makale/bölüm | **35** — sayfa aralığı beyanlı **27** *(K-092, +Flowers K-098)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
@@ -183,7 +183,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
 | Katsayı taşıyan kalem, dayanağı hiç açılmamış | **4 / 24** *(K-095 taraması; ayrıntı `12` K-095)* |
-| Bunların künyesi tespit edildi, temin bekliyor | **5 kaynak** — 4 tam künye, 1 aday *(§6b, K-097)* |
+| Bunların künyesi tespit edildi, temin bekliyor | **4 kaynak** — 3 tam künye, 1 aday *(§6b; Flowers K-098'de okundu ve §1'e taşındı)* |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
 

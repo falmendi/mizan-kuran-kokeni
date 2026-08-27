@@ -67,7 +67,12 @@ Ayrıca: Sadeghi'nin analiz birimi Bazargan'ın **sure-altı blokları**. Bu, ö
 ## C · TÜR: "benzersizlik" iddiası karşılaştırmaya dayanmıyor
 
 - **Stewart**, *JQS* 24/1 (2022): 1-45 — sonuç cümlesi: **"the Qur'an not only draws on pre-existing genres but also modifies and transforms them."** Saydığı türler: ceza kıssaları, *mathal*, *duʿāʾ*, kehânet yeminleri, *mā adrāka* yapıları, tılsımlar, hitabetler, beddualar, hikmet edebiyatı, anlatı, litürji. Kur'anî türleri tanımak **İslam öncesi kâhin geleneğini** bilmeye dayanıyor.
-- **Flowers**, *JQS* 20/2 (2018): 19-46 — Kur'an tek tür değil; Âl-i İmrân tek başına **34 ayrı sözce ve dokuz edebî tür** içeriyor.
+- **Flowers, Adam, "Reconsidering Qurʾanic Genre", *JQS* 20.2 (2018): 19-46**, DOI `10.3366/jqs.2018.0336` — Kur'an tek tür değil; Âl-i İmrân tek başına **34 ayrı sözce ve dokuz edebî tür** içeriyor. **✅ BİRİNCİ ELDEN OKUNDU (K-098).** Çekirdek dayandı, ama dört nokta düzeltildi ya da eklendi:
+
+  1. **Sayı doğru, ama Flowers'ın kendisi kadar sert değil.** Sonuç bölümü (s. 42) açıkça şunu diyor: *"sözcelerin bazılarının tam sınırları tartışılabilir."* Yapısal dökümde en az altı bölünme **kendi eliyle şüpheli** işaretli: *"v. 116-117 ek bir sözce olabilir"* · *"ya v. 70 ya v. 71 bir ekleme, ya da birbirinin varyantı"* · *"belki iki sözce"* · *"v. 95 önceki sözcenin sonuna ait olabilir"* · *"sonraki sözceye bağlanabilir"* · v. 200 *"(ekleme)"*. **34, kesin bir sayım değil, gerekçeli bir bölümlemedir.**
+  2. **Dokuz tür DÜZ DEĞİL, ÜÇ KATMANLI.** Dört **birincil** (creed · dinî-siyasî yorum · peygamber anlatısı · nasihat) + dört **ikincil** (monografi · anlatı tefsiri · proem · epilog) + bir **üçüncül** (risale = surenin kendisi). Arşivin "dokuz edebî tür" ifadesi bu hiyerarşiyi düzleştiriyordu.
+  3. **Makale bir SONUÇ değil, bir YÖNTEM ÖNERİSİ.** Kendi ifadesiyle (s. 19): *"Bu makale, Kur'ânî türe yaklaşmak için edebî bir çerçeve formüle etme yolunda **ilk bir deneme** niteliğindedir."* Âl-i İmrân analizi de *"çerçevenin etkinliği için bir **vaka çalışması**"* (s. 32). Tek sureye uygulanmış bir ilk deneme.
+  4. **⚠ FLOWERS'IN KENDİ DİPNOTU BU KALEMİN YÖNÜNE KARŞI ÇALIŞIYOR.** Dipnot 45: *"Kur'ânî derlemenin çok katmanlı olduğu yolundaki bu argüman, Kur'ânî türün üç düzeyinden hiçbirinin edebî ya da teolojik önemini **zayıflatmayı hiçbir biçimde amaçlamamaktadır**. Aksine, Kur'an külliyatının daha küçük türsel biçimlere ayrılması, **Kur'an'ın karmaşık edebî başarısının daha iyi takdir edilmesini** sağlar."* Ayrıca s. 43: *"Derlemeyi kimin denetlediği, ne zaman ve neden derlendiği belirsizdir, ve surelerin ve/veya Kur'an külliyatının edebî üretimi ile düzenlenmesinde **Peygamber'in payı dışlanamaz**."* Arşiv bu kaynağı *"benzersizlik iddiası zayıflıyor"* hattında kullanıyordu; **yazar tam bu çıkarıma karşı önceden şerh düşmüş.**
 - **Neuwirth** (1981) — erken Mekkî surelerde **80 farklı kafiye biçimi**, geç dönemde 8'e düşüyor: bilinçli edebî çeşitlilik.
 - **Friedman**, *Der Islam* 87 (2012): 130-156 — Neuwirth'in yapısal bölümlemesi "açık biçimsel sınırlar yokluğunda zorunlu olarak öznel".
 
@@ -115,7 +120,7 @@ Delil: *malakūt, malik, masǧid, zakariyā, mīkāʔīl* — hiçbiri Süryanic
 | Aramîce katman **arkaik**, Süryanice değil | **+0,15** | E; Süryani-bağımlılık tezinin dilsel ayağını zayıflatıyor |
 | Stilometri | **0,00** | A; **ayırt edici gücü olmadığını kendimiz ölçtük** |
 | İ'câz doktrini geç | **0,00** | D; argüman kaldırıldı, veri eklenmedi |
-| Tür: önceki türlerin dönüştürülmesi | **−0,10** | C; benzersizlik iddiası karşılaştırmada erimiyor ama zayıflıyor |
+| Tür: önceki türlerin dönüştürülmesi | **−0,10** | C; benzersizlik iddiası karşılaştırmada erimiyor ama zayıflıyor. **K-098: Flowers ayağı birinci elden okundu, olgusal çekirdeği dayandı; ama yazarın dn. 45'i bu çıkarıma açıkça şerh düşüyor ve kayda geçirildi. Stewart ayağı hâlâ okunmadı → kalem A sınıfında, bant kuralı hâlâ değiyor. Katsayı oynatılmadı** |
 
 **`L₀₄₋dil = +0,165`** · `L₀₄₋sayısal = 0,00`
 
