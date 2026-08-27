@@ -84,16 +84,25 @@ a{color:inherit}
 /* bölüm menüsü */
 .menu-sar{position:relative}
 .menu{position:absolute;inset-inline-start:0;top:calc(100% + 8px);width:min(560px,86vw);
-  background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:8px;
-  box-shadow:0 12px 34px rgb(0 0 0 / .13);display:none;grid-template-columns:1fr 1fr;gap:2px;z-index:70}
-.menu.acik{display:grid}
-@media (max-width:560px){.menu{grid-template-columns:1fr}}
+  background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:0 8px;
+  box-shadow:0 12px 34px rgb(0 0 0 / .13);display:none;z-index:70;
+  max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain;
+  scrollbar-width:thin;scrollbar-color:var(--cizgi) transparent}
+.menu::-webkit-scrollbar{width:9px}
+.menu::-webkit-scrollbar-track{background:transparent}
+.menu::-webkit-scrollbar-thumb{background:var(--cizgi);border-radius:9px;border:3px solid var(--yuzey)}
+.menu::-webkit-scrollbar-thumb:hover{background:var(--chrome)}
+.menu.acik{display:block}
+.menu-bolum{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.menu-bolum:last-child{padding-bottom:8px}
+@media (max-width:560px){.menu-bolum{grid-template-columns:1fr}}
 .menu a{display:flex;gap:10px;align-items:baseline;padding:8px 11px;border-radius:8px;
   text-decoration:none;font-size:14px;line-height:1.35;color:var(--murekkep)}
 .menu a:hover{background:var(--yuzey2)}
-.menu-grup{grid-column:1/-1;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.09em;
-  text-transform:uppercase;color:var(--chrome);padding:12px 11px 4px;border-top:1px solid var(--cizgi)}
-.menu-grup:first-child{border-top:0;padding-top:4px}
+.menu-grup{grid-column:1/-1;position:sticky;top:0;z-index:2;background:var(--yuzey);
+  font-family:var(--f-mono);font-size:10.5px;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--chrome);padding:11px 11px 5px;border-top:1px solid var(--cizgi)}
+.menu-bolum:first-child .menu-grup{border-top:0;padding-top:9px}
 .menu a i{font-family:var(--f-mono);font-style:normal;font-size:11px;color:var(--chrome);flex:none}
 .menu a small{display:block;color:var(--sonuk);font-size:11.5px;font-family:var(--f-mono)}
 
@@ -1430,12 +1439,18 @@ function menuKur(){
   var m = el("menu"), h = "", v = veri();
   var grup = {};
   (v.gruplar || []).forEach(function(g){ grup[g[0]] = g[1]; });
+  var acik = false;
   v.sira.forEach(function(k){
     if (k.charAt(0) !== "b") return;
     var p = sayfa(k);
-    if (grup[k]) h += '<b class="menu-grup">'+grup[k]+'</b>';
+    if (grup[k]){
+      if (acik) h += '</section>';
+      h += '<section class="menu-bolum"><b class="menu-grup">'+grup[k]+'</b>';
+      acik = true;
+    }
     h += '<a href="#/'+DIL+'/'+k+'" role="menuitem"><i>'+p.no+'</i><span>'+p.kisa+'<small>'+p.ozet+'</small></span></a>';
   });
+  if (acik) h += '</section>';
   m.innerHTML = h;
 }
 
@@ -1716,6 +1731,7 @@ function capayaGit(id){
 
 /* ── adresleme ── */
 function yonlendir(){
+  try { document.documentElement.setAttribute("lang", DIL); } catch(e){}
   var ham = (location.hash || "").replace(/^#/,"");
   if (ham && ham.charAt(0) !== "/"){          /* çıplak çapa: #derin-ikideniz */
     var t = capaHarita()[ham];

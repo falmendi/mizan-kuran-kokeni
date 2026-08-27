@@ -1919,6 +1919,8 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 **Karar veren: Faik (sıra seçimi) · uygulayan: Claude (sıra + hata düzeltmesi).** **Durum:** uygulandı.
 
+*(Ek, aynı gün — **K-079'un kendi yan etkisi yakalandı ve iki kusur daha çıktı.** Faik: *"Bölümler menüsü açılıyor ama içinde scroll yok, kaydıramıyorum."* Doğru: grup başlıkları menüyü yaklaşık 590 piksele çıkardı ve kısa ekranlarda alt bölümlere ulaşılamaz oldu. Menüye `max-height` (görüntü yüksekliği eksi 76px, `dvh` desteğiyle), `overflow-y:auto` ve `overscroll-behavior:contain` verildi; kaydırma çubuğu portalın kendi jetonlarıyla biçimlendirildi. Ölçüm: 560px yükseklikte menü 484px'e sığıyor ve 104px kayıyor, 390×720 telefonda 644px'e sığıyor ve 144px kayıyor, her ikisinde de son bağlantı erişilebilir. **İkinci kusur:** grup başlıkları önce doğrudan ızgara çocuğuydu, yapışkan yapılınca hepsi aynı noktaya yığılıyordu; her grup kendi `<section>`'ına alındı, artık başlık yalnız kendi bölümü ekrandayken yapışıyor ve bölüm bitince yukarı kayıyor. **Üçüncü kusur, menü işiyle çıktı ve portalın tamamını ilgilendiriyor:** CSS `text-transform:uppercase` dil bilmediği için Türkçe büyük harfleri bozuyordu ("BILIMSEL TEMALAR", "ANLAM KILIDI", "KANIT KÜMELERI"). Kök öğeye `lang` özniteliği yazıldı (dil değişiminde güncelleniyor); artık "BİLİMSEL TEMALAR", "KANIT KÜMELERİ", "DENETİM VE SONUÇ" doğru çıkıyor. Beş ayrı yerde kullanılan büyük harf dönüşümünün hepsi düzeldi. Yeniden doğrulama: 16 sayfa, dört çapa testi, dört ekran ölçüsü, sıfır JS hatası.)*
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
