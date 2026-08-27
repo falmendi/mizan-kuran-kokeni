@@ -1,0 +1,147 @@
+---
+title: "12d · Okuma Kaydı: ne okundu, nereye kadar, nasıl erişildi"
+proje: kuran-analizi
+bolum: "12"
+tur: denetim
+durum: hazir
+tags: [kume-12, dogrulama, seffaflik, okuma-kaydi]
+frontmatter-karari: K-063
+---
+
+# 12d · OKUMA KAYDI
+
+**Bu dosya ne için var.** `12b` kaynakça, neyin **anıldığını** gösterir: 491 künye. Bu dosya neyin **okunduğunu** gösterir: hangi kaynağın hangi yeri, nasıl erişilerek, hangi kararda okundu ve ne çıktı.
+
+İkisi aynı şey değil ve fark önemlidir. Bir çalışma yüzlerce eser anabilir; okurun sorabileceği asıl soru şudur: *"Bu cümlenin arkasındaki metni gerçekten açtınız mı, hangi sayfayı gördünüz, ben nereye bakayım?"* Bu dosya o soruya cevap verir.
+
+**Derleme kuralı.** Her satır arşivin kendi kayıtlarından mekanik olarak çıkarıldı ve bir karar numarasına bağlandı. Hafızadan hiçbir künye tamamlanmadı, hiçbir okuma iddiası eklenmedi. Kaydı olmayan okuma buraya **yazılmadı**; kaydın sınırı §7'de açıkça beyan edilir.
+
+**Nasıl okunur.** "Okunan" sütunu, okumanın **kapsamını** verir: bir makalenin tamamı mı, belirli sayfalar mı, yalnız bir madde mi. Sütun boşsa okuma yok demektir; o satır zaten §4, §5 ya da §6'dadır.
+
+---
+
+## 1 · TAM OKUNAN MODERN LİTERATÜR
+
+Makalenin ya da bölümün tamamı birinci elden okundu.
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Sinai, "The Christian Elephant in the Meccan Room: Dye, Tesei, and Shoemaker on the Date of the Qurʾān", *JIQSA* 9/1 (2024): 57-118** | tamamı; Excursus 1 (94-109), Excursus 2 (110-113), "hyper-erudite" teşhisi (103-104), sözlü aktarım tavizi (111) | Oxford ORA, CC BY 4.0 | K-044 | Dye kalemine doğrudan dokunan karşı-hücum; Ö-1 kalemi açıldı |
+| **Dye, "The Qur'anic Mary and the Chronology of the Qur'ān"**, in Dye (ed.), *Early Islam: The Sectarian Milieu of Late Antiquity?*, Brüksel: EUB, 2023: 159-201 + Ek 1-6 (190-201) | tamamı | açık erişim | K-047 | Dye kaleminin güncel birincil metni; katsayı −0.15'e çekildi, alt sınır %85,2'de kaldı |
+| **Little, "On the Historicity of ʿUthmān's Canonization of the Qur'an, Part 1", *JIQSA* 10/1 (2025): 102-172** | tamamı | De Gruyter açık erişim PDF, `temin/` | K-049, K-050 | `01d` dosyası; ʿUthmân lehine dokuz argüman (U1-U9) |
+| **Goudarzi, "Worship (dīn), Monotheism (islām), and the Qurʾān's Cultic Decalogue", *JIQSA* 8/1 (2023): 30-71** | tamamı | `temin/` (Faik) | K-051 | `EK3`; katsayı hareketi yok, yalnız arka plan |
+| **Lange, "Qurʾanic Anosmia"**, *Non Sola Scriptura* böl. 2 (23-43) | tamamı | `temin/` (Faik) | K-051 | Kalem teması yok; `11` hattına kontrast verisi |
+| **Savant**, *Non Sola Scriptura* böl. 15 | tamamı | `temin/` (Faik) | K-051 | KITAB isnâd-fraksiyonu; `06/07` Schoeler zeminine sayısal destek |
+| **Zellentin, *fasād fī l-arḍ* makalesi, *JIQSA* (2025), DOI 10.1515/jiqsa-2024-0027** | tamamı, 46 s. | `temin/` (Faik) | K-054 | `EK4`; Kuzey Arabistan iç-savaş dili + İncilî-rabbinik hat |
+| **Klar, "Structural Dividers in the Qur'an: Preliminary Remarks and Suggestions for Supplementary Reading"**, Routledge 2021: 1-24 | tamamı | önizleme PDF, `temin/` | K-057, K-060 | Kalem teması yok; `04` hattına üç çapraz teyit |
+| **İskenderoğlu, Decharneux değerlendirmesi, *ICMR* (2023)** | tamamı | Faik'in yüklemesi | K-058 | Decharneux monografisinin içerik haritası |
+| **Al-Jallad & Sidky, "Late Antique Allāh", *Arabian Archaeology and Epigraphy* (2026): 1-10, DOI 10.1111/aae.70019** | tamamı | açık erişim | K-026, K-027 | Paleo-Arapça yazıtlarda eski tanrılara tapınma yok |
+| **Tesei, "Some Cosmological Notions from Late Antiquity in Q 18:60-65", *JAOS* 135/1 (2015): 19-32** | tamamı; kullanılan yerler s. 26, s. 28, dn. 55 (s. 30) | açık erişim PDF | K-078 | `mecmaʿu'l-bahreyn` kozmolojik kavram; `09` §14.8 |
+| **Reynolds, Cuypers *Le festin* değerlendirmesi, ss. 427-433** | tamamı | academia.edu | K-070 | Üç keskin yöntem eleştirisi; simetri tanımının esnekliği |
+| **Firestone, *Encyclopaedia of the Qurʾān* I: 192-193, "Azar" maddesi** | maddenin tamamı | archive.org taraması | K-018 | `03c` D10'un ters-atıfı doğrulandı; hata defterine girdi |
+| **Kiel makalesi** | birincil metin | doğrudan | K-015 | Kırmızı takımın kendi ters-atıfı yakalandı |
+
+---
+
+## 2 · TEFSİR, SÖZLÜK VE KORPUS SORGULARI
+
+Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye + dijital nüsha verilir.
+
+| Kaynak | Okunan yer | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Taberî, *Câmiʿu'l-beyân*** | 18:86 tam metin | `tafsir.app/tabari/18/86` | K-071 | İki kıraat (*ḥamiʾe* / *ḥāmiye*) belgelendi; #29/#134 kapandı |
+| **Taberî** | 13:2 (iki kavil + kendi tercihi) | tafsir.app | K-071 | #80 kısmen; geçici ön-kilit |
+| **Taberî** | 55:19-20 (görüşler + kendi tercihi: *"gök denizi ve yer denizi"*) | tafsir.app | K-076 | İki deniz incelemesinin çekirdek kaydı |
+| **Taberî** | 25:53 (*"berzah kara olsaydı ortada merc olmazdı"*) | tafsir.app | K-076 | Arşivin Taberî'ye yaptığı yanlış atıf düzeltildi |
+| **Kurtubî, *el-Câmiʿ*** | 13:2 · 55:19-20 (beş rakip okuma) · 25:53 | tafsir.app | K-071, K-076 | Lokusun tek bir fiziksel iddia taşımadığı gösterildi |
+| **Râzî, *Mefâtîhu'l-gayb*** | 21:32-34 tam metin | `tafsir.app/alrazi/21/33` | K-071 | *"Rasatlarla sabittir ki"*; müfessirin dönem astronomisine dayanması belgelendi; #78 kapandı |
+| **İbn Kesîr** | 25:53 | quran.com tefsir hattı | K-076 | Berzah = kuru kara okuması; tatlı *deniz* yadsınıyor |
+| **Sâhib b. Abbâd, *el-Muhît*** | 55:19-20 üzerine kayıt | sözlük hattı | K-076 | *"Karşılaştılar, biri diğerine karışmıyor"*; klasik okuma var |
+| **Sözlük hattı: Kitâbü'l-Ayn · Sıhâh · Muhkem · Esâsü'l-Belâga · Lisânü'l-Arab · Tâcü'l-Arûs · Misbâh · Lane** | `و ت د` maddesi (sekiz sözlükte birden) | `arabiclexicon.hawramani.com` | K-071 | **Negatif bulgu:** anlam alanı ahşap kazık ve tesbit; #75 kapandı |
+| **Kitâbü'l-Ayn** | `أمم` ve `أمي` maddeleri | hawramani dijital nüshası | K-071 | Madde `ummī` tanımı **içermiyor**; #66 kısmene indi |
+| **Sözlük hattı** | `برزخ` ve `مرج` maddeleri | hawramani | K-076 | *Berzah* tamamen genel; *merece* iki anlamı birden taşıyor |
+| **Quranic Arabic Corpus (Dukes)** | kelime sayımı konvansiyonu | corpus.quran.com | K-071 | 77.430 kelime; #62 konvansiyon notuyla kapandı |
+| **Kur'an Korpusu** | `البحرين` geçişleri (18:60 · 25:53 · 27:61 · 35:12 · 55:19) | corpus.quran.com + quran.com | K-076 Ek | Beşinde de yer adı yok; 35:12'de berzah hiç yok |
+| **`ashaar` veri kümesi model kartı** | kaynak ve dönem etiketleri | HuggingFace | K-071 | Etiketler aldiwan.net beyanı, doğrulama yok; kalıcı çekince |
+
+---
+
+## 3 · KISMÎ OKUMALAR (sayfa aralığı beyanlı)
+
+Okumanın nerede bittiği açıkça yazılıdır. **Okunmayan kısım, okunmuş gibi kullanılmadı.**
+
+| Kaynak | Okunan | Okunmayan | Erişim | Karar |
+|---|---|---|---|---|
+| **Bell, *The Origin of Islam in its Christian Environment* (1926), 238 s.** | s. 1-106 (Lecture I-IV), OCR ile birinci elden | Lecture V-VII | `temin/` taraması | K-030 |
+| **Bell 1926** (ikinci tur) | Lecture V, kitap s. 134-154 (PDF 145-165) | Lecture VI-VII **hâlâ okunmadı** | aynı tarama | K-031 |
+| **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** | s. 113-114 + özet | s. 115-133 | academia.edu fragmanı | K-034, K-035 |
+| **Sinai, "Processes of Literary Growth and Editorial Expansion"** | yalnız s. 69-70 | s. 71-119 dosyada yok | Faik'in sağladığı 3 sayfalık PDF | K-040, K-041 |
+| **Galenos, *De semine*, CMG V 3,1 (De Lacy 1992)** | I 9,2-10 (çeviri ss. 93 ve 95) ve I 10,13 | cildin gerisi | `cmg.bbaw.de` sayfa görüntüleri (tarama no = basılı sayfa no) | K-070, K-071 |
+| **Soranos, *Gynaecia* 1.39.1** | ilgili pasajın künyesi | Temkin baskısının sayfa numarası doğrulanmadı | Open University OpenLearn üzerinden | K-070 (**kısmen**) |
+| **Dye, "The Qur'ān and its Hypertextuality in Light of Redaction Criticism"** | s. 12 + dn. 51-52 | gerisi bu tur için gerekmedi | almuslih.org PDF | K-071 |
+| **Imbert, "Le Coran dans les graffiti des deux premiers siècles de l'Hégire"** | birinci elden PDF okuması | yok | `temin/` (CRAI 2013 · REMMM 2011 · Arabica 2000) | K-023, `01b`, `01c` |
+| **Dye, "Le corpus coranique : contexte et composition", *Le Coran des historiens* I (2019): 735-826** | bölüm okundu | Kanonlaşma bölümü (XIX) **elde yok** | `temin/` | K-055 |
+| **Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı** | yazının tamamı (fotokopi + çeviri) | yok | answering-islam.org üzerinden | K-076 |
+
+---
+
+## 4 · YALNIZ ÖZET, ÖNİZLEME YA DA FRAGMAN
+
+Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 kuralı).
+
+| Kaynak | Elde olan | Karar |
+|---|---|---|
+| **Goudarzi, *ICMR* 34/2 (2023)** | özet + s. 113-114 | K-033, K-034 |
+| **Decharneux, *Creation and Contemplation*, De Gruyter 2023** | De Gruyter'in resmî 30 sayfalık önizlemesi | K-056, K-058 |
+| **Klar (ed.), *Structural Dividers in the Qur'an*** | 109 sayfalık önizleme; ciltte yalnız böl. 3 ve 6 açık erişim | K-053, K-057 |
+| **Zellentin, *Law Beyond Israel*, OUP 2022** | künye Goudarzi'nin kaynakçasından; **sayfa aralığı doğrulanmadı** | K-051 |
+
+---
+
+## 5 · ERİŞİLEMEDİ (denenen yollar kayıtlı)
+
+| Kaynak | Denenenler | Sonuç | Karar |
+|---|---|---|---|
+| **Goudarzi, *ICMR* 34/2 tam metni** | Taylor & Francis tam metin ve ePDF, Harvard deposu, ResearchGate, Semantic Scholar | Semantic Scholar API: `openAccessPdf: CLOSED`; açık erişim kopya **yok** | K-035 |
+| **Sinai, böl. 10 (s. 365-402)** | ResearchGate | Yalnız "yazardan tam metin iste"; açık bölümler 3 ve 6 ile sınırlı | K-039 |
+| **Stefanidis, "The Qur'an Made Linear", *JQS* (2008)** | Semantic Scholar, OpenAlex, scholar.archive.org | Üçü de 429 (hız sınırı); **etik gereği curl ile dolaşılmadı** | K-057 |
+| **Firestone *EQ* maddesi (ilk tur)** | Brill | Paywall; sonra archive.org'dan okundu (K-018) | K-015 |
+
+> **Erişim etiği kaydı.** Engellenen içerik hiçbir zaman `curl`, `wget` ya da başka bir araçla dolanılmadı. Bir kaynak makineye kapalıysa ya açık erişim kopyası arandı, ya Faik'ten temin istendi, ya da "erişilemedi" olarak işaretlendi. Bu kural K-049'da yazıldı ve K-057'de bir kez daha uygulandı.
+
+---
+
+## 6 · ELDE VAR, HENÜZ OKUNMADI
+
+`temin/` klasörü, Faik'in sağladığı PDF'leri taşır (yayın paketine **girmez**, telifli). K-053 envanteri bunları üç sınıfa ayırdı: işlenmiş arşiv kopyası, yeni okunacak, önizleme/fragman. Okunmamış olanlar burada durur ve okundukça §1-§3'e taşınır.
+
+---
+
+## 7 · BU KAYDIN SINIRLARI
+
+Dürüstlük gereği açıkça yazılıyor:
+
+1. **Kayıt, karar defterinden türetilmiştir.** Erken oturumlarda (K-001 ile K-020 arası) okumalar çoğu zaman sayfa düzeyinde kaydedilmedi. O turlarda okunmuş olup burada görünmeyen kaynaklar olabilir. **Görünmüyorsa, sayılmaz.**
+2. **"Tam okundu" ifadesi, o oturumun beyanıdır.** Bağımsız bir denetçi bunu ancak aynı kaynağa bakarak sınayabilir; bu dosyanın amacı zaten o sınamayı mümkün kılmaktır.
+3. **Klasik külliyatta sayfa numarası verilmez.** Tefsir ve sözlükler madde/ayet düzeyinde adreslenir; hangi dijital nüshanın kullanıldığı yazılıdır, çünkü nüshalar arasında fark olabilir.
+4. **Bu dosya bir okuma listesi değildir.** Okunacaklar `12b` Bölüm B'de ve `12`'nin açık iş listesinde durur.
+
+---
+
+## 8 · SAYIM
+
+| | Sayı |
+|---|---|
+| Tam okunan modern makale/bölüm | **14** |
+| Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
+| Sayfa aralığı beyanlı kısmî okuma | **10** |
+| Yalnız özet/önizleme/fragman | **4** |
+| Erişilemedi (denenen yollarla) | **4** |
+| Kaynakçadaki toplam künye (`12b`) | 491 |
+| Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların 21 tamı + 4 kısmı katsayıya dayanıyor |
+
+**Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
+
+---
+
+*Bu belge `12b` ile birlikte okunur. Derleme mekaniktir: hiçbir okuma iddiası hafızadan eklenmemiştir. Her satır bir karar numarasına bağlıdır ve o karar `12-arsiv-karar-kaydi.md`'den doğrulanabilir.*

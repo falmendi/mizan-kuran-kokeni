@@ -17,6 +17,8 @@ frontmatter-karari: K-063
 
 ## 0 · KULLANIM NOTU
 
+> **Kardeş dosya.** Bu dosya neyin **anıldığını** gösterir. Neyin **okunduğunu** (hangi kaynağın hangi yeri, nasıl erişilerek, hangi kararda) `12d-okuma-kaydi.md` gösterir. Bir künyenin arkasında birinci elden metin olup olmadığını oradan kontrol edin.
+
 **Dosya kısaltmaları** (izlenebilirlik için her kayıtta kullanılır):
 
 | Kod | Dosya |

@@ -1921,6 +1921,28 @@ De Gruyter (Little + Goudarzi *JIQSA* 8): HTML sayfası tanıtım veriyor, tam m
 
 *(Ek, aynı gün — **K-079'un kendi yan etkisi yakalandı ve iki kusur daha çıktı.** Faik: *"Bölümler menüsü açılıyor ama içinde scroll yok, kaydıramıyorum."* Doğru: grup başlıkları menüyü yaklaşık 590 piksele çıkardı ve kısa ekranlarda alt bölümlere ulaşılamaz oldu. Menüye `max-height` (görüntü yüksekliği eksi 76px, `dvh` desteğiyle), `overflow-y:auto` ve `overscroll-behavior:contain` verildi; kaydırma çubuğu portalın kendi jetonlarıyla biçimlendirildi. Ölçüm: 560px yükseklikte menü 484px'e sığıyor ve 104px kayıyor, 390×720 telefonda 644px'e sığıyor ve 144px kayıyor, her ikisinde de son bağlantı erişilebilir. **İkinci kusur:** grup başlıkları önce doğrudan ızgara çocuğuydu, yapışkan yapılınca hepsi aynı noktaya yığılıyordu; her grup kendi `<section>`'ına alındı, artık başlık yalnız kendi bölümü ekrandayken yapışıyor ve bölüm bitince yukarı kayıyor. **Üçüncü kusur, menü işiyle çıktı ve portalın tamamını ilgilendiriyor:** CSS `text-transform:uppercase` dil bilmediği için Türkçe büyük harfleri bozuyordu ("BILIMSEL TEMALAR", "ANLAM KILIDI", "KANIT KÜMELERI"). Kök öğeye `lang` özniteliği yazıldı (dil değişiminde güncelleniyor); artık "BİLİMSEL TEMALAR", "KANIT KÜMELERİ", "DENETİM VE SONUÇ" doğru çıkıyor. Beş ayrı yerde kullanılan büyük harf dönüşümünün hepsi düzeldi. Yeniden doğrulama: 16 sayfa, dört çapa testi, dört ekran ölçüsü, sıfır JS hatası.)*
 
+## K-080 · 2026-08-27 · **OKUMA KAYDI AÇILDI (`12d`): kaynakça neyin anıldığını gösteriyordu, artık neyin okunduğu da gösteriliyor**
+
+**Soru (Faik):** *"Bizim bir kaynakçamız var mı, hangi kitapları hangi sayfaları okuduk?"* Ardından gerekçe: *"Okurun doğrulama yapabilmesi gerek."*
+
+**Tespit.** Kaynakça (`12b`, 491 künye) neyin **anıldığını** gösteriyor; neyin **okunduğunu** göstermiyordu. Okuma olayları 80 karar kaydına ve dosyaların kendi alıntı satırlarına dağılmıştı. Bugün biri *"bu çalışma neyi gerçekten açtı, ben nereye bakayım?"* diye sorsa cevabı defteri tarayarak çıkarmak gerekiyordu. Yayına giden bir arşiv için bu bir eksiktir: doğrulanabilirlik, okurun aynı sayfaya gidebilmesi demektir.
+
+**Yapılan.** `12d-okuma-kaydi.md` açıldı. Sekiz bölüm: (1) tam okunan modern literatür, (2) tefsir, sözlük ve korpus sorguları, (3) sayfa aralığı beyanlı kısmî okumalar, (4) yalnız özet/önizleme/fragman, (5) erişilemedi ve denenen yollar, (6) elde var okunmadı, (7) kaydın sınırları, (8) sayım. Her satır bir **karar numarasına** bağlı, yani her okuma iddiası kendi kaydından denetlenebilir.
+
+**Derleme yöntemi (K-021 disiplini).** Kayıt, karar defterinden ve dosyaların kendi satırlarından **mekanik** olarak çıkarıldı; hafızadan hiçbir künye tamamlanmadı, hiçbir okuma iddiası eklenmedi. Kaydı olmayan okuma dosyaya **yazılmadı** ve bu sınır §7'de açıkça beyan edildi: erken oturumlarda (K-001…K-020) okumalar çoğu zaman sayfa düzeyinde kaydedilmemişti; o turlarda okunmuş olup burada görünmeyenler olabilir, **görünmüyorsa sayılmaz**.
+
+**İlk sayım:** tam okunan 14 modern makale/bölüm · 14 tefsir-sözlük-korpus kaydı (sekiz sözlük tek satırda) · 10 sayfa aralığı beyanlı kısmî okuma · 4 özet/önizleme · 4 erişilemedi.
+
+**Oranın kendisi bir bulgudur ve olduğu gibi yazıldı.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, arşivin kendi beyanıyla tutarlı (`12b`: 205 künye eksik, 115 kalem doğrulanmadı) ama ilk kez **tek tabloda ve okur diliyle** görünüyor. Saklanmadı, çünkü K-042 iki yönlü titizliği çalışmanın kendi aleyhine de işletir.
+
+**İki kayda değer içerik.** (a) **Yarım kalan okumalar açıkça yazıldı:** Bell 1926'nın 238 sayfasından ilk 106'sı (K-030) ve 134-154 arası (K-031) okundu, Lecture VI-VII hâlâ okunmadı; Sinai'nin bir bölümünden yalnız iki sayfa elde; Goudarzi 2023'ten özet + iki sayfa. Hiçbiri okunmuş sayılmıyor ve hiçbiri katsayı taşımıyor (K-015 kuralı). (b) **Erişim etiği kaydı:** engellenen içerik hiçbir zaman `curl`/`wget` ile dolanılmadı; kural K-049'da yazıldı, K-057'de bir kez daha uygulandı (üç uç 429 verdi, dolaşılmadı).
+
+**Bağlantılar:** `12b`nin kullanım notuna kardeş-dosya işareti kondu; `HARITA`, `DURUM`, `README` güncellendi; portalın 12. bölümüne *"Ne okundu, nereye kadar?"* bölümü ve derin katmana özet tablo eklendi (`#/tr/b12/okuma-kaydi`). Doküman sayısı 31 → 32, proje 40 → 41 dosya.
+
+**Sayısal etki: SIFIR.** Hiçbir kalem, katsayı, bant ya da kural değişmedi.
+
+**Karar veren: Faik (talep ve gerekçe) · uygulayan: Claude.** **Durum:** uygulandı.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

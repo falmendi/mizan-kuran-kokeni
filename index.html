@@ -387,7 +387,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 79 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 80 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -1329,11 +1329,37 @@ S.b12 = {
 <p>Bir çalışmanın zayıf noktalarını saymak, onları saklamaktan daha güvenilir bir davranıştır. Bu yüzden doğrulanamayan künyelerin sayısı ve listesi açık duruyor, hem de bir katsayıya <em>değenler</em> ayrıca işaretli.</p>
 <p>Kalan açık künyelerin önemli bir kısmı erişim sorunudur, kanıt sorunu değil: ödünç alınması gereken basılı kitaplar, arayüzü kapalı veritabanları. Her biri için erişim yolu kayıtlı.</p>
 
+<h2 id="ne-okundu">Ne okundu, nereye kadar?</h2>
+<p>Kaynakça bir eseri <em>andığını</em> gösterir. Okurun sorabileceği asıl soru başkadır: bu cümlenin arkasındaki metni gerçekten açtınız mı, hangi sayfayı gördünüz, ben nereye bakayım? Arşiv bunun için ayrı bir defter tutuyor: <span class="mono">12d-okuma-kaydi.md</span>. Her satır bir karar numarasına bağlı, yani her okuma iddiası kendi kaydından denetlenebiliyor.</p>
+<p>Defter, okunmayanı da yazıyor. Bir kitabın hangi dersine kadar okunduğu, bir makalenin hangi sayfalarının elde olduğu, hangi kaynağa hangi yollar denendikten sonra erişilemediği aynı tabloda duruyor. Aşağıdaki derin katmanda özeti var.</p>
+
 <h2 id="yeniden">Yeniden üretilebilirlik</h2>
 <p>Arşivin kendisi açık yayındır: karar defteri, kalem tablosu, bütün betikler ve okur belgesi tek depoda duruyor. Nihai hesabı yeniden üretmek için tek komut yeter:</p>
 <p class="mono" style="background:var(--yuzey2);padding:12px 14px;border-radius:8px">cd betikler &amp;&amp; python3 sentez_hesap.py</p>
 <p>Betik hiçbir dış kütüphaneye ihtiyaç duymuyor.</p>`,
   derin:[
+    {b:"Okuma kaydı: ne okundu, nereye kadar, nasıl erişildi", id:"okuma-kaydi", et:"12d", g:`
+<p>Arşivin kaynakçasında <strong>491 künye</strong> var. Bunların hepsi baştan sona okunmuş değil ve çalışma bunu gizlemiyor: kaynakça 205 künyeyi eksik, 115 kalemi doğrulanmamış olarak işaretliyor. Okuma kaydı bu tabloyu tersinden gösterir, yani neyin arkasında birinci elden bir metin olduğunu.</p>
+
+<h4>Tam okunanlardan bazıları</h4>
+<div class="tablo-sar"><table>
+<thead><tr><th>Kaynak</th><th>Okunan</th><th class="sag">Erişim</th></tr></thead>
+<tbody>
+<tr><td>Sinai, <em>JIQSA</em> 9/1 (2024)</td><td>57-118'in tamamı; iki ek bölüm ayrı ayrı çıkarıldı</td><td class="sag"><span class="cip">açık erişim</span></td></tr>
+<tr><td>Dye, <em>The Qur'anic Mary</em> (2023)</td><td>159-201 ve altı ek</td><td class="sag"><span class="cip">açık erişim</span></td></tr>
+<tr><td>Little, <em>JIQSA</em> 10/1 (2025)</td><td>102-172'nin tamamı</td><td class="sag"><span class="cip">açık erişim</span></td></tr>
+<tr><td>Tesei, <em>JAOS</em> 135/1 (2015)</td><td>19-32; kullanılan yerler 26, 28, 30. dipnot 55</td><td class="sag"><span class="cip">açık erişim</span></td></tr>
+<tr><td>Galenos, <em>De semine</em></td><td>I 9,2-10 ve I 10,13; tenkitli baskının 93 ve 95. sayfaları</td><td class="sag"><span class="cip">tenkitli baskı taraması</span></td></tr>
+<tr><td>Taberî</td><td>18:86, 13:2, 55:19-20, 25:53 tam metinleri</td><td class="sag"><span class="cip">dijital külliyat</span></td></tr>
+<tr><td>Sekiz klasik sözlük</td><td>bir kökün maddesi sekizinde birden</td><td class="sag"><span class="cip">dijital külliyat</span></td></tr>
+</tbody></table></div>
+
+<h4>Yarım kalanlar da yazılı</h4>
+<p>Kayıt, okumanın nerede bittiğini söylemekten kaçınmıyor. Bir örnek: 1926 tarihli bir kitabın 238 sayfasından ilk 106'sı bir turda, 134-154 arası ikinci bir turda okundu, geri kalan iki ders <strong>hâlâ okunmadı</strong> ve öyle yazıldı. Bir makalenin yalnız iki sayfası elde; bir başkasının özeti ve iki sayfası var, gövdesi yok. Bunların hiçbiri okunmuş sayılmıyor ve hiçbiri bir katsayıya ağırlık taşımıyor.</p>
+
+<div class="uyari n"><b>ERİŞİM ETİĞİ</b><div>Kapalı bir kaynak hiçbir zaman teknik yollarla dolanılmadı. Bir metin makineye kapalıysa üç seçenek kaldı: açık erişim kopyası aramak, kitabı temin etmek, ya da "erişilemedi" yazıp denenen yolları kaydetmek. Üç kaynak bugün bu üçüncü sınıfta duruyor ve hangi yolların denendiği tek tek yazılı.</div></div>
+
+<p class="alt">Tam liste, dosyanın kendisinde: <span class="mono">dokumanlar/12d-okuma-kaydi.md</span></p>`},
     {b:"\"Özetten güç nitelendirme\" yasağı nereden çıktı?", et:"iki hata", g:`
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
@@ -1348,7 +1374,7 @@ S.b12 = {
     ["Doğrulanmadı","Henüz aslından okunamamış kaynak. Sayısı yayımlanır."],
     ["Karar defteri","Numaralı karar kaydı. Geçmiş silinmez, üstüne düzeltme yazılır."]
   ],
-  arsiv:"12-arsiv-karar-kaydi · 12b-kaynakca · 12c-bagimsiz-denetim"
+  arsiv:"12-arsiv-karar-kaydi · 12b-kaynakca · 12c-bagimsiz-denetim · 12d-okuma-kaydi"
 };
 
 /* ─────────── HESAPLAYICI ─────────── */
