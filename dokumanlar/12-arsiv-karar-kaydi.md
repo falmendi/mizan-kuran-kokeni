@@ -2345,6 +2345,82 @@ Devamı: modelini *"genellikle önerilenlerden **biraz daha inandırıcı**"* di
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği fragmanla).** **Durum:** uygulandı; katsayı hareketi sıfır.
 
+## K-095 · 2026-08-27 · **BANT KURALI SAYIMI (Faik'in isteği): 24 katsayılı kalem tek tek tarandı. Kural yalnız DÖRDÜNE değiyor — ve tarama arşivin kendi okumasını EKSİK saydığını ortaya çıkardı**
+
+**İstek (Faik):** *"2 sayalım"* — K-086'nın bant kuralı uygulanırsa kaç kalem etkilenir, kararı sayıyla vereyim.
+
+### 1 · Neden iki geçiş gerekti
+
+`12b` B.19'un *"katsayıya doğrudan dayanan açık kalemler"* sayacı tek başına yeterli değil, çünkü **K-081 o sayacın bir kör noktası olduğunu zaten göstermişti**: sayaç yalnız dosyalarda `[DOĞRULANMADI]` diye işaretlenmiş kalemleri sayıyor, işaretlenmemiş ama okunmamış olanları görmüyor. O yüzden sayım iki geçişte yapıldı: (A) kayıtlı doğrulama borcu, (B) 24 kalemin **tek tek** taranması.
+
+### 2 · Geçiş A — sayaç bayat çıktı (BEŞİNCİ VAKA)
+
+B.19 hâlâ **"20 tam + 4 kısmen (K-084)"** diyordu. Oysa K-084'ten sonra dört karar dört kalem kapattı ve **hiçbiri sayaca işlenmedi**: `138` (K-086) · `144` (K-087) · `28`/`126` (K-088) · `51` (K-090). **Güncel: 16 tam + 3 kısmen.**
+
+Sebep K-089'un teşhis ettiğiyle aynı: kapatan kararlar B.20 **temin listesini** güncelledi, B.19 **sayacına** dokunmadı. İki liste aynı olguyu iki yerden sayıyor ve biri diğerinden habersiz. *(Önceki dört bayatlık vakası: K-072 · K-075 · K-084 Ek · K-092.)* **Düzeltildi**, ve K-085'in numara düzeltmesinin metne hiç işlenmediği (`142` ↔ `144`) da aynı turda görüldü ve düzeltildi.
+
+### 3 · Geçiş B — 24 kalemin taraması, üç sınıf
+
+`kalemler.py`'deki 34 kalemin **24'ü sıfırdan farklı** katsayı taşıyor. Her birinin arkasındaki kaynak `12d` ve dosya kayıtlarıyla karşılaştırıldı:
+
+| Sınıf | Sayı | Tanım |
+|---|---|---|
+| **A — kural DOĞRUDAN değiyor** | **4** | Çekirdek dayanağı hiç birinci elden açılmamış |
+| **B — çekirdek birinci elden, yan dayanak açık** | **8** | Yükü taşıyan kaynak okundu; açık borç destekleyici bir ayrıntıda |
+| **C — temiz** | **12** | Dayanağı birinci elden okundu, ya da metin-içi/kendi ölçümümüz |
+
+**A sınıfı — dört kalem:**
+
+| Kalem | L | Bant | Dayanak | Okundu mu |
+|---|---|---|---|---|
+| Tür dönüşümü | −0.10 | [−0.25, +0.05] | Stewart *JQS* 24/1 (2022) · Flowers *JQS* 20/2 (2018) | hayır |
+| Okuryazarlık (Stein) | +0.10 | [−0.05, +0.25] | Stein 2010, Brill (Neuwirth/Sinai/Marx cildi) | hayır |
+| Međedović sözlü kapasite | −0.35 | [−0.60, −0.15] | Foley 2005 · *SCHS* 3-4, 6 | hayır |
+| Patolojik model elendi | +0.10 | [−0.15, +0.35] | Aziz, *Epilepsy & Behavior* 103 (2020) | hayır |
+
+**İki yönlü dağılım (K-042 kaydı):** dördün ikisi manşetin **lehine** çalışıyor (Stein +0.10, Patolojik +0.10), ikisi **aleyhine** (Tür −0.10, Međedović −0.35). Kural uygulanırsa iki taraf da aynı anda gevşiyor. Bu, K-094'ün *"keskinleşme yön tutmuyor"* teşhisinin sayımdaki karşılığıdır.
+
+### 4 · TARAMANIN ASIL BULGUSU: `12d` arşivin kendi okumasını EKSİK sayıyordu
+
+Tarama sırasında `03b-almanca-fransizca-tarama.md`'nin **186. satırı** çıktı:
+
+> *"Tam metin okunan PDF'ler: Zellentin · Tamer (tam cilt) · Prémare Fondations · Sinai BSOAS 2014 · Sinai Key Terms · Sinai JIQSA 2024 · Neuwirth (Nottingham taslağı) · Gilliot ×2 · Gobillot."*
+
+Bunlardan **yalnız biri** (Sinai *JIQSA* 2024) `12d` okuma kaydında vardı. **Sekizi hiç girmemişti.**
+
+**Bunun iki sonucu var, ve ikincisi birincisinden önemli.**
+
+**(a) Sayım düzeldi.** `12d` §1b açıldı; tam okuma sayısı **26 → 34**. Sayfa aralığı beyanlı 26 ile sayfa kaydı olmayan 8 **ayrı** gösteriliyor, çünkü ayrımı gizlemek `12d`'nin varlık sebebini bozar.
+
+**(b) İki kalem A sınıfından çıktı.** İlk taramada *Gilliot informant/targum* (−0.15) ve *Yazılı Arapça kanal belgelenmemiş* (+0.10) A sınıfına yazılmıştı; oysa ikisinin de doğrudan dayanağı (Gilliot'un iki metni · Tamer'in cildi) **birinci elden okunmuş**, yalnız kaydı tutulmamış. **Yani A sınıfı altıdan dörde indi.**
+
+> **KAYIT (K-095).** Bu, K-081'in **tam aynası**. Orada sayaç borcu **eksik** gösteriyordu; burada kayıt yapılan işi **eksik** gösteriyor. İkisinin ortak sebebi aynı: *bir olgu iki yerde tutuluyor ve biri diğerinden beslenmiyor* (K-089). Ve pratik dersi şu: **"kaydı yok" ile "okunmadı" aynı şey değil.** `12d` §7'nin 1. sınırı bunu zaten ilan ediyordu; bugün o sınırın somut bir örneği ölçüldü. **Sınır kalkmadı, bir kez ölçüldü** — aynı sınıftan başka satırlar erken dosyalarda durabilir.
+
+**Kendi hatam olarak kaydediyorum:** taramanın ilk turunda iki kalemi *"ikinci elden"* diye sınıflandırdım ve bunu Faik'e sayı olarak sunmaya hazırlanıyordum. Sınıflandırmayı `12d`'ye bakarak yapmıştım — yani K-089'un yasakladığı şeyi yaptım: **türetilmiş bir yüzeyi kaynak yerine koydum.** Doğrusu, K-089'un dediği gibi, dosyaların ve karar defterinin kendisine bakmaktı; `03b`'ye bakınca çıktı.
+
+### 5 · Kural uygulanırsa ne oluyor (hesap: `bant_senaryo.py`)
+
+Dört kalemin bandına **kendi yarım genişliği** kadar iki yandan ekleme yapıldı.
+
+| | Mevcut | İşarete göre | Kaynağa göre | Ham |
+|---|---|---|---|---|
+| **Nokta tahmin — önce** | −0.795 (%86,2) | −0.760 (**%85,2**) | −0.865 (%88,0) | −1.250 (%94,7) |
+| **Nokta tahmin — sonra** | −0.795 (%86,2) | −0.760 (**%85,2**) | −0.865 (%88,0) | −1.250 (%94,7) |
+| **P(işaret döner) — önce** | %1,83 | %0,59 | %1,40 | %0,52 |
+| **P(işaret döner) — sonra** | **%6,27** | **%2,77** | **%4,06** | **%1,93** |
+
+**Okunuşu tek cümlede:** manşet hiç oynamıyor (**alt sınır %85,2 aynı**), oynayan şey **ne kadar emin olduğumuz**. İşaretin dönme olasılığı mevcut kuralda %1,8'den %6,3'e çıkıyor, ve bir kuralın %95 dilimi sıfırı geçiyor (−0.185 → +0.064).
+
+**Bir çakışma var, Faik bilerek karar versin.** Međedović'in bandı **KAYITLI** (gerekçeli) bantlardan biri ve **K-061 bu üçünü açıkça muaf tuttu** (*"kayıtlı bantlar gerekçesiyle konmuş, dokunulmaz"*). Kural onu da kapsarsa K-061'i delmiş oluruz. **Ama sayısal olarak fark etmiyor:** Međedović hariç tutulup yalnız üç kaleme uygulanırsa P(döner) mevcut kuralda %6,33 — üç kalemle dört kalem arasında anlamlı fark yok. Yani **K-061'in muafiyetine dokunmadan da aynı sonuç alınıyor.**
+
+### 6 · Katsayı hareketi: SIFIR
+
+Hiçbir `L` oynatılmadı. Bant kuralının uygulanıp uygulanmayacağı **hâlâ Faik'te**; bu karar yalnız sayıyı ve maliyeti masaya koyuyor.
+
+**Uygulama:** `12b` B.19 sayacı düzeltildi (16 tam + 3 kısmen) ve `142`/`144` numara hatası giderildi · `12d`'ye §1b eklendi (sekiz okuma), §7 sınır 1 ve §8 sayımı güncellendi · `bant_senaryo.py` betiği yazıldı (yeniden üretilebilir).
+
+**Karar veren/uygulayan: Claude (Faik'in isteğiyle).** **Durum:** sayım tamam; **bant kuralı kararı Faik'te**; iki düzeltme uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2414,7 +2490,9 @@ Devamı: modelini *"genellikle önerilenlerden **biraz daha inandırıcı**"* di
 | İ-26 | Al-Jallad, *JSS* 70/2 (2025): 693-748 · Al-Jallad & Sidky *JNES* 83 (2024) · Goudarzi *Der Islam* 101/1 (2024) · Sinai 2019 (AOS) — K-027'de görüldü, okunmadı | C | yeni |
 | ~~İ-66~~ | ~~Portal tasarım yönü seçimi~~ | F | **kapandı — K-074 (A · Mizan)** |
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
-| İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — K-070 + K-071: kalan **21 tam + 4 kısmen**; güncel açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı |
+| İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
+| **İ-68** | **Bant kuralı (K-086/K-093/K-094) uygulansın mı?** Sayım yapıldı (K-095): dört kalem, manşet oynamıyor, P(işaret döner) %1,8 → %6,3 | **F** | **Faik'te** |
+| **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |

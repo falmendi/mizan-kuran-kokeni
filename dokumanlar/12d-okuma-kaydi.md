@@ -53,6 +53,23 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **van Putten, *Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions*, Brill 2022, 374 s.** | tamamı; kullanılan yerler §5.2 kafiye tablosu, §4.17 ve §5.14 izoglos tabloları | OAPEN açık erişim, CC BY-NC-ND 4.0; **Faik temin etti** | K-083 | Kafiye kanıtı doğrulandı (6 lokus); **arşivin izoglos sayıları (11+9 → 12+13) ve "hepsi Hicaz" nitelemesi düzeltildi**; Ferrâ nüansı eklendi |
 | **van Putten, "Classical and Modern Standard Arabic", in Lucas & Manfredi (eds.), *Arabic and Contact-Induced Change*, 57-82, Language Science Press 2020** | ss. 69 vd. | açık erişim, DOI `10.5281/zenodo.3744505` | K-083 | **K-082'nin "kaynak bulunamadı" hükmünü çürüttü;** arkaik Aramîce argümanı ve örnek listesi arşivdekiyle birebir aynı çıktı |
 
+### 1b · `03b` TARAMASINDA TAM METİN OKUNAN SEKİZ KAYNAK — **K-095'te bu kayda eklendi**
+
+> **Nasıl bulundu.** K-095'in kalem taraması sırasında `03b-almanca-fransizca-tarama.md` satır 186'da şu cümle çıktı: *"Tam metin okunan PDF'ler: Zellentin · Tamer (tam cilt) · Prémare Fondations · Sinai BSOAS 2014 · Sinai Key Terms · Sinai JIQSA 2024 · Neuwirth (Nottingham taslağı) · Gilliot ×2 · Gobillot."* Bunlardan **yalnız Sinai *JIQSA* 2024** yukarıdaki tabloda vardı. Kalan sekizi bu kayda **hiç girmemişti** — §7'nin 1. sınırının (*"erken oturumlarda okumalar sayfa düzeyinde kaydedilmedi"*) somut örneği. Sınır artık soyut bir uyarı değil, adı konmuş bir eksik.
+>
+> **Sayfa düzeyinde kayıt yok.** Bu sekiz okuma K-013 turunda yapıldı ve o turda sayfa aralığı tutulmadı. Aşağıda **kullanılan yerler** verilebiliyor (dosyada alıntılandıkları için), okumanın kapsamı **beyan düzeyinde** kalıyor. Ayrımı gizlemiyoruz: yukarıdaki §1 satırları sayfa aralığı beyanlıdır, bu sekizi değildir.
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Tamer, Georges (ed.), *Die Koranhermeneutik von Günter Lüling*, De Gruyter 2019 (JCIT 9)** | tam cilt (sayfa kaydı yok) | `temin/` | K-013, **K-095** | Lüling resepsiyonu: *"yön doğru, uygulama yanlış"*; **`03/05/11` "Yazılı Arapça kanal belgelenmemiş" (+0.10) kaleminin doğrudan dayanağı** — pre-İslamî Hıristiyan-Arap edebiyatı *"genauso wenig belegt"* |
+| **Zellentin**, in Tamer (ed.), De Gruyter 2019, DOI `10.1515/9783110599176-010` | ss. 176, 184, dn. 20 | aynı cilt | K-013, **K-095** | Lüling'in yönteminin döngüselliği; Almanca Wikipedia uyarısı |
+| **Prémare, *Les fondations de l'islam*, Seuil 2002** | tam metin (kullanılan: ss. 268, 296, 325) | `temin/` | K-013, **K-095** | *Florilèges* önerisinin yazarın kendi ağzından **"hypothèse"** olduğu; içerik paralelliği hakkında argüman değil varsayım |
+| **Sinai, *BSOAS* 77/2 (2014)** | tam metin (sayfa kaydı yok) | `temin/` | K-013, **K-095** | Prémare'ın redaksiyon tarihinin teknik yıkımı |
+| **Sinai, *Key Terms of the Qur'an*, Princeton UP 2023** | `zabūr` · `qaraʾa` · `bayyana`/`ʿarabī` maddeleri | `temin/` | K-013, **K-095** | `qurʾān` = "lectionary" denklemi Süryanice'de tutmuyor; Gilliot'un kilit filolojik ayağını kesen hat |
+| **Gilliot, Claude ×2** — *REMMM* 129: 31-56 · Reynolds (ed.), *The Qur'ān in its Historical Context*, Routledge 2007: 88-108 | iki metin de tam (sayfa kaydı yok) | `temin/` | K-013, **K-095** | **`03/05/11` "Gilliot informant/targum" (−0.15) kaleminin doğrudan dayanağı.** Kalem ikinci elden değil, birinci elden kurulmuş — kayıt eksikti, okuma değil |
+| **Gobillot, Geneviève**, *Pardès* 2011/2, no. 50: 131-154, DOI `10.3917/parde.050.0131` | tam metin (sayfa kaydı yok) | `temin/` | K-013, **K-095** | Kur'an = "guide de lecture" tezi; **puanlanmadı** (resepsiyonu sıfır, K-018) |
+| **Neuwirth**, *Koranforschung* — Nottingham taslağı | taslağın tamamı | `temin/` | K-013, **K-095** | Paralelliklerin "kova 2" okunması; karşı tarafın kendi çerçevesi |
+
 ---
 
 ## 2 · TEFSİR, SÖZLÜK VE KORPUS SORGULARI
@@ -135,6 +152,7 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 Dürüstlük gereği açıkça yazılıyor:
 
 1. **Kayıt, karar defterinden türetilmiştir.** Erken oturumlarda (K-001 ile K-020 arası) okumalar çoğu zaman sayfa düzeyinde kaydedilmedi. O turlarda okunmuş olup burada görünmeyen kaynaklar olabilir. **Görünmüyorsa, sayılmaz.**
+   > **Bu sınırın somut örneği bulundu ve kısmen onarıldı (K-095).** `03b`'nin bir tek satırı sekiz tam metin okumasını taşıyordu ve bu kayda hiç girmemişti; §1b olarak eklendi. **Ama onarım eksiksiz değil:** o sekizin sayfa aralığı yok, çünkü o turda tutulmadı. Yani sınır kalkmadı, **bir kez ölçüldü**. Aynı sınıftan başka satırlar `01b`, `03`, `11e` gibi erken dosyalarda durabilir; bulundukça eklenecek.
 2. **"Tam okundu" ifadesi, o oturumun beyanıdır.** Bağımsız bir denetçi bunu ancak aynı kaynağa bakarak sınayabilir; bu dosyanın amacı zaten o sınamayı mümkün kılmaktır.
 3. **Klasik külliyatta sayfa numarası verilmez.** Tefsir ve sözlükler madde/ayet düzeyinde adreslenir; hangi dijital nüshanın kullanıldığı yazılıdır, çünkü nüshalar arasında fark olabilir.
 4. **Bu dosya bir okuma listesi değildir.** Okunacaklar `12b` Bölüm B'de ve `12`'nin açık iş listesinde durur.
@@ -145,13 +163,14 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **26** *(K-092: Imbert ve Cousteau yanlış tablodaydı, buraya taşındı)* |
+| Tam okunan modern makale/bölüm | **34** — sayfa aralığı beyanlı **26** *(K-092)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
-| Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **20 tamı + 4 kısmı** katsayıya dayanıyor *(K-084 sonrası)* |
+| Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
+| Katsayı taşıyan kalem, dayanağı hiç açılmamış | **4 / 24** *(K-095 taraması; ayrıntı `12` K-095)* |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
 
