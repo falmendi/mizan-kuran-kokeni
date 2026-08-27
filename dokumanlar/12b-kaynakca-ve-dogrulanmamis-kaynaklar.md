@@ -508,7 +508,7 @@ frontmatter-karari: K-063
 - **Shoemaker, Stephen** · `00b`, `01`, `03` · Revizyonist kanat; Dye-Tesei-Shoemaker hipotezi. **[künye eksik]**
 - **Shoemaker, "Christmas in the Qurʾān: The Qurʾānic Account of Jesus' Nativity and Palestinian Local Tradition", *JSAI* 28 (2003): 11–39** · `11e` · Kathisma hipotezinin özgün formülasyonu.
 - **Shoemaker, *Creating the Qur'an: A Historical-Critical Study*, Oakland: University of California Press, 2022** — böl. 4, 6-7; s. 14, 27, 254-255; 269 n.15, 286 n.9 · `01`, `11e`, `12` · Çözünürlük itirazı; arketip ≠ Uthmân; Kathisma aktarımının imkânsızlığı kabulü; Gilliot eleştirisi. *Böl. 4'ün tam metni `[DOĞRULANMADI]` (`01`).*
-- **Sidky, Hythem**, *JIQSA* 5/1 (2020): 133-210 · `01`, `08ÖN` · Filogenetik stemma; dört ata kodeks. **[künye eksik — başlık yok]**
+- **Sidky, Hythem, "On the Regionality of Qurʾānic Codices", *Journal of the International Qurʾānic Studies Association* 5 (2020): 133-210** · `01`, `08ÖN` · **K-087'de birinci elden okundu** (Faik temin etti). Dört ata kodeks *"şüpheye yer bırakmayacak biçimde"* kanıtlanıyor; Suriye nüshası **Ḥimṣ**'e; **neo-Basra** altgrubu; bölgesel varyant bilgisinin kanonlaşma anına ait olmayıp zamanla biriktiği. **İki kendi-sınırı kaydedildi:** şehir-metin ilişkisi *"doğrudan stemmatikten elde edilemez"*, ve çalışma *"altmışı biraz aşkın"* imlâ varyantına dayanıyor (s. 184). **Künye tamamlandı.**
 - **Sidky (2019, yayımlanmamış)** · `04b` · Erken Mekkî surelerin üslupsal ayrıklığı; kararsız. **[künye eksik]**
 - **Silverstein** · `03` · Hâmân etimolojisini "modern apolojetik" diye reddediyor. **[künye eksik]**
 - **Silverstein (2008)** · `11e` · Hâmân'ın Ahameniş Babil'inden Firavun Mısır'ına taşınması. **[künye eksik]**
@@ -897,7 +897,9 @@ frontmatter-karari: K-063
 >
 > **Güncelleme (K-085):** Cellard okundu (`141` kapandı) ve **Hilali'nin önceliği düştü**.
 >
-> **Güncelleme (K-086):** **Dye 2012 okundu, `138` tam kapandı.** Öncelikli sıra üçe indi: **Tesei 2025 · Sidky · Klar cildi**.
+> **Güncelleme (K-086):** **Dye 2012 okundu, `138` tam kapandı.**
+>
+> **Güncelleme (K-087):** **Sidky okundu, `144` kapandı.** Öncelikli sıra **ikiye** indi: **Tesei 2025 · Klar cildi**.
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
 
@@ -908,7 +910,7 @@ frontmatter-karari: K-063
 | # | Eser | Dokunduğu kalem | Erişim |
 |---|---|---|---|
 | **`126`/`28`** | **Tesei, Tommaso, "'And they Ask you about Dhū-l-Qarnayn'. A Minimalist Answer", *Rivista degli Studi Orientali* n.s. XCVIII/4 (2025): 43-50. DOI `10.19272/202503804005`** — gövde metni (elde yalnız öz var) | Zülkarneyn kalemi **−0.15** + `03`'teki D9 satırının silinmesi | `ÜCRETLİ` (Fabrizio Serra / LibraWeb, tek makale). **Arşivin kendi değerlendirmesi: en yüksek getiri/maliyet oranı** |
-| **`144`** | **Sidky, Hythem, "On the Regionality of Quranic Codices", *JIQSA* 5 (2020): 133-210** | `01` B2 ve B3; **+0.20** kaleminin (tek yazılı arketip) iki ayağından biri | `ÜCRETLİ` (Lockwood, makale başına ~30 USD) · `KÜTÜPHANE` |
+| ~~**`144`**~~ | ~~Sidky 2020~~ **KAPANDI (K-087)** — Faik temin etti, birinci elden okundu | — | — |
 | **`140`** | **Hilali, Asma, *The Sanaa Palimpsest*, Oxford UP, 2017** — folyo 22-23 kapsamı | ~~F.6 zayıflık (iii)~~ **ÖNCELİĞİ DÜŞTÜ (K-085):** tezi bağımsız iki kaynak (Déroche, Cellard) reddetti; kalem hüküm için gerekli değil, yalnız kayıt bütünlüğü için açık | `KÜTÜPHANE` · `ÜCRETLİ` |
 | **`51`** | **Klar, Marianna (ed.), *Structural Dividers in the Qurʾan*, Routledge, 2020/2021 — ss. 134 ve 137** *(hangi bölüm ve hangi yazar olduğu belirsiz; elimizdeki önizleme yalnız 1. bölümü taşıyor)* | `03` D6'nın **tek dayanağı**; paralellik kaleminin tavanı | `KÜTÜPHANE` · `ÜCRETLİ` |
 | ~~**`138`**~~ | ~~Dye 2012~~ **KAPANDI (K-086)** — Faik temin etti, birinci elden okundu | — | — |

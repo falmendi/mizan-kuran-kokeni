@@ -2121,6 +2121,38 @@ Dye bunu söyledikten sonra kendi tercihini de gerekçelendiriyor ve ayrımı ne
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; `138` kapandı; katsayı hareketi sıfır; **bant kuralı önerisi Faik'in kararını bekliyor**.
 
+## K-087 · 2026-08-27 · **SIDKY OKUNDU: `144` kapandı ve K-081'in denetimi TAMAMLANDI — artı tarafın üç kalemi artık A derecesini gerçekten hak ediyor. Ama Sidky'nin kendi iki sınırı arşivde yoktu**
+
+**Temin:** Faik, **Sidky, Hythem, "On the Regionality of Qurʾānic Codices", *JIQSA* 5 (2020): 133-210** makalesini yükledi (78 s.). Birinci elden okundu. Künye tamamlandı (arşivde başlıksızdı).
+
+**DOĞRULANANLAR.** `01` B2 ve B3'ün özü birebir çıktı, hatta Sidky arşivin aktardığından **daha güçlü** konuşuyor: *"o dört ata yazmanın var olduğunu, **şüpheye yer bırakmayacak biçimde** diyebilirim ki, kanıtladım."* Ayrıca arşivde olmayan iki bulgu: Suriye nüshasının gönderildiği şehir **Ḥimṣ** (Şam değil), ve filogenetik analizle desteklenen **neo-Basra** adlı yeni bir bölgesel altgrup (yerel bir imlâ reformu). B3 de özetten birebir: *"knowledge of the regional variants does not date back to the time of canonization but was accumulated over time."*
+
+**Not: bu, desenin ilk istisnası.** Beş turdur ikinci elden özet kaynaktan daha kesin konuşuyordu; burada tersi oldu, kaynak özetten daha kesin. Desen mutlak değilmiş, kayda geçsin.
+
+**AMA İKİ KENDİ-SINIRI ARŞİVDE YOKTU (s. 184).**
+
+**(1) Arşivin B2'si iki farklı güçteki bulguyu tek satırda birleştiriyordu.** Sidky ikisini özenle ayırıyor: dört ata kodeksin **varlığı** stemmatikle kanıtlanmış; ama *"şehirler ile metinler arasındaki ilişkinin sonradan bir icat olmadığından nasıl emin olabiliriz? **Bu sorunun cevabı doğrudan stemmatikten elde edilemez.**"* Coğrafî atıf için **dolaylı** delil sunuyor (bölge kārîlerinin kendi bölgelerinin varyant listesine sıkı bağlılığı; rasm literatürünün manuscript'lerin yanı sıra erken kārîlerden beslenmiş olması, tersi değil) ve şöyle bitiriyor: *"bu sorularda daha ileri tarihsel araştırma yine de gerekli."* **Arşiv ise coğrafyayı varlıkla eşit statüde yazmıştı.** Ayrıldı: yeni satır `B2-a`.
+
+**(2) Örneklem sınırı.** *"Bu çalışmadaki katkılar **altmışı biraz aşkın** imlâ varyantının analizine dayanıyor."* Sidky daha geniş bölümler üzerinde yüksek çözünürlüklü stemmatik gerektiğini kendisi söylüyor. Arşivde bu sayı hiç yoktu. Yeni satır `B2-b`.
+
+**K-081'İN DENETİMİ BÖYLECE TAMAMLANDI.** O karar, terazinin artı tarafının (**+0.335**) hiç açılmamış üç A dereceli kaleme dayandığını tespit etmişti. Bugün üçünün de kaynakları birinci elden okundu:
+
+| Kalem | Kaynak | Sonuç |
+|---|---|---|
+| Tek yazılı arketip **+0.20** | van Putten 2019 (K-082) + **Sidky 2020 (K-087)** | **Dayandı.** İki nüans eklendi: van Putten'de iki istisna (Q 16:114 · Q 37:57); Sidky'de coğrafya ayağının stemmatikten çıkmadığı ve altmışlık örneklem |
+| Hicazî lehçe delili **+0.15** | van Putten 2022 (K-083) | **Dayandı.** İzoglos sayıları ve "hepsi Hicaz" nitelemesi düzeltildi |
+| Aramîce katman arkaik **+0.15** | van Putten 2020 (K-083) | **Dayandı.** K-082'nin "kaynak bulunamadı" hükmü çürüdü |
+
+**Üçü de artık A derecesini gerçekten hak ediyor:** hakemli, birinci elden okundu, çekirdekleri sınavdan geçti. **K-081'in asimetri tespiti giderildi.**
+
+**KATSAYI OYNATILMADI.** Çekirdekler dayandı; eklenen nüanslar bant içi kalibrasyonlardır, merkez değerleri kaydırmaz. **Ama K-086'nın bant kuralı açısından önemli bir sonuç var:** bu üç kalem artık *ikinci elden* değil, dolayısıyla **bant genişletme kuralı onlara uygulanmaz**. Kural yalnız hâlâ ikinci elden duran kalemler için geçerli.
+
+> **Bugünün bilançosu, iki yön birden.** K-082 artı tarafın denetimsizliğini buldu (manşet lehine). K-085 ve K-086 doğal taraftaki iki kalemi yumuşattı (manşet aleyhine). K-087 artı tarafın üç kalemini sağlamlaştırdı ama coğrafya ayağını zayıflattı (her iki yöne). **Hiçbir katsayı oynatılmadı ve her bulgu geldiği gibi yazıldı.**
+
+**Temin listesi ikiye indi: Tesei 2025 · Klar cildi.**
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
