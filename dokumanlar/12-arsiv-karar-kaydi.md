@@ -2068,6 +2068,30 @@ Ders: "kaynak bulunamadı" hükmü **bir tarama sonucuydu, bir olgu değil**. K-
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği kitapla).** **Durum:** uygulandı.
 
+## K-085 · 2026-08-27 · **CELLARD OKUNDU: Ṣanʿāʾ 1'in kodeks statüsü kanıtlandı, "okul alıştırması" tezi düştü — ve bu bulgu manşetin TERSİNE çalışıyor. Ayrıca kendi numaralama hatam yakalandı**
+
+**Temin:** Faik, **Cellard, Éléonore, "The Ṣanʿāʾ Palimpsest: Materializing the Codices", *Journal of Near Eastern Studies* 80/1 (2021): 1-30, DOI `10.1086/713473`** makalesini yükledi. Bu makale arşivde **İ-14** ve `12b` kalem `141` olarak **paywall arkasında açık** duruyordu. Birinci elden okundu, **kalem kapandı**.
+
+**Faik'in sorusu: "bu iş görüyor mu?"** Kısa cevap: aradığımız Hilali'nin kitabı değil, ama **arkasındaki analitik soruyu Hilali'den daha iyi kapatıyor.**
+
+**Ne diyor.** Seksen fragman folyonun kodikolojik analizi: parçalar **tam bir kodeks** oluşturuyordu; DAM folyoları **dokuz ardışık forma**ya ait; birincil kodeks muhtemelen ciltlerini yitirip parçalandıktan sonra **forma forma yeniden kullanıldı**. Hükmü: *"Its status as a codex is now described."* Alt metin erken ve **Uthmânî-olmayan**.
+
+**Hilali'nin tezi reddediliyor.** Cellard, Hilali'nin *"ne birinci ne ikinci Kur'ânî katman bir kodeksin parçası olmak üzere tasarlanmıştı"* ve alt metnin *"öğretim ya da imlâ halkasının birden çok oturumundan"* oluştuğu tezini açıkça aktarıyor, ardından **Déroche'un bu tezi çürüten unsurlarını** naklediyor ve kendi kodikolojik analiziyle kodeks yapısını destekliyor.
+
+**Bir de fazladan veri:** yeniden kurulan sure dizisi **sahabe kodeksleriyle** bağlantılı. 5→10, 12→18, 63→62 ve 76→75 dizileri **hem İbn Mesʿûd hem Übey** kodekslerindekiyle aynı; 78→76→75→81→79→64 dizisi Übey'inkiyle neredeyse birebir. Yani "bağımsız kol" öncülü artık yalnız Sadeghi'nin stemmatik argümanına değil, **kodikolojiye de** dayanıyor.
+
+**ETKİ: `03/05/11` F.6'daki dört zayıflıktan (iii) DÜŞTÜ.** O bölüm Ṣanʿāʾ'yı Dye'ın modeline karşı bir yanlışlayıcı olarak koşuyordu ve dört zayıflık yüzünden kapatamıyordu. Zayıflık (iii) Hilali'nin tezine dayanıyordu; artık dayanmıyor.
+
+**KATSAYI OYNATILMADI, ve gerekçesi:** düşen zayıflık dördünün **en zayıfıydı** (azınlık görüş, zaten sert eleştiri almıştı). Yük taşıyan ikisi yerinde: **(i)** C14 parşömeni tarihler, yazıyı değil; **(ii)** Sure 19 folyoları hiç tarihlenmedi. Bir zayıflığın düşmesi tek başına hüküm değiştirmez.
+
+> **YÖN KAYDI (K-042).** Bu bulgu **doğal açıklama tarafındaki** bir kalemi (Dye kalemi) zayıflatıyor, yani çalışmanın manşetinin **tersine** çalışıyor. Aynı gün K-082 tam ters yönde bir bulgu üretmişti (artı tarafın denetimsizliği). İkisi de aynı titizlikle kaydedildi. Bir günde iki yöne birden bulgu çıkması, sürecin yön gütmediğinin en somut kanıtıdır.
+
+**KENDİ HATAM YAKALANDI — numara çakışması.** K-081'de açtığım iki kalemi `141` ve `142` diye numaralamıştım. **O numaralar zaten doluydu:** `141` = Cellard (İ-14), `142` = el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni (İ-15). Faik'in yüklediği bu makale çakışmayı ortaya çıkardı. Düzeltildi: van Putten kalemi **`143`**, Sidky kalemi **`144`** oldu. *(Ders: yeni kalem numarası açmadan önce mevcut tablo taranmalı; K-020'nin "aynı veriyi iki yerde tutma" kuralının numaralandırma hâli.)*
+
+**`140` (Hilali'nin kendi kitabı, folyo 22-23 kapsamı) AÇIK KALIYOR.** Cellard onun yerini tutmaz: Hilali'nin kendi kapsamı hâlâ doğrulanmadı. Ama artık o kalem **hüküm için gerekli değil**, çünkü tezi bağımsız iki kaynak (Déroche, Cellard) reddetmiş durumda. Temin listesinde önceliği **düştü**.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2088,7 +2112,7 @@ Ders: "kaynak bulunamadı" hükmü **bir tarama sonucuydu, bir olgu değil**. K-
 | İ-07 | Q 13:2 / 31:10 (`bi-ghayri ʿamadin tarawnahā`) protokole hiç sokulmadı | C | **esasen kapandı — K-071** (ilk koşum + GEÇİCİ ön-kilit; katsayı etkisi sıfır; kesin ilan 2. koşumda) |
 | ~~İ-08~~ | 11-EK / 11b / 11c + 13 kırmızı takım geçişi | C | **KAPANDI (K-068)** — dördü de geçti; bulgular ve düzeltmeler kayıtta; dış-okur turu opsiyonel |
 | İ-13 | Hilali 2017 *The Sanaa Palimpsest* — folyo 22-23'ü kapsıyor mu | C | erişilemedi |
-| İ-14 | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | paywall |
+| ~~İ-14~~ | Cellard, *JNES* 80/1 (2021) — Ṣanʿāʾ kuruluş rekonstrüksiyonu | C | **KAPANDI (K-085)** — Faik temin etti, birinci elden okundu |
 | İ-15 | el-Maktaba eş-Şarkıyye'deki 40 folyonun alt metni yayınlanmamış | C | literatürde yok |
 | ~~İ-16~~ | **18 künye tutarsızlığının düzeltilmesi** (K-019) | C | **KAPANDI (K-060) — 18/18.** Yük taşıyan üçü K-043'te (Motzki, Schoeler, Crone & Cook); #17'nin beş ismi K-060'ta İ-50 ile kapandı; Déroche hiç kullanılmıyor |
 | ~~İ-49~~ | `er-recʿ` kilidinin yazarlık ifadesi (K-043) | C | **KAPANDI (K-048)** — üç dosyada düzeltildi (Halîl başlattı, el-Leys tamamladı; Schoeler böl. 6); katsayı değişmedi |
