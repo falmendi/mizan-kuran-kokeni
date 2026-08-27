@@ -2318,6 +2318,33 @@ Devamı: modelini *"genellikle önerilenlerden **biraz daha inandırıcı**"* di
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği metinle).** **Durum:** uygulandı; katsayı hareketi sıfır.
 
+## K-094 · 2026-08-27 · **GOUDARZI: gövde yine gelmedi (aynı iki sayfa), AMA o iki sayfa K-033'ün hükmünü fazla sert gösterdi. YEDİNCİ desen örneği — ve desen kendi hakkında bir şey öğretti**
+
+**Temin:** Faik makaleyi yükledi. **Dosya iki sayfa: 113 ve 114.** Yani elimizde zaten olan fragmanın (K-034) daha temiz bir kopyası; **gövde metni (115-133) hâlâ yok.** Okuma borcu kapanmadı.
+
+**Ama iki sayfa boşuna okunmadı — arşivin hükmünü düzeltiyorlar.**
+
+**K-033 ne demişti:** İ-30 testinin tek çıpası olan Bell/Nöldeke okuması *"çürüdü"*; Goudarzi pasajı *"bilgili ve hedefli bir Efkaristiya eleştirisi"* olarak okuyor. Bu hüküm **özete dayanıyordu**.
+
+**Goudarzi'nin kendi s. 114'te yazdığı (birinci elden):**
+
+1. *"Bu pasajın olası intertekstleri, iletmek istediği mesaj ya da Sûretü'l-Mâide'nin diğer kısımlarıyla ilişkisi konusunda **modern akademide bir uzlaşı yoktur**."*
+2. Alanın pasaj hakkındaki üç nitelemesini aktarıyor: **"Kur'an içindeki en tuhaf metinlerden biri"** (Gerock), yorum tarihi **"belirgin biçimde karmakarışık"** (Cuypers, *Banquet*, 417), anlamı **"özellikle çözümsüz"** bir problem (Radscheit, "Table", 189).
+3. **Rakip okumalar canlı:** Efkaristiya'nın tesisi · İsa'nın kalabalığı doyurması · Petrus'un gökten inen çarşaf görümü · çölde İsrailoğullarına inen *man*. Modern-öncesi tefsirlerin çoğu **kalabalığı doyurma** hikâyesine bağlıyor; İbn Kesîr ise Hıristiyanların bu hikâyeyi bilmediğini ve kitaplarında bulunmadığını söylüyor.
+4. Kendi katkısını şöyle tanımlıyor: *"Bu çalışma, mâide pasajının Efkaristiya'nın tesisine atıf yaptığı fikrini destekleyen **yeni argümanlar** sunar"* ve sonucu *"pasajın Efkaristiya'ya atıf yapması **muhtemel** hâle gelir"* biçiminde kuruyor.
+
+**DÜZELTME: aynı hüküm, düzeltilmiş gerekçe.** Bell/Nöldeke okuması **çürümedi**; **tartışmalı** olduğu ortaya çıktı. Fark önemli: çürüyen bir çıpa testi kapatır, tartışmalı bir çıpa testi **taşıyamaz**. Sonuç aynı — İ-30 askıda kalır — ama sebebi değişti ve `12` açık iş listesindeki İ-30 satırı buna göre düzeltildi. **Katsayı etkisi sıfır:** kalem zaten donmuş durumda.
+
+**YEDİNCİ DESEN ÖRNEĞİ — ve bu sefer desen kendi hakkında bir şey öğretti.** Önceki altı örnekte ikinci elden özet, kaynağın söylediğinden daha kesin konuşuyordu. Burada da öyle: Goudarzi *"uzlaşı yok, ben yeni argüman sunuyorum, sonuç muhtemel"* diyor, arşivin özeti *"çürüdü"* diyordu.
+
+> **KURALIN RAFİNE HÂLİ (K-094).** K-086'da kural şöyle yazılmıştı: *ikinci elden özet kaynaktan daha kesin konuşur.* Bugünkü yedi örnek şunu gösteriyor: **keskinleşme yön tutmuyor.** K-033 arşivin **kendi aleyhine** bir bulguydu ve orada da keskinleşti. Yani bu bir **yanlılık** değil, **özetlemenin kendi özelliği**: özet, kaynağın ihtiyat kayıtlarını taşımaz, çünkü ihtiyat kayıtları özetlenemez. Sonuç aynı ama teşhis daha doğru, ve kuralın uygulanması daha kolay: **bant genişletme her yöne uygulanır, "kendi lehimize olan kalemler" diye bir ayrım yapılmaz.**
+
+**Kaynakça kazancı:** pasajın tartışmalılığını belgeleyen üç künye arşive girdi (Gerock, *Versuch*, 54 · Cuypers, *Le Banquet*, 417 · Radscheit, "Table", 189).
+
+**Okuma borcu duruyor:** Goudarzi ss. 115-133. Gövde gelirse Efkaristiya okumasının gerekçesi birinci elden değerlendirilebilir. Ama **artık aciliyeti azaldı**: hükmün yönü değil, gerekçesi düzeltildi ve düzeltme için gereken şey zaten elimizdeydi.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği fragmanla).** **Durum:** uygulandı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2367,7 +2394,7 @@ Devamı: modelini *"genellikle önerilenlerden **biraz daha inandırıcı**"* di
 | İ-25 | Reynolds 2025 | C | **büyük ölçüde kapandı (K-032)** — hakemli değerlendirme (Kaltner, *TS* 87/2) okundu; kitabın kendisi hâlâ okunmadı ama epigrafik ayağının zayıflığı tespit edildi |
 | ~~İ-27~~ | Reynolds vs Al-Jallad & Sidky çatışması | C | **kapandı (K-030)** — **derece A'da kalıyor.** Bell 1926 ve Al-Jallad & Sidky 2026 bir yüzyıl arayla, bağımsız kanıtla aynı yerde; **Reynolds aykırı taraf** |
 | İ-29 | Bell 1926 · **Lecture V okundu (K-031)**; kalan: Lecture VI-VII (fetihte Hıristiyan nüfuslar · erken İslam'da Hıristiyan etkileri), kitap s. 155-227 | C | **kısmen kapandı** |
-| **İ-30** | Ayırt edici test (K-031) | C | **ASKIDA (K-033)** — tek çıpası olan Q 5:112-115 okuması **çürüdü**; Goudarzi 2023 pasajı bilgili ve hedefli bir Efkaristiya eleştirisi olarak okuyor. Test ilkece geçerli, **sistematik bir taban gerekiyor** |
+| **İ-30** | Ayırt edici test (K-031) | C | **ASKIDA (K-033) · gerekçe K-094'te DÜZELTİLDİ** — tek çıpası olan Q 5:112-115 okuması ~~çürüdü~~ **tartışmalı çıktı**. Goudarzi'nin kendi metni (s. 114, birinci elden): *"bu pasaj hakkında modern akademide **uzlaşı yoktur**"*; rakip okumalar canlı (kalabalığı doyurma · Petrus'un görümü · *man*); kendi katkısını *"yeni argümanlar"* ve sonucu *"muhtemel"* diye niteliyor. **Çürüyen bir çıpa testi kapatır, tartışmalı bir çıpa testi taşıyamaz** — sonuç aynı, sebep farklı. Test ilkece geçerli, **sistematik bir taban gerekiyor** |
 | İ-32 | Goudarzi, *ICMR* 34/2 (2023): 115-133 | C | **ERİŞİLEMEDİ (K-035)** — açık erişim kopyası yok (Semantic Scholar: CLOSED), T&F Cloudflare arkasında. Faik'ten temin gerekebilir |
 | **İ-34** | **Goudarzi'nin bloğa dokunan diğer yayınları**, hiçbiri arşivde yok: **Ṣanʿāʾ palimpsesti** (*Yemeni Manuscript Tradition*, Brill: 12-27) → K-018'i ilgilendirir · **"Written Torah and Oral Qurʾan in Pagan Mecca"** (*Non Sola Scriptura*, Routledge 2022: 3-22) → "yazılı kanal" kalemini ilgilendirir · *Der Islam* 101/1 (2024) · *JIQSA* 8 (2023) · *JNES* 82/1 (2023) | C | **öncelikli — *JIQSA* 8 OKUNDU (K-051); NSS böl. 1 Torah: tam metin KAPALI, yalnız 8 s. yazar önizlemesi serbest (K-052) → kütüphane listesi; kalan: Ṣanʿāʾ Brill, *JNES* 82/1, *Der Islam* 101/1** *(K-052'nin "Between Bible and Byzantium" kaydı Goudarzi'ye yanlış atıftı — yazar Zellentin; K-054'te okundu ve listeden düşüldü)* |
 | ~~İ-35~~ | Sure düzeyinde retorik yapı gerçek mi? | C | **KAPANDI (K-038)** — Klar'ın kendi sonuç bölümünden: her yapı iddiası, **eşit ölçüde geçerli olabilecek alternatifler arasında savunulması gereken bir tercihtir**; gelişigüzel değil ama belirleyici de değil |

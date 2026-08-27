@@ -913,7 +913,7 @@ frontmatter-karari: K-063
 >
 > | Eser | Neden önemli | Erişim |
 > |---|---|---|
-> | **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** — gövde metni (elde s. 113-114 + özet) | Kalem **donmuş durumda**, hiçbir yöne ağırlık taşımıyor (K-015/K-033). Gövde gelirse değerlendirilebilir | `ÜCRETLİ` · açık erişim kopya **yok** (K-035'te dört kanal denendi) |
+> | **Goudarzi, "The Eucharist in the Qurʾan", *ICMR* 34/2 (2023): 113-133** — gövde metni | **Aciliyeti azaldı (K-094):** Faik'in yüklediği dosya yine yalnız ss. 113-114'tü, ama o iki sayfa K-033'ün gerekçesini düzeltmeye yetti. Gövde, Efkaristiya okumasının gerekçesini birinci elden değerlendirmek için hâlâ gerekli | `ÜCRETLİ` · açık erişim kopya **yok** (K-035'te dört kanal denendi) |
 > | **Sinai, "Processes of Literary Growth and Editorial Expansion", ss. 71-119** | "Ekleme ölçütleri" (K-040 Bulgu 8); elde yalnız ss. 69-70 var | `KÜTÜPHANE` · yazar deposu |
 
 **Ne işe yarar.** Yukarıdaki B.19 sayımı *hangi kalemlerin açık olduğunu* söyler. Bu bölüm *ne temin edilmesi gerektiğini* söyler: eser adı, hangi kaleme dokunduğu, erişim yolu ve maliyet sınıfı. Sıra, **katsayı etkisi ile erişim kolaylığının çarpımına** göredir.
