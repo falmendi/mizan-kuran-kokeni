@@ -3526,6 +3526,43 @@ Değerler rastgele seçilmedi; **kaydıracın üç davranış bölgesini birden 
 
 **Kayda geçen asıl şey:** *bir arayüz etiketi de bir iddiadır.* "Uydurmadır" yazan bir pil, arşivin 34 kalemle vardığı sonucun tersini tek kelimeyle söylerdi.
 
+---
+
+## K-112 · 2026-08-28 · **PİLLER TEK SATIRA SIĞDI — ve çözüm etiketleri kısaltmak değil, düzeni değiştirmek oldu**
+
+**İstek (Faik):** *"peki bunların tek satıra sığmasını nasıl sağlarsın?"*
+
+### 1 · Önce ölçüldü
+
+Beş pilin doğal genişlik toplamı **1017 px**, kabın genişliği ise **950 px** (geniş ekranda) ve **778 px** (orta ekranda). Sığmıyordu, ve göz kararı küçültmek yerine sekiz farklı ekran genişliğinde ölçüm alındı.
+
+**Kolay çözüm reddedildi:** bütün etiketleri kısaltmak yeterli olurdu ama etiketler K-111'de gerekçeli seçilmişti (uçlardaki *"kesinlikle"* simetriyi taşıyor). **Yalnız bir çift kısaltıldı:** *"büyük ihtimalle"* → *"daha çok"*, iki pilde. Uçlar aynen kaldı.
+
+### 2 · Asıl çözüm düzendedir
+
+| Karar | Ne yapıyor |
+|---|---|
+| `flex: 1 1 auto` + `flex-wrap: nowrap` | Piller **doğal genişlikleriyle orantılı** esniyor: uzun etiket geniş, kısa etiket dar kalıyor. Eşit sütunlara bölmek *"kararsızım"*a gereksiz genişlik verirdi. |
+| `min-width: min-content` | Hiçbir pil **kendi en uzun kelimesinden** dar olamıyor. Bu olmadan flex, kısa etiketli pilleri orantısız eziyordu. |
+| `word-break: keep-all` | Kelime ortadan bölünmüyor. İlk denemede *"kararsızım"* → **"kararsız / ım"** diye ikiye ayrılmıştı; ekran görüntüsünde yakalandı. |
+| `max-width: 760px` → yatay kaydırma | Dar ekranda alt satıra sarmak yerine kaydırma. Sarmak **ölçek okumasını bozar**: piller soldan sağa bir eksen, ikinci satıra düşen pil o ekseni kırar. |
+
+### 3 · Ölçülen sonuç
+
+| Görünüm genişliği | Kap | Satır | Pil yüksekliği | Kırpılma |
+|---|---|---|---|---|
+| 1460 · 1080 | 950 | **1** | 38 px (tek satır etiket) | 0 |
+| 900 · 800 | 798 · 698 | **1** | 50 px (etiket iki satır) | 0 |
+| 760 · 700 · 390 | — | **1** | 38 px (kaydırmalı) | 0 |
+
+**Hiçbir genişlikte sarma, taşma ya da kırpılma yok.**
+
+### 4 · Süreç notu
+
+Üç ara hâl **ekran görüntüsüne bakılarak** elendi: (a) `nowrap + overflow:hidden` etiketleri kelime ortasından **kesiyordu**, (b) `overflow-wrap:anywhere` *"kararsızım"*ı bölüyordu, (c) `min-width:0` kısa pilleri 2 px taşırıyordu. **Üçü de ölçümde değil, resme bakınca görüldü** — K-108 §7e'nin dersinin aynısı: tarama bir şeyi, bakmak başka şeyi buluyor.
+
+**Katsayı hareketi: SIFIR.** Yalnız yerleşim.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

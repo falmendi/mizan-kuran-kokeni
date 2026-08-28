@@ -355,16 +355,28 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 .sonuc small{display:block;font-size:11.5px;color:var(--sonuk);margin-top:4px;line-height:1.4}
 
 /* ── hazır önsel pilleri (K-111) ── */
-.piller{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
-.piller button{font:inherit;font-family:var(--f-mono);font-size:12px;line-height:1.25;
+/* Tek satır: piller doğal genişlikleriyle ORANTILI esner (flex:1 1 auto),
+   böylece uzun etiket geniş, kısa etiket dar kalır ve satır asla taşmaz.
+   640px altında sarmak yerine yatay kaydırma: ölçek okuması bozulmasın. */
+.piller{display:flex;gap:8px;flex-wrap:nowrap;margin:0 0 12px}
+.piller button{flex:1 1 auto;min-width:min-content;
+  font:inherit;font-family:var(--f-mono);font-size:12px;line-height:1.25;
   background:var(--yuzey2);border:1px solid var(--cizgi);color:var(--sonuk);
-  padding:9px 14px;min-height:38px;border-radius:99px;cursor:pointer;
-  display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,background .15s}
+  padding:9px 12px;min-height:38px;border-radius:99px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  text-align:center;text-wrap:balance;transition:border-color .15s,background .15s}
+.piller button b{flex:none}
+.piller button span{overflow-wrap:normal;word-break:keep-all;hyphens:none}
 .piller button:hover{border-color:var(--cizgi-koyu);color:var(--murekkep)}
 .piller button b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--murekkep)}
 .piller button[aria-pressed="true"]{background:var(--chrome);border-color:var(--chrome);color:var(--zemin)}
 .piller button[aria-pressed="true"] b{color:var(--zemin)}
 .pil-not{font-size:12.5px;line-height:1.55;color:var(--sonuk);margin:0 0 20px;max-width:var(--olcu)}
+@media (max-width:760px){
+  .piller{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;
+    scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .piller button{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}
+}
 
 /* eşik şeridi: kuralların ayrıştığı bölge, kaydıracın kendi ölçeğinde */
 .ray-serit{position:relative;height:9px;margin:7px 0 3px}
@@ -447,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 111 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 112 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -477,9 +489,9 @@ D.tr = {
      okurun KENDI kanaatini adlandirir; "uydurma" bilerek kullanilmadi (K-111). */
   piller: [
     {d: 5,  et:"kesinlikle insan eseri"},
-    {d:25,  et:"büyük ihtimalle insan eseri"},
+    {d:25,  et:"daha çok insan eseri"},
     {d:50,  et:"kararsızım"},
-    {d:90,  et:"büyük ihtimalle vahiy"},
+    {d:90,  et:"daha çok vahiy"},
     {d:98,  et:"kesinlikle vahiy"}
   ],
   esik: {alt:85.6, ust:95.2},
@@ -1454,10 +1466,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"111 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"112 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 111 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 112 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1664,7 +1676,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-111). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-112). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],
@@ -1819,7 +1831,7 @@ function hesapKur(){
   if (kap){
     kap.innerHTML = PIL.map(function(x){
       return '<button type="button" data-d="' + x.d + '">' +
-             '<b>%' + x.d + '</b>' + x.et + '</button>';
+             '<b>%' + x.d + '</b><span>' + x.et + '</span></button>';
     }).join("");
     kap.addEventListener("click", function(e){
       var b = e.target.closest ? e.target.closest("button[data-d]") : null;
