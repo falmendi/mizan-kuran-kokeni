@@ -4434,48 +4434,39 @@ Denetim betiği **saf python, bağımlılıksız** (K-025 yeniden üretilebilirl
 
 ---
 
-## K-127 · 2026-08-28 · **KUTULARIN İÇİ YAZILDI — VE K-126'NIN YAPTIĞI ŞEY YANLIŞ İŞTİ**
+## K-127 · 2026-08-28 · **KUTULARIN İÇİ YAZILDI — VE ARADA SAYFA ŞİŞİRİLİP GERİ ALINDI**
 
-**İtiraz (Faik):** *"sen tam olarak ne yaptın böyle??? … işarete göre ayrık nedir yani nelere bakılmıştır işarete göre ayrık!!! iki parmak ayrık! masalar birbirinden ayrık… kocaman bir hesaplama konteynarı yaptın içine yeni kutucuklar ekleyerek… benim istediğim bu seçime göre oranı değişen kutular ile okura bilgi vermekti."*
+**İtiraz 1 (Faik):** *"işarete göre ayrık nedir yani nelere bakılmıştır!!! iki parmak ayrık! masalar birbirinden ayrık… kocaman bir hesaplama konteynarı yaptın içine yeni kutucuklar ekleyerek… benim istediğim bu seçime göre oranı değişen kutular ile okura bilgi vermekti."*
 
-### 1 · İtiraz haklıydı ve teşhis şudur
+**İtiraz 2 (aynı gün, düzeltmeden sonra):** *"bu sayfa ne hale geldi böyle… çok büyüdü çok uzadı kutular kaydı… senden basit bir şey istedim ne hale getirdin."*
 
-K-126 hesaplayıcıya **üç yeni kutu** ekledi ve dört sonuç kartının **içine hiç dokunmadı**. Kart hâlâ yalnız iki şey gösteriyordu: bir yüzde ve bir teknik ad (`İşarete göre ayrık`). O ad arşivin iç anahtarıdır (K-020); okur için **boş bir etiket** — *"ayrık"* kelimesi tek başına hiçbir şey söylemiyor.
+### 1 · Teşhis: iki ayrı hata, ikisi de aynı kökten
 
-**Hatanın sınıfı:** sorun *"sayfada bilgi yok"* değildi, **"bilginin okurun baktığı yerde olmaması"**ydı. K-126 bilgiyi kartların **etrafına** koydu; istenen kartların **içiydi**. Çevreye katman eklemek, merkezdeki boşluğu kapatmaz — üstelik sayfayı da şişirir, ve Faik ikisini birden söyledi.
+**(a) K-126 bilgiyi yanlış yere koydu.** Hesaplayıcıya üç yeni kutu eklendi ve dört sonuç kartının **içine hiç dokunulmadı**; kart hâlâ yalnız bir yüzde ve bir teknik ad gösteriyordu (`İşarete göre ayrık`). O ad arşivin iç anahtarıdır (K-020), okur için **boş bir etiket**. Sorun *"sayfada bilgi yok"* değil, **"bilginin okurun baktığı yerde olmaması"**ydı.
 
-**Kayda geçen:** *bir arayüz kusuru için "eksik bilgi" teşhisi konduğunda, bilginin nereye konduğu da teşhisin parçasıdır.* K-111 bunun kardeşini söylüyordu (*"bir arayüz etiketi de bir iddiadır"*); buradaki tamamlayıcısı: **bir arayüz etiketi, açıklanmadığı sürece iddia bile olamaz.**
+**(b) İlk düzeltme fazlasını yaptı.** Kartların içi yazıldı, ama yanına güç kutusu, kayma kutusu, yüzde/oran tuzağı bölümü ve üretilen bir örnek tablosu daha eklendi. Sayfa 304 KB'den **317 KB**'ye çıktı, hesaplayıcı kutusu iki katına yaklaştı, ve `auto-fit` dört kartı **3+1** dizip bir hücreyi boş bıraktı. İstenen *"kutular okura bilgi versin"*di; yapılan *"sayfaya dört yeni bölüm"* oldu.
 
-### 2 · Yapılan
+**Ortak kök:** *bir eksiği kapatmak için yanına bir şey eklemek, eksiğin kendisini kapatmaz — ve eklenen her şey ayrıca bir maliyettir.* K-111 bunun kardeşini söylüyordu (*"bir arayüz etiketi de bir iddiadır"*); buradaki tamamlayıcı: **bir arayüz eklentisi de bir maliyettir, ve eksiği kapatmıyorsa yalnız maliyettir.**
 
-**(a) Kartların içi.** Her kart artık dört parça taşıyor: kanonik ad · **ne yaptığı** · **neye karşı koruduğu** · ve kaydıraçla değişen **"senin için ne demek"** satırı. Tanımlar uydurulmadı, `kural_karsilastirma.py` ve `bayes_protokol.grup_L`'den okundu:
+### 2 · Yapılan: geri alma + yalnız istenen
 
-| kural | ne yapıyor | neye karşı |
-|---|---|---|
-| İşarete göre ayrık | Lehteki ve aleyhteki kalemleri ayrı ayrı indirir, sonra toplar | En ihtiyatlısı; **alt sınır** bundan çıkıyor |
-| Mevcut (baskın + 0.3·Σ) | Kümede en ağır kalem tam, diğerleri %30 | Aynı olgunun küme içinde birkaç kez sayılmasına |
-| Kaynağa göre gruplu | Aynı kaynaktan gelenleri tek kalem sayar | Tek araştırmacının işinin birkaç bağımsız kanıt gibi görünmesine |
-| Ham toplam | Hiç indirim yok, 34 kalem bağımsız | En cömerti; kanıtın **üst sınırı** |
+Portal, hesaplayıcıya hiç dokunulmamış hâline (`7f23411`) döndürüldü ve üzerine **yalnız** şunlar eklendi:
 
-Dinamik satır: `{taraf} tarafındasın · dönüm noktası %{bb} · sen {üstündesin\|altındasın}` (+ fark 3 puandan azsa *"dönüm noktasına çok yakınsın"*). İlk yazımı iki kat uzundu, kendi eleştirimle kısaltıldı.
+- **Her kart üç parça taşıyor:** kanonik ad · **ne yaptığı** (tek cümle, düz Türkçe) · kaydıraçla değişen **"senin için"** satırı (`{taraf} tarafındasın · dönüm noktası %{bb}`). Tanımlar uydurulmadı, `kural_karsilastirma.py` ve `bayes_protokol.grup_L`den okundu.
+- **Izgara `auto-fit` yerine sabit iki sütun** — dört kural iki satırda, boş hücre yok; 560 px altında tek sütun.
+- **Büyük yüzde kuralı `.sonuc > b:first-child`e daraltıldı.** Önce `.sonuc b` idi ve kart metnindeki her `<b>`'yi de yakalıyordu; *"alt sınır"*, *"üstündesin"* 23 px monospace görünüyordu. Metin doğru, sayı doğru, JS hatası yok — **ekran görüntüsü olmasa fark edilmezdi** (K-109'un dersi).
 
-**(b) Çevre küçültüldü.** K-126'nın eklediği kayma kutusu uzun paragraftan tek cümleye, güç kutusu iki paragraftan bire indi. Kartlar anlatmaya başlayınca çevrenin anlatması gereksizleşti.
+**Geri alınanlar:** güç kutusu · kayma kutusu · yüzde/oran bölümü ve tablosu · üretilen örnek bloğu ve onun için `kaynak_uret.py`ye eklenen `hesap_ornek()` ile `portal_enjekte.py`ye eklenen işaretli-blok mekanizması. **Ölü kod bırakılmadı**, iki betik de eski hâline döndürüldü; üretilen blok sayısı 9 → 8, denetim turu 12 temiz.
 
-**(c) Örnekler tek blokta (Faik'in seçimi).** Kartlar kısa kaldı; dört kuralın somut örneği kartların altında **"Dört kural, aynı küme üzerinde"** başlığında toplandı. **9. küme üç kuralı birden gösteriyor** — aynı altı kalem: ham **−0,700**, kaynağa göre **−0,490**, mevcut **−0,420**. İşarete göre ayrık kuralının farkı bu kümede görünmüyor (artı tarafta ağırlık taşıyan kalem yok), o yüzden ikinci örnek iki yönün birden bulunduğu `03/05/11`den: aleyhteki 6 kalem **−0,465**, lehteki 3 kalem **+0,225**, toplam **−0,240** (mevcut kuralda −0,345).
+**Sonuç: 306 KB** (temiz hâl 304 KB) — yani eklenen şey yalnız kartların içi.
 
-**⚠ İlk seçtiğim örnek çöptü ve bunu hesap gösterdi:** "kaynağa göre gruplu" için Dye/Sinaî çiftini (−0,15 / +0,15, aynı kaynak grubu) kullanacaktım; hesaplanınca **gruplu da ayrı ayrı da 0,000** çıktı, yani kuralın ne yaptığını hiç göstermiyordu. *Bir örneğin öğretici olduğu, hesaplanmadan bilinmez.*
+### 3 · Korunanlar
 
-**(d) Blok ÜRETİLİYOR, elle yazılmıyor.** Örnek tablosu `kalemler.py` + `bayes_protokol`ten her üretimde yeniden hesaplanıyor. Elle yazılsaydı bir katsayı hareketi (K-100'ün Stein hareketi gibi) örneği sessizce bayatlatır ve okur **kanonik tabloyla çelişen bir örnek** görürdü — K-108 sınıfı. Bunun için `kaynak_uret.py`ye `hesap_ornek()` eklendi ve `portal_enjekte.py`ye **işaretli blok** mekanizması (`<!-- URETILEN: ad -->`): bölüm blokları `S.b<n>` içinde arandığı için `S.hesap` gibi sayfalar o yoldan enjekte edilemiyordu. **Denetim turu 12 artık 9 blok denetliyor**, yenisi dahil.
-
-### 3 · Ve iki kez daha "ölçüm göremedi, bakmak gördü"
-
-**(i)** Kart metnindeki `<b>` etiketleri **23 px monospace** görünüyordu: `.sonuc b` kuralı kartın büyük yüzdesi için yazılmıştı ve kart içindeki her `<b>`'yi yakalıyordu. Metin doğru, sayı doğru, JS hatası yok — **ekran görüntüsü olmasa fark edilmezdi.** `.sonuc > b:first-child` yapıldı. K-109'un dersinin bir tekrarı daha.
-
-**(ii)** Üretilen blokta kalem adları **kanonik ASCII anahtar** olarak çıktı (`Embriyoloji donemde mevcut`), çünkü `KALEM_ADI` yanlış modülden import edilmeye çalışıldı. Bu **K-120'nin düzelttiği hatanın aynısı** — okur yüzeyinde iç anahtar. Düzeltildi, kaynak sütunu için de `KAYNAK_ADI` eklendi.
+K-126'nın **gerçek kusur** düzeltmesi kaldı: `.uyari` kutusu 560 px altında dikey diziliyor. O bir tercih değil hataydı — `b06` 424>390, `b07` 416>390 taşıyordu ve **K-074'ün *"360-1400 px arası yatay taşma yok"* beyanı K-108'den beri geçersizdi.** 17 sayfa × 4 genişlik yeniden doğrulandı: taşma yok, JS hatası yok.
 
 ### 4 · Etki
 
-**Katsayı hareketi: SIFIR.** Değişen: hesaplayıcının dört kutusu artık okura **ne olduklarını** söylüyor, örnekleri kanonik tablodan üretiliyor, ve K-126'nın şişirdiği çevre geri alındı. **17 sayfa × 4 genişlik doğrulandı**, taşma ve JS hatası yok.
+**Katsayı hareketi: SIFIR.** Değişen: dört kutu artık okura ne olduklarını söylüyor, ve sayfa bunu **büyümeden** yapıyor. Kayda geçen: *"basit bir şey istedim" itirazı bir üslup şikâyeti değil, bir kapsam ölçüsüdür* — ve bu turda o ölçü iki kez kaçırıldı, ikisini de Faik yakaladı, betik değil.
 
 ---
 

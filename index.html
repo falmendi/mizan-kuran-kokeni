@@ -347,56 +347,21 @@ td.sag.mono{white-space:nowrap}
 input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 .h-isaret{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);
   font-size:10.5px;color:var(--sonuk);margin-top:4px;flex-wrap:wrap}
-.sonuclar{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:1px;
+/* K-127: auto-fit 4 karti 3+1 diziyor ve bir hucreyi bos birakiyordu.
+   Sabit 2 sutun: dort kural iki satirda, bos hucre yok. */
+.sonuclar{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
   background:var(--cizgi);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden;margin-top:24px}
 .sonuc{background:var(--yuzey);padding:15px 16px}
-/* K-127: SADECE kartin buyuk yuzdesi. Once ".sonuc b" idi ve kart metnindeki
-   her <b>'yi de yakaliyordu ("alt sinir", "ustundesin" 23 px monospace
-   goruntlenip kutuyu dagitiyordu). Olcum bunu goremedi — ekran goruntusu
-   gordu; K-109'un dersinin tekrari. */
+.sonuc small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--murekkep);
+  margin-top:5px;line-height:1.4}
+.sonuc .s-ne{display:block;font-size:12.5px;line-height:1.5;color:var(--sonuk);margin-top:8px}
+.sonuc .s-sen{display:block;font-size:12px;line-height:1.5;color:var(--sonuk);
+  margin-top:9px;padding-top:8px;border-top:1px solid var(--cizgi)}
+.sonuc .s-sen i{font-style:normal;font-weight:500}
+/* buyuk yuzde YALNIZ ilk <b>; yoksa kart metnindeki her <b> 23px monospace olur */
 .sonuc > b:first-child{display:block;font-family:var(--f-mono);font-size:23px;font-weight:500;
   font-variant-numeric:tabular-nums;line-height:1.15}
-.sonuc .s-ne b,.sonuc .s-niye b,.sonuc .s-sen b{font-family:inherit;font-size:inherit;
-  font-weight:500;display:inline;color:var(--murekkep);line-height:inherit}
-.sonuc small{display:block;font-size:11.5px;color:var(--sonuk);margin-top:4px;line-height:1.4}
-/* K-127: kart icerigi — teknik ad tek basina okura hicbir sey soylemiyordu */
-.sonuc .s-ad{font-family:var(--f-mono);color:var(--murekkep);font-size:11px;
-  letter-spacing:.02em;margin-top:6px}
-.sonuc .s-ne{display:block;font-size:12.5px;line-height:1.5;color:var(--murekkep);margin-top:9px}
-.sonuc .s-niye{display:block;font-size:12px;line-height:1.5;color:var(--sonuk);margin-top:5px}
-.sonuc .s-sen{display:block;font-size:12px;line-height:1.5;color:var(--sonuk);
-  margin-top:11px;padding-top:9px;border-top:2px solid var(--cizgi)}
-.sonuc .s-sen i{font-style:normal;font-weight:500}
-.sonuc{background:var(--yuzey);padding:15px 16px;display:flex;flex-direction:column}
-
-/* ── kanıt gücü kutusu + kayma satırı (K-126) ── */
-/* Güç kutusu kaydıracın ÜSTÜNDE ve SABİT: kanıtın gücü önsele bağlı değil.
-   Kaydıraçla oynayan her şey altında; bu ayrım kasıtlı. */
-.guc-kutu{border:1px solid var(--cizgi);border-left:3px solid var(--dogal);
-  border-radius:8px;background:var(--yuzey2);padding:14px 16px;margin:0 0 22px}
-.guc-kutu .guc-bas{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--sonuk);margin:0 0 6px}
-.guc-kutu p{font-size:13.5px;line-height:1.6;margin:0;max-width:var(--olcu)}
-.guc-kutu .guc-sayi{font-family:var(--f-mono);font-weight:500;color:var(--murekkep)}
-.guc-kutu .guc-sinir{display:block;margin-top:8px;font-size:12.5px;color:var(--sonuk)}
-.kayma{margin-top:24px;padding:14px 16px;border:1px dashed var(--cizgi);border-radius:8px}
-.kayma .kayma-yol{font-family:var(--f-mono);font-size:15px;font-variant-numeric:tabular-nums;
-  color:var(--murekkep);margin:0 0 8px}
-.kayma .kayma-yol i{font-style:normal;color:var(--sonuk);padding:0 6px}
-.kayma p{font-size:13px;line-height:1.6;color:var(--sonuk);margin:0;max-width:var(--olcu)}
-.kayma b{color:var(--murekkep);font-weight:500}
-/* K-126: tablo dar ekranda SAYFAYI degil KENDI kabini kaydirir. Ilk hali
-   390 px'te govdeyi 506 px'e tasiriyordu — K-112'nin dersi (genis icerik
-   kendi kabinda kayar) tabloya uygulanmamisti. Sarmak degil kaydirmak,
-   cunku satirlar bir karsilastirma ekseni; sarinca eksen kirilir. */
-.tablo-kaydir{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0 4px}
-.puan-tablo{width:100%;min-width:340px;border-collapse:collapse;margin:0;font-family:var(--f-mono);
-  font-size:12.5px;font-variant-numeric:tabular-nums}
-.puan-tablo th{text-align:left;font-weight:400;color:var(--sonuk);font-size:11px;
-  letter-spacing:.05em;text-transform:uppercase;padding:0 10px 6px 0;border-bottom:1px solid var(--cizgi)}
-.puan-tablo td{padding:6px 10px 6px 0;border-bottom:1px solid var(--cizgi)}
-.puan-tablo td:last-child{color:var(--murekkep)}
-.puan-tablo tr:last-child td{border-bottom:none}
+@media (max-width:560px){ .sonuclar{grid-template-columns:1fr} }
 
 /* ── hazır önsel pilleri (K-111) ── */
 /* Tek satır: piller doğal genişlikleriyle ORANTILI esner (flex:1 1 auto),
@@ -445,14 +410,9 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 .uyari b{color:var(--askin);font-family:var(--f-mono);font-size:10.5px;letter-spacing:.07em;flex:none;padding-top:4px}
 .uyari.n{background:var(--yuzey2);border-color:var(--cizgi)}
 .uyari.n b{color:var(--sonuk)}
-/* K-126: dar ekranda uyari kutusu YATAY degil DIKEY dizilir.
-   Kusur K-074'ten degil K-108'den geliyor: o tur b06'ya
-   "BU KALEMI SONRADAN KENDIMIZ ZAYIFLATTIK" etiketini ekledi; etiket
-   flex:none oldugu icin 390 px'te ~300 px yiyor ve metni ekran disina
-   itiyordu (b06 424>390, b07 416>390). K-074 "360-1400 px arasi yatay
-   tasma yok" demisti ve o beyan o gunden beri gecersizdi — kimse yeniden
-   bakmadi. min-width:0 ayrica flex ogesinin min-content altina inebilmesi
-   icin (varsayilan min-width:auto kucultmeyi engelliyor). */
+/* K-126: dar ekranda uyari kutusu dikey dizilir. K-108'in ekledigi uzun
+   etiket 390 px'te metni ekran disina itiyordu (b06 424>390, b07 416>390);
+   K-074'un "yatay tasma yok" beyani o gunden beri gecersizdi. */
 .uyari > *{min-width:0}
 @media (max-width:560px){
   .uyari{flex-direction:column;gap:6px}
@@ -553,21 +513,16 @@ D.tr = {
   ],
   esik: {alt:85.6, ust:95.2},
   kurallar: [
-    /* ne  = kural ne yapiyor (duz Turkce, teknik ad degil)
-       niye = neye karsi koruyor / okur icin anlami
-       Tanimlar betikten alindi: kural_karsilastirma.py + bayes_protokol.grup_L */
+    /* ne = kural ne yapiyor (duz Turkce). Tanimlar kural_karsilastirma.py
+       ve bayes_protokol.grup_L'den okundu, uydurulmadi. */
     {ad:"İşarete göre ayrık", L:-0.775, bb:85.6,
-     ne:"Lehteki ve aleyhteki kalemleri ayrı ayrı indirir, sonra toplar.",
-     niye:"En ihtiyatlısı. Bu çalışmanın açıkladığı <b>alt sınır</b> bu kuraldan çıkıyor."},
+     ne:"Lehteki ve aleyhteki kalemleri ayrı ayrı indirip toplar; en ihtiyatlısı."},
     {ad:"Mevcut (baskın + 0.3·Σ)", L:-0.810, bb:86.6,
-     ne:"Her kümede en ağır kalemi tam sayar, kümedeki diğerlerini yalnız %30.",
-     niye:"Aynı olgunun bir küme içinde birkaç kez sayılmasına karşı."},
+     ne:"Kümede en ağır kalemi tam, diğerlerini %30 sayar; aynı olguyu iki kez saymamak için."},
     {ad:"Kaynağa göre gruplu", L:-0.915, bb:89.2,
-     ne:"Aynı kaynaktan gelen kalemleri tek bir kalem gibi sayar.",
-     niye:"Tek bir araştırmacının işinin birkaç bağımsız kanıt gibi görünmesine karşı."},
+     ne:"Aynı kaynaktan gelenleri tek kalem sayar; tek araştırmacı birkaç kanıt gibi görünmesin diye."},
     {ad:"Ham toplam", L:-1.300, bb:95.2,
-     ne:"Hiçbir indirim yok: 34 kalemin hepsi bağımsız kanıt sayılır.",
-     niye:"En cömerti. Kanıtın <b>üst sınırı</b>, gerçekçi tahmini değil."}
+     ne:"Hiç indirim yok, 34 kalem bağımsız sayılır; kanıtın üst sınırı."}
   ],
   sira: ["ana","yontem","b02","b01","b03","b05","b04","b06","b07","b09","b11","b08","b10","b12","b12d","hesap","sozluk"],
   gruplar: [["b02","Ölçme kuralı"],["b01","Kanıt kümeleri"],["b11","Denetim ve sonuç"]],
@@ -2394,10 +2349,6 @@ S.hesap = {
   <p class="tarif">Aşağıya <strong>bu çalışmanın kanıtlarına bakmadan önceki</strong> kanaatini gir, yani <strong>"bana göre Kur'an %şu ihtimalle vahiydir"</strong> (kaynağı Tanrısaldır) derkenki yüzdeni. Bu, "metnin yüzde kaçı vahiy" sorusu değildir; <em>iddianın doğru olma ihtimaline</em> verdiğin yüzdedir.</p>
   <div class="piller" id="piller" role="group" aria-label="Hazır başlangıç kanaatleri"></div>
   <p class="pil-not">Sol uç <strong>"uydurma"</strong> demek değildir. Bu çalışmanın bulgusu şu: uydurmanın teknik biçimleri (bilinçli uydurma, doğrudan derleme) verinin <em>en çok zayıflattığı</em> modeller. Ayakta kalan insanî açıklama <strong>aldatma içermiyor</strong>.</p>
-  <div class="guc-kutu">
-    <p class="guc-bas">Kanıtın gücü — senin kanaatine bağlı değil</p>
-    <p>Veri, doğal açıklamaları aşkın kaynağa göre <span class="guc-sayi" id="guc-araligi"></span> daha beklenir kılıyor &mdash; <strong>bu sayı aşağıda oynamaz.</strong> Ölçek için: bir kanıtın tek başına hüküm verdirdiği kabul edilen büyüklük <span class="guc-sayi">100 kat</span> ve üstüdür; <strong>bu çalışma oraya yaklaşmıyor.</strong></p>
-  </div>
   <div class="h-sira">
     <div class="h-deger"><span id="onsel-goster">%50,0</span><small>önselin: "vahiydir" ihtimalin</small></div>
     <input type="range" id="onsel" min="1" max="99" step="0.1" value="50" aria-label="Başlangıç kanaatin, yüzde olarak">
@@ -2406,42 +2357,15 @@ S.hesap = {
   <div class="h-isaret"><span>%1 · şüpheci</span><span>%99 · mutmain</span></div>
   <p class="ray-anahtar"><span class="ray-orn" aria-hidden="true"></span>
     <span><strong>%85,6 ile %95,2 arası:</strong> kurallar birbirinden ayrışır. Bu aralığın <strong>altında</strong> dört kural da doğal açıklama der; <strong>üstünde</strong> dördü de aşkın kaynak der.</span></p>
-  <div class="kayma" id="kayma"></div>
   <div class="sonuclar" id="sonuclar"></div>
   <p class="grafik-not" id="hesap-yorum"></p>
 </div>
-
-<h2 id="ornek">Dört kural, aynı küme üzerinde</h2>
-<!-- URETILEN: hesap-ornek -->
-<p>Dört kural soyut değil. Aşağıda <strong>aynı altı kalem</strong> (9. küme, bilimsel temalar) dört kuralın her birinden geçiriliyor; aynı veri üç farklı toplam veriyor. Tablo elle yazılmıyor, <span class="mono">kalemler.py</span>'den üretiliyor.</p>
-<div class="tablo-sar"><table><thead><tr><th>Kalem</th><th class="sag">Değer</th><th>Kaynağı</th></tr></thead><tbody>
-<tr><td>Embriyoloji: bilgi dönemde mevcuttu</td><td class="sag mono">-0,300</td><td class="terim">dönem taraması</td></tr>
-<tr><td>Kozmoloji: kilitli anlamlar dönemin kozmografyası</td><td class="sag mono">-0,300</td><td class="terim">dönem taraması</td></tr>
-<tr><td>86:7'nin anatomik okuması</td><td class="sag mono">-0,100</td><td class="terim">anlam kilidi protokolü</td></tr>
-<tr><td class="terim">(sıfır bantlı 3 kalem daha)</td><td class="sag mono">0,000</td><td class="terim">—</td></tr>
-</tbody></table></div>
-<div class="tablo-sar"><table><thead><tr><th>Kural</th><th class="sag">Bu kümede</th><th>Neden</th></tr></thead><tbody>
-<tr><td><strong>Ham toplam</strong></td><td class="sag mono">-0,700</td><td>Üçü de tam sayılır; hiçbiri ötekinin tekrarı kabul edilmez.</td></tr>
-<tr><td><strong>Kaynağa göre gruplu</strong></td><td class="sag mono">-0,490</td><td>İki ağır kalem <strong>aynı dönem taramasından</strong> çıkıyor, tek grup sayılıyor; üçüncüsü başka kaynaktan geldiği için ayrı duruyor.</td></tr>
-<tr><td><strong>Mevcut (baskın + 0.3·Σ)</strong></td><td class="sag mono">-0,420</td><td>En ağır kalem tam, kümedeki diğerleri %30. Sebep: <em>"embriyoloji o dönemde biliniyordu"</em> ile <em>"kozmoloji o dönemde biliniyordu"</em> büyük ölçüde aynı olgu — o bilginin ulaşılabilir olması. İkisini de tam saymak o olguyu iki kez saymaktır.</td></tr>
-<tr><td><strong>İşarete göre ayrık</strong></td><td class="sag mono">-0,420</td><td>Bu kümede <strong>artı tarafta ağırlık taşıyan kalem yok</strong>, o yüzden mevcut kuralla aynı çıkıyor. Bu kuralın farkı aşağıda görülüyor.</td></tr>
-</tbody></table></div>
-<p><strong>İşarete göre ayrık kuralının farkı</strong>, tek küme içinde iki yönün birden bulunduğu yerde çıkıyor — 3/5/11 içerik paralelliği kümesi: aleyhteki 6 kalem kendi aralarında indiriliyor (<span class="mono">-0,465</span>), lehteki 3 kalem kendi aralarında (<span class="mono">+0,225</span>), sonra toplanıyor: <span class="mono">-0,240</span>. Aynı küme mevcut kuralda <span class="mono">-0,345</span>. Fark şu: <strong>kalabalık taraf, sırf kalabalık olduğu için ötekini ezemiyor.</strong></p>
-<!-- /URETILEN -->
 
 <h2 id="nasil">Bu hesap ne yapıyor?</h2>
 <p>Kanıt, başlangıç kanaatini bir yöne doğru iter. İtme miktarı dört toplama kuralının her biri için farklı; bu yüzden dört sonuç birden gösteriliyor.</p>
 <p>Hesabın kendisi tek satırlık bir formül: başlangıç kanaatinin oranı, kanıtın gücüyle çarpılır ve tekrar yüzdeye çevrilir. Sihir yok; kanıtın gücü <a href="#/tr/b08">8. bölümde</a> anlatılan düzenekten çıkıyor.</p>
 
 <h2 id="okuma">Sonucu nasıl okumalı</h2>
-
-<h3>Önce bir tuzak: yüzde puanı yanıltır, oran yanıltmaz</h3>
-<p>Aynı kanıt, farklı okurlara farklı büyüklükte etki ediyormuş gibi görünür. Görünür, çünkü yüzde puanı yanlış birimdir. Aşağıdaki üç satır <strong>aynı kuralı</strong> (mevcut kural) üç farklı başlangıç kanaatine uyguluyor:</p>
-<div id="puan-yanilgi"></div>
-<p>Son sütun her satırda aynı. Kanıt üç okuru da <strong>tam olarak aynı miktarda</strong> itiyor; değişen tek şey, itmenin yüzde cinsinden ne kadar yer kapladığı. Kanaati uçlarda olan bir okur "bu veri bende bir şey değiştirmedi" diyebilir ve yanılır: değiştirdiği miktar aynıdır, yalnız yüzdenin uçlarda kımıldayacak yeri yoktur.</p>
-<p class="alt">Bu yüzden yukarıdaki kutu gücü <strong>kat</strong> olarak veriyor, puan olarak değil.</p>
-
-<h3>Sonra rejimler</h3>
 <ul>
   <li>Başlangıç kanaatin <strong>%95,2'nin üzerindeyse</strong>: dört kuralın dördünde de sonuç senin için aşkın kaynak tarafında kalır.</li>
   <li><strong>%85,6 ile %95,2 arasındaysa</strong>: kural seçimine duyarlı hâle gelirsin: bazı kurallarda üstte, bazılarında altta.</li>
@@ -2574,96 +2498,32 @@ function hesapKur(){
   var kutu = el("sonuclar"), yorum = el("hesap-yorum");
   if (!kaydirac) return;
   var K = veri().kurallar;
-
-  /* ── K-126: butun sayilar kurallar tablosundan TURETILIR, elle yazilmaz.
-     Elle yazilsalardi bir katsayi hareketi bu sayfayi sessizce bayatlatirdi
-     (K-108 sinifi). ── */
-  var yz = function(x){ return x.toFixed(1).replace(".", ","); };
-  var KAT = K.map(function(k){ return Math.pow(10, -k.L); });   /* kanit gucu, onselden bagimsiz */
-  var katMin = Math.min.apply(null, KAT), katMax = Math.max.apply(null, KAT);
-
-  /* Katman 1 — kanitin gucu: sabit, kaydiractan bagimsiz, bir kez yazilir. */
-  var gk = el("guc-araligi");
-  if (gk) gk.textContent = yz(katMin) + " ila " + yz(katMax) + " kat";
-
-  /* Katman 2b — puan/oran tuzagi: ayni kural, uc onsel, sabit oran. */
-  var pt = el("puan-yanilgi");
-  if (pt){
-    var ORNEK = [1, 50, 99], kM = K[1] || K[0];       /* mevcut kural */
-    var satir = "";
-    ORNEK.forEach(function(v){
-      var pp = v/100, oo = (pp/(1-pp)) * Math.pow(10, kM.L), qq = 100*oo/(1+oo);
-      satir += "<tr><td>%" + yz(v) + "</td><td>%" + yz(qq) + "</td><td>" +
-               yz(v - qq) + " puan</td><td>" + yz(Math.pow(10, -kM.L)) + " kat</td></tr>";
-    });
-    pt.innerHTML = '<div class="tablo-kaydir"><table class="puan-tablo"><thead><tr>' +
-      "<th>başlangıç</th><th>sonuç</th><th>yüzde puanı farkı</th><th>oran kayması</th>" +
-      "</tr></thead><tbody>" + satir + "</tbody></table></div>";
-  }
-
   function hesapla(){
     var p = parseFloat(kaydirac.value)/100;
     goster.textContent = "%" + (p*100).toFixed(1).replace(".", ",");
-    var h = "", ustte = 0, Q = [];
+    var h = "", ustte = 0;
     K.forEach(function(k){
       var o = (p/(1-p)) * Math.pow(10, k.L);
       var q = 100*o/(1+o);
-      Q.push(q);
       if (q >= 50) ustte++;
       var renk = q >= 50 ? "var(--askin)" : "var(--dogal)";
-      /* K-127: kartin KENDISI okura ne oldugunu soyluyor. Once yalnizca
-         teknik ad vardi ("Isarete gore ayrik") — okur icin bos bir etiket.
-         Uc parca: ne yaptigi (sabit) · neye karsi korudugu (sabit) ·
-         SENIN icin ne demek (kaydiracla degisir). */
+      /* K-127: kart artik ne oldugunu soyluyor. Once yalniz teknik ad vardi
+         ("Isarete gore ayrik") — okur icin bos bir etiket. */
       var taraf = q >= 50 ? "aşkın kaynak" : "doğal açıklama";
-      var uzak  = Math.abs(p*100 - k.bb);
-      /* Ilk hali "baslangicin bu kuralin donum noktasinin altinda (%85,6)"
-         diyordu — dort kutuda dort kez, neredeyse ayni cumle. Ayni bilgi,
-         yarisi kadar yer. */
-      var nerede = "dönüm noktası %" + yz(k.bb) + " &middot; sen " +
-                   (p*100 >= k.bb ? "<b>üstündesin</b>" : "<b>altındasın</b>");
       h += '<div class="sonuc">' +
-             '<b style="color:'+renk+'">%'+yz(q)+'</b>' +
-             '<small class="s-ad">'+k.ad+'</small>' +
+             '<b style="color:'+renk+'">%'+q.toFixed(1).replace(".",",")+'</b>' +
+             '<small>'+k.ad+'</small>' +
              '<span class="s-ne">'+(k.ne||"")+'</span>' +
-             '<span class="s-niye">'+(k.niye||"")+'</span>' +
-             '<span class="s-sen" style="border-color:'+renk+'">' +
-               '<i style="color:'+renk+'">'+taraf+' tarafındasın</i> &middot; ' + nerede +
-               (uzak < 3 ? ' &mdash; <b>dönüm noktasına çok yakınsın</b>' : '') +
-             '</span>' +
+             '<span class="s-sen"><i style="color:'+renk+'">'+taraf+' tarafındasın</i>' +
+               ' &middot; dönüm noktası %'+k.bb.toFixed(1).replace(".",",")+'</span>' +
            '</div>';
     });
     kutu.innerHTML = h;
-
-    /* ── Katman 2 — KAYMA: sayfanin en buyuk eksigiydi. Onceden yalnizca
-       varis noktasi vardi; yola cikis ve alinan yol yoktu. ── */
-    var kay = el("kayma");
-    if (kay){
-      var E = veri().esik || {alt:85.6, ust:95.2};
-      var qMin = Math.min.apply(null, Q), qMax = Math.max.apply(null, Q);
-      var yon = (qMax < p*100) ? "doğal açıklama" : "aşkın kaynak";
-      kay.innerHTML =
-        '<p class="kayma-yol">%' + yz(p*100) + '<i>&rarr;</i>%' + yz(qMax) +
-        ' &ndash; %' + yz(qMin) + '</p>' +
-        "<p>Dört kural, başlangıcını bu aralığa taşıdı &mdash; " + yon +
-        " yönünde <b>" + yz(katMin) + " ila " + yz(katMax) + " kat</b>. " +
-        "Aşağıdaki dört kutu, her kuralın bunu <em>neden</em> farklı yaptığını söylüyor.</p>";
-    }
-
-    /* ── Katman 3 — REJIM: esik %50 degil, BASABAS BANDI. %50 epistemik
-       olarak ozel bir yer degil, yalnizca bahsin basabas noktasi; anlamli
-       esik kurallarin birbirinden ayristigi banttir. ── */
-    var E2 = veri().esik || {alt:85.6, ust:95.2};
-    var yuzde = p*100, m;
-    if (ustte === 4)
-      m = "Sen <strong>bandın üstündesin</strong> (%" + yz(E2.ust) + " üzeri): kanıt kanaatini aşağı çekti, ama dört kuralın dördünde de hâlâ aşkın kaynak tarafında kalıyorsun. Kural seçimi senin için sonucu değiştirmiyor.";
-    else if (ustte === 0)
-      m = "Sen <strong>bandın altındasın</strong> (%" + yz(E2.alt) + " altı): dört kuralın dördünde de doğal açıklama tarafında kalıyorsun. Kural seçimi senin için sonucu değiştirmiyor.";
-    else
-      m = "Sen <strong>bandın içindesin</strong> (%" + yz(E2.alt) + " &ndash; %" + yz(E2.ust) +
-          "): kanıtı toplamanın dört meşru yolundan " + ustte + " tanesi seni aşkın kaynak tarafında, " +
-          (4-ustte) + " tanesi doğal açıklama tarafında bırakıyor. <strong>Bu bandın içinde cevabı veren şey veri değil, verinin nasıl toplandığıdır</strong> &mdash; ve toplamanın tek meşru yolu yok. Bu çalışmanın nihai bir yüzde ilan etmemesinin sebebi tam olarak budur.";
-    yorum.innerHTML = m + " Bu çalışma iki taraf arasında seçim yapmaz; yalnız okun ne kadar oynadığını ölçer.";
+    var m;
+    if (ustte === 4) m = "Dört kuralın <strong>dördünde de</strong> sonuç aşkın kaynak tarafında kalıyor: başlangıç kanaatin en yüksek başabaş noktasının (%95,2) üzerinde.";
+    else if (ustte === 0) m = "Dört kuralın <strong>dördünde de</strong> sonuç doğal açıklama tarafında kalıyor: başlangıç kanaatin en düşük başabaş noktasının (%85,6) altında.";
+    else m = "Sonuç <strong>kural seçimine duyarlı</strong>: dört kuralın " + ustte + " tanesinde aşkın kaynak tarafında, " + (4-ustte) + " tanesinde doğal açıklama tarafında kalıyorsun. Başlangıç kanaatin başabaş bandının (%85,6 – %95,2) içinde.";
+    yorum.innerHTML = m + " Bu çalışma bu ikisi arasında seçim yapmaz; yalnız okun ne kadar oynadığını ölçer.";
   }
   kaydirac.addEventListener("input", function(){ hesapla(); pilleriIsaretle(); });
 
