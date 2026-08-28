@@ -2938,6 +2938,68 @@ Hata manşete çıktı ama **modele geçmedi**, ve sebebi tesadüf değil:
 
 **Karar veren/uygulayan: Claude (Faik'in bulduğu ikinci ciltle).** **Durum:** uygulandı; **K-102'nin çıkarımı geri alındı**; Delibegović ayağı birincil kaynaktan kapandı; katsayı hareketi sıfır.
 
+## K-104 · 2026-08-28 · **ÜÇÜNCÜ EL YAZMASI: *SMAILAGIĆ MEHO*'NUN 1950 YENİDEN İCRASI. Aradığımız 12.311 DEĞİL — ama içinde arşivin başka bir yerde çok işine yarayacak bir belge var: ozanın kendi ağzından, on beş yıl sonra**
+
+**Temin:** Faik **`URN-3-HLNC.MPCOL-134398.pdf`** (51 MB, 341 sayfa) koydu. Bu sefer el yazması değil, **daktilo metni**.
+
+### 1 · Ne olduğu — ve ne OLMADIĞI
+
+| | |
+|---|---|
+| **Başlık** | **Text No. 35** · *SMAILAGIĆ MEHO* · **Avdo Međedović, Bijelo Polje** |
+| **Tarih** | **5/25/50** — **25 Mayıs 1950** |
+| **Kayıt** | **Albert B. Lord**, **tel kayıt cihazı** (*"na žici"*, s. 341) |
+| **Hacim** | 341 daktilo sayfası; şiir **s. 340'ta biter**, ardından röportaj |
+| **Ölçülen uzunluk** | **8.488 dize** *(son dört satır tek tek numaralı: 8485 · 8486 · 8487 · **8488**)* |
+| **Ek aygıt** | Sol kenarda **elle kolasyon numaraları** — başka bir sürümle satır satır karşılaştırma |
+
+> **BU, ARŞİVİN ANDIĞI 12.311 DEĞİL.** Arşivin rakamı *SCHS* c. 3-4'ten (Harvard 1974) geliyor ve **1935** malzemesine ait. Bu belge **1950'de, on beş yıl sonra, ayrı bir icradır** ve **8.488 dizedir**.
+>
+> **Ve bu belge 12.311'i ne doğrular ne çürütür.** Farklı bir icradır, o kadar. **İ-72 AÇIK KALIYOR.**
+
+**K-103'ün dersi uygulandı:** son satır sayısı **tahmin edilmedi, ölçüldü.** s. 170'te 4.250 görüp "25 satır/sayfa × 341 ≈ 8.500" demek kolaydı; onun yerine s. 340 açıldı ve şiirin gerçek bitişi (**8488**) görüldü. K-102'de yaptığım hata tam buydu.
+
+### 2 · ⚠ ASIL DEĞER BURADA: OZANIN KENDİ AĞZINDAN TANIKLIK
+
+Şiirin bitiminden hemen sonra Lord ile Avdo'nun konuşması geliyor (ss. 340-341). Kayda değer olan şu:
+
+**(a) On beş yıldır bu şarkıyı hiç söylememiş.**
+> **ABL:** *"Bu şarkıyı otuz beşinci yıldan beri kaç kez söyledin?"* — **Avdo:** *"**Allah korusun, Allah korusun.**"* — **ABL:** *"Söylemedin mi?"* — **Avdo:** *"**Ben bunu sürdüremedim**… sen olmasan bu şarkıyı şimdi de söylemezdim."*
+
+**(b) Sebep: dinleyici kalmamış.**
+> *"…senin gibi merakı olan meraklılar yoktu… meraklı değiller, ben de biraz üşendim."*
+
+**(c) Neyi atladığını kendisi söylüyor.**
+> **ABL:** *"Bu sefer bir şey atladın mı, kısalttın mı?"* — **Avdo:** *"**Ağaların adlarını bilmiyorum**… ve beylerin, her birinin adını… mecliste topladım. Orada azıcık eksik, ama fazlası yok."*
+
+**(d) Ve buna rağmen HİÇBİR ŞEY EKLEMEDİĞİNİ söylüyor.**
+> **ABL:** *"Bu sefer bu şarkıya bir şey ekledin mi?"* — **Avdo:** *"**Hayır, hiçbir şey.**"* — **ABL:** *"Hiç… eklemedin."* — **Avdo:** *"**Hiçbir şey eklemedim.**"* — **ABL:** *"**Sanmıyorum çok fark olacağını.**"*
+
+**(e) Kendi durumunu tarif ediyor.**
+> *"**Vallahi muktedir değildim. Biraz zayıftım.**… bu, bu Avdo muktedir değildi, biraz zayıf ve yıllar çok."*
+
+### 3 · Bunun arşiv için iki ayrı anlamı var, ve ikisi de kayda geçiyor
+
+**(1) Kapasite kalemi için — sınırlayıcı ama yıkıcı değil.**
+Kalem *"okuryazar olmayan bir sözlü kültür İlyada ölçeğinde eser üretip icra edebiliyor"* diyor. Bu belge o kapasitenin **gerçek ama kalıcı olmadığını** gösteriyor: aynı ozan, on beş yıl sonra, dinleyicisiz bir çevrede, yaşlı ve *"zayıf"*, aynı şarkıyı **8.488 dizede** söylüyor. Kapasite **yaşa ve dinleyiciye bağlı.** Bu, kalemi yıkmaz — 8.488 dize hâlâ devasa — ama *"kapasite sabit bir insan özelliğidir"* imasını sınırlar. **Katsayı oynatılmadı.**
+
+**(2) ⚠ VE ARŞİVİN BAŞKA BİR YERİ İÇİN ÇOK DAHA ÖNEMLİ: BEYAN EDİLEN SADAKAT ile FİİLÎ SADAKAT ARASINDAKİ FARK.**
+Avdo *"hiçbir şey eklemedim"* diyor, Lord *"çok fark olacağını sanmıyorum"* diyor — ve metin, arşivin 12.311 diye andığı sürümün karşısında **8.488 dize**. Yani **aktarıcının kendi sadakat beyanı ile fiilî varyasyon arasında ölçülebilir bir mesafe var**, ve bu mesafe aktarıcının kötü niyetinden değil, sözlü icranın doğasından geliyor.
+
+> **AMA BU HAT AÇILMIYOR, VE SEBEBİ ARŞİVİN KENDİ D6 İLKESİDİR.** *"Benzerlik fark etmek ile o benzerliği açıklayacak makul bir tarihsel model kurmak ayrı şeylerdir."* Boşnak epik ozanı ile Kur'an ya da hadis aktarımı arasında **doğrudan bir model kurulmamıştır**; kurmadan bu belgeyi `01` ya da `03` kümesine kanıt diye yazmak, arşivin kendi yasakladığı sıçrama olur. **Yeni kalem açılmadı, hiçbir katsayıya dokunulmadı.** Bulgu, ileride biri bu hattı kurmak isterse diye **not olarak** kaydediliyor — ve o zaman aktarım kanalı, tarihleme ve yön ayrıca kurulmak zorundadır.
+
+### 4 · Durum
+
+- **İ-72 AÇIK** — 1935 *Smailagić Meho* (12.311) hâlâ elde değil. Bu belge onun yerine geçmez.
+- **Kapasite kalemi (−0.35): katsayı oynatılmadı.** İki rakamdan biri (Delibegović 13.345) birincil kaynaktan doğrulanmış durumda (K-103); ikincisi (Meho 12.311) hâlâ ikinci elden.
+- **Yeni bir birincil belge envantere girdi:** 1950 icrası, ozanın kendi tanıklığıyla.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6**.
+
+**Uygulama:** `06/07` B.2'ye 1950 kaydı ve ozanın tanıklığı eklendi · `12b`'ye künye girildi · `12d` §1'e satır eklendi (kapsam beyanlı) · İ-72 notu güncellendi.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği daktilo metniyle).** **Durum:** uygulandı; İ-72 açık kaldı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3010,7 +3072,7 @@ Hata manşete çıktı ama **modele geçmedi**, ve sebebi tesadüf değil:
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
 | **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |
-| **İ-72** | *Smailagić Meho*'nun (12.311 dize) birincil el yazması — MPCOL aynı seride | F | yeni (K-102) |
+| **İ-72** | *Smailagić Meho*'nun **1935** metni (12.311 dize) — MPCOL aynı seride | F | **AÇIK.** *(K-104: Faik **1950 yeniden icrasını** buldu — MPCOL-134398, Text 35, **8.488 dize**. Değerli bir belge ama **12.311'in yerine geçmez**; aranan 1935 malzemesi.)* |
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |

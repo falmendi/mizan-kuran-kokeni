@@ -98,6 +98,22 @@ Günther'in kendi hükmü: *"ummī ve ummiyyūn terimlerinin Kur'an'daki anlamı
   > **⚠ K-102'DE BİR ÇIKARIM HATASI YAPILDI VE K-103'TE GERİ ALINDI.** İlk turda yalnız birinci cilt elimizdeydi; onun son satırı (~7.136) şarkının tamamı sanıldı ve *"arşivin 13.326'sı yazdırılan hâle ait olmalı"* diye bir kip ayrımı öne sürüldü. **Yanlıştı.** İkinci cilt numaralandırmanın devam ettiğini gösterdi. Hatanın mekanizması, arşivin dokuz karardır izlediği desenin aynısıdır — **eksik bir kaynaktan okuyup kaynaktan daha kesin konuşmak** — bu sefer faili arşivin kendisidir. Ayrıntı: K-103.
   >
   > **Katsayı −0.35 oynatılmadı** (ne K-102'de ne K-103'te). Değişen, kanıtın **niteliği**. **Kalem tam kapanmadı** çünkü *Smailagić Meho* (12.311) hiç açılmadı (İ-72) — **ama bant kuralının bu kaleme tutunacak yeri kalmadı sayılır:** iki rakamdan büyük olanı artık birincil kaynaktan.
+
+  > ### 📄 **ÜÇÜNCÜ BELGE: AYNI OZAN, AYNI ŞARKI, ON BEŞ YIL SONRA (K-104).**
+  > **Kaynak:** MPCOL `URN-3-HLNC.MPCOL-134398` — **Text No. 35**, *SMAILAGIĆ MEHO*, Avdo Međedović, Bijelo Polje; **daktilo metni, 25 Mayıs 1950**; **Albert B. Lord**, **tel kayıt cihazıyla** (*"na žici"*); 341 sayfa; sol kenarda başka bir sürümle **elle kolasyon numaraları**.
+  >
+  > **Ölçülen uzunluk: 8.488 dize** (son dört satır tek tek numaralı: 8485-8488; şiir s. 340'ta biter). **⚠ Bu, arşivin andığı 12.311 DEĞİL** — o 1935 malzemesidir. Bu belge 12.311'i **ne doğrular ne çürütür**; ayrı bir icradır. **İ-72 açık kalıyor.**
+  >
+  > **Asıl değeri, şiirin ardından gelen Lord-Avdo röportajında:**
+  > - **On beş yıldır bu şarkıyı hiç söylememiş.** *"Bu şarkıyı otuz beşinci yıldan beri kaç kez söyledin?" — "**Allah korusun, Allah korusun.**… Ben bunu sürdüremedim… sen olmasan bu şarkıyı şimdi de söylemezdim."*
+  > - **Sebep dinleyicisizlik:** *"senin gibi merakı olan meraklılar yoktu… ben de biraz üşendim."*
+  > - **Neyi atladığını kendi söylüyor:** *"**Ağaların adlarını bilmiyorum**… ve beylerin, her birinin adını… Orada azıcık eksik, ama fazlası yok."*
+  > - **Buna rağmen hiçbir şey eklemediğini söylüyor:** *"Bu sefer bir şey ekledin mi?" — "**Hayır, hiçbir şey… Hiçbir şey eklemedim.**"* Lord: *"Sanmıyorum çok fark olacağını."*
+  > - **Kendi hâli:** *"**Vallahi muktedir değildim. Biraz zayıftım**… yıllar çok."*
+  >
+  > **Kalem için anlamı: kapasite gerçek ama SABİT DEĞİL.** Aynı ozan, yaşlı ve dinleyicisiz, aynı şarkıyı 8.488 dizede söylüyor. Bu kalemi yıkmaz (8.488 hâlâ devasa) ama *"kapasite sabit bir insan özelliğidir"* imasını sınırlar. **Katsayı oynatılmadı.**
+  >
+  > **⚠ Ve bir hat AÇILMADI, bilerek.** Avdo *"hiçbir şey eklemedim"* diyor, Lord *"çok fark olmaz"* diyor, metin ise anılan sürümün karşısında 8.488 dize — yani **beyan edilen sadakat ile fiilî varyasyon arasında ölçülebilir bir mesafe** var. Bu, `01` ve `03`'ün aktarım tartışmalarına çekici görünüyor. **Çekilmedi.** Arşivin **D6 ilkesi** gereği: benzerlik fark etmek, o benzerliği açıklayacak tarihsel modeli kurmak değildir. Boşnak epik ozanı ile Kur'an ya da hadis aktarımı arasında model kurulmadı; kurulmadan kanıt sayılamaz. **Yeni kalem açılmadı, hiçbir katsayıya dokunulmadı.** Not olarak kayıtta.
 - **Ama Lord'un kaydı:** bu **icrada kompozisyondur**, birebir ezber değil. *"Sözlü gelenekte 'asıl' fikri mantıksızdır."* Kapasite **sabit metnin** değil, **kompozisyon sisteminin** kapasitesidir.
 - **Vedik model kategorik olarak farklı:** Rigveda 1.028 ilahi / 10.600 mısra; **on bir *pāṭha*** okuma tarzı (*jaṭā*, *ghana*) kelime dizisini fonem düzeyinde kilitleyen **hata düzeltme kodları** işlevi görüyor.
 
