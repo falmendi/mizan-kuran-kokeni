@@ -52,7 +52,26 @@ Günther'in kendi hükmü: *"ummī ve ummiyyūn terimlerinin Kur'an'daki anlamı
 - **Safaitik: ~40.000 metin** (al-Jallad). Yorumda ayrılık: al-Jallad *"fırsatçı grafiti değil bir yazı geleneği"*; Macdonald–Stein hattı *"okuryazar-olmayan bir toplumun içindeki okuryazar kişiler"*, günlük hayatta yazıya ihtiyaç yok. **Coğrafya Harratü'ş-Şâm, Hicaz değil; kronoloji MS 4. yy'da kesiliyor.**
 - Tarihli Arapça yazıtlar: **Zebed 512, Cebel Useys 528, Harran 568**; Necran 469, 513.
 - **Hoyland:** yazı evrimi "sık ve sürekli bir yazma pratiğini varsayar" — ama 7. yy Arabistan'ı **"yalnızca bir avuç grafiti"** veriyor.
-- **Stein, Peter**, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence," in *The Qurʾān in Context: Historical and Literary Investigations into the Qurʾānic Milieu*, ed. Angelika Neuwirth, Nicolai Sinai & Michael Marx, Texts and Studies on the Qurʾān 6, Leiden/Boston: Brill, 2010: 255-280 **(K-024)** — en doğrudan hüküm: Hicaz'da anıtsal yazıt neredeyse yok; bazıları "ticari faaliyet için gerekli **temel** okuryazarlığa" sahipti; **"bunun ötesinde bir okuryazarlık düzeyi büyük olasılıkla dışlanabilir."** Ekonomik belgeler bile **profesyonel kâtiplerce** yazılıyordu.
+- **Stein, Peter**, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence," in *The Qurʾān in Context: Historical and Literary Investigations into the Qurʾānic Milieu*, ed. Angelika Neuwirth, Nicolai Sinai & Michael Marx, Texts and Studies on the Qurʾān 6, Leiden/Boston: Brill, 2010: 255-280 **(K-024; ✅ BİRİNCİ ELDEN OKUNDU — K-099)**
+
+  **Ayakta kalan (Stein'ın kendi bulguları, doğrulandı):**
+  - Hicaz'da İslam'dan hemen önceki yüzyıllardan *"kayada ya da taşta anıtsal yazıtların neredeyse tümüyle yokluğu"* (s. 266).
+  - Güney Arabistan'da iş belgeleri bile **profesyonel kâtiplerce** yazılıyordu: mektuplar göndericiye **üçüncü şahısla** atıf yapıyor, yani yazdırılmış ve teslimden sonra yine kâtipçe okunmuş (ss. 271, 273).
+  - *"Bunun ötesinde bir okuryazarlık düzeyi büyük olasılıkla dışlanabilir"* (s. 273) — bu cümle Stein'ın kendisinin.
+  - Ön-İslamî Arabistan'da destanî, mitolojik ya da tarihî **yazılı** edebiyat göstergesi yok; bu, İslamî kaynakların erken öğretim pratiği hakkında söyledikleriyle uyuşuyor: şiir aktarımı gibi, **esasen sözlü** (s. 268). *(Bu bulgu `06/07`'deki sözlü kompozisyon kalemini destekler yönde çalışıyor.)*
+
+  > ### ⚠ **DÜZELTME 1 — ALINTI STEIN'IN DEĞİL, NÖLDEKE'NİN (K-099).**
+  > Arşiv *"ticari faaliyet için gerekli temel okuryazarlık"* ifadesini Stein'ın hükmü gibi aktarıyordu. Stein'ın kendi cümlesi (s. 273): ***"Yine de Nöldeke, Peygamber'in (ve çevresindeki birkaç kişinin) ticarî faaliyetleri yürütmek için gerekli ilkel türden bir okuryazarlığa sahip olmuş olabileceğini kabul eder"*** — yani **Nöldeke'nin tavizi**, Stein'ın bulgusu değil. Stein onu aktarıyor ve üstüne kendi kaydını koyuyor. **Aynı sınıftan dördüncü yanlış atıf** (K-076 Taberî · K-037/K-090 Klar/Zahniser · K-018 Firestone).
+  > **İkinci bir kayıp:** Nöldeke'nin tavizi *"birileri"* hakkında değil, **Peygamber'in kendisi ve çevresindeki birkaç kişi** hakkında. Arşiv özneyi genelleştirerek iddiayı kendi sorusundan uzaklaştırmıştı.
+
+  > ### ⚠⚠ **DÜZELTME 2 — ARŞİVİN ATLADIĞI CÜMLE, KALEMİN YÖNÜNE KARŞI ÇALIŞIYOR (K-099).**
+  > Aynı paragrafın devamı, arşivde **hiç yoktu**:
+  > > *"Bu arka plana karşı, **İslamî geleneğin iddia ettiği gibi Mekke ve Medine'de okuyup yazabilen bir dizi insanın var olması epeyce makul görünüyor.** Bu kişiler Yahudi ve Hıristiyan cemaatlerinin mensuplarınca eğitilmiş, hatta onların bir parçası olmuş olabilirler."*
+  >
+  > İki sonuç: **(a)** Kalem, Hicaz okuryazarlık kısıtını arşivin sunduğundan **daha gevşek** kılıyor; **(b)** cümlenin ikinci yarısı, `03/05/11` bloğunun tartıştığı **aktarım kanalını** doğrudan besliyor — okuryazar kişiler ve Yahudi/Hıristiyan cemaat bağı. Arşiv kaynağın kendi lehine olan yarısını alıp aleyhine olan yarısını atlamıştı.
+
+  > ### ⚠ **DÜZELTME 3 — HİCAZ HÜKMÜ BİR EKSTRAPOLASYON, ÜÇ KEZ KAYITLI (K-099).**
+  > Stein'ın malzemesi ezici çoğunlukla **Güney Arabistan**. Hicaz paragrafı şöyle açılıyor: *"**Bir dereceye kadar**, bu sonuçlar komşu Hicaz'ın kentsel merkezlerine genişletilebilir"* (s. 273). Ayrıca: Güney Arabistan *"yarımadanın geri kalanında eşi olmayan"* gelişmişlikte ve ekstrapolasyon ancak *"karşılaştırılabilir bir toplumsal ve ekonomik örgütlenme düzeyi varsayılabildiği ölçüde"* meşru (s. 257); ve arkeolojik keşif *"henüz oldukça yetersiz"* olduğundan sonuçlar *"yeni kaynaklar geldikçe eleştirel olarak gözden geçirilmek zorunda"* (s. 256). **Arşiv bu üç ihtiyat kaydının hiçbirini taşımıyordu.**
 - **Medine Sahifesi:** Watt, Serjeant, Lecker otantik; **Crone** bile *"moloz yığını içinde sağlam bir kaya parçası gibi çıkıntı yapıyor"* diyor. → Medine'de **belge üretme kapasitesi** var. Failin şahsen yazdığını göstermiyor; Stein'in profesyonel-kâtip modeliyle tam uyumlu.
 
 ### B.2 Sözlü kompozisyon — kapasite sorusunun ampirik cevabı
@@ -152,7 +171,7 @@ Watt ve Rodinson tarihselliği "kimse bunu uydurmazdı" gerekçesiyle kabul ediy
 | Kalem | L | Gerekçe |
 |---|---|---|
 | Ümmî: hiçbir yöne kanıt vermiyor | **0.00** | A.5 — anlam kilidi. **Apolojetik bir sütun kendi tarafımızdan kaldırıldı** |
-| Hicaz okuryazarlık kısıtı (Stein) | **+0.10** | H1 ve H3'ü zorluyor, **H5'e dokunmuyor** — zayıf |
+| Hicaz okuryazarlık kısıtı (Stein) | **+0.10** | H1 ve H3'ü zorluyor, **H5'e dokunmuyor** — zayıf. **⚠ K-099: kaynak birinci elden okundu ve kalemin aleyhine bulgu çıktı** — Stein'ın kendi sonucu *"Mekke ve Medine'de okuyup yazabilen bir dizi insanın var olması epeyce makul"* diyor ve onları Yahudi/Hıristiyan cemaatlerine bağlıyor; arşiv bu cümleyi taşımıyordu. Ayrıca ünlü "ticarî okuryazarlık" ifadesi Stein'ın değil **Nöldeke'nin tavizi**, ve Hicaz hükmü üç kez kayıtlı bir **ekstrapolasyon**. **Katsayı önerisi: +0.10 → +0.05. Nihai söz Faik'te (İ-71).** Bu turda oynatılmadı |
 | Sözlü kompozisyon kapasitesi (Međedović) | **−0.35** [−0.60, −0.15] | 13.000 dizelik icra ampirik olarak belgeli; "insan bunu üretemez" itirazı düşüyor |
 | Aleyhte pasajlar / samimiyet | **0.00** | D.1 — **H5 karşısında atıl** |
 | "Uygun vahiy" (33:37, 33:50, Buhârî 4788) | **−0.25** [−0.50, −0.10] | Görke popüler versiyonu büyük ölçüde çürütüyor; 33:50 metinde kalıyor |

@@ -2571,6 +2571,104 @@ Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı.
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; kalem kapanmadı (Stewart bekliyor); katsayı hareketi sıfır.
 
+## K-099 · 2026-08-28 · **STEIN OKUNDU VE KALEM KAPANDI — AMA OKUMA KALEMİN ALEYHİNE ÇIKTI. Arşivin atladığı bir cümle, kendi manşetine karşı çalışıyor. Ayrıca: gelen Stewart makalesi ANDIĞIMIZ MAKALE DEĞİLDİ**
+
+**Temin:** Faik iki dosya yükledi ("2 ve 3"). İkisi de baştan sona birinci elden okundu.
+
+---
+
+## BÖLÜM A · STEIN 2010 — **kalem A sınıfından çıktı, ama üç düzeltmeyle**
+
+**Kaynak:** Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence", in Neuwirth/Sinai/Marx (eds.), *The Qurʾān in Context*, TSQ 6, Brill 2010: 255-280 (26 s.).
+
+### A.1 · Ayakta kalan
+
+Dört bulgu Stein'ın kendisinden doğrulandı: Hicaz'da İslam öncesi yüzyıllardan anıtsal yazıtların *"neredeyse tümüyle yokluğu"* (s. 266) · Güney Arabistan'da iş belgelerinin bile **profesyonel kâtiplerce** yazıldığı, mektupların göndericiye üçüncü şahısla atıf yapması (ss. 271, 273) · *"bunun ötesinde bir okuryazarlık düzeyi büyük olasılıkla dışlanabilir"* cümlesinin **Stein'ın kendisine ait olduğu** (s. 273) · ve ön-İslamî Arabistan'da yazılı destanî/mitolojik/tarihî edebiyat göstergesi bulunmadığı (s. 268).
+
+**Son madde iki yönlü çalışıyor ve öyle kaydedildi:** yazılı edebiyatın yokluğu, `06/07`'nin **sözlü kompozisyon** kalemini (−0.35) destekler yönde, yani manşetin lehine.
+
+### A.2 · ⚠ DÜZELTME 1 — alıntı Stein'ın değil, **Nöldeke'nin**
+
+Arşiv *"ticarî faaliyet için gerekli temel okuryazarlık"* ifadesini Stein'ın hükmü gibi aktarıyordu. Stein'ın cümlesi (s. 273): ***"Yine de Nöldeke, Peygamber'in (ve çevresindeki birkaç kişinin) ticarî faaliyetleri yürütmek için gerekli ilkel türden bir okuryazarlığa sahip olmuş olabileceğini kabul eder."***
+
+**Dördüncü yanlış atıf vakası** (K-018 Firestone · K-076 Taberî · K-037/K-090 Klar→Zahniser). Desen sabit: arşiv, bir kaynağın **aktardığı** bir görüşü o kaynağın **kendi** görüşü sanıyor.
+
+**İkinci kayıp, ve bu ilginç:** Nöldeke'nin tavizi *"birileri"* hakkında değil, **Peygamber'in kendisi** ve çevresindeki birkaç kişi hakkında. Arşiv özneyi genelleştirerek iddiayı kendi sorusundan **uzaklaştırmış**. Bu, `06/07`'nin ümmî kalemine (0.00) doğrudan dokunan bir kayıt; yeni kalem açılmadı, arka plan olarak işlendi.
+
+### A.3 · ⚠⚠ DÜZELTME 2 — **arşivin hiç taşımadığı cümle, kalemin yönüne karşı**
+
+Aynı paragrafın devamı, arşivde **yoktu**:
+
+> *"Bu arka plana karşı, **İslamî geleneğin iddia ettiği gibi Mekke ve Medine'de okuyup yazabilen bir dizi insanın var olması epeyce makul görünüyor.** Bu kişiler Yahudi ve Hıristiyan cemaatlerinin mensuplarınca eğitilmiş, hatta onların bir parçası olmuş olabilirler."*
+
+**İki ayrı sonucu var:**
+
+**(a)** Kalem **+0.10**'da duruyor, yani **aşkın kaynak lehine** — gerekçesi Hicaz okuryazarlık kısıtının insanî modelleri zorlaması. Stein'ın kendi sonucu bu kısıtı arşivin sunduğundan **belirgin biçimde gevşetiyor.**
+
+**(b)** Cümlenin ikinci yarısı, `03/05/11` bloğunun tartıştığı **aktarım kanalını** besliyor: okuryazar kişiler + Yahudi/Hıristiyan cemaat bağı. Yani arşivin `06` kümesinde manşet lehine kullandığı bir kaynak, `03` kümesinde manşet aleyhine bir cümle taşıyor.
+
+> **Bu, desenin şimdiye kadarki en keskin örneği.** K-098'de düşen şey bir **dipnottaki kullanım şerhiydi**. Burada düşen şey kaynağın **kendi sonuç paragrafının yarısı** — ve tam da arşivin aleyhine olan yarısı. Önceki yedi örnekte özet kaynağı keskinleştiriyordu; burada özet kaynağı **budamış**.
+
+### A.4 · ⚠ DÜZELTME 3 — Hicaz hükmü bir ekstrapolasyon, üç kez kayıtlı
+
+Stein'ın malzemesi ezici çoğunlukla **Güney Arabistan**. Hicaz paragrafı *"**bir dereceye kadar** genişletilebilir"* diye açılıyor (s. 273); Güney Arabistan *"yarımadanın geri kalanında eşi olmayan"* gelişmişlikte ve ekstrapolasyon ancak *"karşılaştırılabilir bir toplumsal ve ekonomik örgütlenme düzeyi varsayılabildiği ölçüde"* meşru (s. 257); arkeolojik keşif *"henüz oldukça yetersiz"* olduğundan sonuçlar *"yeni kaynaklar geldikçe eleştirel olarak gözden geçirilmek zorunda"* (s. 256). **Arşiv üç ihtiyat kaydının hiçbirini taşımıyordu.**
+
+### A.5 · KATSAYI ÖNERİSİ — Faik'te (İ-71)
+
+**Öneri: +0.10 → +0.05.** Gerekçe ve karşı gerekçe birlikte:
+
+| Lehte (düşürme) | Aleyhte (koruma) |
+|---|---|
+| Stein'ın kendi sonucu Mekke/Medine'de okuryazarları **makul** buluyor | Stein *"bunun ötesinde bir düzey büyük olasılıkla dışlanabilir"* demeyi **sürdürüyor** — kalemin çekirdek iddiası ayakta |
+| Yahudi/Hıristiyan eğitim kanalı, kalemin zorladığı modellere **çıkış** veriyor | Kalem zaten **zayıf** ilan edilmişti (*"H5'e dokunmuyor"*) ve bandı [−0.05, +0.25] |
+| Hicaz hükmü ekstrapolasyon, üç kez kayıtlı | Anıtsal yazıt yokluğu ve profesyonel kâtip modeli **doğrulandı** |
+
+**Bu turda katsayı OYNATILMADI.** Alt sınır **%85,2**.
+
+### A.6 · A SINIFI DÖRTTEN ÜÇE İNDİ
+
+Kalemin dayanağı artık birinci elden okundu, dolayısıyla **K-086'nın bant kuralı bu kaleme artık değmiyor.** Kalan üç: Tür dönüşümü · Međedović · Patolojik model.
+
+---
+
+## BÖLÜM B · STEWART — **gelen makale andığımız makale değildi**
+
+**Gelen:** Stewart, Devin J., "Speech Genres and Interpretation of the Qurʾan", *Religions* 12/7 (2021): 529, DOI `10.3390/rel12070529`, açık erişim CC BY (34 s.).
+**Aranan:** Stewart, Devin J., "Approaches to the Investigation of Speech Genres in the Qurʾan", *JQS* 24/1 (2022): 1-45.
+
+**Aynı yazar, komşu konu, farklı makale.** Otuz dört sayfanın tamamı okundu ve **arşivin alıntısı burada bulunamadı**: *"the Qur'an not only draws on pre-existing genres but also modifies and transforms them."*
+
+> **AMA ALINTI ŞÜPHELİ İLAN EDİLMİYOR, ve sebebi K-090'ın dersidir.** Zahniser vakasında alıntı **hiçbir yerde** yoktu ve o hüküm ancak cildin tamamı tarandıktan sonra verildi. Burada durum farklı: aranan makale **var** ve ScienceOpen'daki özü *"Kur'an'ın hem mevcut metinsel türleri benimsediğini hem de dönüştürdüğünü"* diyor — yani **aynı içerik**. Birebir cümle görülmedi, o kadar. Satır `[DOĞRULANMADI — metin]` olarak duruyor; **çürütülmedi.**
+
+### B.1 · Yine de okundu, ve üç şey verdi
+
+**(a) Arşivin tür listesinin kaynağı büyük ölçüde burada.** Stewart s. 11'de kendi incelediği türleri sayıyor: *"kehanet yeminleri, alâmetler, koruyucu tılsımlar, ilahî sıfatlar, dua, hitabeler ve kökteş beddua."* Arşivin `04b` listesiyle **yedi kalem örtüşüyor.** Yani arşivin listesi muhtemelen kısmen bu makaleden geliyordu ve öteki makaleye atfedilmişti.
+
+**(b) Türlerin İslam öncesi kâhin repertuvarına bağlanması, birincil tanıkla doğrulandı.** Kehanet yemini türü *"İslam öncesi kâhinlerin repertuvarının bir parçası"* olarak **İbn Hişâm'ın *Sîre*'sinde** tanınıyor (s. 12); *mā adrāka* yapısı için aynısı (s. 14). **Kalemin yönünü destekliyor.**
+
+**(c) ⚠ Ama Stewart'ın kendi ihtiyat kaydı kalemin gücünü sınırlıyor.** Sonuç, s. 28: *"İslam öncesi kâhinlerin sözlü icraları söz konusu olduğunda, **İslamî gelenek sınırlı malzeme muhafaza eder** ve Yunanistan ile eski Yakın Doğu'nunkiler gibi başka kehanet geleneklerine başvurmak, İslamî kaynakların sağladığı bilgideki boşlukları doldurmakta yararlı olabilir."*
+
+Yani *"önceden var olan türler"*in Arabistan'daki **karşılaştırma tabanı ince**, ve boşluklar dışarıdan dolduruluyor. Bu, "tür dönüşümü" kaleminin dayanağını zayıflatan bir kayıt ve arşivde yoktu.
+
+### B.2 · İki yan bulgu (yeni kalem açılmadı, çifte sayım yok)
+
+- **Kronoloji hattına:** Stewart s. 9'da Kur'ânî biçim incelemelerinin *"baştan Mekkî'den Medenî'ye zamanla değiştiklerini gösterecek biçimde kurulması"* tehlikesini kaydediyor. **Flowers'ın (K-098) Nöldeke sıralamasının aslında bir tür sıralaması olabileceği tezini bağımsız olarak destekliyor.** İki farklı yazar, aynı uyarı.
+- **Geleneğe dair:** Stewart *esbâbü'n-nüzûl*'ün bir kısmını kısmen **iade ediyor** — bazı rivayetler *"esasen form-eleştirel bir işlem"* yapıyor ve bir pasajın türünü *"doğru biçimde"* teşhis edebiliyor; rivayet tarihsel olarak doğru olmasa bile *"yorumsal içgörü geçerli kalır"* (ss. 22-23). **Bu bir tarihsellik iddiası değil, bir yorum-değeri iddiasıdır** ve öyle kaydedildi; arşivin geleneğe dair genel çekincesini kaldırmaz, sınırlar.
+
+### B.3 · Kalem kapanmadı
+
+*"Tür dönüşümü"* kalemi hâlâ **A sınıfında**. Yükü taşıyan *JQS* 24/1 (2022) metni hâlâ okunmadı ve **temin listesinin tek başına kalan öncelikli kalemi** oldu.
+
+---
+
+## Katsayı hareketi: SIFIR
+
+Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı. **Ama bu turda ilk kez bir katsayı önerisi manşetin ALEYHİNE değil LEHİNE olmayan yönde geldi** — Stein kalemi pozitif taraftaydı ve öneri onu düşürüyor, yani manşeti **güçlendirecek** yönde. K-042 gereği kaydediliyor: bu tur arşivin kendi pozitif kanadını zayıflattı.
+
+**Uygulama:** `06/07` B.1'deki Stein kaydı birincil metinden yeniden yazıldı, katsayı tablosuna uyarı kondu · `04b` C'ye Stewart 2021 kaydı ve *JQS* 2022'nin okunmadığı notu eklendi · `12b`'de iki künye güncellendi, B.20 üçe indi · `12d`'de iki okuma §1'e girdi, tam okuma **35 → 37**, A sınıfı **4 → 3**.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği iki makaleyle).** **Durum:** uygulandı; Stein kalemi A sınıfından çıktı; **katsayı önerisi Faik'te (İ-71)**; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2642,7 +2740,8 @@ Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı.
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
-| **İ-70** | **Temin (K-097):** ~~Flowers 2018~~ **✅ K-098'de okundu** · Stein 2010 · **Stewart 2022 (öncelik: "Tür dönüşümü" kaleminin yükü burada)** · Aziz 2020 · Foley/*SCHS* | **F** | **4 kaldı** |
+| **İ-70** | **Temin (K-097):** ~~Flowers 2018~~ **✅ K-098** · ~~Stein 2010~~ **✅ K-099** · **Stewart *JQS* 24/1 (2022) — TEK BAŞINA ÖNCELİKLİ** · Aziz 2020 · Foley/*SCHS* | **F** | **3 kaldı** |
+| **İ-71** | **Stein kaleminin katsayısı:** +0.10 → +0.05 önerisi (K-099; kaynağın kendi sonucu kalemin aleyhine çıktı) | **F** | **Faik'te** |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
