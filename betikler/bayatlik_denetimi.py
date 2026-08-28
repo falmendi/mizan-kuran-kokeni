@@ -179,8 +179,11 @@ for a, k in AYNA_TEK:
 # Beklenmedik golge agac — YALNIZ cihaz duzeninde anlamli
 # (bulut kok dizini bir ev dizinidir; oradaki dizinler arsivin isi degil).
 if os.path.isdir("dokumanlar") and os.path.isdir("yayin"):
+    # _to_delete: silme izni reddedildiginde kullanilan belgelenmis geri cekilme
+    # yolu (K-126). Golge agac DEGIL — icerigi bilerek oraya tasinmis olur ve
+    # kullanici tarafindan silinir. Listeye alinmasaydi tur her kosuda bagirirdi.
     BILINEN = ("dokumanlar","betikler","portal","sonuclar","yayin","yayin-ust",
-               "temin","_emekli","__pycache__")
+               "temin","_emekli","_to_delete","__pycache__")
     for d in sorted(os.listdir(".")):
         if os.path.isdir(d) and not d.startswith(".") and d not in BILINEN:
             print("  ⚠ GOLGE AGAC OLABILIR: %s/  (senkron yanlis yere inmis olabilir)" % d)
@@ -615,6 +618,24 @@ _DESEN = re.compile(
 # tarayici kendi desenini yakalarsa her kosuda sahte pozitif verir.
 # Karar kaydi MUAF DEGIL — en cok sizinti riski tasiyan dosya odur (K-124 §5b).
 _MUAF = (os.path.basename(__file__),)
+
+# K-126: BEYAN EDILEN YAZARLIK sizinti degildir. I-82 kapaninca gercek ad
+# kunyeye BILEREK girdi; tur onu her kosuda yakalarsa surekli bagiran bir
+# kontrol olur, ve surekli bagiran kontrol okunmaz hale gelir — kendi isini
+# bitirmis olur. Muafiyet SATIR DUZEYINDE ve DAR: yalnizca kunye
+# dosyalarinin yazar/telif satirlari. Ayni dosyalarin geri kalani ve butun
+# oteki dosyalar taranmaya devam eder.
+_BEYAN = (
+    ("CITATION.cff",  re.compile(r"^\s*-\s*name:")),
+    (".zenodo.json",  re.compile(r'^\s*\{\s*"name":')),
+    ("LICENSE.md",    re.compile(r"^\s*Telif\s*/\s*Copyright")),
+    ("LICENSE-CODE",  re.compile(r"^\s*Copyright|^\s*Telif")),
+)
+def _beyan_mi(dosya_adi, satir_metni):
+    for _ad, _re in _BEYAN:
+        if dosya_adi == _ad and _re.search(satir_metni):
+            return True
+    return False
 _yay = os.path.join(KOK, "yayin")
 if not os.path.isdir(_yay):
     print("  (yayin/ agaci yok — atlandi)\n")
@@ -629,8 +650,11 @@ else:
                 _t14 = open(_tam, encoding="utf-8", errors="ignore").read()
             except Exception:
                 continue
+            _satirlar14 = _t14.split("\n")
             for _m14 in _DESEN.finditer(_t14):
                 _sat = _t14[:_m14.start()].count("\n") + 1
+                if _beyan_mi(_f, _satirlar14[_sat - 1] if _sat <= len(_satirlar14) else ""):
+                    continue          # beyan edilen yazarlik — sizinti degil (K-126)
                 _bulunan14.append((os.path.relpath(_tam, KOK), _sat, _m14.group(0)[:60]))
     print("  taranan agac : yayin/")
     if _bulunan14:

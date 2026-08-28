@@ -4382,6 +4382,58 @@ Bu bir hata değil, **kaydedilmemiş bir kabul**: K-062 *"kimlik ASKIDA"* demiş
 
 ---
 
+## K-126 · 2026-08-28 · **İ-82 KAPANDI (GERÇEK AD KÜNYEYE GİRDİ) VE HESAPLAYICI ÜÇ KATMAN KAZANDI — AMA ASIL BULGU BAŞKA SAYFALARDA ÇIKTI**
+
+**İstek (Faik):** *"CITATION.cff buna gerçek adımı yazalım"* · ve hesaplayıcı için: *"burada değerler veriyoruz ve seçime göre oranlar değişiyor ancak bunların ne ifade ettiğini nasıl verelim… önce öner bana başlamadan."*
+
+### 1 · İ-82: kimlik askısı kaldırıldı
+
+Faik hesapla kalmayı seçti. `CITATION.cff` · `.zenodo.json` · `LICENSE.md` · `LICENSE-CODE`'da *"Faik (çalışma adı / working name)"* → **gerçek ad**. K-062'nin *"kimlik ASKIDA"* kararı bugün **bilinçli olarak** kapandı; K-124'ün nötr commit geçmişi yerinde kalıyor ve bu bir çelişki değil: **geçmişteki imza alanı ile beyan edilen yazarlık ayrı şeylerdir**, ve yayımlanan eserin bir yazarı olması gerekir.
+
+**⚠ Ve bu, 14. turu her koşuda bağıran bir kontrole çevirecekti.** Tur soyadı desenini arıyor; gerçek ad künyeye girince her koşuda uyarı verecekti — ve **sürekli bağıran bir kontrol okunmaz hâle gelir, yani kendi işini bitirir.** Muafiyet eklendi ama **dosya düzeyinde değil SATIR düzeyinde**: yalnız künye dosyalarının yazar/telif satırları. **Kontrol sınandı:** `CITATION.cff`'in içine yazar satırının dışında bir e-posta kondu, **tur yakaladı**; geri alındı, temiz. Yani muafiyet dar ve muaf dosyanın geri kalanı hâlâ taranıyor. **Ve tur bu paragrafın kendisini de yakaladı:** yukarıdaki cümle deseni bir kez de **adıyla** yazıyordu; bugünkü dördüncü tekrar. Desen artık adlandırılmadan tarif ediliyor. *Bir sızıntı taramasını anlatmak, sızıntının kendisini yazmayı gerektirmiyor* — ve bunu dört kez betik hatırlattı, ben değil.
+
+### 2 · Hesaplayıcı: üç katman
+
+**Teşhis:** sayfa dört sonsalı gösteriyor ve tek yorum cümlesi *"kaç kural %50'nin üstünde"* diyordu. İki ayrı büyüklük birbirine karışmıştı ve ikisi de eksikti — **kanıtın gücü** (herkes için aynı) ve **okurun kayması** (önsele bağlı).
+
+**(a) Kanıtın gücü — kaydıracın ÜSTÜNDE, sabit.** *"6,0 ila 20,0 kat"*, ve **kaydıraç oynarken bu kutu oynamıyor**; ayrım kasıtlı ve görsel. Yanına ölçek dürüstlüğü kondu: *"bir kanıtın tek başına hüküm verdirdiği kabul edilen büyüklük 100 kat ve üstüdür; bu çalışma oraya yaklaşmıyor."* K-110 bu dürüstlüğü `b10` grafiğinin eksenine koymuştu, **hesaplayıcıda yoktu.**
+
+**(b) Kayma — sayfanın en büyük eksiği.** Önceden yalnız varış noktası vardı; yola çıkış ve alınan yol yoktu. Artık `%90,0 → %60,2 – %31,1`, ve altında asıl öğretici cümle: **oran kayması her önselde aynı.** Statik tablo bunu gösteriyor (mevcut kural, üç önsel):
+
+| başlangıç | sonuç | yüzde puanı farkı | oran kayması |
+|---|---|---|---|
+| %1 | %0,2 | 0,8 puan | **6,5 kat** |
+| %50 | %13,4 | 36,6 puan | **6,5 kat** |
+| %99 | %93,9 | 5,1 puan | **6,5 kat** |
+
+**Yüzde puanı yanlış birimdir.** Uçlardaki bir okurun *"bu veri bende bir şey değiştirmedi"* demesinin sebebi çoğu zaman kanıtın zayıflığı değil, yüzdenin uçlarda kımıldayacak yeri olmamasıdır. Kanıt üç okuru da **tam olarak aynı miktarda** itiyor.
+
+**(c) Rejim — eşik %50 değil, BAŞABAŞ BANDI.** %50 epistemik olarak özel bir yer değil, yalnızca bahsin başabaş noktası; anlamlı eşik kuralların ayrıştığı banttır. Band içindeki metin artık şunu söylüyor: *"bu bandın içinde cevabı veren şey veri değil, verinin nasıl toplandığıdır"* — nihai yüzde ilan edilmemesinin sebebini okur kendi rakamıyla görüyor.
+
+**Sıfat kullanılmadı (Faik'in kararı).** Jeffreys / Kass & Raftery ölçeğinin adları (*"kayda değer" · "güçlü" · "kesin"*) **kullanılmadı**, yalnız çıplak kat verildi. Gerekçe K-015/K-090: adı anılan ölçek okur yüzeyinde bir otorite olur ve o kaynak birinci elden okunmadı. **Künye borcu doğmadı.**
+
+**Bütün sayılar `veri().kurallar` ve `veri().esik`ten türetiliyor**, elle yazılmadı — yoksa bir katsayı hareketi bu sayfayı sessizce bayatlatırdı (K-108 sınıfı).
+
+### 3 · ⚠ ASIL BULGU: hesaplayıcı sınanırken İKİ BAŞKA SAYFADA YATAY TAŞMA ÇIKTI
+
+Yeni tablo dar ekranda sayfayı taşırdı (390 px'te gövde 506 px). Düzeltilirken **bütün sayfalar taranınca** `b06` (424>390) ve `b07` (416>390) da taştı — **ve önceki sürüm de taşıyordu, yani benim eklediğim değil.**
+
+**Sebep:** `.uyari` kutusu `display:flex`, etiketi `flex:none`. **K-108** `b06`'ya *"BU KALEMİ SONRADAN KENDİMİZ ZAYIFLATTIK"* etiketini eklemişti; etiket 390 px'te ~300 px yiyor ve metni ekran dışına itiyordu.
+
+**Zehirli tarafı:** **K-074** *"16 sayfa tek tek denetlendi: JS hatası yok, 360-1400 px arası yatay taşma yok"* diye kapanmıştı. O beyan **K-108'den beri geçersizdi** ve on sekiz karar boyunca kimse yeniden bakmadı. **K-108'in kendi dersinin üstüne düşen bir vaka:** *"temiz beyanı, bulgu beyanından daha dikkatli verilmeli — 'orada bir şey yok' yanlışsa aramayı durdurur."* Burada tam olarak bu oldu: bir kere verilmiş temiz beyanı, kendisini geçersiz kılan değişikliğin ardından da yaşadı.
+
+**Düzeltildi:** `.uyari` 560 px altında dikey diziliyor, `min-width:0` eklendi. Yeni tablo `.tablo-sar` mantığıyla kendi kabında kayıyor (sarmak değil kaydırmak — K-112: satırlar bir karşılaştırma ekseni, sarınca eksen kırılır). **Doğrulandı: 17 sayfa × 4 genişlik (360 · 390 · 760 · 1400) = 68 ölçüm, yatay taşma YOK, JS hatası YOK.**
+
+### 4 · Bu turda kontrolü yapan şey betik değildi
+
+Denetim betiği **saf python, bağımlılıksız** (K-025 yeniden üretilebilirlik şartı) ve bu yüzden **bir sayfanın nasıl göründüğünü göremez**. Bu turun bulgusu başsız tarayıcıyla çıktı. Betiğe eklenemez — eklenirse betik bağımlılık kazanır ve *"tek komutla yeniden üretilir"* iddiası düşer. **Açık ve dürüst kayıt: yerleşim kusurları arşivin mekanik denetiminin DIŞINDADIR** ve elle koşulan bir kontrole bağlıdır — yani K-108'in tam da uyardığı sınıfta. **İ-83** açıldı: portal değişen her turda başsız tarayıcı taraması koşulacak; ayrı bir araç olarak, `bayatlik_denetimi.py`'ye bağımlılık sokmadan.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: eserin bir yazarı var · hesaplayıcı dört sayı yerine **ne ifade ettiklerini** veriyor · portalın kendi erişilebilirlik beyanı on sekiz karar sonra yeniden doğru · ve arşiv mekanik denetiminin **göremediği** bir yüzey sınıfını ilan etti.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4460,8 +4512,8 @@ Bu bir hata değil, **kaydedilmemiş bir kabul**: K-062 *"kimlik ASKIDA"* demiş
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
 | ~~İ-81~~ | GitHub Pages açılacak — API `pages=write` **ve** `administration=write` istiyordu, token yalnız birincisini taşıyordu | F | **KAPANDI (K-125, aynı gün)** — ayarlardan açıldı (tokene admin yetkisi verilmedi). `<hesap>.github.io/mizan-kuran-kokeni` · `built` · sayfa kanonik portalin **md5 eşiti** · `.nojekyll` etkin |
-| **İ-82** | **Barındıran hesap adı ↔ kimlik askısı** — K-124 commit geçmişini nötrleştirdi ama depo gerçek adı taşıyan bir hesapta duruyor; nötr git kimliği hesap adının yanında büyük ölçüde etkisiz. **Pages açılınca ağırlaştı: portal artık hesap adını taşıyan alan adında yayında.** Ve 14. tur bu satırı **üç kez** yakaladı: arşiv kendi yayın adresini nötr kimlikle kaydedemiyor — adres kimliğin kendisi. İ-82'nin en somut kanıtı bu | **F** | **açık, karar Faik'te** — hesapla kalınırsa askı fiilen kalkmıştır ve `CITATION.cff` yazar alanı buna göre yazılmalı; anonimlik korunacaksa depo ayrı hesaba/kuruluşa taşınmalı |
-| ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
+| ~~İ-82~~ | Barındıran hesap adı ↔ kimlik askısı | F | **KAPANDI (K-126)** — Faik hesapla kalmayı seçti; gerçek ad `CITATION.cff` · `.zenodo.json` · `LICENSE.md` · `LICENSE-CODE`'a girdi. K-062'nin askısı bilinçli olarak kaldırıldı; nötr commit geçmişi yerinde kalıyor (imza alanı ≠ beyan edilen yazarlık) |
+| **İ-83** | **Portal yerleşim taraması** — `bayatlik_denetimi.py` saf python olduğu için bir sayfanın nasıl GÖRÜNDÜĞÜNÜ göremez; K-126'da iki sayfanın yatay taşması ancak başsız tarayıcıyla bulundu ve K-074'ün temiz beyanı 18 karardır geçersizdi | C | **açık** — portal değişen her turda 17 sayfa × 4 genişlik taranacak; ayrı araç, betiğe bağımlılık sokmadan || ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
 | ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
 | **İ-77** | Ḥunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin sayısı | C | **AÇIK (K-122).** Tenkitli baskı künyelendi: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016**. Açık erişim kanallarından doğrulanamadı; üçüncül kaynaklardan **alınmadı**. **Yük taşımıyor:** rakam K-115'te metinden zaten çıkarıldı |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |

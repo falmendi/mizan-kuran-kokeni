@@ -26,4 +26,4 @@ All code under `betikler/` is licensed under the **MIT License**; full text in `
 
 Atıf biçimi için `CITATION.cff` dosyasına bakınız. / See `CITATION.cff` for the citation format.
 
-Telif / Copyright © 2026 Faik (çalışma adı / working name)
+Telif / Copyright © 2026 Faik Almendi
