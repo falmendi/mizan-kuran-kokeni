@@ -4176,6 +4176,57 @@ K-121 *"Arabica (2021)"* yazmıştı. Crossref'ten DOI ile doğrulanan künye:
 
 ---
 
+## K-123 · 2026-08-28 · **"Bu `index.html`'i kim generate ediyor?" — cevap bir açık buldu: ÜRETİM ZİNCİRİNİN BİR HALKASI ARŞİVDE DEĞİLDİ**
+
+**Soru (Faik):** *"bu yayin index.html i kim generate ediyor?"*
+
+### 1 · Kısa cevap: kimse
+
+`yayin/index.html`, `portal/portal.html`'in **birebir kopyası**. Her senkronda `cat portal/portal.html > yayin/index.html`; md5'ler eşit. GitHub Pages'in giriş dosyası o adı istediği için orada, ayrı bir üretim değil.
+
+### 2 · Ama asıl soru: portalı ne üretiyor
+
+Zincir şu, ve **bir halkası arşivin dışındaydı**:
+
+```
+kalemler.py + kaynak_haritasi.py
+        ↓
+kaynak_uret.py        ← HTML üretir, ama nereye koyacağını BİLMEZ
+        ↓
+portal_enjekte.py     ← ⚠ ARŞİVDE DEĞİLDİ
+        ↓
+portal/portal.html
+        ↓  birebir kopya
+yayin/index.html
+```
+
+**`portal_enjekte.py` K-118'den beri kullanılıyordu ama oturum konteynerinde duruyordu.** `kaynak_uret.py` blokları üretiyor, ama onları portalın **neresine** koyacağını bilen şey arşivde yoktu. Konteyner silinince zincir kopardı: yeni bir oturum `kaynak_uret.py`yi çalıştırabilir, çıktısını portala **basamazdı**.
+
+> **Ve bu, K-113'ün kendi dersinin tersten tekrarı.** K-113 "elle bakılan yüzeyi azalt" demişti ve üretici yazılmıştı. Ama **üreticiyi çalıştıran şey** kayda girmemişti. Otomasyonun yarısı arşivde, yarısı geçici bir dizinde.
+
+### 3 · Yapılan
+
+**(a) Betik arşive alındı** — `portal_enjekte.py`, kök-türevli yol çözümüyle (hangi makinede olursa olsun çalışır) ve `--kontrol` kipiyle.
+
+**(b) Zincir belgelendi** — `00-ARSIV-YAPISI-VE-SENKRONIZASYON.md` §2c, şemasıyla ve iki kuralıyla:
+> Üretilen bloklar elle düzenlenmez · `yayin/index.html` elle düzenlenmez.
+
+**(c) İkinci risk mekanikleştirildi — denetim turu 12.** Asıl tehlike betiğin kaybolması değil, **portaldaki üretilmiş bloğun elle değiştirilmesi**: o an portal `kalemler.py`den sessizce sapar ve *"liste elle yazılmıyor, üretiliyor"* iddiası yalan olur. Tur, portaldaki blok ile üreticinin çıktısını **karakter karakter** karşılaştırıyor.
+
+**Kontrolün kendisi sınandı:** portaldaki üretilmiş bir bloğa elle bir kelime yazıldı, tur yakaladı (`b01 · karakter 2509→2502`), geri alındı.
+
+### 4 · Ve turun ilk koşuşu kendi hatasını buldu
+
+İlk kontrol **sekiz bloğun sekizini de sapmış** gösterdi, hepsi tam **1 karakter**. Sebep gerçek bir sapma değil, karşılaştırmanın kendisiydi: enjektör bloğu `blok + "\n"` olarak yazıyor, kontrol ise `blok` ile karşılaştırıyordu.
+
+> Düzeltildi. Ama kayda geçiyor: **"hepsi bozuk" diyen bir kontrol, çoğu zaman kendisi bozuktur.** Sekizde sekiz aynı miktarda sapmışsa, sapan şey ölçüdür.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: üretim zinciri tamam ve belgeli, denetim betiği **on iki tur**, ve portalın `kalemler.py`den sapması artık sessiz olamıyor.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

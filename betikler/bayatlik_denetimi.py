@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 122
+    KARAR = 123
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -508,3 +508,37 @@ else:
     else:
         print("  (temiz)")
     print()
+
+
+# ---------------------------------------------------------------------------
+# 12 · PORTAL BLOK TUTARLILIGI  (K-123)
+#
+# NEDEN: Faik sordu — "bu yayin index.html'i kim generate ediyor?"
+# Cevap zinciri soyle:
+#   kalemler.py + kaynak_haritasi.py -> kaynak_uret.py -> portal_enjekte.py
+#     -> portal/portal.html -> (senkronda birebir kopya) -> yayin/index.html
+#
+# Ve soru bir acik buldu: ENJEKTOR ARSIVDE DEGILDI. K-118'den beri
+# kullaniliyordu ama oturum konteynerinde duruyordu. kaynak_uret.py HTML'i
+# uretiyor, ama onu portalin NERESINE koyacagini bilen sey arsivin
+# disindaydi; konteyner silinince zincir kopardi.
+#
+# Betik arsive alindi. Bu tur ikinci riski kapatiyor: uretilen blok
+# portalda ELLE degistirilirse sessizce sapar ve "liste elle yazilmiyor"
+# iddiasi yalan olur. Tur her kosuda ikisini karsilastirir.
+# ---------------------------------------------------------------------------
+print("### 12 · PORTAL BLOK TUTARLILIGI (K-123)\n")
+try:
+    _pe = _yukle("portal_enjekte.py")
+    _rapor12, _fark12 = _pe.isle(yaz=False)
+    print("  uretilen blok        : %d" % len(_rapor12))
+    print("  portaldakiyle ayni   : %d" % (len(_rapor12) - len(_fark12)))
+    if _fark12:
+        print("\n  ⚠ SAPAN BLOK: %d  (portal_enjekte.py calistirilmali)" % len(_fark12))
+        for _bo, _e, _n, _eu, _yu in _fark12:
+            print("     %-6s okuma %s→%s   karakter %s→%s" % (_bo, _e, _n, _eu, _yu))
+    else:
+        print("  (temiz)")
+    print()
+except Exception as _e:
+    print("  ? tur kosulamadi: %s\n" % _e)
