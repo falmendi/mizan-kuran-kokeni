@@ -77,20 +77,27 @@ Günther'in kendi hükmü: *"ummī ve ummiyyūn terimlerinin Kur'an'daki anlamı
 ### B.2 Sözlü kompozisyon — kapasite sorusunun ampirik cevabı
 - **Zwettler (1978)** Parry-Lord'u Arap şiirine uyguluyor. **Schippers (1980)** eleştirisi sert ve bizim için önemli: *"formülsellik belirsiz bir kavramdır"*, yüzdeler **döngüsel** (tanımı genişlettikçe oran yükselir), Arapçanın üç ünsüzlü kök yapısı sözlülükten bağımsız tekrar üretir. Schoeler ve Bauer da Parry-Lord uygulamasına karşı.
 - **Schoeler'in ayrımı — analitik anahtar:** *hypomnema* (özel, bellek desteği yazısı) ≠ *syngramma* (redakte edilmiş edebî eser). **"Yazılı mı sözlü mü" ikilemini geçersiz kılıyor:** bir metnin yazıya geçmiş olması onu sabitlenmiş eser yapmaz.
-- **KAPASİTE VERİSİ:** Avdo Međedović'in eserleri — *Smailagić Meho'nun Düğünü* **12.311 dize**, *Osmanbeg Delibegović* **13.326 dize** (Foley 2005; *SCHS* 3-4 ve 6). Okuryazar olmayan bir sözlü kültür, İlyada ölçeğinde eser **üretebiliyor.**
+- **KAPASİTE VERİSİ — birincil kaynaktan doğrulandı:** Avdo Međedović'in icraları — *Smailagić Meho'nun Düğünü* **12.311 dize**, *Osmanbeg Delibegović ve Pavičević Luka* **13.326 dize** (Foley 2005; *SCHS* 3-4 ve 6). Okuryazar olmayan bir sözlü kültür, İlyada ölçeğinde eser **üretip icra edebiliyor.**
 
-  > ### ✅ **BİRİNCİL EL YAZMASI ELDE — VE BİR KİP AYRIMI ORTAYA ÇIKTI (K-102).**
-  > **Kaynak:** Harvard **Milman Parry Collection of Oral Literature**, `URN-3-HLNC.MPCOL-753627` — Avdo Međedović, ***"Osman Delibegović i Pavičević Luka"***, ***Pjesma na pločama*** (plaklardaki şarkı), **Parry metin no. 12.389**, **Ploča 5712**, **17-20 Temmuz 1935**, 387 el yazması sayfa (Nikola Vujnović'in transkripsiyonu). Faik temin etti; sayfalar görüntüden okundu.
+  > ### ✅ **BİRİNCİL SAHA EL YAZMASI OKUNDU — İKİNCİ RAKAM DOĞRULANDI (K-102 + düzeltme K-103).**
+  > **Kaynak:** Harvard **Milman Parry Collection of Oral Literature**, iki cilt: `URN-3-HLNC.MPCOL-753627` (387 s.) + `URN-3-HLNC.MPCOL-104583` (334 s.). Faik temin etti; sayfalar görüntüden okundu. İkinci cildin ilk sayfası birincinin son sayfasıyla **aynıdır** (bindirme), yani ciltler ardışıktır.
   >
-  > **Satır sayısı birincil kaynaktan ölçüldü: ~7.136.** Kenar numaralandırması sürekli ve beşer beşer; iki uçtan ve bir ara sayfadan doğrulandı (s. 200 → 3665-3680; s. 387 → 7125-7135 ve ardından şarkının bitiş yıldızı; doğrusallık sapması **%0,2**).
+  > | | |
+  > |---|---|
+  > | **Eser** | Avdo Međedović, *"Osman Delibegović i Pavičević Luka"* |
+  > | **Kip** | **SÖYLENEN** — plağa okunmuş, yazdırılmamış |
+  > | **Uzunluk** | **13.345 dize** *(arşivin ikinci elden rakamı 13.326; fark 19 satır, **%0,14**)* |
+  > | **Oturum I** | 17-20 Temmuz 1935 · Ploča 5712→ · Parry metin **12.389** · satır 1-~7.136 |
+  > | **Oturum II** | 1-3 Ağustos 1935 · Ploča 6471-6561 · Parry metin **12.441** · satır ~7.137-**13.345** |
+  > | **Transkripsiyon** | Nikola Vujnović · **Dubrovnik, 30 Temmuz 1937**, imzalı |
   >
-  > **⚠ Bu, arşivin andığı 13.326 DEĞİL — ve fark bir KİP farkı.** Bu el yazması şarkının **söylenen** hâlidir. Arşivin rakamı öyleyse **yazdırılan** (dikte) hâle ya da basılı baskının bütününe ait olmalı. **Arşiv bu iki kipi hiç ayırmamıştı**, oysa ayrım kalemin cümlesinde yük taşıyor: *"üretip **icra edebiliyor**"* iddiası sayının hangi kipten geldiğine bağlıdır. Cümle bu yüzden *"üretebiliyor"* olarak düzeltildi; icra iddiası aşağıdaki belgeli rakama dayandırıldı.
+  > **Süreklilik denetimi (dört nokta):** s. 200 → 3.680 · s. 387 → ~7.136 · kümülatif s. 554 → ~10.180 · kümülatif s. 721 → **13.345**. Satır/sayfa 18,23-18,95 arasında, ortalama **18,51**; numaralandırma 1'den 13.345'e **kesintisiz**.
   >
-  > **İkinci bulgu (aynı sayfa, s. 387):** bitiş yıldızından hemen sonra **"Pjevanje II. (nastavak)"** açılıyor — **Ploča 6471**, **Ruk. Broj 12.441**, **1-3 Ağustos 1935**, Vujnović'in standart röportajıyla (*"Koju ćeš pjesmu pjevat, Avdo?" — "Pavičević Luka."*). Yani şarkı **en az iki oturumda** söylenmiş; elimizdeki dosya 12.389'un tamamı artı 12.441'in ilk sayfası. **Ve birinci oturum dört gün sürmüş** — ~7.136 dize bile tek oturuşta değil.
+  > **Arşivin lehine üç kazanım:** *(a)* rakam artık ikinci elden değil, **Parry'nin saha defterinden**; *(b)* **kip belirsizliği kapandı** ve iddianın güçlü hâli doğrulandı — söylenmiş, dikte edilmemiş; *(c)* yeni veri: aynı ozan aynı şarkıyı **iki oturumda, on altı gün arayla** söylemiş, transkripsiyon iki yıl sürmüş.
   >
-  > **İki yönlü kayıt (K-042).** *Aleyhte:* söylenen bir oturum anılan rakamın yarısı kadar, ve dört güne yayılmış; "tek icra" imgesi yanlış. *Lehte:* 7.136 dize **söylenmiş** olarak yine devasa (İlyada ~15.700, Odysseia ~12.100); ve **aynı ozan aynı şarkıyı üç hafta içinde iki kez** söylemiş — arşivde olmayan, kapasiteyi **güçlendiren** bir veri; ayrıca plak numaraları, tarihler ve röportaj protokolüyle kanıtın niteliği yükseldi.
+  > **⚠ K-102'DE BİR ÇIKARIM HATASI YAPILDI VE K-103'TE GERİ ALINDI.** İlk turda yalnız birinci cilt elimizdeydi; onun son satırı (~7.136) şarkının tamamı sanıldı ve *"arşivin 13.326'sı yazdırılan hâle ait olmalı"* diye bir kip ayrımı öne sürüldü. **Yanlıştı.** İkinci cilt numaralandırmanın devam ettiğini gösterdi. Hatanın mekanizması, arşivin dokuz karardır izlediği desenin aynısıdır — **eksik bir kaynaktan okuyup kaynaktan daha kesin konuşmak** — bu sefer faili arşivin kendisidir. Ayrıntı: K-103.
   >
-  > **Katsayı oynatılmadı.** Kalemin yendiği itiraz *"bir insan bu ölçekte eser üretemez"*dir ve belgeli 7.136 dizelik bir söyleyiş onu zaten yıkar. **Ama kalem KAPANMADI:** iki şarkıdan birinin, iki oturumdan birinin metni elde; *Smailagić Meho* açılmadı; 13.326'nın kipi belirsiz (İ-72 · İ-73 · İ-74).
+  > **Katsayı −0.35 oynatılmadı** (ne K-102'de ne K-103'te). Değişen, kanıtın **niteliği**. **Kalem tam kapanmadı** çünkü *Smailagić Meho* (12.311) hiç açılmadı (İ-72) — **ama bant kuralının bu kaleme tutunacak yeri kalmadı sayılır:** iki rakamdan büyük olanı artık birincil kaynaktan.
 - **Ama Lord'un kaydı:** bu **icrada kompozisyondur**, birebir ezber değil. *"Sözlü gelenekte 'asıl' fikri mantıksızdır."* Kapasite **sabit metnin** değil, **kompozisyon sisteminin** kapasitesidir.
 - **Vedik model kategorik olarak farklı:** Rigveda 1.028 ilahi / 10.600 mısra; **on bir *pāṭha*** okuma tarzı (*jaṭā*, *ghana*) kelime dizisini fonem düzeyinde kilitleyen **hata düzeltme kodları** işlevi görüyor.
 

@@ -2853,7 +2853,90 @@ Yani Vujnović'in standart röportajıyla açılan **ayrı bir oturum**. Sonuç:
 
 **Not (çalışma dosyaları):** sayfa görüntüleri `temin/_tarama/` altında bırakıldı (11 JPEG). Silinmesinde sakınca yok; arşiv paketine girmez.
 
-**Karar veren/uygulayan: Claude (Faik'in temin ettiği el yazmasıyla).** **Durum:** uygulandı; kalem A sınıfında kaldı; katsayı hareketi sıfır.
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği el yazmasıyla).** **Durum:** uygulandı; kalem A sınıfında kaldı; katsayı hareketi sıfır. **⚠ K-103'TE DÜZELTİLDİ — §3'teki "kip ayrımı" çıkarımı YANLIŞTI.**
+
+## K-103 · 2026-08-28 · **DÜZELTME: K-102'DEKİ ÇIKARIMIM YANLIŞTI. El yazmasının ikinci cildi geldi, numaralandırma DEVAM EDİYOR ve 13.345'te bitiyor. Arşivin rakamı DOĞRUYMUŞ, ve SÖYLENEN hâle aitmiş**
+
+**Temin:** Faik ikinci cildi buldu: **`URN-3-HLNC.MPCOL-104583.pdf`** (135 MB, 334 sayfa). Kendi ifadesiyle: *"Osmanbeg Delibegović Lukka II'yi buldum, ilk yüklediğim Lukka I'miş."*
+
+### 1 · İki cilt ardışık, ve numaralandırma kesintisiz
+
+İkinci cildin **1. sayfası, birinci cildin 387. sayfasının aynısı** — bindirme sayfası. Yani `104583`, `753627`'nin devamı: **Ruk. Broj 12.441**, *Pjevanje II (nastavak)*, Ploča 6471'den başlıyor.
+
+**Son sayfa (s. 334) hükmü veriyor:**
+
+> satır **13330** · son satır **13345** (*"Amin Bože hoće ako Bogda"*) · ardından **★**
+> **"Avdo"** *(imza satırı)* · **Ploča 6561**
+> **"Međedović, u Bijelo Polje."**
+> **"Dubrovnik, 30 Juli 1937"** + imza *(Vujnović transkripsiyonu tamamlıyor)*
+
+**Süreklilik denetimi — dört noktadan:**
+
+| Kümülatif sayfa | Satır | Satır/sayfa |
+|---|---|---|
+| 200 (c. I) | 3.680 | 18,49 |
+| 387 (c. I sonu) | ~7.136 | 18,48 |
+| 554 (c. II s. 167) | ~10.180 | 18,23 |
+| **721 (c. II sonu)** | **13.345** | 18,95 |
+
+**721 sayfa, 13.345 satır, ortalama 18,51 satır/sayfa.** Numaralandırma 1'den 13.345'e **kesintisiz**.
+
+### 2 · ⚠ K-102'NİN ÇIKARIMI YANLIŞTI, VE HATA BENİM
+
+K-102'de şunu yazdım: *"Bu el yazması şarkının **söylenen** hâlidir ve ~7.136 dizedir — 13.326 değil. Demek ki arşivin rakamı **yazdırılan** hâle ait olmalı."* Ve bunu *"arşivin hiç yapmadığı bir kip ayrımı"* diye başlığa çıkardım.
+
+**Yanlış.** ~7.136 şarkının tamamı değil, **birinci oturumun sonu** idi. Şarkı iki oturumda söylendi ve toplam **13.345 dize**. Arşivin **13.326** rakamı **doğruymuş** — fark 19 satır, **%0,14** (basılı *SCHS* baskısının editöryel sayım farkı olarak açıklanabilir).
+
+**Ve rakam söylenen hâle ait.** Yani arşivin *"üretip **icra edebiliyor**"* cümlesi **doğruydu** ve şimdi birincil saha el yazmasından doğrulandı. K-102'de o cümleyi *"üretebiliyor"* diye zayıflatmıştım; **geri alınıyor.**
+
+> ### **HATANIN MEKANİZMASI, AÇIKÇA: ÖZETİN YAPTIĞINI BEN YAPTIM.**
+> Dokuz kararlık bir desen tuttum: *ikinci elden özet, kaynağın ihtiyat kaydını düşürür ve kaynaktan daha kesin konuşur.* K-102'de **eksik bir birincil kaynaktan** okudum, gördüğüm parçayı bütün sandım, ve **kaynaktan daha kesin konuştum.** Desenin tarif ettiği hatanın aynısı, bu sefer failini değiştirerek.
+>
+> **Bu, birinci elden okumanın kendi başına yeterli olmadığını gösteriyor.** Yeterli olan şey birinci elden okuma **artı kaynağın tam olduğunun doğrulanması**. K-102'de elimde 387 sayfa vardı ve son sayfa *"Pjevanje II (nastavak)"* diye yeni bir oturum açıyordu — yani **kaynağın eksik olduğu bizzat okuduğum sayfada yazılıydı** ve ben bunu "iki oturumdan biri elimizde" diye kaydedip yine de kip çıkarımı yaptım.
+
+### 3 · Ne kurtardı: DİSİPLİN ÇALIŞTI
+
+Hata manşete çıktı ama **modele geçmedi**, ve sebebi tesadüf değil:
+
+| Koruma | Nasıl çalıştı |
+|---|---|
+| **K-015** (birincil okunmadan kalem ağırlık taşımaz) | Kalem A sınıfında bırakıldı, kapatılmadı |
+| **Katsayı hareketi Faik'te** | −0.35 oynatılmadı; oynatılsaydı geri almak gerekecekti |
+| **Kapsam beyanı zorunluluğu (`12d`)** | *"iki şarkıdan birinin, iki oturumdan birinin metni elde"* diye yazıldı — düzeltmeyi mümkün kılan cümle bu |
+| **K-021** (defter tarihi yeniden yazmaz) | K-102 silinmiyor; yanlış çıkarımı ve düzeltmesi yan yana duruyor |
+
+**Zarar: sıfır katsayı, bir yanlış manşet, bir turluk ömür.**
+
+### 4 · ŞİMDİ NE BİLİYORUZ — birincil kaynaktan
+
+| | |
+|---|---|
+| **Eser** | Avdo Međedović, *"Osman Delibegović i Pavičević Luka"* |
+| **Kip** | **SÖYLENEN** (plağa okunan), yazdırılan değil |
+| **Uzunluk** | **13.345 dize** (arşivin ikinci elden rakamı 13.326; fark %0,14) |
+| **Oturum I** | 17-20 Temmuz 1935 · Ploča 5712→ · Parry metin **12.389** · 387 s. · satır 1-~7.136 |
+| **Oturum II** | 1-3 Ağustos 1935 · Ploča 6471-6561 · Parry metin **12.441** · 334 s. · satır ~7.137-**13.345** |
+| **Transkripsiyon** | Nikola Vujnović · **Dubrovnik, 30 Temmuz 1937** · imzalı |
+| **Kaynak** | Harvard **MPCOL** `URN-3-HLNC.MPCOL-753627` + `URN-3-HLNC.MPCOL-104583` |
+
+**Arşivin lehine üç yeni şey (K-042):**
+1. Rakam artık **ikinci elden değil**: Foley'nin aktarımı yerine **Parry'nin saha defteri**.
+2. Kip belirsizliği **kapandı** ve iddianın **güçlü** hâli doğrulandı: söylenmiş, dikte edilmemiş.
+3. Yeni veri: aynı ozan, aynı şarkı, **iki oturum, on altı gün arayla, 13.345 dize**; ve transkripsiyon iki yıl sürmüş.
+
+### 5 · KALEM: Delibegović ayağı KAPANDI
+
+**Katsayı −0.35 oynatılmıyor.** Kalemin yendiği itiraz zaten yıkılmıştı; değişen, **kanıtın niteliği**: ikinci elden bir rakam yerine imzalı bir saha el yazması.
+
+**Kalem hâlâ tam kapanmadı** çünkü *Smailagić Meho* (12.311) hiç açılmadı — **ama bant kuralının bu kaleme tutunacak yeri kalmadı sayılır.** K-086'nın gerekçesi *"ikinci elden özete dayanan kalem"*di; kalemin **iki rakamından biri artık birincil**, ve o rakam ikincisinden büyük olanı.
+
+~~İ-73~~ **KAPANDI** (metin 12.441 elde ve okundu). ~~İ-74~~ **KAPANDI** (kip sorusu cevaplandı: söylenen). **İ-72** (*Smailagić Meho*) açık.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6**.
+
+**Uygulama:** `06/07` B.2'deki K-102 kutusu **baştan yazıldı** (yanlış kip çıkarımı kaldırıldı, *"üretip icra edebiliyor"* cümlesi geri alındı) · `12b` künyesi ikinci ciltle tamamlandı · `12d` satırı düzeltildi · portalın 7. bölüm kutusu düzeltildi · `DEVIR-NOTU` rev. 51.
+
+**Karar veren/uygulayan: Claude (Faik'in bulduğu ikinci ciltle).** **Durum:** uygulandı; **K-102'nin çıkarımı geri alındı**; Delibegović ayağı birincil kaynaktan kapandı; katsayı hareketi sıfır.
 
 ## Açık iş listesi
 
@@ -2928,8 +3011,8 @@ Yani Vujnović'in standart röportajıyla açılan **ayrı bir oturum**. Sonuç:
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
 | **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |
 | **İ-72** | *Smailagić Meho*'nun (12.311 dize) birincil el yazması — MPCOL aynı seride | F | yeni (K-102) |
-| **İ-73** | Parry metin **12.441** — *Pavičević Luka*'nın ikinci söyleyiş oturumu (Ploča 6471, 1-3 Ağu 1935) | F | yeni (K-102) |
-| **İ-74** | **13.326 hangi kipten: söylenen mi, yazdırılan mı?** Međedović kaleminin ifadesini belirleyen soru | C/F | yeni (K-102) |
+| ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
+| ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
