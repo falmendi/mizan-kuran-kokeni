@@ -388,7 +388,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 107 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 108 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -791,7 +791,7 @@ S.b06 = {
     "Dolayısıyla \"okuma yazma bilmeyen bir adam bunu nasıl yazsın?\" argümanı bu projede kullanılamaz; envanterden kendi tarafımızdan kaldırıldı.",
     "Kaldırınca geriye daha sağlam bir şey kalıyor: Hicaz'da kitaplardan çalışan bir yazar modelini zorlayan okuryazarlık zemini, ama sözlü erişim kanalı açık."
   ],
-  sayilar:[["6","ümmî geçen ayet",""],["4","çoğul kullanım: topluluk niteliği",""],["+0.10","okuryazarlık zemini kalemi","a"],["−0.25","\"işine gelen vahiy\" kalemi","d"]],
+  sayilar:[["6","ümmî geçen ayet",""],["4","çoğul kullanım: topluluk niteliği",""],["+0.05","okuryazarlık zemini kalemi","a"],["−0.25","\"işine gelen vahiy\" kalemi","d"]],
   govde:`
 <h2 id="ummi">"Ümmî" ne demek?</h2>
 <p class="alt">Popüler anlatının temel taşı, kilitten geçemiyor.</p>
@@ -801,7 +801,9 @@ S.b06 = {
 
 <h2 id="zemin">Okuryazarlık zemini</h2>
 <p>Kaldırınca geriye daha sağlam bir şey kalıyor. Hicaz'da anıtsal yazıt neredeyse yok; ticaret için temel okuryazarlık vardı, ama bunun ötesi <em>büyük olasılıkla dışlanabilir</em>; ekonomik belgeleri bile profesyonel kâtipler yazıyordu.</p>
-<p>Bunun modele etkisi seçici: <strong>kitaplardan çalışan bir yazar</strong> modelini (bilinçli uydurmanın güçlü biçimi ve doğrudan derleme) zorluyor; buna karşılık <strong>sözlü-deneyimsel</strong> modele dokunmuyor. Terazide küçük bir artı: <span class="mono">+0.10</span>.</p>
+<div class="uyari"><b>BU KALEMİ SONRADAN KENDİMİZ ZAYIFLATTIK</b><div>Yukarıdaki kısıtı bir uzman çalışmasından almıştık, ama uzun süre <strong>özetinden</strong>. Sonunda metnin kendisi okunduğunda, sonuç paragrafının bizim aktarmadığımız bir yarısı olduğu görüldü: yazar, geleneğin anlattığı gibi Mekke ve Medine'de okuyup yazabilen bir dizi insanın bulunmasını <strong>"epeyce makul"</strong> sayıyor. Üstelik malzemesinin ezici çoğunluğu Güney Arabistan'dan ve Hicaz'a genişletmeyi kendisi <em>"bir dereceye kadar"</em> diye kayıtlıyor. Kısıtın çekirdeği ayakta, ama bizim sunduğumuzdan gevşek. <strong>Kalem bu yüzden aşağı çekildi: artı 0,10 yerine artı 0,05.</strong> Bu, elli karardır ilk katsayı hareketiydi ve <strong>sonucu güçlendirdi</strong>; yönü seçen biz değil, kaynağın kendi cümlesiydi.</div></div>
+<p></p>
+<p>Bunun modele etkisi seçici: <strong>kitaplardan çalışan bir yazar</strong> modelini (bilinçli uydurmanın güçlü biçimi ve doğrudan derleme) zorluyor; buna karşılık <strong>sözlü-deneyimsel</strong> modele dokunmuyor. Terazide küçük bir artı: <span class="mono">+0.05</span>.</p>
 
 <h2 id="kanal">Erişim kanalı vardı, ama sözlüydü</h2>
 <p>Yesrib'in Yahudi cemaati belgeli. Galen'in tıbbı, 536'da ölen bir çevirmenin eliyle Süryaniceye aktarılmış ve bölgede dolaşımdaydı. Motifler vaazlarda, pazarda, kervan yollarında dolaşıyordu.</p>
@@ -819,7 +821,7 @@ S.b06 = {
 <p>Ebû Mûsâ el-Medînî ise <em>ümmî peygamber</em> tamlaması için <strong>altı ayrı etimoloji</strong> sıralıyor. Yani gelenek içinde bile terim tek anlamlı değil; bu çok anlamlılık belgeli.</p>`},
     {b:"Terazideki yeri nasıl hesaplandı?", et:"−0.380", g:`
 <p>Bu bölümün kalemleri 7. bölümün kalemleriyle aynı kümede toplanıyor (imkânlar ve kapasite). Küme toplamı <span class="mono">−0.380</span>.</p>
-<p>İçindeki başlıca kalemler: okuryazarlık zemini <span class="mono">+0.10</span> · ölçülmüş sözlü kompozisyon emsali <span class="mono">−0.35</span> · patolojik açıklamaların elenmesi <span class="mono">+0.10</span> · "işine gelen vahiy" <span class="mono">−0.25</span>.</p>
+<p>İçindeki başlıca kalemler: okuryazarlık zemini <span class="mono">+0.05</span> · ölçülmüş sözlü kompozisyon emsali <span class="mono">−0.35</span> · patolojik açıklamaların elenmesi <span class="mono">+0.10</span> · "işine gelen vahiy" <span class="mono">−0.25</span>.</p>
 <p><strong>İkincil kırılganlık kaydı:</strong> bu küme, dört toplama kuralından yalnız birinde (kaynağa göre gruplu) düşmanca katsayılarla işareti çevirebiliyor. Birincil kırılganlık değil ama kayıtlı.</p>`}
   ],
   notlar:[
@@ -1330,7 +1332,7 @@ S.b12 = {
     "Bugünkü durum: 142 kayıttan 115'i açık; bunların 16 tam ve 3 kısmen hâli bir katsayıya değiyor.",
     "Dosyaların \"en kritik\" ilan ettiği üç künye (Galen'in cümlesi, Taberî'deki kıraat varyantı, bir Gürcüce yazmanın tarihi) birincil kaynaklardan doğrulandı ve kapandı."
   ],
-  sayilar:[["142","toplam kayıtlı künye",""],["21","katsayıya değen açık künye","a"],["4","kısmen kapanmış",""],["3 / 3","en kritik künye kapandı","d"]],
+  sayilar:[["142","toplam kayıtlı künye",""],["16","katsayıya değen açık künye","a"],["3","kısmen kapanmış",""],["3 / 3","en kritik künye kapandı","d"]],
   govde:`
 <h2 id="triyaj">Kaynak triyajı</h2>
 <p class="alt">Popüler kaynakçalar bu disiplinle üçe ayrılıyor.</p>

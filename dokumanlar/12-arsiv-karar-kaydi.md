@@ -3172,6 +3172,170 @@ Yedi vakalık geçmişe bakınca (K-072 · K-075 · K-084 Ek · K-092 · K-095 �
 
 **Karar veren/uygulayan: Claude (Faik'in isteğiyle).** **Durum:** uygulandı; 11 bayatlık düzeltildi; katsayı hareketi sıfır.
 
+---
+
+## K-108 · 2026-08-28 · **DENETİMİN KENDİ DENETİMİ: K-107 üçüncü ikizi kaçırdı, portalda iki hata daha vardı, VE SENKRONUN KENDİSİ GÖLGE BİR ARŞİV ÜRETTİ — üçünde de kontrol "başarılı" göründü çünkü tanımı dardı**
+
+**Tetikleyici:** K-107 senkronu kapatılırken tarama son bir kez koşuldu. 61 eşleşmenin hepsi etiketli tarihsel atıf sanılmıştı; **biri değildi.**
+
+### 1 · Kaçırılan
+
+`11-simetri-kontrolu-sentez.md`, satır 108:
+
+> `## 5 · GÜNCEL MODEL DURUMU`
+
+Altındaki tablo **K-012 turunun** değerlerini taşıyor: `03/05/11 = −0.395` · `06/07 = −0.365` · `09 = −0.420` · `TOPLAM = −0.845` · `başabaş önsel %87.5`.
+Kanonik (K-100, `sentez_hesap.py` §1): `03/05/11 = −0.345` · `06/07 = −0.380` · `TOPLAM = −0.810` · `%86,6`.
+
+**Doksan altı karar öncesinin sayıları, "GÜNCEL" başlığı altında.**
+
+### 2 · ⚠ Bu, K-107'nin kendi teşhis ettiği hatanın aynısıdır — üçüncü katmanda
+
+K-107 §2 şunu yazmıştı:
+
+> *"Aynı tablo, iki dosya, biri bayraklı biri bayraksız. Bağımsız denetim (12c) birini yakalamış, ikizini görmemiş."*
+
+**Tablo iki değil üçtü.** Ve zinciri açık yazmak gerekiyor:
+
+| Tur | Buldu | Kaçırdı |
+|---|---|---|
+| **12c** (bağımsız denetim) | `06-07`'nin ara tablosu | `04b`'deki ikizi |
+| **K-107** (bayatlık denetimi) | `04b`'deki ikizi | `11-simetri` §5'teki üçüncüsü |
+| **K-108** (bu karar) | `11-simetri` §5 | *(bilinmiyor — bu yüzden artık betik bakıyor)* |
+
+**Bir denetim, bir öncekinin körlüğünü teşhis edip aynı körlüğü tekrarladı.** Bunu yumuşatmanın yolu yok ve aranmıyor.
+
+### 3 · Hata NEREDE oldu — kayıt tutmada değil, triyajda
+
+Tarama betiği **kalemi yakaladı**: `0.365` örüntüsü `11-simetri` satır 116'da eşleşti ve K-107'nin çıktısında görünüyordu. Yani mekanik kısım çalıştı.
+
+**Ayıklamada elendi.** Gerekçe şuydu: *"bu dosyada tarihsel işaret var, demek ki etiketli."* İşaret gerçekten vardı — **ama §4'teydi, ve §5'i örtmüyordu.**
+
+> **Kontrol edilen şey: dosyada işaret var mı.**
+> **Kontrol edilmesi gereken şey: işaretin KAPSAMI o satırı örtüyor mu.**
+
+Ve kaçırmayı ağırlaştıran ayrıntı: başlık **"GÜNCEL"** diyordu. Mevcut olduğunu *iddia eden* bir başlık, etiketsiz bir eski sayıdan daha güçlü bir uyarıdır — çünkü yalnız sessiz kalmıyor, **yanlış bilgi veriyor.** Ayıklama bunun üstünden geçti.
+
+**Genel ders — K-042'nin (iki yönlü titizlik) denetime uygulanması:** mekanik tarama tarafsızdır; **ayıklama tarafsız değildir.** Bir denetimin kendi yanlılığı, taramada değil, taramanın çıktısına uygulanan yargıda yaşar. K-107 65 ham eşleşmeyi 11'e indirirken 54 elemenin her biri bir yargıydı; **bir tanesi yanlıştı ve yanlış olanı yakalayacak bir şey yoktu.**
+
+### 4 · KURAL YAZILDI — K-107'nin aday bıraktığı kural
+
+K-107 §4 şöyle bitiyordu: *"Bu, K-108 için bir kural adayıdır; bugün kural yazılmadı, gözlem kaydedildi."*
+
+**Kural bugün yazılıyor — ve tam da öngördüğü arıza tarafından yazdırılıyor:**
+
+> **K-108 kuralı.** Bir dosya, **kendi kümesi dışındaki bir sayıyı kopyalayamaz; kaynağını gösterir.**
+> Zorunlu olarak kopyalıyorsa (bir turun kaydı olduğu için), o sayı **kendi bölümünde**, kendi başlığının altında dönem işareti taşır. Başka bir bölümdeki işaret **saymaz**.
+> Güncellik *iddia eden* bir başlık (`Güncel…`, `Mevcut durum`, `Son durum`), altında küme-dışı toplam taşıyorsa, işareti **o başlığın kendisinde veya hemen altında** olmak zorundadır.
+
+Dayanağı ampirik: **kopyalamayan tek yüzey, bayatlamayan tek yüzey oldu.** `README.md` doğrulama sayısını yazmak yerine *"güncel sayım 12b'de"* dediği için bugüne kadar bir kez bile bayatlamadı.
+
+### 5 · Yapılanlar
+
+| Yer | İşlem |
+|---|---|
+| `11-simetri` §5 | Başlık `~~GÜNCEL~~ … TARİHSEL ARA DURUM (K-108 işareti)` yapıldı; kanonik değerler uyarı kutusuna yazıldı; bölümün kalıcı katkısının **§3.1 aktarım hatası ve §2.1 kontrol etkisi** olduğu, sayıları olmadığı kaydedildi |
+| `11e` §(Tesei sonrası toplam) | `L₀₃₋₀₅₋₁₁ = −0.55` kendi turunun kaydı olarak duruyor; **yanındaki `toplam = −0.38` ve `%70.6` küme dışıdır** — dönem işareti kondu, kaynak gösterildi |
+| `03-05-11-EK-dye` | Aynı biçim: `toplam = −0.33` / `%68.1` küme dışı, işaretlendi |
+| `03c` §kırmızı takım | `toplam −0.950 / %89.9`'un **senaryo hesabı** olduğu, model durumu olmadığı işaretlendi |
+| `bayatlik_denetimi.py` | **§2 · BAŞLIK İDDİASI TARAMASI eklendi** (aşağı bkz.) |
+
+### 6 · Betik artık bu hatayı yapamaz
+
+Denetim betiğine kalıcı ikinci tur eklendi: güncellik iddia eden her başlığı bulur, **kendi gövdesinde** küme-dışı toplam izi (`TOPLAM …`, `başabaş önsel %…`) arar, ve **o bölümün kendi içinde** dönem işareti olup olmadığına bakar. Başka bölümdeki işaret artık saymıyor.
+
+**Regresyon testi koşuldu:** `11-simetri` §5'in düzeltme öncesi hâli üretilip betiğe verildi → **yakaladı** (1 uyarı). Düzeltme sonrası canlı arşiv → **0 uyarı**.
+
+Bu, K-095'in bant senaryosu ve K-100'ün yeniden üretimiyle aynı ilke: **bir hata bulunduğunda, o hatayı bir daha yapmayı imkânsız kılan mekanik kontrolü yazmadan kapatma.**
+
+### 7 · Etki
+
+**Katsayı hareketi: SIFIR.** `L` dört kuralda da değişmedi: `[−1.300, −0.775]` · `[%85,6, %95,2]` · mevcut kural `−0.810 / %86,6`.
+
+Bayat tablo hiçbir hesabın girdisi değildi — kanonik değerler `kalemler.py`'den gelir ve `sentez_hesap.py` her koşuda yeniden üretir (K-020). **Zarar, hesapta değil, okurdadır:** o sayfayı açan biri "güncel model durumu" başlığı altında yanlış bir toplam okurdu.
+
+**Ve zararı sınırlayan şey yine yapıydı:** K-020 (tek kaynak) hesabı korudu, K-021 (geçmiş silinmez) düzeltmeyi ekleme olarak yaptırdı, K-089 türetilmiş yüzeylerin birbirini beslemesini zaten yasaklamıştı. Bayat kalan şey, **hiçbir şeyi beslemeyen** bir vitrin oldu.
+
+### 7b · ⚠ VE PORTALDA İKİ TANE DAHA VARDI — bunlar daha ağır
+
+K-108 kapatılırken portalın **bütün sayı kartları** kanonik değerlerle tek tek karşılaştırıldı. **İki bayatlık çıktı, ve ikisi de K-107'nin *"portalın 70 sayısal yeri hatasız"* beyanının altındaydı.**
+
+**(a) Bölüm 12'nin kartı kendi metniyle çelişiyordu.**
+
+| Aynı sayfada | Ne diyor |
+|---|---|
+| Sayı kartı | *"**21** katsayıya değen açık künye · **4** kısmen kapanmış"* |
+| İki satır aşağıda gövde metni | *"**16 tam ve 3 kısmen** hâli bir katsayıya değiyor"* |
+
+Kanonik (`12b` B.19): **16 tam + 3 kısmen**. Kart K-084 dönemindeydi.
+
+**(b) Bölüm 6'nın kartı K-100'ün taşıdığı katsayıyı taşımıyordu.** Kart *"okuryazarlık zemini kalemi **+0.10**"* diyordu; K-100'de bu kalem **+0.05**'e çekilmişti. Üç yerde birden: kart, gövde cümlesi (*"Terazide küçük bir artı: +0.10"*) ve hesap kutusu.
+
+> **Ve (b)'nin asıl ağırlığı sayıda değil.** Portal, o paragrafta hâlâ **K-099 öncesi Stein okumasını** anlatıyordu: kısıt sunuluyor, ama kaynağın kendi sonucunun arşiv aleyhine olan yarısı (*"Mekke ve Medine'de okuyup yazabilen bir dizi insanın varlığı **epeyce makul**"*) sayfada yoktu. **Yani yalnız bir rakam değil, bir kaynağın budanmış hâli yayında duruyordu** — üstelik budamanın kendisi K-099'un manşet bulgusuydu. Portala düz Türkçe bir kutu eklendi (*"Bu kalemi sonradan kendimiz zayıflattık"*), kutu hem gevşemeyi hem hareketin **sonucu güçlendirdiğini** söylüyor.
+
+**Neden K-107'nin taraması bunları görmedi — ve bu üçüncü bir kör nokta:**
+
+Tarama **düz metin örüntüsü** arıyordu (`"21 tam + 4 kısmen"`). Portal aynı bilgiyi **JS dizisi** olarak tutuyor: `["21","katsayıya değen açık künye"]`. Örüntü hiç eşleşemezdi. `+0.10` ise **regexle güvenle aranamayacak kadar genel** — aynı sayfada doğru olarak da geçiyor (*"patolojik açıklamaların elenmesi +0.10"*).
+
+> **Ders: bir yüzeyi taramak, o yüzeyin BİÇİMİNİ tanımayı gerektirir.** Metin taraması HTML/JS gömülü veriyi göremez; "temiz çıktı" demek yalnız *"aradığım biçimde bulamadım"* demektir. K-107 §5 *"bulunmayanlar da kayda geçiyor"* diyerek temiz beyanı verirken bunu ayırt etmedi.
+
+**Kalıcı çözüm:** `bayatlik_denetimi.py`ye **§3 · Portal Sayı Kartı Taraması** eklendi — kartları düz metin olarak değil, **veri yapısı olarak** ayrıştırıp kanonik değerlerle karşılaştırıyor. **Regresyon testi: her üç hata da geri konduğunda betik üçünü de yakalıyor; canlı arşivde 0 uyarı.**
+
+**Etki: yine sıfır katsayı hareketi** — portal türetilmiş yüzeydir, hiçbir hesabın girdisi değildir (K-020/K-089). Zarar tamamen okurdaydı, ve (b)'de zarar bir sayıdan büyüktü.
+
+### 7c · ⚠⚠ VE EN AĞIRI BU: SENKRONUN KENDİSİ ÇİFT ARŞİV ÜRETTİ, DOĞRULAMA GEÇTİ
+
+K-108 cihaza senkronlanırken paket `denetim/…` önekiyle hazırlandı — **bulut tarafının dizin adıyla.** Cihazın düzeni farklı (`dokumanlar/` + `betikler/` + kök) ve `00-ARSIV-YAPISI` §2 bunu **açıkça yazıyor**: *".md → `dokumanlar/` · .py → `betikler/` · `DEVIR-NOTU.md` → kök."*
+
+**Çıkarma işlemi o dizini yoktan var etti.** Sonuç:
+
+| Dosya | `denetim/` (gölge) | `dokumanlar/` (gerçek) |
+|---|---|---|
+| `12-arsiv-karar-kaydi.md` | **K-108** | **K-107** |
+| `13-okur-surumu.md` · `11-simetri` · `11e` · `03c` · `03-05-11-EK-dye` | **K-108** | **K-107** |
+
+**Bir tur boyunca arşivin okuduğu kopya eski kaldı; yeni kopya kimsenin bakmadığı bir dizinde durdu.**
+
+> ### ⚠ Ve doğrulama bunu görmedi — sebebi kayda değer
+>
+> Senkrondan sonra beş dosyanın md5'i karşılaştırıldı ve **beşi de tuttu.** Tutmaması imkânsızdı: **az önce yazdığım kopyayı kendisiyle karşılaştırıyordum.**
+>
+> Doğrulanan soru: *"dosya bozulmadan indi mi?"* → **evet.**
+> Sorulmayan soru: *"doğru YERE indi mi?"* → **hayır.**
+>
+> **Bu, §3'teki triyaj hatasının kardeşidir.** Orada *dosyada* işaret var mı diye bakıp *kapsamı* sormamıştım. Burada *dosya* doğru mu diye bakıp *yeri* sormadım. İki vakada da kontrol **kendi tanımı içinde başarılıydı** ve tanım dardı.
+
+**Ve arşiv bu arızayı zaten biliyordu.** `00-ARSIV-YAPISI` §1'in ilk satırı: *"Arşiv üç yerde duruyor — **ve üçü kolayca ayrışıyor**"*, altında 25-26 Ağustos vakası: *"disk K-018, proje K-019, oturum çıktısı K-043; bir oturum eski devir notunu okuyup **24 karar geriden** bir plan üretti."* **Bugün aynı ayrışma dördüncü bir ağaçla tekrarlandı — ve bu sefer üreten şey, ayrışmayı önlemek için yapılan senkronun kendisiydi.**
+
+**Ayrıca ortaya çıktı ki `yayin/` de bir ayna** (32 doküman + betikler + `index.html`) ve K-108 değişiklikleri oraya da işlenmemişti — altı doküman, bir betik, üç üst dosya ve `index.html` geride kalmıştı.
+
+### 7d · Yapılanlar ve kalıcı kontrol
+
+| İşlem | Sonuç |
+|---|---|
+| On iki dosya `dokumanlar/` · `betikler/` · köke taşındı | md5'ler bulut kopyalarıyla birebir |
+| `yayin/` aynası güncellendi (6 doküman · 1 betik · 3 üst dosya · `index.html`) | 61 dosya karşılaştırıldı, ayrışma 0 |
+| Gölge `denetim/` dizini kaldırıldı | kök temiz |
+| `00-ARSIV-YAPISI` §2'ye **sert kural** ve §2b **yayın aynası tablosu** yazıldı | tar düz paketlenir; çıkarmadan sonra iki betik koşulur |
+| Betiğe **§4 · AYNA TUTARLILIĞI** eklendi | aynayı karşılaştırır **ve kökte beklenmedik dizin arar** |
+| Betiğin sabit `/home/claude` yolu kaldırıldı; yüzeyler **dosya adıyla**, sıralı aramayla bulunuyor | *(aşağı bkz.)* |
+
+> **Betiğin kendisi de aynı hastalıktaydı — ve bu, hatayı bulmasaydım görülmezdi.** Yüzey listesi `denetim/…` diye sabit yazılmıştı. Cihazda koşturulduğunda **on sekiz yüzeyden dokuzunu "YOK" deyip atlıyor**, kalan dokuzu tarayıp **"TEMİZ"** diyordu. Yani K-107'nin denetim aracı, cihazda **yarım bir taramayı tam bir temiz beyanı gibi** raporlayabilecek durumdaydı. Arama artık sıralı ve dizin düzeninden bağımsız; `yayin/` kasten **son çare** olarak aranıyor ki ayna çalışma kopyasını gölgelemesin.
+
+**Bağımsız üretim (arşivin kendi §5 kuralı):** cihaz kendi kopyalarıyla `sentez_hesap.py`'yi koşturdu → `TOPLAM L −0.810 / −0.775 / −0.915 / −1.300` · `%86,6 / %85,6 / %89,2 / %95,2`. **Ve denetim betiği artık iki makinede de aynı sonucu veriyor:** 18/18 yüzey · 61 (hepsi etiketli tarihsel) · başlık iddiası 0 · portal kartı 0 · ayna ayrışması 0.
+
+**Etki: yine sıfır katsayı hareketi.** Hesap `kalemler.py`'den gelir ve gölge ağaçta katsayı yoktu.
+
+### 8 · Sayaç dürüstlüğü
+
+K-107 §5 *"bulunmayanlar da kayda geçiyor"* diyerek temiz çıkanları saymıştı. **O listeye iki düzeltme:**
+
+1. O turda *"bütün eski sayıları doğru etiketli"* denen dosyalar arasında `11-simetri` de vardı. **Değildi.**
+2. *"Portalın 70 sayısal yeri tek hata vermedi"* denmişti. **Üç hata vardı** (§7b) ve taramanın biçimi onları göremezdi.
+3. K-107 *"disk = proje"* senkronunu tamamlanmış saymıştı. **Tamamlanmamıştı** (§7c): K-108'in kendi senkronu dosyaları gölge bir dizine indirdi, `yayin/` aynası geride kaldı, ve **md5 doğrulaması bunu gösteremeyecek biçimde tanımlanmıştı.**
+
+K-021 gereği o cümleler silinmiyor; **buradan düzeltiliyor.** Ve kayda geçen asıl şey şu: **temiz beyanı, bulgu beyanından daha dikkatli verilmeli.** "Şunu buldum" yanlışsa düzeltilir; **"orada bir şey yok" yanlışsa aramayı durdurur.**
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

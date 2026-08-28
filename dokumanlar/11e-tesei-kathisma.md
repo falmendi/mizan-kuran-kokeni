@@ -401,6 +401,8 @@ Ek olarak **"Meryem = Hârûn'un kızkardeşi ← Tiflis A-144" satırı da `kov
 
 **`L₀₃₋₀₅₋₁₁ = −0.55`** (önce −0.50) · `L₀₁ = +0.17` · **toplam = −0.38** → `BF_eff = 10^(−0.38) = 0.42`, başabaş önsel **%70.6** (önce %68.1)
 
+> *(K-108 işareti: soldaki küme değeri bu turun kaydıdır. Sağdaki **toplam ve başabaş önsel bu dosyanın kümesi dışındadır** ve o günün iki-kümeli ara hesabıdır; güncel toplam için tek kaynak `sentez_hesap.py` §1 — mevcut kural `−0.810 / %86,6`, aralık `[−1.300, −0.775]` / `[%85,6, %95,2]`.)*
+
 **Okunuşu:** İşaret korunuyor, büyüklük neredeyse sabit — **ama iç kompozisyon esaslı biçimde değişti.** İki büyük kalem yer değiştirdi: Zülkarneyn güçlendi, Kathisma zayıfladı. Toplamın az oynaması bir istikrar işareti değil, **iki karşıt hareketin denkleşmesidir**; dosyaya böyle kaydedilmeli.
 
 ## Modele dair asıl sonuç: Dye'ın iki ayağı ayrıştı

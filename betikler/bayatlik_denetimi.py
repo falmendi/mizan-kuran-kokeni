@@ -2,12 +2,16 @@
 """BAYATLIK DENETIMI — kanonik degerleri betikten al, butun canli yuzeyleri tara."""
 import io,os,re,subprocess,glob
 
-CANLI = ["denetim/08-ON-model-durumu.md","denetim/08-10-sentez.md","denetim/03-05-11-icerik-paralelligi.md",
- "denetim/04b-dilsel-yapi.md","denetim/06-07-biyografik-imkanlar.md","denetim/09-bilimsel-temalar-embriyoloji.md",
- "denetim/11-simetri-kontrolu-sentez.md","denetim/00-ARSIV-YAPISI-VE-SENKRONIZASYON.md",
- "denetim/12b-kaynakca-ve-dogrulanmamis-kaynaklar.md","denetim/12d-okuma-kaydi.md","denetim/13-okur-surumu.md",
- "denetim/DEVIR-NOTU.md","portal/portal.html","yayin-ust/README.md","yayin-ust/DURUM.md",
- "yayin-ust/HARITA.md","yayin-ust/CITATION.cff","yayin-ust/.zenodo.json"]
+# K-108: yuzeyler DOSYA ADIYLA listelenir, dizinle degil.
+# Sabit "denetim/" onekiyle listeleniyorlardi; bulutta dogru, CIHAZDA yoktu
+# (cihazda dokumanlar/ + betikler/ + kok). Betik cihazda kostugunda dokuz
+# yuzeyi "YOK" diye atliyor ve KISMI bir tarama yapip TEMIZ diyordu.
+CANLI_ADLAR = ["08-ON-model-durumu.md","08-10-sentez.md","03-05-11-icerik-paralelligi.md",
+ "04b-dilsel-yapi.md","06-07-biyografik-imkanlar.md","09-bilimsel-temalar-embriyoloji.md",
+ "11-simetri-kontrolu-sentez.md","00-ARSIV-YAPISI-VE-SENKRONIZASYON.md",
+ "12b-kaynakca-ve-dogrulanmamis-kaynaklar.md","12d-okuma-kaydi.md","13-okur-surumu.md",
+ "DEVIR-NOTU.md","portal.html","README.md","DURUM.md",
+ "HARITA.md","CITATION.cff",".zenodo.json"]
 
 # ESKI (artik yanlis) degerler -> ne olmali
 ESKI = {
@@ -19,7 +23,34 @@ ESKI = {
  r"20 tam \+ 4 kismen|20 tam \+ 4 kısmen":"16 tam + 3 kismen",
  r"\+0[.,]185/\+0[.,]080":"+0.170/+0.065 (03/05/11 dusmanca)",
 }
-os.chdir("/home/claude")
+# K-108: kok dizin betigin KENDI yerinden turetilir; sabit yol yoktu diye
+# betik yalnizca bulut kopyasinda kosuyordu ve bagimsiz uretilemiyordu.
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(KOK)
+print("# kok:", KOK)
+
+# K-108: arama SIRALI, yoksa aynanin kopyasi calisma kopyasini golgeleyebilir.
+# "yayin/" kasten disarida: o bir AYNA, canli yuzey degil; §4'te ayrica denetlenir.
+ARAMA_SIRASI = [".", "dokumanlar", "betikler", "portal", "yayin-ust", "denetim",
+                # SON CARE: yalnizca ayna agacinda bulunan dosyalar (CITATION.cff,
+                # .zenodo.json). §4 aynayi zaten dogruladigi icin guvenli.
+                "yayin"]
+
+def _bul(ad):
+    """Kanonik yerlerde SIRAYLA ara. Ayna agaclari (yayin/, _emekli/) haric."""
+    for d in ARAMA_SIRASI:
+        y = os.path.join(d, ad) if d != "." else ad
+        if os.path.isfile(y):
+            return os.path.normpath(y)
+    return None
+
+CANLI, EKSIK = [], []
+for _ad in CANLI_ADLAR:
+    _y = _bul(_ad)
+    (CANLI if _y else EKSIK).append(_y or _ad)
+if EKSIK:
+    print("  ⚠ ARSIVDE BULUNAMADI (%d): %s" % (len(EKSIK), ", ".join(EKSIK)))
+print("  taranan yuzey: %d/%d\n" % (len(CANLI), len(CANLI_ADLAR)))
 print("### 1 · ESKI SAYI TARAMASI (canli yuzeyler)\n")
 bulundu=0
 for f in CANLI:
@@ -37,3 +68,122 @@ for f in CANLI:
             print("    [%s → %s] …%s…"%(g,d,c))
         bulundu+=len(hits)
 print("\nTOPLAM SUPHELI: %d\n"%bulundu)
+
+# ---------------------------------------------------------------------------
+# 2 · BASLIK IDDIASI TARAMASI  (K-108)
+#
+# K-107 bu tarama olmadan yapildi ve bir kalemi kacirdi:
+# 11-simetri-kontrolu-sentez.md "## 5 · GUNCEL MODEL DURUMU" basligi
+# K-012 turunun sayilarini tasiyordu. Dosyada BASKA bir bolumde (§4)
+# tarihsel isaret vardi; triyaj "dosyada isaret var" diye gecti,
+# isaretin KAPSAMI §5'i ortmuyordu.
+#
+# Kural: guncellik IDDIA eden bir baslik, altinda kanonik olmayan bir
+# kume-disi toplam tasiyorsa, ISARETI kendi bolumunde olmak zorundadir.
+# ---------------------------------------------------------------------------
+IDDIA = re.compile(r"^#{2,4}[^\n]*(?:[Gg][üuÜU][Nn][Cc][Ee][Ll]|MEVCUT DURUM|SON DURUM)[^\n]*$", re.M)
+# bolum govdesinde aranan: kume-disi toplam / basabas onsel imzasi
+TOPLAM_IZI = re.compile(r"(TOPLAM|toplam)\s*\|?\s*\*{0,2}[−-]?\d|başabaş önsel\s*\*{0,2}%")
+# bolumun kendi icinde tarihsel isaret var mi?
+ISARET = re.compile(r"K-1\d\d işareti|TARİHSEL|tarihsel|kendi dönemine|o turun|yeniden üretildi|güncel değil")
+
+print("### 2 · BASLIK IDDIASI TARAMASI (K-108)\n")
+supheli=0
+for f in CANLI:
+    if not os.path.exists(f): continue
+    s=io.open(f,encoding="utf-8").read()
+    basliklar=list(IDDIA.finditer(s))
+    for i,m in enumerate(basliklar):
+        son = basliklar[i+1].start() if i+1<len(basliklar) else len(s)
+        # bolum govdesi: bu bashktan sonraki ilk ayni/ust seviye basliga kadar
+        sonraki = re.search(r"^#{1,4} ", s[m.end():son], re.M)
+        govde = s[m.end(): m.end()+ (sonraki.start() if sonraki else min(4000, son-m.end()))]
+        if TOPLAM_IZI.search(govde):
+            kapsamda = bool(ISARET.search(m.group(0)) or ISARET.search(govde[:900]))
+            if not kapsamda:
+                print("  ⚠ %s :: %s" % (f, m.group(0).strip()[:90]))
+                supheli+=1
+print("  (temiz)" if supheli==0 else "", "\nBASLIK IDDIASI SUPHELI: %d\n"%supheli)
+
+# ---------------------------------------------------------------------------
+# 3 · PORTAL SAYI KARTI TARAMASI  (K-108)
+#
+# K-107 portali "70 sayisal yeri hatasiz" diye temiz ilan etti. Degildi.
+# Sebep: tarama DUZ METIN oruntusu ariyordu ("21 tam + 4 kismen"), ama portal
+# ayni bilgiyi JS DIZISI olarak tutuyor: ["21","katsayiya degen acik kunye"].
+# Ayni sayfada govde metni "16 tam ve 3 kismen" diyordu -> sayfa kendi kendisiyle
+# celisiyordu. Ayrica b06 kartinda K-100'un tasidigi Stein katsayisi hala +0.10 idi.
+#
+# Bu tur artik kartlari KANONIK degerlerle dogrudan karsilastirir.
+# ---------------------------------------------------------------------------
+print("### 3 · PORTAL SAYI KARTI TARAMASI (K-108)\n")
+PORTAL = "portal/portal.html"
+KANON = {   # kart etiketinde gecen anahtar  ->  olmasi gereken deger
+ "en iyimser kural":"−0.775", "en kötümser kural":"−1.300",
+ "alt sınır":"%85,6", "işaretin dönme olasılığı":"≈%1,6",
+ "katsayıya değen açık künye":"16", "kısmen kapanmış":"3",
+ "tam okunan makale":"39",
+ "okuryazarlık zemini kalemi":"+0.05",
+ "kanıt kalemi":"34", "oynayabilen kalem":"25",
+}
+if os.path.exists(PORTAL):
+    h = io.open(PORTAL, encoding="utf-8").read()
+    kartlar = dict((b, a) for a, b in re.findall(r'\["([^"]*)","([^"]*)"', h))
+    kotu = 0
+    for etiket, dogru in KANON.items():
+        bulunan = [v for k, v in kartlar.items() if etiket in k]
+        if not bulunan:
+            print("  ? kart bulunamadi: %s" % etiket); continue
+        if bulunan[0] != dogru:
+            print("  ⚠ %-32s kart=%-9s kanonik=%s" % (etiket, bulunan[0], dogru)); kotu += 1
+    print("  (temiz)" if kotu == 0 else "", "\nPORTAL KARTI SUPHELI: %d\n" % kotu)
+else:
+    print("  portal bulunamadi\n")
+
+# ---------------------------------------------------------------------------
+# 4 · AYNA TUTARLILIGI  (K-108)
+#
+# Arsiv birden fazla agacta duruyor (00-ARSIV-YAPISI §1: "ucu kolayca ayrisiyor").
+# K-108'de dorduncu bir agac KAZAYLA olustu: senkron tar'i "denetim/" onekiyle
+# paketlendi, cihazin duzeni ise dokumanlar/+betikler/+kok. Dosyalar yanlis yere
+# indi, md5 dogrulamasi GECTI (yeni yazilan kopya kendisiyle karsilastirildi)
+# ve gercek arsiv bir tur boyunca K-107'de kaldi.
+#
+# Ders: "dogru yazildi mi" ile "dogru YERE yazildi mi" ayri sorulardir.
+# ---------------------------------------------------------------------------
+print("### 4 · AYNA TUTARLILIGI (K-108)\n")
+import hashlib
+def _md5(y):
+    return hashlib.md5(io.open(y,"rb").read()).hexdigest()
+
+AYNA = [("yayin/dokumanlar", "dokumanlar"), ("yayin/betikler", "betikler")]
+AYNA_TEK = [("yayin/index.html","portal/portal.html"),
+            ("yayin/README.md","yayin-ust/README.md"),
+            ("yayin/DURUM.md","yayin-ust/DURUM.md"),
+            ("yayin/HARITA.md","yayin-ust/HARITA.md"),
+            ("HARITA.md","yayin-ust/HARITA.md")]
+fark = 0; bakildi = 0
+for ayna_d, kok_d in AYNA:
+    if not os.path.isdir(ayna_d) or not os.path.isdir(kok_d): continue
+    for ad in sorted(os.listdir(ayna_d)):
+        a, k = os.path.join(ayna_d, ad), os.path.join(kok_d, ad)
+        if not (os.path.isfile(a) and os.path.isfile(k)): continue
+        bakildi += 1
+        if _md5(a) != _md5(k):
+            print("  ⚠ AYRISMIS  %s  !=  %s" % (a, k)); fark += 1
+for a, k in AYNA_TEK:
+    if os.path.isfile(a) and os.path.isfile(k):
+        bakildi += 1
+        if _md5(a) != _md5(k):
+            print("  ⚠ AYRISMIS  %s  !=  %s" % (a, k)); fark += 1
+# Beklenmedik golge agac — YALNIZ cihaz duzeninde anlamli
+# (bulut kok dizini bir ev dizinidir; oradaki dizinler arsivin isi degil).
+if os.path.isdir("dokumanlar") and os.path.isdir("yayin"):
+    BILINEN = ("dokumanlar","betikler","portal","sonuclar","yayin","yayin-ust",
+               "temin","_emekli","__pycache__")
+    for d in sorted(os.listdir(".")):
+        if os.path.isdir(d) and not d.startswith(".") and d not in BILINEN:
+            print("  ⚠ GOLGE AGAC OLABILIR: %s/  (senkron yanlis yere inmis olabilir)" % d)
+            fark += 1
+print(("  (temiz — %d dosya)" % bakildi) if fark == 0 else "",
+      "\nAYNA AYRISMASI: %d\n" % fark)

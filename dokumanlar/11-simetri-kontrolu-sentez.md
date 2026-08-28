@@ -105,7 +105,17 @@ Bu turda önce "blok 09 −0.50 toplanıyor ama −0.45 yazılmış, aritmetik k
 
 ---
 
-## 5 · GÜNCEL MODEL DURUMU
+## 5 · ~~GÜNCEL~~ MODEL DURUMU — **TARİHSEL ARA DURUM (K-108 işareti)**
+
+> ⚠ **BAŞLIK YANILTICIYDI: bu tablo K-012 turunun değerlerini taşıyor, “güncel” değil.**
+> Aşağıdaki `TOPLAM = −0.845` ve `başabaş önsel %87.5`, bu bölümün yazıldığı turun kaydıdır.
+> **Güncel değerler (K-100, `sentez_hesap.py` §1):**
+> `L ∈ [−1.300, −0.775]` · başabaş önsel `∈ [%85,6, %95,2]` · mevcut kural `−0.810 / %86,6`.
+> Küme katkıları (mevcut kural): `01 = +0.170` · `04 dil = +0.165` · `04 sayısal = 0.000` ·
+> `03/05/11 = −0.345` · `06/07 = −0.380` · `09 = −0.420`.
+> **Bu dosya bundan sonra küme toplamını kopyalamaz; kaynağı gösterir** (K-107 yapısal dersi).
+> Bu bölümün kalıcı katkısı sayilar değil, **§3.1 aktarım hatasının ve §2.1 kontrol etkisinin kaydıdır**.
+
 
 | Küme | Eski L | **Yeni L** | Değişim gerekçesi |
 |---|---|---|---|

@@ -89,6 +89,8 @@ Yani Al-Jallad & Sidky'nin "ortam zaten tektanrıcıydı" bulgusuyla (D2) Dye'ı
 
 **`L₀₃₋₀₅₋₁₁ = −0.50`** (önce −0.395) · `L₀₁ = +0.17` · **toplam = −0.33** → `BF_eff = 0.47`, başabaş önsel **%68.1**
 
+> *(K-108 işareti: soldaki küme değeri bu turun kaydıdır. Sağdaki **toplam ve başabaş önsel bu dosyanın kümesi dışındadır** ve o günün iki-kümeli ara hesabıdır; güncel toplam için tek kaynak `sentez_hesap.py` §1 — mevcut kural `−0.810 / %86,6`.)*
+
 ## 8 · YÖNTEM KAYDI
 
 Birincil metni okumak, ona **daha yüksek** ağırlık verdirdi ve **kendi karşı-argümanlarımızın üçünü zayıflattı**. Bu, "rakibin özetinden çalışma" yasağının neden konduğunun somut kanıtı: Sinai'nin aktarımı Dye'ı zayıflatmıyordu, ama argümanın **biçimini** (tetralemma) ve **sert ucunu** (formation) göstermiyordu.

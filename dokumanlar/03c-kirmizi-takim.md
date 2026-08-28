@@ -42,7 +42,7 @@ EK dosyası kendi sonucunu açıkça yazıyor: **`L₀₃₋₀₅₋₁₁ = �
 
 K-004 bunu "küme, baskın kalemin ham değeriyle toplama girmiş" diye teşhis edip −0.395'e çekti ve **"hesap hatası düzeltmesi — tartışmaya açık değil"** notunu düştü. **Teşhis yanlıştı.** El Kitabı §11 ihlali: gerekçeli üç revizyon gerekçesiz geri alındı.
 
-**Sayısal etki:** küme −0.500, toplam **−0.950**, başabaş önsel **%89.9**.
+**Sayısal etki:** küme −0.500, toplam **−0.950**, başabaş önsel **%89.9**. *(K-108 işareti: bu, kırmızı-takım senaryosunun o turdaki hesabıdır, güncel model durumu değil; güncel için `sentez_hesap.py` §1.)*
 
 ### 0.2 — Kod ve El Kitabı "H1" etiketini ters kullanıyor `[DÜŞÜK]`
 El Kitabı §1: H1 = tek-yazar bilinçli üretim (doğal model). §8.1: pozitif `L` = H6 lehine. Ama `model_durumu.py`'de `uc=="H1"` → bandın **pozitif (H6 lehine)** ucu. Matematik doğru, etiket ters. `H6-ucu` / `doğal-uç` olarak düzeltilmeli.
