@@ -32,6 +32,107 @@ def k015():
     aciklar  = [(ad,L) for ad,L in tasiyan if okunan[ad] == 0]
     return tasiyan, aciklar, okunan
 
+# ---------------------------------------------------------------------------
+# K-127: HESAPLAYICI ORNEK BLOGU
+#
+# NEDEN URETILIYOR: blok dort toplama kuralinin AYNI kume uzerinde ne yaptigini
+# somut sayilarla gosteriyor. Elle yazilsaydi bir katsayi hareketi (ornegin
+# K-100'un Stein hareketi) bu ornegi sessizce bayatlatirdi ve okur, kanonik
+# tabloyla celisen bir ornek gorurdu — K-108 sinifi. Sayilar kalemler.py'den
+# ve bayes_protokol'den her uretimde yeniden hesaplanir.
+#
+# 09 kumesi secildi cunku UC kuralin farkini tek basina gosteriyor
+# (ham != kaynaga gore != mevcut). Isarete gore ayrik kuralinin farki bu
+# kumede gorunmuyor (arti tarafta sifir disi kalem yok), o yuzden ikinci
+# ornek iki isaretin birden bulundugu 03/05/11 kumesinden aliniyor.
+# ---------------------------------------------------------------------------
+# K-127: kaynak anahtarlari da kanonik ASCII (K-020); okur yuzeyinde
+# Turkce etiketle gorunur — KALEM_ADI'nin kaynak sutunundaki karsiligi.
+KAYNAK_ADI = {
+    "Arapca kanal":"yazılı Arapça kanal", "Dye":"Dye–Sinaî tartışması",
+    "Gilliot":"Gilliot", "alan":"alanın genel kabulü", "anlam kilidi":"anlam kilidi protokolü",
+    "apolojetik":"apolojetik literatür", "doktrin":"doktrin tarihi",
+    "donem taramasi":"dönem taraması", "epigrafi":"epigrafi",
+    "gelenek-ici":"gelenek içi kaynaklar", "isim turetmesi":"isim türetmesi",
+    "kaynak tenkidi":"kaynak tenkidi", "kendi olcumumuz":"kendi ölçümümüz",
+    "metin-ici":"metin içi kanıt", "on-kayit":"ön-kayıtlı test",
+    "paralellik":"paralellik külliyatı", "sozlu kompozisyon":"sözlü kompozisyon çalışmaları",
+    "tarihsel dilbilim":"tarihsel dilbilim", "tibbi":"tıbbî literatür",
+    "tur":"tür çalışmaları", "yazma":"yazma tanıklığı",
+}
+
+ORNEK_KUME  = "09 bilimsel temalar"
+ORNEK_KUME2 = "03/05/11 icerik"
+
+def _tr(x):
+    return ("%+0.3f" % x).replace(".", ",")
+
+def hesap_ornek():
+    from bayes_protokol import grup_L
+    # KALEM_ADI bu modulun kendi sozlugu (K-120, asagida tanimli); Python
+    # globalleri cagri aninda cozdugu icin sonra tanimlanmis olmasi sorun degil.
+    # Ilk denemede kalemler.py'den import edilmeye calisildi, orada yok, ve
+    # okur yuzeyinde kanonik ASCII anahtar gorundu — K-120'nin duzelttigi hata.
+    _AD = KALEM_ADI
+    it  = M[ORNEK_KUME]
+    vals = [L for _, L, _, _ in it]
+    gr = collections.OrderedDict()
+    for ad, L, _b, kaynak in it:
+        gr.setdefault(kaynak, []).append(L)
+    ham    = sum(vals)
+    kaynak_ = sum(grup_L(v) for v in gr.values())
+    mevcut = grup_L(vals)
+    isaret = grup_L([v for v in vals if v < 0]) + grup_L([v for v in vals if v > 0])
+
+    it2   = M[ORNEK_KUME2]
+    v2    = [L for _, L, _, _ in it2]
+    neg   = [v for v in v2 if v < 0]
+    poz   = [v for v in v2 if v > 0]
+    isaret2 = grup_L(neg) + grup_L(poz)
+    mevcut2 = grup_L(v2)
+
+    tasiyan = [(ad, L, k) for ad, L, _b, k in it if abs(L) > 1e-9]
+    h = []
+    h.append('<p>Dört kural soyut değil. Aşağıda <strong>aynı altı kalem</strong> '
+             '(9. küme, bilimsel temalar) dört kuralın her birinden geçiriliyor; '
+             'aynı veri üç farklı toplam veriyor. Tablo elle yazılmıyor, '
+             '<span class="mono">kalemler.py</span>\'den üretiliyor.</p>')
+    h.append('<div class="tablo-sar"><table><thead><tr><th>Kalem</th>'
+             '<th class="sag">Değer</th><th>Kaynağı</th></tr></thead><tbody>')
+    for ad, L, k in tasiyan:
+        h.append('<tr><td>%s</td><td class="sag mono">%s</td><td class="terim">%s</td></tr>'
+                 % (_AD.get(ad, ad), _tr(L), KAYNAK_ADI.get(k, k)))
+    h.append('<tr><td class="terim">(sıfır bantlı %d kalem daha)</td>'
+             '<td class="sag mono">0,000</td><td class="terim">—</td></tr>'
+             % (len(it) - len(tasiyan)))
+    h.append('</tbody></table></div>')
+    h.append('<div class="tablo-sar"><table><thead><tr><th>Kural</th>'
+             '<th class="sag">Bu kümede</th><th>Neden</th></tr></thead><tbody>')
+    h.append('<tr><td><strong>Ham toplam</strong></td><td class="sag mono">%s</td>'
+             '<td>Üçü de tam sayılır; hiçbiri ötekinin tekrarı kabul edilmez.</td></tr>' % _tr(ham))
+    h.append('<tr><td><strong>Kaynağa göre gruplu</strong></td><td class="sag mono">%s</td>'
+             '<td>İki ağır kalem <strong>aynı dönem taramasından</strong> çıkıyor, tek grup sayılıyor; '
+             'üçüncüsü başka kaynaktan geldiği için ayrı duruyor.</td></tr>' % _tr(kaynak_))
+    h.append('<tr><td><strong>Mevcut (baskın + 0.3·Σ)</strong></td><td class="sag mono">%s</td>'
+             '<td>En ağır kalem tam, kümedeki diğerleri %%30. Sebep: '
+             '<em>"embriyoloji o dönemde biliniyordu"</em> ile <em>"kozmoloji o dönemde biliniyordu"</em> '
+             'büyük ölçüde aynı olgu — o bilginin ulaşılabilir olması. İkisini de tam saymak '
+             'o olguyu iki kez saymaktır.</td></tr>' % _tr(mevcut))
+    h.append('<tr><td><strong>İşarete göre ayrık</strong></td><td class="sag mono">%s</td>'
+             '<td>Bu kümede <strong>artı tarafta ağırlık taşıyan kalem yok</strong>, '
+             'o yüzden mevcut kuralla aynı çıkıyor. Bu kuralın farkı aşağıda görülüyor.</td></tr>' % _tr(isaret))
+    h.append('</tbody></table></div>')
+    h.append('<p><strong>İşarete göre ayrık kuralının farkı</strong>, tek küme içinde iki yönün '
+             'birden bulunduğu yerde çıkıyor — 3/5/11 içerik paralelliği kümesi: aleyhteki '
+             '%d kalem kendi aralarında indiriliyor (<span class="mono">%s</span>), lehteki %d kalem '
+             'kendi aralarında (<span class="mono">%s</span>), sonra toplanıyor: '
+             '<span class="mono">%s</span>. Aynı küme mevcut kuralda <span class="mono">%s</span>. '
+             'Fark şu: <strong>kalabalık taraf, sırf kalabalık olduğu için ötekini ezemiyor.</strong></p>'
+             % (len(neg), _tr(grup_L(neg)), len(poz), _tr(grup_L(poz)),
+                _tr(isaret2), _tr(mevcut2)))
+    return "\n".join(h)
+
+
 if __name__ == "__main__":
     d = bolum_kaynaklari()
     print("### BOLUM BASINA KAYNAK\n")

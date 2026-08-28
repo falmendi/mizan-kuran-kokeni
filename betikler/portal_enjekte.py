@@ -48,6 +48,26 @@ BLOK = re.compile(
     re.S)
 BASLIK = re.compile(r'^S\.(b\d+\w*)\s*=\s*\{', re.M)
 
+# K-127: isaretli genel blok — bolum sayfalarina bagli olmayan uretilen
+# icerik icin. Bolum bloklari S.b<n> icinde arandigi icin S.hesap gibi
+# sayfalar o yoldan enjekte edilemiyordu; bu kalip sayfadan bagimsiz.
+ISARET = "<!-- URETILEN: %s -->"
+ISARET_SON = "<!-- /URETILEN -->"
+
+
+def isaretli_blok(t, ad, icerik):
+    """t icindeki <!-- URETILEN: ad --> ... <!-- /URETILEN --> arasini degistirir.
+    (yeni_metin, eski_icerik) doner; isaret yoksa (t, None)."""
+    bas = ISARET % ad
+    i = t.find(bas)
+    if i < 0:
+        return t, None
+    i += len(bas)
+    j = t.find(ISARET_SON, i)
+    if j < 0:
+        return t, None
+    return t[:i] + "\n" + icerik + "\n" + t[j:], t[i:j]
+
 
 def isle(yaz=True):
     """Butun bolumleri uretir. yaz=False ise yalniz FARK raporu doner."""
@@ -80,6 +100,17 @@ def isle(yaz=True):
                 + blok + "\n" + m.group(5) + parca[m.end():])
         parcalar.append((i, j, yeni))
         rapor.append((bo, eski_n, n, len(eski_blok), len(blok)))
+
+    # --- isaretli bloklar (K-127) ---
+    for ad, uretici in (("hesap-ornek", "hesap_ornek"),):
+        icerik = getattr(ku, uretici)()
+        yeni_t, eski = isaretli_blok(t, ad, icerik)
+        if eski is None:
+            continue
+        if eski.strip() != icerik.strip():
+            fark.append((ad, "-", "-", len(eski.strip()), len(icerik.strip())))
+        rapor.append((ad, "-", "-", len(eski.strip()), len(icerik.strip())))
+        t = yeni_t
 
     if yaz:
         for i, j, yeni in reversed(parcalar):
