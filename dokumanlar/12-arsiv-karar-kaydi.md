@@ -3673,6 +3673,66 @@ Modern olan: benzersizlik ve kalıcılığın **bilimsel kanıtı** — Grew 168
 
 **Ve ikinci kez aynı desen:** iddiayı çürüten şey her iki vakada da modern bilim değil, **klasik sözlüğün kendisi** oldu.
 
+---
+
+## K-115 · 2026-08-28 · **"Bu bilgiler o dönemde ona erişilebilir miydi?" — EVET, İNCELİYORUZ. Ve soru, kümenin EN BÜYÜK kalemini taşıyan iddianın KÜNYESİZ olduğunu ortaya çıkardı**
+
+**Soru (Faik):** *"Kuranda bulunan bu bilgiler, o dönemde Muhammed'in o bölgede erişebileceği bilgiler miydi? Bu bölümde bunu da inceliyor muyuz?"*
+
+### 1 · Cevap: evet, ve dört yerde birden — ama okurun göremeyeceği biçimde dağılmış
+
+| Nerede | Ne sorar |
+|---|---|
+| `09` protokol **adım 6** | Her iddia için: *bu bilgi o çağda mevcut muydu?* |
+| **`11d` §H** | Sistemik aktarım analizi: *7. yy Hicaz'ına ulaşır mıydı?* |
+| `06/07` | Biyografik kanal: okuryazarlık zemini, Yesrib cemaati, **kulak menzili** |
+| `03/05/11` | Anlatı içeriği için dört kova (mekanizma testi) |
+
+**Ama önemli bir nüans var ve gizlenmemeli:** `09` §9 açıkça yazıyor — *"İncelenen sekiz ayetin hiçbiri protokolün **2-3. adımını** geçemedi."* Protokol sıralı olduğu için **on adayın sekizi 6. adıma hiç ulaşmadı.** Erişilebilirlik sorusu yalnız kilidi geçen adaylar için belirleyici oldu: **embriyoloji** ve **iki deniz** (ikincisi de ancak Faik §14.8'de sorduğu için).
+
+### 2 · Arşivin en güçlü yeri burada, ve az bilinen bir yerde duruyor
+
+`11d` §H.2, Tanah taramasını Kur'an bloğuna geri döndürüyor ve **arşivin kendi aleyhine** bir sonuç ilan ediyor:
+
+> *"MÖ 3. yy Kudüs'ü ile MS 7. yy Hicaz'ı arasındaki iletim koşulları eşit değildir — **7. yy çok daha yoğundur**."*
+
+| | MÖ 6.-3. yy Yahuda | MS 6.-7. yy Yakın Doğu |
+|---|---|---|
+| Yunan külliyatı | Var ama Yunanca; erişim belgesiz veya dolaylı | **Süryanice çevirileriyle bölgesel olarak yerleşik** |
+| Kurumsal taşıyıcı | Yok | **Nusaybin/Urfa okulları, Gundişapur, Süryani manastır külliyatı** |
+
+Yani simetri testi Kur'an lehine bir asimetri **üretmiyor**; tersine, erişilebilirlik sorusu Kur'an için **daha güçlü** olumlu cevaplanıyor.
+
+### 3 · ⚠ VE SORU BİR BOŞLUK BULDU: aktarım halkası künyesizdi
+
+O tablonun ve `09` §2'nin dayandığı cümle şuydu: *"Reşaynalı Sergius (ö. 536) Galen'in **26 tıp eserini** Süryaniceye çevirdi."*
+
+Bu cümle **altı yerde** geçiyor (`09` ×3 · `08-ON` · `08-10` · `11d` §H.2) ve **kalemin adının içinde**: `Embriyoloji şeması dönemde mevcut (Galen + Sergius 536 + Talmud)` — `09` kümesinin **en büyük kalemi, −0.30, A derecesi.**
+
+**Hiçbir künyesi yoktu.** Ne `12b` sicilinde, ne `12d` okuma kaydında. Yazar yok, eser yok, sayfa yok.
+
+> **Neden K-113'ün K-015 turu bunu görmedi:** o tur *"kalemin arkasında okuma var mı?"* diye sorar ve cevap **evet**ti — Galen birinci elden okunmuştu (K-071, CMG sayfa görüntüleri). Açıkta olan kalemin **kendisi** değil, **argümanın aktarım halkasıydı.** Tur kalem düzeyinde bakıyor, **iddia düzeyinde** değil.
+>
+> **K-090'ın üçüncü tekrarı:** kalemin bir ayağı titizlikle doğrulanmışken (Galen), onu taşıyan öbür ayağı hiç sorgulanmamış.
+
+### 4 · Kapatıldı
+
+**Sebastian P. Brock, "Sergios of Reshʿayna (d. 536)", *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, Beth Mardutho / Gorgias Press.** Brock, Hunayn b. İshâk'ın (ö. 873) Sergius'a *"Galen'in kayda değer sayıda tıp risalesi"* çevirisini atfettiğini ve bunlardan **yalnız birkaçının hayatta kaldığını** kaydediyor. Ölüm tarihi 536 doğrulandı; çevirilerin **Yunancadan bir Sami diline yapılan ilk kayda değer tıp çevirileri** olduğu da.
+
+**⚠ VE BİR DÜZELTME: "26" rakamı Brock'un maddesinde YOK.** Rakam Hunayn'ın *Risâle*'sine dayanıyor ama arşiv ne Hunayn'ı ne bir aracıyı gösteriyordu. **Rakam metinden çıkarıldı**, iddia Brock'un ifadesine çekildi. **İ-77:** Hunayn *Risâle*'sinin doğrudan doğrulanması.
+
+**Argüman rakama dayanmıyor** — çeviri olgusuna, tarihine ve dilsel ortamına dayanıyor; üçü de artık künyeli.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** Kalem şimdi **öncekinden daha iyi kaynaklı**: Galen birinci elden (K-071) · Musallam sayfalı (12b) · **aktarım halkası artık Brock'la künyeli** · açık kalan yalnız bir rakam, ve o rakam yük taşımıyor.
+
+`09` kümesi −0.420, `L ∈ [−1.300, −0.775]`.
+
+### 6 · Kayda geçen
+
+**K-015 turu kalem düzeyinde çalışıyor, iddia düzeyinde değil.** Bir kalemin arkasında okuma olabilir ve yine de **o okumayı sonuca bağlayan halka** künyesiz olabilir. Bugün bulunan tam olarak buydu, ve bulan şey yine bir soru oldu — betik değil.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3749,6 +3809,7 @@ Modern olan: benzersizlik ve kalıcılığın **bilimsel kanıtı** — Grew 168
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
+| **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
 | **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
