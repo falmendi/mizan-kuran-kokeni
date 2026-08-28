@@ -122,6 +122,16 @@ OKUMA = [
  ("Sekiz klasik sözlük (Kitâbü'l-Ayn · Sıhâh · Muhkem · Esâs · Lisân · Tâc · Mısbâh · Lane)",
   "`و ت د` maddesi sekizinde birden", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
  ("Sözlük hattı", "`برزخ` ve `مرج` maddeleri", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ # K-114 — Faik'in iki yeni adayi; ikisi de KOVA C, kalem uretmedi.
+ # Elenen aday kalem uretmez ama OKUMA yine de kayda gecer (negatif bulgu da bulgudur).
+ ("Cevherî *Sıhâh* · İbn Manzûr *Lisân* (`بنن`)", "`بنان` maddesi: \"parmak uçları\" ve \"parmaklar\" iki okuma; Câbir'in Uhud naklı",
+  None, "09", "dijital külliyat"),
+ ("Taberî · Kurtubî · İbn Kesîr · Bagavî · Sa'dî", "75:3-4 — İbn Abbâs naklı \"deve ayağı gibi\"; *sülâmiyyât* okuması",
+  None, "09", "dijital külliyat"),
+ ("Halîl b. Ahmed *Kitâbü'l-Ayn* · Sâhib b. Abbâd *el-Muhît* · Lane (`ذر`)",
+  "`ذرّة`: \"küçük karıncalar\" · \"güneş ışığındaki toz zerrecikleri\"", None, "09", "dijital külliyat"),
+ ("INTERPOL, *A History of Fingerprints*", "parmak izinin işaret olarak kullanım tarihi; MS 650 *Yung-Hwui*; Grew 1684 → Galton 1892",
+  None, "09", "açık erişim"),
  ("Zemahşerî, el-Keşşâf", "86:7 — \"el-ʿazm ve'l-ʿasab erkekten, et ve kan kadından\"",
   "86:7 anatomik", None, "dijital külliyat"),
  ("Râzî, Mefâtîhu'l-gayb", "86:7 — aynı doktrini aktarıyor", "86:7 anatomik", None, "dijital külliyat"),

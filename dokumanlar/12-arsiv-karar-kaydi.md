@@ -3631,6 +3631,48 @@ Kalemin kaynağı **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Un
 
 **Kayda geçen asıl şey:** bir kuralı yazmak onu uygulamak değil. K-015 doksan küsur karar boyunca metinde duruyordu ve **hiç koşturulamıyordu**. Sınanabilir hâle geldiği ilk gün bir ihlal buldu.
 
+---
+
+## K-114 · 2026-08-28 · **İKİ YENİ ADAY SINANDI (Faik'in sorusu): PARMAK İZİ ve ZERRE. İkisi de geçemedi, ve biri KENDİ KELİMESİNİN TANIMINDA öldü**
+
+**Soru (Faik):** *"Kur'an'da insan parmak izlerine temas eden bir ayet var mı? Ya da mikroskop olmadan gözle görünemeyecek bir şeyden bahis?"*
+
+Arşivin sekiz adayı arasında ikisi de yoktu. **Altı adımlı protokol baştan koşuldu**, kısa yol kullanılmadı.
+
+### 1 · Aday A — 75:3-4 `بنان` · **KOVA C**
+
+**Sözlük (adım 2), iki yönlü:** terim gelenekte tek anlamlı değil. Cevherî *Sıhâh*: `أطراف الاصابع` "parmak uçları". İbn Manzûr *Lisân* **iki okumayı birden** taşıyor. **Yani iddianın dayandığı kelime anlamı uydurma değil** ve bu K-042 gereği kaydediliyor.
+
+**Müfessirler (adım 3) — belirleyici.** Taberî, İbn Abbâs'tan: `أنا قادر على أن أجعل كفه مجمرة مثل خف البعير` *"avucunu **deve ayağı gibi tek parça** yapmaya gücüm yeter."* Kurtubî bunu **baskın** veriyor. İkinci görüş (Zeccâc, İbn Kuteybe, İbn Kesîr, Sa'dî): en küçük parmak kemiklerini yeniden birleştirmek.
+
+> ⚠ **Modern okuma yalnız desteksiz değil, TERS YÖNDE.** `نسوي` *"düzleştirmek, eşitlemek"*tir; baskın klasik okuma parmakların **ayrımının kaldırılmasından** söz ediyor, parmak izi iddiası ise **ayırt edici ayrıntıdan.** Aynı fiil iddianın tam tersini taşıyor.
+
+**Metinde ne yok:** benzersizlik de, teşhis de. **Dışarıdan getiriliyor** — 14.7'deki "iki deniz" vakasıyla birebir aynı yapı.
+
+**Dönem taraması (adım 6) — öncül çöküyor.** Parmak izinin **kişisel işaret** olarak kullanımı Kur'an'dan önce ve onunla eşzamanlı belgeli (INTERPOL, *A History of Fingerprints*): Babil ve Çin'de kil tabletler; Han hanedanı mühürleri; **MS 650 tarihli *Yung-Hwui* hukuk kitabı boşanma belgelerinin parmak iziyle imzalanmasını tarif ediyor**; Tang belgelerinde mürekkepli izler. Ve **geleneğin kendi içinden**: *Lisân*'ın `بنن` maddesinde Câbir'in Uhud naklı — `ما عَرَفْتُه إلاَّ بِبَنَانِهِ` *"onu ancak banān'ından tanıdım."* **El ile teşhis fikri metnin kendi kültüründe dolaşımda.**
+
+Modern olan: benzersizlik ve kalıcılığın **bilimsel kanıtı** — Grew 1684 · Malpighi 1686 · Purkinje 1823 · Herschel 1858 · Faulds 1880 · Galton 1892.
+
+### 2 · Aday B — `ذرّة` (34:3 · 10:61) · **KOVA C**
+
+İddia: `مثقال ذرة` = atom, `ولا أصغر من ذلك` = atom-altı.
+
+**İddia kendi zemininde ölüyor.** Halîl b. Ahmed *Kitâbü'l-Ayn*: `الذَّرُّ: صِغارُ النَّمل` **"küçük karıncalar"**. Sâhib b. Abbâd aynı. Lane, *Lisân* hattından: *"the motes that are seen in a ray of the sun that enters through an aperture"* — **bir delikten giren güneş ışığında görünen toz zerrecikleri.**
+
+> ⚠ **Bu, klasik Arapçanın "gözle görülebilen en küçük şey" için kullandığı deyimdir.** Soru *"gözle görülemeyecek bir şey"* arıyor; kelimenin kendi tanımı **görünürlük eşiğini adlandırıyor.** Karınca da toz zerresi de çıplak gözle görülür. `ذرة`'nin "atom" anlamı modern Arapçanın 19.-20. yy karşılığı; protokolün 5. adımı tam bunun için var.
+
+### 3 · Etki
+
+**Katsayı hareketi: SIFIR.** Elenen aday kalem üretmez (El Kitabı §2: D notu → 0.0 nötr). `09` kümesi değişmedi: `−0.420`. `L ∈ [−1.300, −0.775]`.
+
+**Değişen tek şey sayaç: aday 8 → 10, güçlü kova hâlâ 0.** `09` dosyasına §15 olarak tam döküm, portala iki satır ve `0 / 10` kartı işlendi.
+
+### 4 · Yöntem notu
+
+**Bu turda "hayır" cevabı ezberden verilmedi.** İki kelimenin sözlük hattı, üç müfessirin metni ve parmak izi tarihinin künyesi tek tek çekildi. Sebep K-015: **bir hüküm, dayanağı okunmadan verilemez — olumsuz hüküm de dahil.** Negatif bulgu da bir bulgudur ve aynı kanıt yükünü taşır.
+
+**Ve ikinci kez aynı desen:** iddiayı çürüten şey her iki vakada da modern bilim değil, **klasik sözlüğün kendisi** oldu.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

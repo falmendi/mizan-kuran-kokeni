@@ -98,6 +98,10 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 | **Sözlük hattı** | `برزخ` ve `مرج` maddeleri | hawramani | K-076 | *Berzah* tamamen genel; *merece* iki anlamı birden taşıyor |
 | **Quranic Arabic Corpus (Dukes)** | kelime sayımı konvansiyonu | corpus.quran.com | K-071 | 77.430 kelime; #62 konvansiyon notuyla kapandı |
 | **Kur'an Korpusu** | `البحرين` geçişleri (18:60 · 25:53 · 27:61 · 35:12 · 55:19) | corpus.quran.com + quran.com | K-076 Ek | Beşinde de yer adı yok; 35:12'de berzah hiç yok |
+| **Cevherî *Sıhâh* · İbn Manzûr *Lisân*** | `بنان` maddesi (`بنن`) | `arabiclexicon.hawramani.com` | K-114 | İki okuma birden: "parmak uçları" ve "parmaklar"; ayrıca Câbir'in Uhud naklı `ما عرفته إلا ببنانه` |
+| **Taberî · Kurtubî · İbn Kesîr · Bagavî · Sa'dî** | 75:3-4 tam metin | `surahquran.com` · `al-awail.com` | K-114 | **Baskın okuma ters yönde:** İbn Abbâs naklı `مثل خف البعير` "deve ayağı gibi tek parça" |
+| **Halîl b. Ahmed *Kitâbü'l-Ayn* · Sâhib b. Abbâd *el-Muhît* · Lane** | `ذرّة` maddesi (`ذر`) | hawramani | K-114 | **Negatif bulgu:** "küçük karıncalar" ve "güneş ışığındaki toz zerrecikleri" — ikisi de çıplak gözle görülür |
+| **INTERPOL, *A History of Fingerprints*** | tamamı | açık erişim PDF | K-114 | MS 650 *Yung-Hwui*; Babil ve Han kil tabletleri; Grew 1684 → Galton 1892 |
 | **`ashaar` veri kümesi model kartı** | kaynak ve dönem etiketleri | HuggingFace | K-071 | Etiketler aldiwan.net beyanı, doğrulama yok; kalıcı çekince |
 
 ---

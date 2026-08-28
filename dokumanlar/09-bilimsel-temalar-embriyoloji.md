@@ -325,3 +325,71 @@ Bu bulgu **içerik paralelliği** niteliğinde ve `03/05/11` bloku zaten Geç An
 > **İki yönlü titizlik kaydı (K-042).** Bu bulgu Faik'in sorusundan çıktı ve sorunun **beklediği yönün tersine** işledi. Kayda böyle geçiriliyor. K-076'daki düzeltme iddia lehineydi, bu bulgu aleyhine; ikisi de aynı gün, aynı titizlikle kaydedildi.
 
 **Açılmayan hat.** "el-Bahreyn" adının 7. yüzyılda Doğu Arabistan'ın bölge adı olması ve adın tatlı su pınarlarıyla ilişkilendirilmesi ilgi çekici bir hat, ama **hakemli kaynak bulunamadığı için açılmadı** ve kanıt olarak kaydedilmedi. Sonraki bir oturum bunu yeniden keşfedip delil sanmasın diye buraya yazılıyor.
+
+---
+
+## 15 · İKİ YENİ ADAY: PARMAK İZİ (75:3-4) ve ZERRE (34:3 · 10:61) — Faik'in sorusu, 2026-08-28
+
+**Soru:** *"Kur'an'da insan parmak izlerine temas eden bir ayet var mı? Ya da mikroskop olmadan gözle görünemeyecek bir şeyden bahis?"*
+
+Arşivin sekiz adayı arasında ikisi de yoktu. Altı adımlı protokol baştan koşuldu.
+
+### 15.1 · Aday A — 75:3-4, `بنان` (*banān*)
+
+> **أَيَحْسَبُ الْإِنسَانُ أَلَّن نَّجْمَعَ عِظَامَهُ ۝ بَلَىٰ قَادِرِينَ عَلَىٰ أَن نُّسَوِّيَ بَنَانَهُ**
+> *"İnsan, kemiklerini bir araya getiremeyeceğimizi mi sanıyor? Evet, onun **banān**'ını **düzenlemeye/eşitlemeye** gücümüz yeter."*
+
+**Adım 2 — sözlük.** Terim gelenekte **tek anlamlı değil**. Cevherî (*Sıhâh*): `البَنانَةُ… وهي أطراف الاصابع` "parmak uçları". İbn Manzûr (*Lisân*) **iki okumayı birden** taşıyor: `الأصابع وقيل: أَطرافُها` "parmaklar, bir görüşe göre uçları". Yani "parmak ucu" okuması gelenekte **vardır** ama tek değildir.
+
+**Adım 3 — müfessirler. Ve belirleyici olan burası.** Taberî, İbn Abbâs'tan şunu naklediyor:
+
+> `أنا قادر على أن أجعل كفه مجمرة مثل خف البعير`
+> *"Onun avucunu **deve ayağı gibi** tek parça yapmaya gücüm yeter."*
+
+Kurtubî bu okumayı **baskın** olarak veriyor: `معنى الآية أن نجعل أصابع يديه ورجليه شيئاً واحداً، كخف البعير وحافر الحمار` — *"ayetin anlamı, el ve ayak parmaklarını **tek bir şey** yapmamızdır: deve ayağı, eşek toynağı gibi."* İkinci görüş (Zeccâc, İbn Kuteybe, İbn Kesîr, Sa'dî): **küçük parmak kemiklerini** (*sülâmiyyât*) yeniden birleştirmek.
+
+**Adım 4 — kilit ilanı.** Dönem-içi anlam iki okumada toplanıyor ve **ikisi de diriliş delilidir**: *(a)* Allah parmakları **ayrımsız tek bir pede** çevirebilirdi, *(b)* en küçük kemikleri bile yeniden birleştirebilir. Fiil `نسوي` (*nusawwī*) **"düzleştirmek, eşitlemek"**tir.
+
+> ⚠ **Modern okuma yalnız desteksiz değil, TERS YÖNDE.** Baskın klasik okuma parmakların **ayrımının kaldırılmasından** söz ediyor; parmak izi iddiası ise **ayırt edici ayrıntıdan**. Aynı fiil, iddianın tam tersini taşıyor.
+
+**Adım 5 — modern iddia.** Ayette *"parmak izleri benzersizdir"* ya da *"kişiyi tanıtır"* diye bir ifade **yok**. Benzersizlik metinde bulunmuyor, **dışarıdan getiriliyor** — 14.7'deki "iki deniz" vakasıyla birebir aynı yapı.
+
+**Adım 6 — dönem taraması. İddianın öncülü çöküyor.** Parmak izinin **kişisel işaret** olarak kullanımı Kur'an'dan **önce ve onunla eşzamanlı** belgeli:
+
+| Ne zaman | Ne | Kaynak |
+|---|---|---|
+| ~MÖ 2. yy'dan itibaren | Babil ve Çin'de kil tabletlere basılan parmak izleri | INTERPOL, *A History of Fingerprints* |
+| Han hanedanı | Memurlar arasında yaygın mühür kullanımı | aynı |
+| **MS 650** | **Yung-Hwui** adlı hukuk kitabı, **boşanma belgelerinin parmak iziyle imzalanmasını** tarif ediyor | aynı |
+| Tang hanedanı | Çin belgelerinde mürekkepli parmak izleri | aynı |
+
+Ve **geleneğin kendi içinden**: *Lisân*'ın `بنن` maddesinde Câbir'in Uhud'da babasının cesedi için söylediği nakil geçiyor: `ما عَرَفْتُه إلاَّ بِبَنَانِهِ` — *"onu ancak **banān**'ından tanıdım."* Yani **el ile teşhis** fikri metnin kendi kültüründe zaten dolaşımda.
+
+Modern olan şey **benzersizliğin ve kalıcılığın bilimsel olarak kanıtlanması** ve adlî sistematiği: Grew **1684**, Malpighi **1686**, Purkinje **1823** (dokuz desen sınıfı), Herschel **1858**, Faulds **1880**, Galton **1892**.
+
+**HÜKÜM: KOVA C.** Modern öncesi tanık yok; baskın klasik okuma **ters yönde**; iddianın ayırt edici unsuru (benzersizlik) metinde yok; ve "o çağda bilinemezdi" öncülü, parmak izinin işaret olarak kullanımının **eşzamanlı belgeli** olmasıyla düşüyor.
+
+### 15.2 · Aday B — `ذرّة` (*dharrah*), 34:3 ve 10:61
+
+İddia: `مِثْقَالُ ذَرَّةٍ` "zerre ağırlığı" = **atom**, ve `وَلَا أَصْغَرَ مِن ذَٰلِكَ` "ondan daha küçüğü" = **atom-altı parçacıklar**.
+
+**Adım 2 — sözlük. Ve burada iddia kendi zemininde ölüyor.** Halîl b. Ahmed (*Kitâbü'l-Ayn*): `الذَّرُّ: صِغارُ النَّمل` — **"küçük karıncalar"**, tekili `ذرّة`. Sâhib b. Abbâd (*el-Muhît*) aynı. Lane, *Lisân* hattından ikinci anlamı veriyor:
+
+> *"the motes that are seen in a ray of the sun that enters through an aperture"*
+> **"bir delikten giren güneş ışığında görünen toz zerrecikleri."**
+
+> ⚠ **Bu, klasik Arapçanın "gözle görülebilen en küçük şey" için kullandığı deyimdir.** İddia *"gözle görülemeyecek bir şey"* arıyor; kelimenin kendi tanımı **görünürlük eşiğini** adlandırıyor. Karınca da toz zerresi de çıplak gözle görülür.
+
+`ذرة`'nin "atom" anlamı **modern Arapçanın 19.-20. yüzyıl karşılığıdır**, klasik anlam değil. Protokolün 5. adımı tam bunun için var.
+
+**HÜKÜM: KOVA C.** Klasik anlam iddiayı doğrudan dışlıyor.
+
+### 15.3 · Katsayı etkisi: SIFIR
+
+Elenen aday **kalem üretmez** (El Kitabı §2: D notu → 0.0 nötr). İki aday da **KOVA A'ya giremedi**, yani `09` kümesinin mevcut kalemleri değişmiyor: `Embriyoloji dönemde mevcut −0.30` · `Kozmoloji dönemde mevcut −0.30` · `86:7 anatomik −0.10` · küme **−0.420**.
+
+**Değişen tek şey sayaç: aday 8 → 10, güçlü kova hâlâ 0.**
+
+### 15.4 · İki yönlü kayıt (K-042)
+
+Bu turda arşivin **lehine** çalışan bir şey de bulundu ve kaydediliyor: `بنان` için *"parmak uçları"* okuması gelenekte **gerçekten vardır** (Cevherî, *Lisân*'ın ikinci kavli). Yani iddianın dayandığı kelime anlamı uydurma değil. İddiayı düşüren şey kelime değil, **baskın okumanın ters yönü**, **benzersizliğin metinde bulunmaması** ve **dönem taramasının geçirmemesi**.
