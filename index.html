@@ -354,6 +354,28 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
   font-variant-numeric:tabular-nums;line-height:1.15}
 .sonuc small{display:block;font-size:11.5px;color:var(--sonuk);margin-top:4px;line-height:1.4}
 
+/* ── hazır önsel pilleri (K-111) ── */
+.piller{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.piller button{font:inherit;font-family:var(--f-mono);font-size:12px;line-height:1.25;
+  background:var(--yuzey2);border:1px solid var(--cizgi);color:var(--sonuk);
+  padding:9px 14px;min-height:38px;border-radius:99px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,background .15s}
+.piller button:hover{border-color:var(--cizgi-koyu);color:var(--murekkep)}
+.piller button b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--murekkep)}
+.piller button[aria-pressed="true"]{background:var(--chrome);border-color:var(--chrome);color:var(--zemin)}
+.piller button[aria-pressed="true"] b{color:var(--zemin)}
+.pil-not{font-size:12.5px;line-height:1.55;color:var(--sonuk);margin:0 0 20px;max-width:var(--olcu)}
+
+/* eşik şeridi: kuralların ayrıştığı bölge, kaydıracın kendi ölçeğinde */
+.ray-serit{position:relative;height:9px;margin:7px 0 3px}
+.ray-hat{position:absolute;inset-inline:0;top:3px;height:3px;border-radius:2px;background:var(--yuzey2)}
+.ray-band{position:absolute;top:0;height:9px;border-radius:5px;background:var(--askin-zayif);
+  border:1px solid var(--askin)}
+.ray-anahtar{display:flex;gap:9px;align-items:flex-start;margin:12px 0 0;
+  font-size:12.5px;line-height:1.55;color:var(--sonuk);max-width:var(--olcu)}
+.ray-orn{flex:none;margin-top:5px;width:22px;height:9px;border-radius:5px;
+  background:var(--askin-zayif);border:1px solid var(--askin)}
+
 /* ── sözlük ── */
 .sozluk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:26px 0}
 .sterim{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:16px 18px}
@@ -425,7 +447,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 110 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 111 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -451,6 +473,16 @@ D.tr = {
     {ad:"06/07 imkânlar ve deha", d:-0.380, not:"Okuryazarlık zemini, erişim kanalları, ölçülmüş sözlü kapasite", s:"b07"},
     {ad:"09 bilimsel temalar", d:-0.420, not:"Arşivin en negatif kümesi", s:"b09"}
   ],
+  /* hazir onseller: sol = insan eseri, sag = vahiy. Etiketler modeli DEGIL
+     okurun KENDI kanaatini adlandirir; "uydurma" bilerek kullanilmadi (K-111). */
+  piller: [
+    {d: 5,  et:"kesinlikle insan eseri"},
+    {d:25,  et:"büyük ihtimalle insan eseri"},
+    {d:50,  et:"kararsızım"},
+    {d:90,  et:"büyük ihtimalle vahiy"},
+    {d:98,  et:"kesinlikle vahiy"}
+  ],
+  esik: {alt:85.6, ust:95.2},
   kurallar: [
     {ad:"İşarete göre ayrık", L:-0.775, bb:85.6},
     {ad:"Mevcut (baskın + 0.3·Σ)", L:-0.810, bb:86.6},
@@ -1422,10 +1454,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"110 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"111 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 110 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 111 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1574,11 +1606,16 @@ S.hesap = {
   govde:`
 <div class="hesap">
   <p class="tarif">Aşağıya <strong>bu çalışmanın kanıtlarına bakmadan önceki</strong> kanaatini gir, yani <strong>"bana göre Kur'an %şu ihtimalle vahiydir"</strong> (kaynağı Tanrısaldır) derkenki yüzdeni. Bu, "metnin yüzde kaçı vahiy" sorusu değildir; <em>iddianın doğru olma ihtimaline</em> verdiğin yüzdedir.</p>
+  <div class="piller" id="piller" role="group" aria-label="Hazır başlangıç kanaatleri"></div>
+  <p class="pil-not">Sol uç <strong>"uydurma"</strong> demek değildir. Bu çalışmanın bulgusu şu: uydurmanın teknik biçimleri (bilinçli uydurma, doğrudan derleme) verinin <em>en çok zayıflattığı</em> modeller. Ayakta kalan insanî açıklama <strong>aldatma içermiyor</strong>.</p>
   <div class="h-sira">
     <div class="h-deger"><span id="onsel-goster">%50,0</span><small>önselin: "vahiydir" ihtimalin</small></div>
     <input type="range" id="onsel" min="1" max="99" step="0.1" value="50" aria-label="Başlangıç kanaatin, yüzde olarak">
   </div>
-  <div class="h-isaret"><span>%1 · şüpheci</span><span>başabaşlar: %85,6 · %86,6 · %89,2 · %95,2</span><span>%99 · mutmain</span></div>
+  <div class="ray-serit"><div class="ray-hat"></div><div class="ray-band" id="ray-band"></div></div>
+  <div class="h-isaret"><span>%1 · şüpheci</span><span>%99 · mutmain</span></div>
+  <p class="ray-anahtar"><span class="ray-orn" aria-hidden="true"></span>
+    <span><strong>%85,6 ile %95,2 arası:</strong> kurallar birbirinden ayrışır. Bu aralığın <strong>altında</strong> dört kural da doğal açıklama der; <strong>üstünde</strong> dördü de aşkın kaynak der.</span></p>
   <div class="sonuclar" id="sonuclar"></div>
   <p class="grafik-not" id="hesap-yorum"></p>
 </div>
@@ -1627,7 +1664,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-110). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-111). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],
@@ -1739,8 +1776,59 @@ function hesapKur(){
     else m = "Sonuç <strong>kural seçimine duyarlı</strong>: dört kuralın " + ustte + " tanesinde aşkın kaynak tarafında, " + (4-ustte) + " tanesinde doğal açıklama tarafında kalıyorsun. Başlangıç kanaatin başabaş bandının (%85,6 – %95,2) içinde.";
     yorum.innerHTML = m + " Bu çalışma bu ikisi arasında seçim yapmaz; yalnız okun ne kadar oynadığını ölçer.";
   }
-  kaydirac.addEventListener("input", hesapla);
+  kaydirac.addEventListener("input", function(){ hesapla(); pilleriIsaretle(); });
+
+  /* ── eşik şeridi: kuralların ayrıştığı bölge, kaydıracın kendi ölçeğinde ── */
+  var MIN = 1, MAX = 99, E = veri().esik || {alt:85.6, ust:95.2};
+  var yer = function(v){ return (v - MIN) / (MAX - MIN) * 100; };
+  var band = el("ray-band");
+  if (band){
+    band.style.insetInlineStart = yer(E.alt) + "%";
+    band.style.width = (yer(E.ust) - yer(E.alt)) + "%";
+  }
+
+  /* ── hazır önsel pilleri ── */
+  var kap = el("piller");
+  var PIL = veri().piller || [];
+  function pilleriIsaretle(){
+    if (!kap) return;
+    var v = parseFloat(kaydirac.value);
+    Array.prototype.forEach.call(kap.querySelectorAll("button"), function(b){
+      b.setAttribute("aria-pressed", Math.abs(parseFloat(b.dataset.d) - v) < 0.05 ? "true" : "false");
+    });
+  }
+  /* kaydıracı hedefe yumuşakça götür: okur sayıların DEĞİŞTİĞİNİ görsün */
+  var anim = null;
+  function gotur(hedef){
+    if (anim) cancelAnimationFrame(anim);
+    var kucuk = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var bas = parseFloat(kaydirac.value), fark = hedef - bas;
+    if (kucuk || Math.abs(fark) < 0.2){
+      kaydirac.value = hedef; hesapla(); pilleriIsaretle(); return;
+    }
+    var t0 = performance.now(), sure = 480;
+    (function adim(t){
+      var k = Math.min(1, (t - t0) / sure);
+      var e = k < 0.5 ? 4*k*k*k : 1 - Math.pow(-2*k + 2, 3)/2;   /* easeInOutCubic */
+      kaydirac.value = (bas + fark * e).toFixed(1);
+      hesapla();
+      if (k < 1) anim = requestAnimationFrame(adim);
+      else { anim = null; pilleriIsaretle(); }
+    })(t0);
+  }
+  if (kap){
+    kap.innerHTML = PIL.map(function(x){
+      return '<button type="button" data-d="' + x.d + '">' +
+             '<b>%' + x.d + '</b>' + x.et + '</button>';
+    }).join("");
+    kap.addEventListener("click", function(e){
+      var b = e.target.closest ? e.target.closest("button[data-d]") : null;
+      if (b) gotur(parseFloat(b.dataset.d));
+    });
+  }
+
   hesapla();
+  pilleriIsaretle();
 }
 
 /* ── sözlük ── */

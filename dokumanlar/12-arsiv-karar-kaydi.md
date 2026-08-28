@@ -3480,6 +3480,52 @@ Koyu tema için ayrı adımlar seçildi ve kendi zeminine karşı ayrıca doğru
 
 **Kayda geçen yöntem notu:** bu turda hiçbir renk seçilmedi, **hesaplandı**. Faik'in istediği palet doğrudan uygulansaydı sayfa erişilebilirlik açısından bozulacaktı; ölçüm bunu isteğin ruhunu bozmadan düzeltti (uçlar hâlâ kırmızı ve yeşil, sadece yeşil biraz mavi tarafta).
 
+---
+
+## K-111 · 2026-08-28 · **HESAPLAYICIYA HAZIR ÖNSEL PİLLERİ. Ve Faik'in önerdiği "uydurmadır" etiketi KULLANILMADI — çünkü arşivin kendi bulgusu onu yalanlıyor**
+
+**İstek (Faik):** *"okurun anlayabileceği birkaç seçenek koysak, bara tıklayınca otomatik gitse… uydurmadır ……… vahiydir gibi. Aralara başka ne atabiliriz?"*
+
+### 1 · ⚠ Sol uç "uydurma" olamaz — arşivin kendi hükmü buna izin vermiyor
+
+Önerilen etiket doğrudan uygulanmadı. Sebep bir üslup tercihi değil, **bir bulgu**:
+
+`08-10` ve portal bölüm 10'un model tablosu şunu söylüyor: **uydurmanın teknik biçimleri, verinin EN ÇOK ZAYIFLATTIĞI modeller.** H1 (bilinçli uydurma) zayıfladı, H3 (doğrudan derleme) büyük ölçüde elendi, radikal H4 elendi. Ayakta kalan insanî açıklama **H2+H5**, ve arşivin kendi cümlesiyle *"aldatma içermiyor"*.
+
+> **Yani kaydıracın sol ucunu "uydurma" diye adlandırmak, portalın bir sayfa ötede düzelttiği hatayı arayüzde tekrar kurmak olurdu.** Düşük önselli bir okur "bu uydurmadır" demiyor; **"bunun insanî bir açıklaması var"** diyor. Etiket buna göre kondu: **"insan eseri"**.
+
+Bu, K-042'nin (iki yönlü titizlik) arayüze uygulanmasıdır: lehte tarafa uygulanan dikkat, aleyhte tarafın adlandırılmasında da uygulanır.
+
+### 2 · Beş pil, üç rejim
+
+Değerler rastgele seçilmedi; **kaydıracın üç davranış bölgesini birden göstersinler** diye hesaplandı.
+
+| Pil | Önsel | Dört kuralın sonucu | Rejim |
+|---|---|---|---|
+| kesinlikle insan eseri | %5 | %0,9 · %0,8 · %0,6 · %0,3 | dördü de doğal |
+| büyük ihtimalle insan eseri | %25 | %5,3 · %4,9 · %3,9 · %1,6 | dördü de doğal |
+| kararsızım | %50 | %14,4 · %13,4 · %10,8 · %4,8 | dördü de doğal |
+| **büyük ihtimalle vahiy** | **%90** | **%60,2 · %58,2 · %52,3 · %31,1** | **KARIŞIK (3/4)** |
+| kesinlikle vahiy | %98 | %89,2 · %88,4 · %85,6 · %71,1 | dördü de aşkın |
+
+**%90 bilerek seçildi:** eşik bandının (%85,6-%95,2) tam içine düşüyor ve **kuralların birbirinden ayrıştığı** tek rejimi gösteriyor. Portalın en öğretici davranışı buydu ve şimdiye kadar yalnız düz metinde anlatılıyordu; artık tıklanabiliyor.
+
+**Simetri kaydı:** üç pil doğal tarafta, iki pil aşkın tarafta gibi görünüyor, ama bu bir yanlılık değil **eşiklerin yerinden** kaynaklanıyor: ölçeğin %85,6'ya kadarki tamamı tek rejim. Aksi bir dağılım (örneğin %5/%25/%50/%75) okura üç ayrı görünüm yerine **aynı görünümü dört kez** gösterirdi.
+
+### 3 · Yapılanlar
+
+- **Piller**, `D.tr` içinde veri olarak tanımlandı (dil değişince çevrilebilsin; şablon dokunulmadı).
+- **Yumuşak geçiş:** tıklayınca kaydıraç hedefe 480 ms'de gidiyor (easeInOutCubic) ve sayılar **yol boyunca** güncelleniyor, çünkü okurun görmesi gereken şey nihai rakam değil **rakamın hareketi**. `prefers-reduced-motion` açıksa anında atlıyor.
+- **Eşik şeridi:** kaydıracın altında, kendi ölçeğinde, %85,6-%95,2 arası bantla işaretlendi; yanına düz Türkçe anahtar kondu (*"bu aralığın altında dört kural da doğal açıklama der; üstünde dördü de aşkın kaynak der"*).
+- **Erişilebilirlik:** piller gerçek `<button>`, `aria-pressed` taşıyor, klavyeyle gezilebiliyor, 38 px yükseklikte. Kaydıraç elle oynatılınca pil işareti kalkıyor (test edildi).
+- Eski *"başabaşlar: %85,6 · %86,6 · %89,2 · %95,2"* satırı sadeleşti; dört rakam zaten sonuç kutularında duruyor.
+
+### 4 · Etki
+
+**Katsayı hareketi: SIFIR.** Hesap motoruna dokunulmadı; piller yalnızca kaydıraca değer yazıyor. Test: beş pilin beşi de doğru değeri, doğru sonuçları ve doğru rejim yorumunu üretiyor, sayfa hatası sıfır.
+
+**Kayda geçen asıl şey:** *bir arayüz etiketi de bir iddiadır.* "Uydurmadır" yazan bir pil, arşivin 34 kalemle vardığı sonucun tersini tek kelimeyle söylerdi.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
