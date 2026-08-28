@@ -4512,6 +4512,48 @@ Yedisi de düzeltildi. Portal ayak bilgisine **açık depo adresi** eklendi — 
 
 ---
 
+## K-129 · 2026-08-28 · **"BU SİTE MOBİLE UYUMLU DEĞİL???" — DEĞİLDİ, VE SEBEBİ ARŞİVİN KENDİ KOPYALAMA KURALIYDI**
+
+**Soru (Faik):** *"ee bu site mobile uyumlu değil???"* · ve ardından: *"birde favicon yok ama emoji olmasın."*
+
+### 1 · Cevap: değildi, ve mobil için yazılmış her şey ölü koddu
+
+`portal.html` bir **artifact gövdesi** olarak yazıldı: `<!DOCTYPE>` yok, `<html>` yok, `<head>` yok, **hiçbir `<meta>` yok**. Artifact platformu bunları sarmalayarak ekliyordu. **K-075** portali olduğu gibi `yayin/index.html` yaptı — ve GitHub Pages'te sarmalayan kimse yok.
+
+**Ölçüldü, dört cihazda birden** (iPhone 13 · Pixel 5 · iPhone SE · Galaxy S9+): viewport meta olmadığı için telefon sayfayı **980 px** genişliğinde kurup küçültüyor, ve **`@media (max-width:...)` kurallarının hiçbiri çalışmıyor.**
+
+**Yani mobil için yazılmış her şey ölü koddu:** K-112'nin pil kaydırması · K-126'nın `.uyari` dikey dizilimi · K-127'nin tek sütun ızgarası. Üçü de "dar ekranda şöyle olur" diye tasarlanmıştı ve **dar ekran hiç oluşmuyordu.**
+
+**⚠ Ve bunu üreten şey arşivin kendi kuralıydı.** K-123 *"`yayin/index.html` elle düzenlenmez, birebir kopyadır"* diye yazmıştı ve denetim turu 4 bunu **md5 ile zorunlu tutuyordu**. Kural içerik için doğru, ama **bağımsız servis edilen bir belgenin başlığa ihtiyacı olduğunu görmüyordu**. Doğru olan kopyalama disiplini, yanlış olan kopyalanacak şeyin tanımıydı.
+
+### 2 · Yapılan
+
+**`yayin/index.html` artık üretiliyor** (`yayin_index_uret.py`): belge kabuğu + portal gövdesi. Kabuk `<!DOCTYPE html>` · `<html lang="tr">` · `charset` · **`viewport`** · `color-scheme` · `description` · favicon bağlantısı taşıyor; portalin kendi `<title>`, yazı tipi bağlantıları ve `<style>` bloğu `<head>`e, gerisi `<body>`ye giriyor (ayraç: ilk `</style>`).
+
+**Ayrım kayda geçti:** `portal.html` **kanonik gövdedir**, elle düzenlenir. `yayin/index.html` **üretilir**, elle düzenlenmez. **Denetim turu 4 md5 yerine gövde karşılaştırması yapıyor**; kontrol sınandı — `viewport` etiketi elle silindi, tur **yakaladı**, geri alındı.
+
+**Favicon:** portalin kendi terazi çizimi, `favicon.svg` olarak. **Emoji değil, vektör** (Faik'in şartı); 16 px'te okunabilsin diye çizgi kalınlığı 1,6 → 2,1, ve `prefers-color-scheme` ile koyu tema arayüzünde mürekkep açılıyor.
+
+**Dokunma hedefleri:** `§` çapaları 24 px'in altındaydı (`b09`'da on tane). `pointer:coarse` altında 24×24'e çıkarıldı — **görünüm değişmiyor, yalnız vuruş alanı büyüyor**, ve fare kullanan hiç etkilenmiyor. Toplam **117 → 30**; kalan 30 cümle içi metin bağlantısıdır, WCAG 2.5.8'in açık istisnası.
+
+### 3 · ⚠ VE ASIL BULGU: MOBİLDE ÜÇ SAYFAYA HİÇ ULAŞILAMIYORDU
+
+Mobil doğrulama koşulurken çıktı: üst çubuk `Yöntem` · `Hesaplayıcı` · `Sözlük` bağlantılarını 780 px altında gizliyor (`data-genis`), **ve `menuKur` yalnız `"b"` ile başlayan bölüm sayfalarını listeliyor.** Yani o üç sayfa mobilde **hiçbir yerden erişilemiyordu** — on yedi sayfanın üçü, ve biri **bu oturumda baştan sona üzerinde çalıştığımız hesaplayıcı.**
+
+Menüye `Portal` bölümü eklendi (yalnız 780 px altında görünür, üst çubukla çakışmasın). **Ölçüldü: mobilde 14/17 → 17/17.**
+
+**İlk kontrolüm bunu yanlış raporladı** ve bu da kayda geçiyor: erişilebilirliği **metin eşleşmesiyle** aradım, *"hesap"* dizgisi `10 Nihai hesap` başlığına, *"ana"* ise `02 Anlam kilidi`ne çarptı, ve tarama *"erişilebilir"* dedi. `href` üzerinden bakınca gerçek çıktı. **Bir kontrolün yanlış pozitifi, kontrolün yokluğundan daha tehlikelidir** — ikincisi arattırır, birincisi aramayı durdurur (K-108'in kapanış cümlesinin tersten hâli).
+
+### 4 · Doğrulama
+
+Dört gerçek cihaz profilinde: **viewport 390/393/320/768 px'te doğru kuruluyor**, `(max-width:560px)` çalışıyor, 17 sayfada yatay taşma 0, JS hatası 0. Masaüstü tarafında regresyon: 17 sayfa × 4 dar + 4 geniş çözünürlük (360 → 3440), taşma yok, ızgara her genişlikte 2×2.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: site telefonda gerçekten çalışıyor, üç sayfa erişilebilir hâle geldi, sekmede bir simge var, ve `yayin/index.html` artık üretilen bir yüzey. **Kayda geçen: bir kopyalama kuralı, kopyanın nereye servis edildiğini bilmiyorsa eksiktir** — K-123'ün md5 disiplini doğruydu ve tam da o disiplin, eksik belgeyi sadakatle çoğaltıyordu.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4591,7 +4633,7 @@ Yedisi de düzeltildi. Portal ayak bilgisine **açık depo adresi** eklendi — 
 | ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
 | ~~İ-81~~ | GitHub Pages açılacak — API `pages=write` **ve** `administration=write` istiyordu, token yalnız birincisini taşıyordu | F | **KAPANDI (K-125, aynı gün)** — ayarlardan açıldı (tokene admin yetkisi verilmedi). `<hesap>.github.io/mizan-kuran-kokeni` · `built` · sayfa kanonik portalin **md5 eşiti** · `.nojekyll` etkin |
 | ~~İ-82~~ | Barındıran hesap adı ↔ kimlik askısı | F | **KAPANDI (K-126)** — Faik hesapla kalmayı seçti; gerçek ad `CITATION.cff` · `.zenodo.json` · `LICENSE.md` · `LICENSE-CODE`'a girdi. K-062'nin askısı bilinçli olarak kaldırıldı; nötr commit geçmişi yerinde kalıyor (imza alanı ≠ beyan edilen yazarlık) |
-| **İ-83** | **Portal yerleşim taraması** — `bayatlik_denetimi.py` saf python olduğu için bir sayfanın nasıl GÖRÜNDÜĞÜNÜ göremez; K-126'da iki sayfanın yatay taşması ancak başsız tarayıcıyla bulundu ve K-074'ün temiz beyanı 18 karardır geçersizdi | C | **açık** — portal değişen her turda 17 sayfa taranacak; ayrı araç, betiğe bağımlılık sokmadan. **Genişlik kümesi (K-127): 360 · 390 · 760 · 1400 · 1920 · 2560.** Dar uç kadar geniş uç da zorunlu: K-127'de 3+1 ızgara kusuru 1400'ün üstünde doğuyordu ve dar-uç taraması onu hiç göremedi || ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
+| **İ-83** | **Portal yerleşim taraması** — betik saf python olduğu için sayfanın nasıl GÖRÜNDÜĞÜNÜ göremez | C | **açık, kapsamı K-129'da genişledi** — 17 sayfa × {360·390·760·1400·1920·2560} + **gerçek cihaz profilleri** (iPhone 13 · Pixel 5 · iPhone SE · iPad Mini): viewport kurulumu, medya sorgusu tetiklenmesi, yatay taşma, dokunma hedefi, **ve her sayfanın gezinmeden erişilebilirliği** |
 | ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
 | **İ-77** | Ḥunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin sayısı | C | **AÇIK (K-122).** Tenkitli baskı künyelendi: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016**. Açık erişim kanallarından doğrulanamadı; üçüncül kaynaklardan **alınmadı**. **Yük taşımıyor:** rakam K-115'te metinden zaten çıkarıldı |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |

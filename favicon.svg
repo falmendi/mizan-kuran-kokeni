@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Mizan · portalin kendi marka cizimi (terazi). Emoji degil, vektor.
+       16 px'te okunabilmesi icin cizgi kalinligi 1.6'dan 2.1'e cikarildi.
+       Tarayici arayuzu koyu temada oldugunda mürekkep aciyor. -->
+  <style>
+    .m { stroke: #1A1D1C; }
+    @media (prefers-color-scheme: dark) { .m { stroke: #F2F4F3; } }
+  </style>
+  <path class="m" d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"
+        fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

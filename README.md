@@ -4,7 +4,7 @@
 
 Kur'an'ın kökenine dair altı kanıt kümesinin — metin aktarım tarihi, dilsel yapı, sayısal yapı, içerik paralelliği, biyografik imkânlar, bilimsel temalar — **ön-kayıtlı, karar-defterli ve bağımsız denetimden geçmiş Bayesçi tartımı**. Bu bir kitap değil, bir **denetlenebilir kanıt arşividir**: her katsayının gerekçesi, her kararın kaydı, her hesabın betiği buradadır ve tek komutla yeniden üretilir.
 
-> **Okumaya nereden başlamalı:** `dokumanlar/08-10-sentez.md` (nihai sentez) → `dokumanlar/08-ON-model-durumu.md` (tam kalem tablosu ve duyarlılık testleri) → `dokumanlar/12-arsiv-karar-kaydi.md` (K-001'den K-128'e bütün kararlar, gerekçeleriyle).
+> **Okumaya nereden başlamalı:** `dokumanlar/08-10-sentez.md` (nihai sentez) → `dokumanlar/08-ON-model-durumu.md` (tam kalem tablosu ve duyarlılık testleri) → `dokumanlar/12-arsiv-karar-kaydi.md` (K-001'den K-129'a bütün kararlar, gerekçeleriyle).
 
 ---
 
@@ -72,7 +72,7 @@ Beklenen ilk satırlar: `TOPLAM L  -0.810 -0.775 -0.915 -1.300` · `Basabas onse
 | 08/10 · Model ve sentez | `08-ON-model-durumu.md` · `08-10-sentez.md` |
 | 09 · Bilimsel temalar | `09-bilimsel-temalar-embriyoloji.md` |
 | 11 · Simetri kontrolleri | `11-simetri-kontrolu-sentez.md` · `11-EK` · `11b` · `11c` · `11d` · `11e` |
-| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**128 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
+| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**129 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
 | Okur sürümü | `13-okur-surumu.md` — çalışmanın tek-belge okur anlatımı |
 | Betikler ve çıktılar | `betikler/` (22) · `sonuclar/` (4 JSON) |
 | Web | `index.html` — **Mizan portalı**, arşivin tek web kapısı (16 sayfa; K-074/K-075) |

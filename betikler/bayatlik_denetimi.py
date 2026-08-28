@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """BAYATLIK DENETIMI — kanonik degerleri betikten al, butun canli yuzeyleri tara."""
-import io,os,re,subprocess,glob,unicodedata
+import io,os,re,sys,subprocess,glob,unicodedata
 
 # K-108: yuzeyler DOSYA ADIYLA listelenir, dizinle degil.
 # Sabit "denetim/" onekiyle listeleniyorlardi; bulutta dogru, CIHAZDA yoktu
@@ -157,8 +157,12 @@ def _md5(y):
     return hashlib.md5(io.open(y,"rb").read()).hexdigest()
 
 AYNA = [("yayin/dokumanlar", "dokumanlar"), ("yayin/betikler", "betikler")]
-AYNA_TEK = [("yayin/index.html","portal/portal.html"),
-            ("yayin/README.md","yayin-ust/README.md"),
+# K-129: yayin/index.html ARTIK BIREBIR KOPYA DEGIL — belge kabugu (doctype,
+# <head>, viewport meta, favicon) eklenerek URETILIYOR. Sebep: portal.html bir
+# artifact govdesidir ve Pages'te onu sarmalayan kimse yok; viewport meta
+# olmadigi icin telefon sayfayi 980 px kurup kucultuyordu ve butun @media
+# kurallari olu koddu. Karsilastirma md5 degil GOVDE duzeyinde yapilir.
+AYNA_TEK = [("yayin/README.md","yayin-ust/README.md"),
             ("yayin/DURUM.md","yayin-ust/DURUM.md"),
             ("yayin/HARITA.md","yayin-ust/HARITA.md"),
             ("HARITA.md","yayin-ust/HARITA.md")]
@@ -182,6 +186,22 @@ if os.path.isdir("dokumanlar") and os.path.isdir("yayin"):
     # _to_delete: silme izni reddedildiginde kullanilan belgelenmis geri cekilme
     # yolu (K-126). Golge agac DEGIL — icerigi bilerek oraya tasinmis olur ve
     # kullanici tarafindan silinir. Listeye alinmasaydi tur her kosuda bagirirdi.
+    # K-129: yayin/index.html govde karsilastirmasi
+    try:
+        _yi = os.path.join(KOK, "yayin", "index.html")
+        _pp = os.path.join(KOK, "portal", "portal.html")
+        if os.path.exists(_yi) and os.path.exists(_pp):
+            bakildi += 1
+            sys.path.insert(0, os.path.join(KOK, "betikler"))
+            import yayin_index_uret as _yiu
+            _beklenen = _yiu.uret()
+            _mevcut = io.open(_yi, encoding="utf-8").read()
+            if _mevcut != _beklenen:
+                print("  ⚠ AYRISMIS  yayin/index.html  (yayin_index_uret.py calistirilmali)")
+                fark += 1
+    except Exception as _e:
+        print("  ? yayin/index.html turu kosulamadi: %s" % _e)
+
     BILINEN = ("dokumanlar","betikler","portal","sonuclar","yayin","yayin-ust",
                "temin","_emekli","_to_delete","__pycache__")
     for d in sorted(os.listdir(".")):
