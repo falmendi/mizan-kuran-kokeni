@@ -208,6 +208,8 @@ if os.path.exists(PORTAL):
     # portali dogru, KENDISINI bayat hale getirdi ve uc yanlis pozitif
     # uretti. K-109'un dersi ("kalibrasyon eksen etiketlerinden turetilir,
     # sabit sayi yazilmaz") sayi sayaclarina da uygulanir.
+    _DOK = len([f for f in os.listdir(os.path.join(KOK, "dokumanlar")) if f.endswith(".md")])
+    _BET = len([f for f in os.listdir(os.path.join(KOK, "betikler")) if f.endswith(".py")])
     _kk = os.path.join(KOK, "dokumanlar", "12-arsiv-karar-kaydi.md")
     KARAR = len(set(re.findall(r"^#{2,4} (K-\d+)", io.open(_kk, encoding="utf-8").read(), re.M)))
     kotu = 0
@@ -218,6 +220,13 @@ if os.path.exists(PORTAL):
         (r"(\d+) kararlık", str(KARAR), "ayak bilgisi"),
         (r"(\d+) karar", str(KARAR), "genel karar sayaci"),
         (r"lehine 6:1 – (\d+):1", "20", "oran rozeti (10^1.300 = 19,95)"),
+        # K-128: footer sayimlari. "31 dokuman, 22 betik" yaziyordu; gercek
+        # 32 ve 30 idi. Hicbir tur bunlara bakmiyordu — turler karar
+        # sayacini, oran rozetini ve kalem sayilarini tariyordu, ama
+        # arsivin KENDI BUYUKLUGUNU beyan eden satiri hic kimse. Sayilar
+        # dosya sisteminden turetiliyor, sabit yazilmiyor (K-109/K-125).
+        (r"Kaynak arşiv: (\d+) doküman", str(_DOK), "footer dokuman sayaci"),
+        (r"doküman, (\d+) betik", str(_BET), "footer betik sayaci"),
         # K-116: sayinin YEDINCI yasama bicimi — HARFLE yazilmis hali.
         # K-114 aday sayisini 8->10 yapti; "0 / 10" karti ve kisaca guncellendi
         # ama iki yerde "Sekiz adayin" / "Sekiz adaydan" yaziyla kalmisti ve
@@ -625,11 +634,22 @@ _MUAF = (os.path.basename(__file__),)
 # bitirmis olur. Muafiyet SATIR DUZEYINDE ve DAR: yalnizca kunye
 # dosyalarinin yazar/telif satirlari. Ayni dosyalarin geri kalani ve butun
 # oteki dosyalar taranmaya devam eder.
+# K-128 genislemesi: I-82 kapaninca yalniz kunye dosyalari degil, OKUR
+# YUZEYLERI de beyan tasimaya basladi — portalin ayak bilgisindeki imza
+# satiri, okur surumunun imza satiri, ve deponun kamuya acik adresi
+# (adres hesap adini icerir, K-125 §5b). Bunlar sizinti degil BEYANDIR.
+# Muafiyet yine SATIR duzeyinde ve kalibi dar: imza satirlari ve kanonik
+# depo/Pages adresi. Ayni dosyalarin geri kalani taranmaya devam eder.
 _BEYAN = (
     ("CITATION.cff",  re.compile(r"^\s*-\s*name:")),
     (".zenodo.json",  re.compile(r'^\s*\{\s*"name":')),
     ("LICENSE.md",    re.compile(r"^\s*Telif\s*/\s*Copyright")),
     ("LICENSE-CODE",  re.compile(r"^\s*Copyright|^\s*Telif")),
+    # portal ayak bilgisi: imza satiri + depo adresi satiri
+    ("index.html",    re.compile(r"<strong>Mizan</strong>.*okur portalı|"
+                                 r"github\.com/[A-Za-z0-9._-]+/mizan-kuran-kokeni")),
+    # okur surumunun imza satiri
+    ("13-okur-surumu.md", re.compile(r"^\*\*Okur sürümü ·")),
 )
 def _beyan_mi(dosya_adi, satir_metni):
     for _ad, _re in _BEYAN:

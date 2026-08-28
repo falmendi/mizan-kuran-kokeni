@@ -4478,6 +4478,40 @@ Sabit iki sütuna geçildi (genişlikten bağımsız) ve doğrulama **1600 · 19
 
 ---
 
+## K-128 · 2026-08-28 · **"FOOTER METASI HER ŞEY GÜNCEL Mİ?" — HAYIR, VE ARŞİVİN KENDİ BÜYÜKLÜĞÜNÜ BEYAN EDEN SATIRA HİÇBİR TUR BAKMIYORDU**
+
+**Soru (Faik):** *"portalın footer metası her şey güncel mi?"*
+
+### 1 · Yedi bayatlık, ve hepsi denetimin kör noktasındaydı
+
+| yüzey | diyordu | doğrusu |
+|---|---|---|
+| portal ayak bilgisi | *"31 doküman, 22 betik"* | **32 doküman, 30 betik** |
+| portal ayak bilgisi | *"Faik (çalışma adı)"* | **gerçek ad** — İ-82 K-126'da kapanmıştı |
+| portal ayak bilgisi | *"sürüm v0.9"* | **v0.9.0** (etiketlenen sürüm) |
+| portal ayak bilgisi | depo adresi **yok** | arşiv yayımlandı, portal kendi kaynağını göstermiyordu |
+| `README.md` | *"K-001'den **K-076**'ya"* | **K-127** — elli bir karar geri |
+| `README.md` | *"v0.9 · 2026-08-26"* | **v0.9.0 · 2026-08-28** |
+| `13-okur-surumu.md` | *"Faik (çalışma adı) · 2026-08-26"* | **gerçek ad · 2026-08-28** |
+
+**⚠ Kör noktanın adı:** denetim betiği **on dört tur** koşuyor ve portalın sayılarını üç ayrı turdan tarıyor (kartlar · metin içi · eksen geometrisi) — **ama hiçbiri arşivin KENDİ BÜYÜKLÜĞÜNÜ beyan eden satıra bakmıyordu.** Turlar karar sayacını, oran rozetini, kalem sayısını, kova sayısını tarıyor; *"kaç doküman, kaç betik"* hiçbirinin kapsamında değildi. Bu, K-125'in `CITATION.cff` bulgusunun kardeşidir: orada **atıf yüzeyi**, burada **künye satırı** taranmayan yüzeydi.
+
+**Ve `README`'nin K-076'da kalması ayrı bir ders:** o dosya K-107'de *"tek bayatlamayan yüzey"* diye övülmüştü, çünkü sayı yerine *"güncel sayım 12b'de"* diyordu. Ama **başka bir satırında** karar aralığını yazıyordu ve orası elli bir karar geri kalmıştı. **Bir dosyanın bir satırının doğru desen kullanması, dosyanın tamamını korumaz.**
+
+### 2 · Yapılan
+
+Yedisi de düzeltildi. Portal ayak bilgisine **açık depo adresi** eklendi — arşiv yayımlandığı hâlde okur portalı kendi kaynağına götürmüyordu; okur sürümünün imzası ve tarihi güncellendi; `YAYIN-KILAVUZU.md`'nin *"gerçek isim yolu"* adımı **✅ K-126'da verildi** diye işaretlendi (talimat dosyası, yapılmış bir adımı hâlâ yapılacak gibi anlatıyordu).
+
+**Denetime bağlandı:** 5. tura iki kontrol eklendi — footer doküman ve betik sayaçları, **dosya sisteminden türetilerek** (sabit yazılmadan; K-109/K-125 dersi). **Kontrol sınandı:** eski sayılar (`31`/`22`) geri kondu, tur **ikisini de yakaladı**, geri alındı.
+
+**14. turun muafiyeti genişletildi ve yine daraltılarak:** İ-82 kapanınca yalnız künye dosyaları değil **okur yüzeyleri de** beyan taşımaya başladı — portal imza satırı, okur sürümü imzası, ve **deponun kamuya açık adresi** (adres hesap adını içerir, K-125 §5b). Bunlar sızıntı değil beyandır. Muafiyet yine **satır düzeyinde** ve kalıbı dar: yalnız imza satırları ve kanonik depo adresi. **Darlığı sınandı:** `index.html`e imza satırının dışında bir e-posta kondu, **tur yakaladı**, geri alındı.
+
+### 3 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: portal artık kendi büyüklüğünü doğru beyan ediyor, kendi kaynağına götürüyor, ve bu satırlar bir daha sessizce bayatlayamıyor. **Kayda geçen: bir denetim betiğinin yüzey listesi, projenin okura görünen sınırıyla çizilmelidir** — K-125 bunu atıf dosyası için söylemişti; bugün aynı cümlenin künye satırı için de geçerli olduğu görüldü. Ve bulan yine bir soru oldu, betik değil.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
