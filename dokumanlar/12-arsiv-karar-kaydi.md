@@ -4255,10 +4255,13 @@ Push öncesi rutin kişisel iz taraması (K-077 sınıfı) koşuldu. **Çalışm
 |---|---|
 | `Kuran Analizi Arsivi <arsiv@yerel>` | 36 |
 | `Kur'an Analizi Arşivi <arsiv@localhost>` | 13 |
-| **`Faik Almendi <faik@almendi.com>`** | **10** |
+| **`<bakımcının gerçek adı> <gerçek e-posta>`** | **10** |
 | `Mizan Arsivi <arsiv@localhost>` | 7 |
 
-Bugünkü on commit (K-108 → K-116), cihazda açık kimlikle atılmıştı. **Herkese açık push edilse gerçek ad ve e-posta kalıcı olarak görünür olurdu** — git geçmişi klonlanabilir, e-posta taranabilir.
+Bugünkü on commit (K-108 → K-116), cihazda açık kimlikle atılmıştı.
+
+*(⚠ **Bu satır bilerek karartıldı — ve karartma sebebinin kendisi bir bulgu.** İlk yazımda tablo gerçek adı ve e-postayı **açıkça** taşıyordu. Yani git geçmişinden kimliği temizlediğini anlatan karar, kimliği **kendi metnine** yazmış oluyordu; yayın ağacı taraması bu satırı göremezdi çünkü **tarama K-124 yazılmadan ÖNCE** koşulmuştu. Aynı sınıf, bir kez daha: kontrol kendi tanımı içinde başarılıydı, tanım dardı. Bulgunun bilgi değeri karartmayla kaybolmuyor: **on commit bakımcının gerçek adını ve e-postasını taşıyordu.**)*
+ **Herkese açık push edilse gerçek ad ve e-posta kalıcı olarak görünür olurdu** — git geçmişi klonlanabilir, e-posta taranabilir.
 
 > **Ve bu K-062'nin kendi kararının ihlaliydi:** *"nötr git kimliği"* yazılıydı, uygulanmıyordu. Kural vardı, kontrolü yoktu.
 >
@@ -4295,9 +4298,23 @@ Künyelendi:
 
 **Hazır değil:** **GitHub bağlayıcısı bu oturuma ulaşmıyor** (`ListConnectors` yalnız Gmail, Takvim, Drive görüyor; yenilendi, değişmedi), ve konteynerde `gh` yok. **Uzak depo yok, push yapılmadı.**
 
+### 5b · ⚠ VE ÜÇÜNCÜ BULGU: BU KARARIN KENDİSİ SIZDIRIYORDU
+
+Yayın ağacı taraması **K-124 yazılmadan önce** koşulmuştu. Sonra K-124 yazıldı, ve §2'deki tablo gerçek adı ve e-postayı **açık metin olarak** taşıdı.
+
+> **Kimliği git geçmişinden temizleyen karar, kimliği kendi dosyasına yazdı.**
+
+Push edilseydi temizlik anlamsız olurdu: adres git meta verisinden çıkmış, karar defterine girmiş olacaktı. Tablo karartıldı, bulgunun bilgi değeri korundu.
+
+**Sebep tanıdık:** tarama **elle** koşuluyordu, ve elle koşulan bir tarama *yazmadan önce* koşar. K-108'in beş kör noktasının aynısı — kontrol kendi tanımı içinde başarılıydı, tanım dardı.
+
+**Çözüm mekanik:** **denetim turu 14**, `yayin/` ağacının tamamını her koşuşta tarıyor: soyadı, gerçek e-posta desenleri, ve macOS ile Windows'un yerel kullanıcı dizini yolları. Artık "yazmadan önce" diye bir sorun yok.
+
+> Bugün eklenen iki tur birlikte kapatıyor: **13** git meta verisini, **14** dosya içeriğini. K-077 ikisini de elle yapıyordu.
+
 ### 6 · Etki
 
-**Katsayı hareketi: SIFIR.** Değişen: yayın kimliği güvenli, bir künye daha kapandı, ve arşivin kişisel iz taramasının **kapsamı** genişledi — dosya içeriği yetmiyor, git meta verisi de taranmalı.
+**Katsayı hareketi: SIFIR.** Değişen: yayın kimliği güvenli, bir künye daha kapandı, ve arşivin kişisel iz taraması **iki ayrı mekanik tura** dönüştü — biri git meta verisi, biri dosya içeriği. Elle koşulan tarama, kendisinden sonra yazılanı göremiyordu.
 
 ---
 

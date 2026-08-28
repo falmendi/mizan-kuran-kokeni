@@ -582,3 +582,56 @@ else:
         print()
     except Exception as _e:
         print("  ? tur kosulamadi: %s\n" % _e)
+
+
+# ---------------------------------------------------------------------------
+# 14 · YAYIN AGACINDA KISISEL KIMLIK  (K-124)
+#
+# NEDEN: K-077 kisisel iz taramasi kurmustu ama ELLE kosuluyordu, ve elle
+# kosulan bir tarama YAZMADAN ONCE kosar. K-124'te tam da bu oldu: tarama
+# temiz cikti, sonra K-124 metni yazildi, ve o metin gercek adi ve
+# e-postayi KENDI TABLOSUNA koydu. Kimligi git'ten temizleyen karar,
+# kimligi dosyaya yaziyordu.
+#
+# Bu tur her kosuda taradigi icin "yazmadan once" sorunu yok.
+#
+# SINIR: desen listesi bu arsive ozeldir; yeni bir kimlik eklenirse
+# DESEN'e de eklenmelidir.
+# ---------------------------------------------------------------------------
+print("### 14 · YAYIN AGACINDA KISISEL KIMLIK (K-124)\n")
+_DESEN = re.compile(
+    r"(almendi"                                   # soyad
+    r"|[A-Za-z0-9._%+-]+@(?!arsiv\.local|localhost|example\.com|users\.noreply)"
+    r"[A-Za-z0-9.-]+\.[A-Za-z]{2,}"               # gercek e-posta
+    r"|/Users/[A-Za-z0-9._-]+"                    # macOS yerel yol
+    r"|C:\\\\Users\\\\[A-Za-z0-9._-]+)",          # Windows yerel yol
+    re.I)
+# MUAF: YALNIZ bu betigin kendisi. Icindeki desen bir TESPIT KALIBI, veri degil;
+# tarayici kendi desenini yakalarsa her kosuda sahte pozitif verir.
+# Karar kaydi MUAF DEGIL — en cok sizinti riski tasiyan dosya odur (K-124 §5b).
+_MUAF = (os.path.basename(__file__),)
+_yay = os.path.join(KOK, "yayin")
+if not os.path.isdir(_yay):
+    print("  (yayin/ agaci yok — atlandi)\n")
+else:
+    _bulunan14 = []
+    for _kok, _dizin, _dosyalar in os.walk(_yay):
+        if ".git" in _kok.split(os.sep): continue
+        for _f in _dosyalar:
+            if _f in _MUAF: continue
+            _tam = os.path.join(_kok, _f)
+            try:
+                _t14 = open(_tam, encoding="utf-8", errors="ignore").read()
+            except Exception:
+                continue
+            for _m14 in _DESEN.finditer(_t14):
+                _sat = _t14[:_m14.start()].count("\n") + 1
+                _bulunan14.append((os.path.relpath(_tam, KOK), _sat, _m14.group(0)[:60]))
+    print("  taranan agac : yayin/")
+    if _bulunan14:
+        print("\n  ⚠ KISISEL KIMLIK IZI: %d" % len(_bulunan14))
+        for _r, _s, _c in _bulunan14[:20]:
+            print("     %s:%d  %s" % (_r, _s, _c))
+    else:
+        print("  (temiz)")
+    print()
