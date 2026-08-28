@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 112
+    KARAR = 113
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -265,3 +265,48 @@ if os.path.exists(PORTAL):
                 print("  ⚠ bant L=%+.3f..%+.3f  (olmasi gereken −1.300..−0.775)"
                       % (bl, br)); kotu += 1
     print("  (temiz)" if kotu == 0 else "", "\nEKSEN GEOMETRISI SUPHELI: %d\n" % kotu)
+
+# ---------------------------------------------------------------------------
+# 7 · K-015 UYGUNLUK TURU  (K-113)
+#
+# K-015: "bir kalem, birincil metni okunana kadar agirlik tasimaz."
+# Bu kural bugune kadar BEYAN'di; sinanamiyordu, cunku "hangi okuma hangi
+# kalemi tasiyor" hicbir yerde veri degildi. kaynak_haritasi.py o bagi
+# kurdu; tur artik mekanik.
+#
+# Ilk kosuda 24 katsayi tasiyan kalemden 5'i acikta cikti; ucu ESLEME
+# EKSIGIYDI, biri KAYDA GECMEMIS OKUMAYDI (86:7 tefsir hatti 09 dosyasinda
+# iceriyiyle duruyordu ama 12d'de yoktu), BIRI GERCEK BOSLUK: "Recasting".
+# ---------------------------------------------------------------------------
+print("### 7 · K-015 UYGUNLUK TURU (K-113)\n")
+try:
+    import importlib.util as _ilu
+    def _yukle(ad):
+        y = _bul(ad)
+        if not y: return None
+        sp = _ilu.spec_from_file_location(ad[:-3], os.path.join(KOK, y))
+        m = _ilu.module_from_spec(sp); sp.loader.exec_module(m); return m
+    _kal = _yukle("kalemler.py"); _har = _yukle("kaynak_haritasi.py")
+    if not (_kal and _har):
+        print("  ? kalemler.py / kaynak_haritasi.py bulunamadi\n")
+    else:
+        _L = {ad: L for ks in _kal.M.values() for ad, L, _, _ in ks}
+        _kume = {ad: k for k, ks in _kal.M.items() for ad, _, _, _ in ks}
+        _okunan = set(x[2] for x in _har.OKUMA if x[2])
+        _hayalet = sorted(_okunan - set(_L))          # haritada var, tabloda yok
+        _tasiyan = [(a, l) for a, l in _L.items() if abs(l) > 1e-9]
+        _acik = sorted([(a, l) for a, l in _tasiyan if a not in _okunan], key=lambda x: -abs(x[1]))
+        print("  katsayi tasiyan kalem : %d" % len(_tasiyan))
+        print("  arkasinda okuma olan  : %d" % (len(_tasiyan) - len(_acik)))
+        for a in _hayalet:
+            print("  ⚠ HARITADA OLUP TABLODA OLMAYAN KALEM: %s" % a)
+        if _acik:
+            print("\n  ⚠ ARKASINDA KAYITLI BIRINCIL OKUMA OLMAYAN KALEM: %d" % len(_acik))
+            for a, l in _acik:
+                print("     %+0.3f  %-46s [%s]" % (l, a, _kume[a]))
+            print("     (bilinen ve kayitli: Recasting — I-75, K-113)")
+        else:
+            print("  (temiz)")
+        print()
+except Exception as _e:
+    print("  ? tur kosulamadi: %s\n" % _e)

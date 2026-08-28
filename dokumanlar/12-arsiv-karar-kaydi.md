@@ -3563,6 +3563,74 @@ Beş pilin doğal genişlik toplamı **1017 px**, kabın genişliği ise **950 p
 
 **Katsayı hareketi: SIFIR.** Yalnız yerleşim.
 
+---
+
+## K-113 · 2026-08-28 · **BÖLÜM KAYNAK LİSTELERİ KURULDU. Ve kurma işi, K-015'i ilk kez SINANABİLİR hâle getirip bir kalemin dayanağının hiç okunmadığını buldu**
+
+**İstek (Faik):** *"okura matematik değil kaynak sunmak isterim. O bölümde ulaştığımız sonuca neleri okuyarak vardık? Elimizde bu var mı?"*
+
+**Cevap: hayır, yalnız bölüm 9'da vardı.** Diğer on bir bölümde okura gösterilen tek şey iç dosya adlarıydı (*"03-05-11-icerik-paralelligi + EK'ler · 03b · 03c · 11e"*). Malzeme `12d`'de tamdı ama **yanlış eksende**: okuma *türüne* göre dizilmiş (tam / yarım / erişilemedi), bölüme göre değil.
+
+### 1 · Otomatik eşleme DENENDİ ve BAŞARISIZ oldu
+
+K numarasından bölüme regex eşlemesi koşuldu. **81 satıra 283 atama yaptı.** Sebep: bir karar gövdesi onlarca şeyden söz ediyor, "Taberî" geçmesi o kaynağın 9. bölüme ait olduğunu göstermiyor.
+
+**İkinci deneme (kaynağın adına bakmak) da yetmedi:** Sinai (K-044) ve Tesei'nin Zülkarneyn makalesi (K-088) 9. bölüme düştü, **ikisi de 3. bölüme ait**. Okumanın *amacı* gerekiyordu ve hiçbir alanda yazılı değildi.
+
+### 2 · Tasarım kararı: satır bölüme değil KALEME bağlanır
+
+```
+12d satırı  →  kalem  →  küme  →  bölüm
+```
+
+Üç halkanın ikisi zaten veri: `kalem → küme` `kalemler.py`'nin anahtarı, `küme → bölüm` altı satırlık sabit eşleme. Eklenen tek halka **okuma → kalem**, yeni dosya `kaynak_haritasi.py`.
+
+**Bölüm etiketi koymak yerine kalem etiketi koymanın gerekçesi:** bölüm etiketi tek soruyu cevaplar ve orada biter. Kalem etiketi dördünü birden açar — bölüm listesi, **K-015'in sınanabilirliği**, "bu katsayıyı hangi okuma taşıyor" sorusuna anında cevap, ve kendini bakımlama (kalem küme değiştirirse bölüm otomatik takip eder).
+
+### 3 · ⚠ VE ASIL BULGU: K-015 ilk kez koşturuldu
+
+**K-015 bugüne kadar bir BEYAN'dı.** *"Bir kalem, birincil metni okunana kadar ağırlık taşımaz"* deniyordu ama sınanamıyordu, çünkü bağ veri değildi. Harita kurulunca tur mekanik hâle geldi: **24 katsayı taşıyan kalemden 5'i açıkta çıktı.**
+
+Ayıklama işin asıl kısmıydı ve üç ayrı sınıf verdi:
+
+| # | Kalem | Teşhis |
+|---|---|---|
+| 1 | Grafiti biçim varyantları −0.10 | **Benim eşleme eksiğim.** Aynı Imbert okuması üç kalemi birden taşıyor, ikisini etiketlemiştim |
+| 2 | Ayrıntılı İncilî anlatının kanalı −0.05 | **Benim eşleme eksiğim.** Al-Jallad & Sidky'nin **kapsam sınırı paragrafı** bu kalemin dayanağı; okumayı yalnız komşu kaleme bağlamıştım |
+| 3 | 86:7 anatomik −0.10 | **KAYDA GEÇMEMİŞ OKUMA.** Zemahşerî *Keşşâf* 86:7, Râzî 86:7 ve Taberî 23:14 (İbn Mes'ûd kıraati) `09` dosyasında **içerikleriyle** duruyor, `12d`'de hiç yok. K-095'in bulduğu şeyin aynısı: arşiv kendi okumasını eksik saymış |
+| 4 | Uygun vahiy −0.25 | **Kısmen.** Çekirdeği doğrudan **Kur'an metnine** dayanıyor (33:50'nin *"yalnız sana mahsus"*ı rivayette değil metinde) ve bu birincil. Ama kaynak-eleştirel iskelesi (Görke, Powers 2011) okuma kaydında yok |
+| **5** | **Recasting −0.10** | **GERÇEK BOŞLUK. Doğrulandı.** |
+
+### 4 · Recasting: katsayı taşıyor, dayanağı hiç okunmamış
+
+Kalemin kaynağı **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** ve **Witztum 2011**.
+
+- Zellentin bölümü **okunmadı**. K-024 künyeyi düzeltti (313-387 → 315-389) ama **düzeltmenin kaynağı Zellentin'in başka bir kitabındaki kendi önsözüydü**, yani ikinci elden.
+- Witztum 2011 için `12b` satır 564: **`[künye eksik]`**.
+
+> **Bu tam olarak K-090'ın yazıldığı vaka:** *"bir künyeyi düzeltmek, içeriğini doğrulamak değildir."* K-024 sayfa numaralarını düzeltti; **o sayfaları kimse okumadı.** Kural yazılmıştı, ihlali ilk kez bugün mekanik olarak görüldü.
+
+**Etki ölçüldü.** Kalem sıfırlanırsa: mevcut kural `−0.810 → −0.780` (başabaş %86,6 → %85,8), ham `−1.300 → −1.200`. **İşaret dört kuralda da korunuyor, alt sınır %85,6 değişmiyor.** Kalem C derecesinde, tavanı ±0.2, katsayısı tavanın yarısı. Zarar sınırlı ama kural ihlali gerçek.
+
+**Katsayı OYNATILMADI** (K-015'in yaptırımı ağırlığı düşürmek değil, açığı ilan etmek). Yeni açık iş: **İ-75**, Zellentin bölümünün temini.
+
+### 5 · Yapılanlar
+
+| Dosya | Ne |
+|---|---|
+| `kaynak_haritasi.py` **(yeni)** | 74 okuma satırı; 46'sı bir kaleme bağlı, 28'i bölüm bağlam okuması |
+| `kaynak_uret.py` **(yeni)** | Bölüm listelerini, portal bloklarını ve K-015 turunu **üretir**; elle liste yazılmaz |
+| `bayatlik_denetimi.py` | **§7 · K-015 UYGUNLUK TURU** eklendi; betik artık **yedi tur** |
+| Portal | Yedi bölüme *"Bu bölümü besleyen okumalar"* bloğu: `01` (8) · `03` (31) · `04` (10) · `05` (1) · `06` (7) · `07` (8) · `09` (18). Her satır kalemine, erişim durumuna ve okunan yere bağlı |
+
+**Bölüm 11'in ayrı listesi yok ve bu doğru:** simetri testi yeni kaynak okumuyor, aynı protokolü başka korpuslara uyguluyor; kaynakları korpusların kendisi.
+
+### 6 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]` · `[%85,6, %95,2]`.
+
+**Kayda geçen asıl şey:** bir kuralı yazmak onu uygulamak değil. K-015 doksan küsur karar boyunca metinde duruyordu ve **hiç koşturulamıyordu**. Sınanabilir hâle geldiği ilk gün bir ihlal buldu.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3639,6 +3707,8 @@ Beş pilin doğal genişlik toplamı **1017 px**, kabın genişliği ise **950 p
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
+| **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
+| **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |

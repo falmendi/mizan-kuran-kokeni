@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""OKUMA -> KALEM -> KUME -> BOLUM haritasi  (K-113).
+
+NEDEN VAR
+  "Bu bolumdeki sonuca neleri okuyarak vardik?" sorusunun cevabi arsivde
+  vardi ama YANLIS EKSENDE: 12d okumayi TURUNE gore diziyor (tam / yarim /
+  erisilemedi), bolume gore degil. K numarasindan otomatik eslemek denendi
+  ve BASARISIZ oldu: bir karar govdesi onlarca seyden soz ediyor, regex
+  81 satira 283 atama yapti. Kaynagin ADI da yetmiyor (Sinai ve Tesei'nin
+  Zulkarneyn makalesi 09'a dusuyordu, ikisi de 03'e ait).
+
+COZUM
+  Satiri bolume degil KALEME baglamak. Zincirin uc halkasindan ikisi zaten
+  veri: kalem->kume kalemler.py'nin anahtari, kume->bolum asagidaki sabit
+  esleme. Eklenen tek halka: okuma->kalem.
+
+NE ACIYOR
+  1) Bolum kaynak listesi kendini uretir.
+  2) K-015 ("bir kalem birincil metni okunana kadar agirlik tasimaz")
+     MEKANIK OLARAK SINANABILIR hale gelir — bugun sadece beyan.
+  3) Bir katsayi sorgulaninca "bu sayiyi hangi okuma tasiyor" aninda cikar.
+  4) Kendini bakimlar: kalem kume degistirirse bolum otomatik takip eder.
+
+ALAN
+  kalem : kalemler.py'deki ad, ya da None (baglam/yontem okumasi)
+  bolum : yalniz kalem None iken doldurulur; aksi halde kumeden turer
+"""
+
+KUME_BOLUM = {
+    "01 metin aktarimi": ["01"],
+    "04 dil":            ["04"],
+    "04 sayisal":        ["04"],
+    "03/05/11 icerik":   ["03"],
+    "06/07 biyografik":  ["06", "07"],
+    "09 bilimsel temalar": ["09"],
+}
+
+# (kaynak, okunan, kalem | None, bolum-eger-kalem-yoksa, erisim)
+OKUMA = [
+ ("Sinai, \"The Christian Elephant in the Meccan Room\", JIQSA 9/1 (2024): 57-118",
+  "tamamı; Excursus 1 (94-109) ve 2 (110-113) ayrı ayrı", "Sinai karsi-hucumu", None, "açık erişim"),
+ ("Dye, \"The Qur'anic Mary and the Chronology of the Qur'ān\" (2023): 159-201",
+  "tamamı ve altı ek", "Dye Q19 provenans+formation [Sana'a 1]", None, "açık erişim"),
+ ("Little, \"On the Historicity of ʿUthmān's Canonization\", JIQSA 10/1 (2025): 102-172",
+  "tamamı", "C14+rasm arketip", None, "açık erişim"),
+ ("Goudarzi, \"Worship, Monotheism and the Qurʾān's Cultic Decalogue\", JIQSA 8/1 (2023): 30-71",
+  "tamamı", None, "03", "temin"),
+ ("Lange, \"Qurʾanic Anosmia\", Non Sola Scriptura böl. 2 (23-43)", "tamamı", None, "03", "temin"),
+ ("Savant, Non Sola Scriptura böl. 15", "tamamı", None, "03", "temin"),
+ ("Zellentin, fasād fī l-arḍ makalesi, JIQSA (2025)", "tamamı, 46 s.", None, "03", "temin"),
+ ("Klar, \"Structural Dividers in the Qur'an\", giriş bölümü (2021): 1-24", "tamamı", None, "04", "önizleme"),
+ ("İskenderoğlu, Decharneux değerlendirmesi, ICMR (2023)", "tamamı", None, "03", "temin"),
+ ("Al-Jallad & Sidky, \"Late Antique Allāh\", AAE (2026): 1-10",
+  "tamamı", "Tektanrici ortam: organik yayilim mekanizmasi belgelendi", None, "açık erişim"),
+ ("Al-Jallad & Sidky, aynı makale — KAPSAM SINIRI paragrafı",
+  "yazarların kendi sınırı: diriliş ve ayrıntılı eskatoloji \"alansal yayılımla\" geçemeyecek kadar yabancı",
+  "Ayrintili Incili anlatinin kanali: mekanizma GOSTERILMIYOR", None, "açık erişim"),
+ ("Tesei, \"Some Cosmological Notions from Late Antiquity in Q 18:60-65\", JAOS 135/1 (2015): 19-32",
+  "tamamı; kullanılan yerler 26, 28, dn. 55 (30)", "Kozmoloji donemde mevcut", None, "açık erişim"),
+ ("Reynolds, Cuypers Le festin değerlendirmesi, 427-433", "tamamı", None, "03", "açık erişim"),
+ ("Firestone, Encyclopaedia of the Qurʾān I: 192-193, \"Azar\" maddesi",
+  "maddenin tamamı", "Azar < Ibranice Elizer (baskin gorus) YENI", None, "kütüphane taraması"),
+ ("Kiel makalesi", "birincil metin", None, "03", "doğrudan"),
+ ("Dye, \"Le corpus coranique. Questions autour de sa canonisation\" (2019): 847-918",
+  "bölümün tamamı", None, "01", "temin"),
+ ("Imbert, üç grafiti yayını (Arabica 2000 · REMMM 2011 · CRAI 2013)",
+  "üçü de tamamı", "Grafiti anlam varyanti 0", None, "temin"),
+ ("Imbert, aynı üç yayın — ters-etki okuması", "üçü de tamamı", "Imbert ters-etki", None, "temin"),
+ ("Imbert, aynı üç yayın — biçim varyantları ve peygamberî figür gelişimi",
+  "§3 tablosu · CRAI G2 · REMMM G5", "Grafiti bicim varyantlari", None, "temin"),
+ ("Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı",
+  "yazının tamamı, fotokopi ve çeviri", "Kozmoloji donemde mevcut", None, "açık erişim"),
+ ("Zahniser, \"The Miraculous Birth Stories in Sūrat Maryam\", in Klar (2021): 92-140",
+  "bölümün tamamı + cilt geneli tarandı", None, "03", "temin"),
+ ("Tesei, \"'And they ask you about Dhū-l-Qarnayn'\", RSO 98/4 (2025): 43-50",
+  "tamamı", "Paralellik kulliyati (kova 3)", None, "temin"),
+ ("Sidky, \"On the Regionality of Qurʾānic Codices\", JIQSA 5 (2020): 133-210",
+  "tamamı, 78 s.", "C14+rasm arketip", None, "temin"),
+ ("Dye, \"Lieux saints communs, partagés ou confisqués\" (2012): 55-121",
+  "tamamı, 67 s., Fransızca", "Dye Q19 provenans+formation [Sana'a 1]", None, "temin"),
+ ("Cellard, \"The Ṣanʿāʾ Palimpsest: Materializing the Codices\", JNES 80/1 (2021): 1-30",
+  "tamamı; seksen folyonun kodikolojik analizi", "San'a' C-1", None, "temin"),
+ ("Watt, Muhammad: Prophet and Statesman (1961): 237-240", "bölümün tamamı", None, "07", "temin"),
+ ("van Putten, \"'The Grace of God' as evidence for a written Uthmanic archetype\", BSOAS 82/2 (2019): 271-288",
+  "tamamı; ortak imlâ argümanı, iki istisnasıyla", "C14+rasm arketip", None, "açık erişim"),
+ ("van Putten, Quranic Arabic, Brill 2022", "374 s. tamamı; kafiye ve iki izoglos tablosu",
+  "van Putten Hicazi", None, "açık erişim"),
+ ("van Putten, \"Classical and Modern Standard Arabic\" (2020)", "69 vd.; Aramîce ödünçlemelerin arkaik fonolojisi",
+  "Aramice arkaik", None, "açık erişim"),
+ ("Flowers, \"Reconsidering Qurʾanic Genre\", JQS 20.2 (2018): 19-46",
+  "tamamı, 28 s.; sonuç, yapısal döküm ve dn. 45", "Tur donusumu", None, "temin"),
+ ("Stein, \"Literacy in Pre-Islamic Arabia\" (2010): 255-280",
+  "tamamı, 26 s.; sonuç paragrafı ve üç ihtiyat kaydı", "Okuryazarlik Stein", None, "temin"),
+ ("Stewart, \"Speech Genres and Interpretation of the Qurʾan\", Religions 12/7 (2021)",
+  "tamamı, 34 s.; tür listesi ve sonuç", "Tur donusumu", None, "açık erişim"),
+ ("Stewart, \"Introductory Oaths and the Question of Composite Surahs\", in Klar (2021): 267-337",
+  "tamamı, 70 s.; 274, 285-286, 288, 324-326", "Tur donusumu", None, "temin"),
+ ("Aziz, \"Did Prophet Mohammad have epilepsy? A neurological analysis\" (2020)",
+  "tamamı, 6 s.; filolojik hata, terminolojik sessizlik, sonuç", "Patolojik model elendi", None, "açık erişim"),
+ ("Međedović, \"Osman Delibegović i Pavičević Luka\" — saha el yazması, iki cilt, 721 s.",
+  "kapsam beyanlı; son satır numarası 13.345", "Medjedovic sozlu kapasite", None, "birincil belge"),
+ ("Međedović, \"Smailagić Meho\" Text No. 35 — 1950 yeniden icrası, daktilo, 341 s.",
+  "kapsam beyanlı; 8.488 dize + ozanın röportajı", "Medjedovic sozlu kapasite", None, "birincil belge"),
+ ("Tamer (ed.), Die Koranhermeneutik von Günter Lüling, De Gruyter 2019",
+  "tam cilt, sayfa kaydı yok", "Yazili Arapca kanal belgelenmemis", None, "temin"),
+ ("Zellentin, in Tamer (ed.) 2019", "176, 184, dn. 20", None, "03", "temin"),
+ ("Prémare, Les fondations de l'islam, Seuil 2002", "tam metin; 268, 296, 325", None, "03", "temin"),
+ ("Sinai, BSOAS 77/2 (2014)", "tam metin, sayfa kaydı yok", None, "03", "temin"),
+ ("Sinai, Key Terms of the Qur'an, Princeton UP 2023", "üç madde", None, "03", "temin"),
+ ("Gilliot ×2 — REMMM 129: 31-56 · in Reynolds (ed.), The Qur'ān in its Historical Context",
+  "iki metin de tam, sayfa kaydı yok", "Gilliot informant/targum", None, "temin"),
+ ("Gobillot, Pardès 2011/2, no. 50: 131-154", "tam metin; puanlanmadı, akademik resepsiyonu sıfır", None, "03", "temin"),
+ ("Neuwirth, Koranforschung — Nottingham taslağı", "taslağın tamamı", None, "03", "temin"),
+ ("Taberî, Câmiʿu'l-beyân", "18:86 tam metin; iki kıraat ve hakem rivayeti", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Taberî", "13:2 — iki kavil ve kendi tercihi", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Taberî", "55:19-20 — görüşler ve kendi tercihi \"gök denizi ve yer denizi\"", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Taberî", "25:53 — \"berzah kara olsaydı ortada merc olmazdı\"", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Kurtubî, el-Câmiʿ", "13:2 · 55:19-20 (beş rakip okuma) · 25:53", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Râzî, Mefâtîhu'l-gayb", "21:32-34 tam metin; \"rasatlarla sabittir\"", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("İbn Kesîr", "25:53 — tatlı bir denizin varlığını yadsıyor", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Sâhib b. Abbâd, el-Muhît", "55:19-20 üzerine kayıt", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Sekiz klasik sözlük (Kitâbü'l-Ayn · Sıhâh · Muhkem · Esâs · Lisân · Tâc · Mısbâh · Lane)",
+  "`و ت د` maddesi sekizinde birden", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Sözlük hattı", "`برزخ` ve `مرج` maddeleri", "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Zemahşerî, el-Keşşâf", "86:7 — \"el-ʿazm ve'l-ʿasab erkekten, et ve kan kadından\"",
+  "86:7 anatomik", None, "dijital külliyat"),
+ ("Râzî, Mefâtîhu'l-gayb", "86:7 — aynı doktrini aktarıyor", "86:7 anatomik", None, "dijital külliyat"),
+ ("Taberî", "23:14 — İbn Mes'ûd kıraati \"ʿazman ve ʿasaban, sonra ona et giydirdik\"",
+  "86:7 anatomik", None, "dijital külliyat"),
+ ("Kitâbü'l-Ayn", "`أمم` ve `أمي` maddeleri", "Ummi", None, "dijital külliyat"),
+ ("Kur'an metni — 33:37 ve 33:50", "\"yalnız sana mahsus olmak üzere, diğer mü'minlere değil\"; faile özel istisna metnin kendisinde",
+  "Uygun vahiy", None, "inceleme nesnesi"),
+ ("Kur'an Korpusu", "`البحرين` beş geçişi (18:60 · 25:53 · 27:61 · 35:12 · 55:19)",
+  "Kozmoloji donemde mevcut", None, "dijital külliyat"),
+ ("Quranic Arabic Corpus (Dukes)", "kelime sayımı konvansiyonu", None, "05", "dijital külliyat"),
+ ("`ashaar` veri kümesi model kartı", "kaynak ve dönem etiketleri", "On-kayitli test — NULL", None, "dijital külliyat"),
+ ("Galenos, De semine, CMG V 3,1 (De Lacy 1992)",
+  "I 9,2-10 (ss. 93, 95) ve I 10,13 (s. 101)", "Embriyoloji donemde mevcut", None, "tenkitli baskı"),
+ ("Soranos, Gynaecia 1.39.1", "pasajın künyesi; baskı sayfası doğrulanmadı", "Embriyoloji donemde mevcut", None, "kısmî"),
+ ("Bell, The Origin of Islam in its Christian Environment (1926), 238 s.",
+  "1-106 ve 134-154; iki ders hâlâ okunmadı", None, "03", "kısmî"),
+ ("Goudarzi, \"The Eucharist in the Qurʾan\", ICMR 34/2 (2023)", "113-114 ve özet; gövde elde yok", None, "03", "kısmî"),
+ ("Sinai, \"Processes of Literary Growth and Editorial Expansion\"", "yalnız 69-70", None, "03", "kısmî"),
+ ("Dye, \"The Qur'ān and its Hypertextuality in Light of Redaction Criticism\"",
+  "s. 12 ve dn. 51-52", "Dye Q19 provenans+formation [Sana'a 1]", None, "kısmî"),
+ ("Dye, \"Le corpus coranique : contexte et composition\" (2019): 735-826", "bölüm okundu", None, "03", "kısmî"),
+ ("Decharneux, Creation and Contemplation, De Gruyter 2023", "resmî 30 sayfalık önizleme", None, "03", "önizleme"),
+ ("Klar (ed.), Structural Dividers in the Qur'an", "109 sayfalık önizleme", None, "04", "önizleme"),
+ ("Zellentin, Law Beyond Israel, OUP 2022", "künye ikinci elden; sayfa aralığı doğrulanmadı", None, "03", "doğrulanmadı"),
+ ("Stefanidis, \"The Qur'an Made Linear\", JQS (2008)", "erişilemedi; üç akademik uç hız sınırı verdi", None, "04", "erişilemedi"),
+ ("Sinai, bir cildin 10. bölümü (365-402)", "erişilemedi; yalnız yazardan istenebiliyor", None, "03", "erişilemedi"),
+ ("Stewart, \"Approaches to the Investigation of Speech Genres\", JQS 24/1 (2022)",
+  "TEMİN EDİLEMEDİ; kalemin dayanağı K-105'te Klar cildinden karşılandı", "Tur donusumu", None, "erişilemedi"),
+ ("Foley 2005 · SCHS c. 3-4, c. 6", "TEMİN EDİLEMEDİ; birincil el yazması K-102/104'te geldi",
+  "Medjedovic sozlu kapasite", None, "erişilemedi"),
+]
