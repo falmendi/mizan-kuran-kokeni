@@ -287,6 +287,12 @@ OKUMA = [
   "**sıra ters:** ette en saf malzeme, kemik/sinir \"en son biçimlenir\" — 23:14'ün sırası "
   "Aristoteles'ten gelmiyor",
   None, "09", "dijital nüsha"),
+ ("**Görke, Motzki & Schoeler, \"First-Century Sources for the Life of Muḥammad? A Debate\", "
+  "*Der Islam* 89/2 (2012)**",
+  "tamamı; ʿUrve rivayetleri (hicret · ilk vahiy · İfk · Hudeybiye) + yöntem bölümü. "
+  "**Kalemin lokusunu hiç konuşmuyor**, ama *\"anlatıların birçoğu Kur'an metninin yorumu, "
+  "bağımsız kaynak değil\"* (s. 3) hükmü kalemi sîreden savunmayı **döngüsel** kılıyor",
+  None, "07", "Edinburgh kurumsal deposu (yeşil açık erişim)"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -315,8 +321,9 @@ ACIK = [
  ("Witztum, Joseph (2011)", "künye eksik",
   "*Recasting* teriminin kaynağı; `12b` 564'te künye eksik olarak kayıtlı",
   "03", "Recasting"),
- ("Görke · Powers (2011)", "okunmadı",
-  "`Uygun vahiy` kaleminin kaynak-eleştirel ayağı; çekirdeği (33:50 metnin kendisinde) birincil ve sağlam (İ-76)",
+ ("Powers, \"Sinless, Sonless and Seal of Prophets\", *Arabica* 67/4 (2020): 333-408", "okunmadı",
+  "`Uygun vahiy` kaleminin kalan kaynak-eleştirel ayağı; 76 s., Brill'de ücretli. "
+  "DOI `10.1163/15700585-12341576`. **Görke ayağı K-122'de okundu** (İ-76)",
   "07", "Uygun vahiy"),
  ("Goudarzi, \"The Eucharist in the Qurʾan\", ICMR 34/2 (2023) — tam metin", "erişilemedi",
   "Yayıncı, kurum deposu, iki akademik ağ ve bir açık erişim tarayıcısı denendi; açık erişim kopya yok",

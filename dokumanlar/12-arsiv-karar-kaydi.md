@@ -4108,6 +4108,74 @@ Yani "hiçbir yerde yok" **yanlıştı**. Doğrusu: **`DEVIR-NOTU.md` §3'te ve 
 
 ---
 
+## K-122 · 2026-08-28 · **İ-76'nın Görke ayağı BİRİNCİ ELDEN OKUNDU — ve makale kalemin hedef pasajını hiç konuşmuyor. Buna rağmen bir şey söylüyor**
+
+**Soru (Faik):** *"bunlar açık mı?"* Evet, ikisi de açıktı. K-121 künyeleri bulmuştu, okuma yapmamıştı — arşivin kendi ayrımı (K-090): **künye bulmak içerik doğrulamak değildir.**
+
+### 1 · Görke ayağı kapandı, açık erişim kanalından
+
+| | |
+|---|---|
+| **Künye** | Görke, Motzki & Schoeler, "First-Century Sources for the Life of Muḥammad? A Debate", *Der Islam* 89/2 (2012), DOI `10.1515/islam-2012-0002` |
+| **Erişim** | **Edinburgh kurumsal deposu** (`pure.ed.ac.uk`), yeşil açık erişim |
+| **Okunan** | Makalenin tamamı: giriş · II. bölüm (ʿUrve rivayetleri: hicret, ilk vahiy, İfk, Hudeybiye) · III. bölüm (yöntem ve sonuç) |
+
+### 2 · ⚠ VE ÖNCE DÜRÜST OLAN: makale kalemin lokusunu HİÇ konuşmuyor
+
+`Uygun vahiy` kalemi **33:37 ve 33:50** üzerine. Makalede:
+
+- **`esbâbü'n-nüzûl` tartışması YOK.**
+- **Zeyd, Zeyneb, 33:37, 33:50 GEÇMİYOR.**
+
+Tartışma biyografik anlatılar ve `iqraʾ` (ilk vahiy) deneyimi üzerine yürüyor. Yani bu makale kalemin **spesifik iddiasını** doğrulamıyor da yanlışlamıyor da; kurduğu şey **yöntemsel çerçeve**.
+
+> Bunu böyle yazmak zorundayız. Aksi hâlde tam da K-090'ın yasakladığı şey olurdu: bir kaynağı okuyup, konuşmadığı bir şeyin dayanağı saymak.
+
+### 3 · Ama çerçeve bir şey söylüyor, ve söylediği kalemin lehine değil
+
+Makalenin kendi cümlesi (s. 3):
+
+> *"Müslüman kaynaklardaki Muhammed'in hayatına dair anlatıların birçoğu **Kur'an metninin yorumları** gibi görünüyor ve **bağımsız kaynak oluşturmuyor**."*
+
+Bu, `Uygun vahiy` kalemini savunmak için **sîreye** başvuran her argümanı **döngüsel** kılıyor: Zeyneb anlatısı Kur'an'dan türetilmişse, Kur'an'ın o pasajını yorumlamak için kullanılamaz.
+
+**Ve arşivin kalemi zaten oraya yaslanmıyor.** Kalemin kaydı şöyleydi: *"çekirdeği 33:50 metnin kendisinde, birincil ve sağlam."* Yani ağırlık, anlatıda değil **metinde**.
+
+> **Sonuç kalemin lehine değil, arşivin yönteminin lehine:** okuma, arşivin yaslanmamayı seçtiği ayağı çürüttü. Yaslandığı ayağa dokunmadı. **Katsayı hareketi: SIFIR.**
+
+### 4 · İki taraflı kayıt (K-042)
+
+Makale iki yönde birden kayıt taşıyor ve ikisi de yazılıyor:
+
+| Yön | Kayıt |
+|---|---|
+| Yöntemin **lehine** | Shoemaker, en sert eleştirmen olarak, yöntemi *"erken malzemeyi tespit etme yolunda şimdiye kadarki belki en iyi çaba"* diye niteliyor (s. 4) ve *"bazı durumlarda oldukça yüksek tarihsel güvenilirlikte temel ayrıntıların izole edilebileceğini"* kabul ediyor (s. 5) |
+| Yöntemin **aleyhine** | **Yazarların kendi ihtiyatı:** İfk incelemesinde yöntem *"başka türlü de belirlenebilecek olanı teyit etmekten öte bir iş görmüyor"* ve *"çalışmanın verdiği tarihsel çekirdek epeyce zayıf"* (s. 34). Ayrıca ʿUrve mektupları için kendi kısıtları: *"yalnızca başka rivayetlerde paraleli bulunan kısımların ʿUrve'ye gittiği varsayılmalı"* (s. 21) |
+
+**Savunucuların kendisi çekirdeğin zayıf olduğunu söylüyor.** Bu, arşivin `06/07` kümesindeki kaynak temeli tartışmasına doğrudan dokunuyor ve kayda geçti.
+
+### 5 · Powers ayağı açık kaldı — ama künyesi artık kesin, ve K-121'inki YANLIŞTI
+
+K-121 *"Arabica (2021)"* yazmıştı. Crossref'ten DOI ile doğrulanan künye:
+
+> **Powers, David Stephan, "Sinless, Sonless and Seal of Prophets: Muḥammad and Kor 33, 36-40, Revisited", *Arabica* 67/4 (**2020**): 333-408.** DOI `10.1163/15700585-12341576`.
+
+**Yıl yanlıştı (2021 → 2020)**, ve sayfa aralığı hiç yoktu: **76 sayfa**. Brill'de ücretli; akademik ağdaki tam metin bağlantısı getirilemedi. **Okunmadı, açık kalıyor.**
+
+> Ayrıca bir uyarı kaydı: ilk aramada Brill sayfası **başka bir Powers makalesinin** künyesini döndürdü (*Arabica* 65/1-2, 2018: 31-63). İki makale aynı konuda ve karıştırılabilir. Künye Crossref'ten DOI ile sabitlendi.
+
+### 6 · İ-77 açık kalıyor, ve neden kalması gerektiği
+
+Ḥunayn'ın *Risâle*'sindeki "26" rakamı açık erişim kanallarından doğrulanamadı; üçüncül kaynaklar rakamı Risâle'ye atfen veriyor ama **arşiv üçüncül kaynaktan rakam almaz** (K-090). Tenkitli baskı künyeli: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016**.
+
+**Ama şu da kayıtta durmalı:** rakam K-115'te zaten **metinden çıkarıldı**. Yani açık olan kalem, hiçbir şeyin dayanmadığı bir sayı. Kapatmak için okumak gerekiyor; okumamak bir şeyi bozmuyor. **Sessizce düşürülmüyor, çünkü arşivin kuralı okunamayanı da yayımlamak.**
+
+### 7 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: bir okuma kaydı eklendi, bir künye yılı düzeltildi, ve `Uygun vahiy` kaleminin **sunumuna** bir uyarı girdi: bu kalemi sîreden savunmak döngüseldir.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4187,9 +4255,9 @@ Yani "hiçbir yerde yok" **yanlıştı**. Doğrusu: **`DEVIR-NOTU.md` §3'te ve 
 | ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
 | ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
 | ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
-| **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
+| **İ-77** | Ḥunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin sayısı | C | **AÇIK (K-122).** Tenkitli baskı künyelendi: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016**. Açık erişim kanallarından doğrulanamadı; üçüncül kaynaklardan **alınmadı**. **Yük taşımıyor:** rakam K-115'te metinden zaten çıkarıldı |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
-| **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |
+| **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı | C | **YARI KAPANDI (K-122).** **Görke ayağı okundu** (Görke, Motzki & Schoeler, *Der Islam* 89/2, 2012 — Edinburgh açık deposu): makale kalemin lokusunu (33:37, 33:50, Zeyd, Zeyneb, esbâb) **hiç konuşmuyor**, ama *"anlatıların birçoğu Kur'an metninin yorumu, bağımsız kaynak değil"* hükmü kalemi **sîreden savunmayı döngüsel kılıyor**. Kalan: **Powers, *Arabica* 67/4 (2020): 333-408**, DOI `10.1163/15700585-12341576`, 76 s., ücretli |
 | ~~İ-69~~ | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir | C | **KAPANDI (K-118)** — sistematik tarama koşuldu, **beş aile** bulundu ve 32 satırla kapatıldı; desen **tur 8** olarak makineye bağlandı |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
