@@ -4318,6 +4318,70 @@ Push edilseydi temizlik anlamsız olurdu: adres git meta verisinden çıkmış, 
 
 ---
 
+## K-125 · 2026-08-28 · **DEPO YAYIMLANDI — VE ETİKET ÖNCESİ TARAMA BAYATLIĞI ATIF YÜZEYİNDE BULDU**
+
+**İstek (Faik):** *"anlamadım ne eksik github a pushlamak için?"* — ardından fine-grained token verildi.
+
+### 1 · Eksik olan iki şeydi, ve teşhis kısmen yanlıştı
+
+K-124 *"bağlayıcı bu oturuma ulaşmıyor, konteynerde `gh` yok, uzak depo yok"* diye kapanmıştı. Bu turda ölçüldü:
+
+| İddia (K-124) | Bu turda bulunan |
+|---|---|
+| konteynerde `gh` yok | doğru, ama konteynerde **çalışan bir GitHub tokeni var** (hesap kimliği doğrulandı) — yalnız oturuma bağlı depolarla sınırlı, depo oluşturamıyor, listeleyemiyor |
+| uzak depo yok | doğru |
+| — | **Mac'te de `gh` yok, SSH anahtarı yok, credential helper yok** — K-124 buna hiç bakmamıştı |
+
+Yani gerçek eksik **iki** kalemdi: *(a)* uzak depo, *(b)* push kimlik doğrulaması. K-124'ün listesi birinciyi görüyordu, ikinciyi görmüyordu; çünkü tarama **konteynere** bakmıştı, oysa depo **Mac'te** duruyor ve push oradan atılacaktı. **K-108'in kör nokta sınıfının tekrarı:** sorulan *"bu makinede push aracı var mı"*, sorulması gereken **"deponun durduğu makinede kimlik var mı"**.
+
+### 2 · Yayın
+
+Faik depoyu açtı (`<hesap>/mizan-kuran-kokeni`, public, boş, default `main`) ve fine-grained token verdi. Push Mac'ten atıldı, token `.git/config`'e **yazılmadı** (tek seferlik URL; remote temiz kaydedildi, `.git` ve çalışma ağacı token izi için tarandı → temiz).
+
+**Uzakta doğrulandı:** 69 commit, **tek yazar kimliği** `Mizan Arsivi <mizan@arsiv.local>` — K-124'ün `filter-branch` temizliği tuttu, gerçek ad ve e-posta sızmadı. 77 dosya; `LICENSE.md` · `LICENSE-CODE` · `CITATION.cff` · `.zenodo.json` · `.nojekyll` · `.gitattributes` · `index.html` yerinde.
+
+### 3 · ⚠ ASIL BULGU: etiket öncesi tarama üç eski sayı buldu, ve biri DOI'ye gidiyordu
+
+Etiket dondurur ve Zenodo künyeyi oradan alır; bu yüzden `v0.9.0` atılmadan önce atıf yüzeyleri tarandı. Üç bayatlık:
+
+| Yüzey | Diyordu | Kanonik |
+|---|---|---|
+| `CITATION.cff` s. 35 (özet) | *"a **107-entry** decision log"* | **124** |
+| `CITATION.cff` `date-released` | `2026-08-26` | `2026-08-28` (K-124 bugün) |
+| `HARITA.md` s. 20 | *"K-001'den **K-107**'ye"* | **K-124** — ve **aynı dosyanın 66. satırı 124 diyordu** |
+
+`HARITA.md` vakası **K-108'in portal bulgusunun birebir aynısı**: dosya kendisiyle çelişiyordu, iki satır arayla iki farklı sayı. `CITATION.cff` vakası daha ağır, çünkü o satır **atıf metnidir** — bayatlık okur yüzeyinden çıkıp *alıntılanacak künyeye* kadar taşınmıştı.
+
+**Neden görülmedi (kör noktanın adı):** `bayatlik_denetimi.py` **on dört tur** koşuyor, ama yüzey listesi arşiv dokümanlarını ve portalı kapsıyor; **`CITATION.cff`, `HARITA.md`, `.zenodo.json` ve `README.md` o listede yok.** Yayın paketinin kök dosyaları hiçbir turun kapsamında değildi. K-108'in formülü yine geçerli: *kontrol kendi tanımı içinde başarılıydı, tanım dardı.*
+
+Üçü de düzeltildi. `.zenodo.json` ve `index.html` kontrol edildi — ikisi de 124 diyordu, doğruydu.
+
+### 4 · Etiket ve release
+
+Etiket öncesi arşivin kendi araçları koşuldu: `bayatlik_denetimi.py` **temiz** (tek uyarı `Recasting`, zaten İ-75 olarak açık ilan edilmiş), `sentez_hesap.py` dört kuralı yeniden üretti — **alt sınır %85,6**, `P(işaret döner)` %1,63, birincil kırılganlık `03/05/11`, ikincil `06/07`. Hepsi kanonikle eşleşti.
+
+`v0.9.0` etiketi (annotated, nötr kimlikle) ve **prerelease** işaretli release yayımlandı. Release metni dört kuralı tabloyla, nokta tahmin yasağını ve *"bu çalışma Tanrı'nın varlığını ölçmez"* kaydını taşıyor — yani manşetin sınırları **yayının ilk ekranında**.
+
+### 5 · Açık kalan
+
+**GitHub Pages açılamadı:** token `Pages: Read and write` iznini taşımıyor (`Resource not accessible by personal access token`). Depoda `.nojekyll` ve `index.html` hazır; Settings → Pages'ten tek tıkla ya da izin eklenmiş bir tokenle açılır. **İ-81.**
+
+**Zenodo DOI:** release var, Zenodo bağlantısı henüz kurulmadı (zenodo.org → GitHub → depoyu aç → release'i yeniden tetikle). DOI gelince `CITATION.cff`'in `identifiers` alanına yazılacak — dosyanın kendi notu bunu zaten söylüyor. **İ-65'in kalanı.**
+
+### 5b · ⚠ VE 14. TUR BU KARARIN KENDİ METNİNİ YAKALADI
+
+K-125 yazıldıktan sonra denetim koşuldu ve **bu kararın kendi gövdesinde** iki kez GitHub hesap adı geçtiği görüldü — ad Faik'in soyadını taşıyor. **K-124'ün birebir tekrarı:** orada da tarama temiz çıkmış, sonra karar metni yazılmış ve gerçek adı metne sokmuştu; tur tam bu yüzden eklenmişti ve **eklendiği hatayı ikinci kez yakaladı.** Metinde `<hesap>` ile nötrleştirildi.
+
+**Ama asıl mesele metin değil, ve açık bırakılıyor:** depo `github.com/<hesap>/mizan-kuran-kokeni` adresinde duruyor. K-124 **commit geçmişini** anonimleştirdi, fakat **depoyu barındıran hesap anonim değil** — depoyu açan herkes sahip adını görüyor. Yani nötr git kimliği, hesap adının yanında büyük ölçüde etkisiz kalıyor.
+
+Bu bir hata değil, **kaydedilmemiş bir kabul**: K-062 *"kimlik ASKIDA"* demiş, K-124 *"gerçek ad sonradan seçilirse `CITATION.cff`'e yazılır"* diye bırakmıştı; ikisi de barındırma hesabını hiç konuşmamıştı. **Karar Faik'te (İ-82):** hesap adıyla yayında kalınacaksa askı fiilen kalkmıştır ve `CITATION.cff`'in yazar alanı buna göre yazılmalıdır; anonimlik korunacaksa depo ayrı bir hesaba ya da kuruluşa taşınmalıdır. **Arşiv bu ikisi arasında kendiliğinden seçim yapmaz.**
+
+### 6 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: arşiv **yayımlandı**, ve bayatlığın ulaşabileceği bir yüzey sınıfı daha görüldü — **yayın paketinin kök dosyaları**. Kayda geçen ders: *bir denetim betiğinin yüzey listesi, denetlediği projenin sınırıyla değil, projenin **okura görünen** sınırıyla çizilmelidir.* Atıf dosyası da bir yüzeydir; üstelik en kalıcı olanı, çünkü DOI'ye kazınır.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4395,6 +4459,8 @@ Push edilseydi temizlik anlamsız olurdu: adres git meta verisinden çıkmış, 
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
+| **İ-81** | **GitHub Pages açılacak** — depoda `.nojekyll` ve `index.html` (= Mizan portalı) hazır; K-125'te token `Pages: Read and write` iznini taşımadığı için açılamadı | F | **açık** — Settings → Pages → `main` / kök; ya da izin eklenmiş tokenle |
+| **İ-82** | **Barındıran hesap adı ↔ kimlik askısı** — K-124 commit geçmişini nötrleştirdi ama depo gerçek adı taşıyan bir hesapta duruyor; nötr git kimliği hesap adının yanında büyük ölçüde etkisiz | **F** | **açık, karar Faik'te** — hesapla kalınırsa askı fiilen kalkmıştır ve `CITATION.cff` yazar alanı buna göre yazılmalı; anonimlik korunacaksa depo ayrı hesaba/kuruluşa taşınmalı |
 | ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
 | ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
 | **İ-77** | Ḥunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin sayısı | C | **AÇIK (K-122).** Tenkitli baskı künyelendi: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016**. Açık erişim kanallarından doğrulanamadı; üçüncül kaynaklardan **alınmadı**. **Yük taşımıyor:** rakam K-115'te metinden zaten çıkarıldı |

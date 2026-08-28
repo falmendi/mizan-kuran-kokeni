@@ -200,8 +200,13 @@ print(("  (temiz — %d dosya)" % bakildi) if fark == 0 else "",
 print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
-    # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 124
+    # K-125: sabit yazilmaz, KARAR DEFTERINDEN turetilir. Onceki hali
+    # "KARAR = 124" diye sabitti; K-125 defteri 125'e cikarinca kontrol
+    # portali dogru, KENDISINI bayat hale getirdi ve uc yanlis pozitif
+    # uretti. K-109'un dersi ("kalibrasyon eksen etiketlerinden turetilir,
+    # sabit sayi yazilmaz") sayi sayaclarina da uygulanir.
+    _kk = os.path.join(KOK, "dokumanlar", "12-arsiv-karar-kaydi.md")
+    KARAR = len(set(re.findall(r"^#{2,4} (K-\d+)", io.open(_kk, encoding="utf-8").read(), re.M)))
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
