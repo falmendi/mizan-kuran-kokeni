@@ -3000,6 +3000,81 @@ Avdo *"hiçbir şey eklemedim"* diyor, Lord *"çok fark olacağını sanmıyorum
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği daktilo metniyle).** **Durum:** uygulandı; İ-72 açık kaldı; katsayı hareketi sıfır.
 
+## K-105 · 2026-08-28 · **STEWART BULUNDU — ARANAN MAKALEDE DEĞİL, ELİMİZDEKİ CİLTTE. "Tür dönüşümü" kalemi kapandı, VE BUNUNLA A SINIFI SIFIRA İNDİ**
+
+**Faik'in sorusu:** *"Stewart, JQS 24/1 (2022). Buna alternatif ne olur?"* — çünkü makale ücretli ve temin edilemedi.
+
+**Cevap `temin/` klasöründe çıktı.** Zahniser alıntısını ararken taradığımız **Klar cildinin 8. bölümü** Stewart'ındır ve hiç okunmamıştı:
+
+> **Devin J. Stewart, "Introductory Oaths and the Question of Composite Surahs", in Marianna Klar (ed.), *Structural Dividers in the Qurʾan*, Routledge 2021: 267-337** *(70 s.)*
+
+**Baştan sona okundu** (PDF metin katmanından, ss. 278-348).
+
+> **Yöntem notu:** aranan kaynak temin edilemeyince alternatif aranırken **önce elde olana bakıldı.** Cilt aylardır `temin/`deydi ve içindeki 70 sayfalık Stewart bölümü envantere hiç girmemişti. K-095'in bulduğu desenin aynısı: **arşiv kendi elindekini eksik sayıyor.** Bu üçüncü vaka (K-095 `03b` satırı · K-102/K-104 MPCOL ciltleri · şimdi Klar böl. 8).
+
+### 1 · Kalemin çekirdeği DAYANDI, ve Stewart'ın kendi cümlesiyle
+
+Arşivin `04b` C'deki iddiası: *Kur'an önceki türleri dönüştürüyor; benzersizlik iddiası karşılaştırmada erimiyor ama zayıflıyor.*
+
+**Stewart'ın cümlesi (s. 285):**
+> *"Kur'an'ın bu tür giriş yeminlerini kullanması, **açıkça**, Arabistan'ın İslam öncesi kâhinleri ya da pagan din uzmanları olan ***kuhhān* tarafından icra edilen belirli bir kehanet konuşması türünden alır.**"*
+
+**Ve dönüşüm ayağı, Stewart'ın onaylayarak aktardığı Bell cümlesinde (s. 274):**
+> *"Muhammed kâhin sayılmaya itiraz etti (Q 52:29, 69:42) ve **söylemlerinin biçimi ve içeriği geliştikçe bu itiraz haklı çıktı**; ama başlangıçta konumu bir *kāhin*'inkine, sözlerinin biçimi için kâhinlerden ipucu almış olabileceğini düşündürecek kadar benzerdi."*
+
+Yani: **kâhin biçiminden başlıyor, ondan uzaklaşarak gelişiyor.** Kalemin tam ifadesi bu.
+
+### 2 · ⚠ AMA STEWART İKİ İHTİYAT KAYDI TAŞIYOR, VE BİRİNCİSİ ARŞİVİN KENDİ İMZA TESTİDİR
+
+**(a) DÖNGÜSELLİK RİSKİ — kaynağın kendi beyanı (s. 285-286).**
+> *"Bu metinlerin sahihliği konusunda kuşkular var… **İslamî literatürde kaydedilen bu tür metinlerin bir kısmının Kur'an'dan etkilenmiş olması muhtemeldir, öyle ki döngüsel akıl yürütme riski vardır.**"*
+
+Ve daha sert bir cümle (s. 288):
+> *"…bu kehanet beyanları İslam öncesi kehanetlerin örnekleri olarak anlaşılamaz, **daha ziyade esasen Kur'ânî metinlerin taklidine dayanmak zorundadır.**"*
+
+> **Bu, arşivin kendi YÖN TESTİDİR ve arşiv onu daha önce bir kez uygulamıştı.** `11e`/F.3'te Kathisma'nın tek maddî hurma kanıtı **8. yy Emevî mozaiği** çıkmış ve kazıcısına göre **Kur'an'ın site üzerindeki etkisinin ürünü** olduğu görülmüştü; yön testi ters işlemişti. **Burada aynı yapı var:** Kur'ânî yeminlerin kâhin konuşmasından türediğinin kanıtı, büyük ölçüde **İslamî kaynaklarda korunmuş kâhin konuşmasıdır**, ve Stewart onun bir kısmının Kur'an'ı taklit ettiğini söylüyor.
+>
+> **Stewart'ın savunması olasılıkçı, çözüm değil:** *"yeterince çok metin toplanabilirse, bunların Kur'an-dışı kehanet konuşmasının konvansiyonlarını yansıtma olasılığı güçlenir."* Meşru bir savunma ama belirsizliği kaldırmıyor.
+
+**(b) ADI KONMUŞ BİR MUHALİF VAR (s. 274).**
+> *"**Blachère** bu metinleri tartışır ama, Nöldeke ve Bell'in aksine, **İslam öncesi kâhinlerin sözleriyle çok az ortak yanları olduğu** görüşünü dile getirir."*
+
+Arşiv bu hattı tek sesli aktarıyordu; **muhalifin adı kayda geçti.**
+
+### 3 · Katsayı: OYNATILMADI, ve gerekçesi Stein'dan farklı
+
+K-099'da Stein kaleminde katsayı düşürülmesi önerilmişti, çünkü kaynağın **kendi sonucu kalemin yönüne karşı** çıkmıştı. **Burada durum farklı:** Stewart'ın çekirdek iddiası kalemi **destekliyor** (*"açıkça… alır"*). Döngüsellik uyarısı bir **kanıt tabanı ihtiyatıdır**, yön tersine çevirmez; Blachère de Stewart'ın kendisinin bir kenara koyduğu azınlık görüşüdür.
+
+**Sonuç: kalem −0.10'da kalıyor** — ve iki ihtiyat kaydı, kalemin neden **küçük ve C derece** olduğunu artık birincil kaynaktan gerekçelendiriyor. Önceden bu küçüklük bir konvansiyondu; şimdi belgeli.
+
+### 4 · JQS 24/1 (2022) — kalem artık ona bağlı DEĞİL
+
+Arşivin birebir alıntısı (*"the Qur'an not only draws on pre-­existing genres but also modifies and transforms them"*) hâlâ yalnız o makaleden doğrulanabilir ve künye `[DOĞRULANMADI — metin]` kalıyor. **Ama kalem artık o cümleye dayanmıyor:** aynı iddia, aynı yazarın **başka bir metninden, birinci elden** kuruldu. Alıntı bir künye borcu olarak durur; kalem borçtan çıktı.
+
+### 5 · ✅ VE BUNUNLA **A SINIFI SIFIRA İNDİ**
+
+| Kalem | Durum |
+|---|---|
+| ~~Okuryazarlık (Stein)~~ | K-099'da okundu · K-100'de katsayı düştü |
+| ~~Patolojik model (Aziz)~~ | K-101'de okundu |
+| ~~Međedović~~ | K-102/K-103: birincil el yazması, **13.345 dize doğrulandı** |
+| ~~**Tür dönüşümü**~~ | **K-105: Stewart birinci elden okundu** |
+
+> ### **K-086'NIN BANT KURALININ ARTIK UYGULANACAK KALEMİ YOK.**
+> K-095'te dört kalem sayılmıştı; dördü de birinci elden kaynağına oturdu. **Kural yazılı kalıyor** ve bundan sonra ikinci elden özete dayanacak her yeni kalem için geçerli — ama **bugün kapsamı boş.**
+>
+> **İ-68 böylece kendiliğinden çözüldü.** Faik üçüncü yolu seçmişti (bant genişletmek yerine kaynakları okumak); kaynaklar okundu, kural uygulanacak yer bulamadı. **Bant genişletme yapılmadı ve gerekmedi.** K-095'in hesabı (P(işaret döner) %1,8 → %6,3) **hiç uygulanmadı**; alt sınır %85,6.
+
+### 6 · Yan bulgular — hat açılmadı (çifte sayım yok)
+
+Bölümün asıl sonucu `04`ün değil `01`/`03`ün alanına düşüyor ve **not olarak** kaydediliyor: sekiz test suresinden **üçü bileşik çıktı, beşi çıkmadı**; Stewart bunu açıkça *"ara bir konum"* diye niteliyor — *"Kur'an'ın sureleri ne baştan sona tek parça, ne de çok sayıda kısa pasajdan oluşan bir yamalı bohça."* Ayrıca editöryel ekleme izlerini somut olarak gösteriyor (Q 56:75 ve 69:38'de *fa-* eklenmesi, Q 74:32'de *kallā*, Q 74:42'de kafiyeyi bozma pahasına *al-jaḥīm* → *saqar* değişimi). **Yeni kalem açılmadı, hiçbir katsayıya dokunulmadı.**
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6**.
+
+**Uygulama:** `04b` C'ye Stewart-Klar kaydı ve iki ihtiyat notu eklendi, F tablosundaki uyarı güncellendi · `12b`'ye künye girildi ve JQS-2022 satırına *"kalem artık buna bağlı değil"* notu kondu · `12d` §1'e satır eklendi (**38 → 39**), A sınıfı sayacı **2 → 0** · İ-68 kapandı · B.20 temin listesi **boşaldı**.
+
+**Karar veren/uygulayan: Claude (Faik'in sorusu üzerine).** **Durum:** uygulandı; **A sınıfı sıfır**; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3070,7 +3145,7 @@ Avdo *"hiçbir şey eklemedim"* diyor, Lord *"çok fark olacağını sanmıyorum
 | ~~İ-66~~ | ~~Portal tasarım yönü seçimi~~ | F | **kapandı — K-074 (A · Mizan)** |
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
-| **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
+| ~~İ-68~~ | ~~Bant kuralı uygulansın mı?~~ | **F** | **KAPANDI (K-105).** Üçüncü yol seçilmişti (K-097): bant genişletmek yerine kaynakları okumak. **Dördü de okundu; A sınıfı sıfıra indi; kuralın uygulanacak kalemi kalmadı.** Kural yazılı kalıyor, kapsamı bugün boş. Bant genişletme **yapılmadı ve gerekmedi** |
 | **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |
 | **İ-72** | *Smailagić Meho*'nun **1935** metni (12.311 dize) — MPCOL aynı seride | F | **AÇIK.** *(K-104: Faik **1950 yeniden icrasını** buldu — MPCOL-134398, Text 35, **8.488 dize**. Değerli bir belge ama **12.311'in yerine geçmez**; aranan 1935 malzemesi.)* |
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
