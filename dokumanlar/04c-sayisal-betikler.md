@@ -1523,3 +1523,253 @@ for lab, sub in [('3 harfli kelimeler', [w for w in W if len(w)==3]),
     m=sum(null)/len(null); sd=(sum((x-m)**2 for x in null)/len(null))**.5
     print(f"{lab:<22} ({len(sub)} kelime): gercek={obs:>8,}  bos={m:>9,.0f}  z={(obs-m)/sd:+.2f}")
 ```
+
+## `stilo_yeniden.py` — **K-121: künyeli korpuslarla yeniden üretim**
+
+Korpuslar artık adresli: Kur'an **Tanzil.net** (Uthmânî + Simple, CC BY 3.0), Buhârî **LK-Hadith-Corpus** (Leeds + Kral Suud; Altammami, Atwell & Alsalka 2019; 97 bab · 7.345 hadis · 517.131 jeton; isnâd ve matn ayrı sütunlarda). Yöntem `stilo.py`/`stilo2.py`den **değiştirilmeden** alındı.
+
+```python
+# -*- coding: utf-8 -*-
+"""I-80 · 04-B stilometri testinin KUNYELI korpuslarla yeniden uretimi (K-121).
+
+ONCEKI: Kur'an = t_quran.json (kunye var), Buhari = "acik hadis korpuslari" (KUNYE YOK).
+SIMDI  : Kur'an = Tanzil.net Uthmani + Simple (CC BY 3.0)
+         Buhari = LK-Hadith-Corpus, Leeds Univ. + King Saud Univ.
+                  (Altammami, Atwell & Alsalka 2019), Bukhari klasoru "gold standard",
+                  97 bab, 7.345 hadis. Isnad ve matn AYRI sutunlarda.
+
+Yontem 04c'deki `stilo.py` ve `stilo2.py`den DEGISTIRILMEDEN alindi:
+  birim 2500 jeton · ozellik en sik 150 jeton · Burrows's Delta · korpus ICI ortalama.
+"""
+import re, statistics, random, json
+from collections import Counter
+random.seed(19)
+CH=2500; TOPF=150
+
+AR_DIAC = re.compile(r'[ً-ْٰـٓ-ٟۖ-ۭ]')
+def norm_ar(s):
+    s = AR_DIAC.sub('', s or '')
+    s = s.replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ٱ','ا').replace('ى','ي')
+    s = re.sub(r'[^ء-ي\s]', ' ', s)
+    return re.sub(r'\s+',' ',s).strip()
+
+def tanzil(yol):
+    ws=[]
+    for sat in open(yol,encoding="utf-8"):
+        p=sat.rstrip("\n").split("|")
+        if len(p)<3 or not p[0].isdigit(): continue
+        ws += norm_ar(p[2]).split()
+    return ws
+
+def dosya_jeton(yol):
+    return [w for sat in open(yol,encoding="utf-8") for w in sat.split()]
+
+KOR = {
+ "Kuran (Tanzil Uthmani)": tanzil("tz-uthmani.txt"),
+ "Kuran (Tanzil Simple)" : tanzil("tz-simple.txt"),
+ "Buhari (tam metin)"    : dosya_jeton("bukhari_tam.txt"),
+ "Buhari (yalniz matn)"  : dosya_jeton("bukhari_matn.txt"),
+}
+for k,v in KOR.items(): print(f"{k:<26}{len(v):>10,} jeton")
+
+def bloklar(ws,n=CH): return [ws[i:i+n] for i in range(0,len(ws)-n+1,n)]
+
+def dagilim(bl, feats):
+    prof=[]
+    for b in bl:
+        c=Counter(b); L=len(b); prof.append([c[f]/L for f in feats])
+    k=len(feats)
+    mu=[statistics.mean([p[j] for p in prof]) for j in range(k)]
+    sd=[statistics.pstdev([p[j] for p in prof]) or 1e-12 for j in range(k)]
+    z=[[(p[j]-mu[j])/sd[j] for j in range(k)] for p in prof]
+    d=[sum(abs(z[a][j]-z[b][j]) for j in range(k))/k
+       for a in range(len(z)) for b in range(a+1,len(z))]
+    return statistics.mean(d)
+
+print("\n### 1 · KORPUS ICI DAGILIM (ayni dil, ayni ozellik kumesi)\n")
+SONUC={}
+for qad, bad in [("Kuran (Tanzil Uthmani)","Buhari (tam metin)"),
+                 ("Kuran (Tanzil Uthmani)","Buhari (yalniz matn)"),
+                 ("Kuran (Tanzil Simple)", "Buhari (tam metin)")]:
+    allw = KOR[qad] + KOR[bad]
+    feats=[w for w,_ in Counter(allw).most_common(TOPF)]
+    dq=dagilim(bloklar(KOR[qad]),feats); db=dagilim(bloklar(KOR[bad]),feats)
+    SONUC[(qad,bad)]=(dq,db)
+    print(f"  {qad:<24} {dq:.3f}   ({len(bloklar(KOR[qad]))} blok)")
+    print(f"  {bad:<24} {db:.3f}   ({len(bloklar(KOR[bad]))} blok)")
+    print(f"     oran {dq/db:.3f}  ->  Kur'an %{(1-dq/db)*100:.0f} daha homojen\n")
+
+print("### 2 · BOYUT KONTROLU (Buhari, Kur'an buyuklugune indirgenmis)\n")
+for qad, bad in [("Kuran (Tanzil Uthmani)","Buhari (tam metin)"),
+                 ("Kuran (Tanzil Uthmani)","Buhari (yalniz matn)")]:
+    q=KOR[qad]; bu=KOR[bad]
+    allw=q+bu; feats=[w for w,_ in Counter(allw).most_common(TOPF)]
+    nb=len(bloklar(q)); need=nb*CH
+    dq=dagilim(bloklar(q),feats)
+    runs=[]
+    for _ in range(200):
+        s=random.randrange(0,len(bu)-need)
+        runs.append(dagilim(bloklar(bu[s:s+need]),feats))
+    m=statistics.mean(runs); sd=statistics.pstdev(runs)
+    lo=sorted(runs)[int(.025*len(runs))]; hi=sorted(runs)[int(.975*len(runs))]
+    z=(dq-m)/sd
+    p=(sum(1 for r in runs if r<=dq)+1)/(len(runs)+1)
+    print(f"  {bad}")
+    print(f"     Kur'an: {len(q):,} jeton -> {nb} blok | karsi korpus {len(bu):,} jeton")
+    print(f"     Kur'an ic dagilim        : {dq:.3f}")
+    print(f"     ayni buyuklukte dilim x200: ort {m:.3f}  sd {sd:.3f}  %95 [{lo:.3f}, {hi:.3f}]")
+    print(f"     z = {z:+.1f}   p = {p:.4f}   altinda mi: {'EVET' if dq<lo else 'HAYIR'}\n")
+```
+
+## `stilo_tani.py` — **K-121: %27 → %7 düşüşünün kaynağı**
+
+```python
+# -*- coding: utf-8 -*-
+"""I-80 tanisi: %27 -> %7 dususu nereden geliyor?"""
+import re, statistics, random, csv, glob
+from collections import Counter
+random.seed(19)
+csv.field_size_limit(10**7)
+CH=2500; TOPF=150
+AR_DIAC=re.compile(r'[ً-ْٰـٓ-ٟۖ-ۭ]')
+def norm(s):
+    s=AR_DIAC.sub('',s or '').replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ٱ','ا').replace('ى','ي')
+    return re.sub(r'\s+',' ',re.sub(r'[^ء-ي\s]',' ',s)).strip()
+
+isnad=[]
+for f in sorted(glob.glob("Bukhari/Chapter*.csv"), key=lambda x:int(re.search(r'(\d+)',x.split('/')[-1]).group(1))):
+    with open(f,encoding="utf-8-sig",newline="") as fh:
+        for row in csv.DictReader(fh):
+            s=norm(row.get("Arabic_Isnad",""))
+            if s: isnad.append(s)
+IS=[w for x in isnad for w in x.split()]
+TAM=[w for sat in open("bukhari_tam.txt",encoding="utf-8") for w in sat.split()]
+MAT=[w for sat in open("bukhari_matn.txt",encoding="utf-8") for w in sat.split()]
+print(f"tam metin  : {len(TAM):,} jeton")
+print(f"isnad      : {len(IS):,} jeton  (%{100*len(IS)/len(TAM):.0f})")
+print(f"matn       : {len(MAT):,} jeton  (%{100*len(MAT)/len(TAM):.0f})")
+
+def bl(ws,n=CH): return [ws[i:i+n] for i in range(0,len(ws)-n+1,n)]
+def dag(b,f):
+    prof=[]
+    for x in b:
+        c=Counter(x); L=len(x); prof.append([c[k]/L for k in f])
+    k=len(f)
+    mu=[statistics.mean([p[j] for p in prof]) for j in range(k)]
+    sd=[statistics.pstdev([p[j] for p in prof]) or 1e-12 for j in range(k)]
+    z=[[(p[j]-mu[j])/sd[j] for j in range(k)] for p in prof]
+    return statistics.mean([sum(abs(z[a][j]-z[b2][j]) for j in range(k))/k
+            for a in range(len(z)) for b2 in range(a+1,len(z))])
+
+print("\n### isnad tek basina ne kadar dagilimli (kendi ozellik kumesinde)")
+for ad,ws in [("isnad",IS),("matn",MAT),("tam",TAM)]:
+    f=[w for w,_ in Counter(ws).most_common(TOPF)]
+    print(f"  {ad:<6} {dag(bl(ws),f):.3f}   ({len(bl(ws))} blok)")
+
+print("\n### DENETIM: ayni korpusun iki yarisi (olcut saglamligi)")
+yar=len(MAT)//2
+f=[w for w,_ in Counter(MAT).most_common(TOPF)]
+print(f"  matn ilk yari  : {dag(bl(MAT[:yar]),f):.3f}")
+print(f"  matn ikinci yari: {dag(bl(MAT[yar:]),f):.3f}")
+```
+
+## `stilo_tani2.py` — **K-121: özellik kümesi kirlenmesi**
+
+```python
+# -*- coding: utf-8 -*-
+"""Mekanizma: ozellik kumesi kirlenmesi."""
+import re, statistics
+from collections import Counter
+TOPF=150
+AR_DIAC=re.compile(r'[ً-ْٰـٓ-ٟۖ-ۭ]')
+def norm(s):
+    s=AR_DIAC.sub('',s or '').replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ٱ','ا').replace('ى','ي')
+    return re.sub(r'\s+',' ',re.sub(r'[^ء-ي\s]',' ',s)).strip()
+def tanzil(y):
+    ws=[]
+    for s in open(y,encoding="utf-8"):
+        p=s.rstrip("\n").split("|")
+        if len(p)>=3 and p[0].isdigit(): ws+=norm(p[2]).split()
+    return ws
+Q=tanzil("tz-uthmani.txt")
+TAM=[w for s in open("bukhari_tam.txt",encoding="utf-8") for w in s.split()]
+MAT=[w for s in open("bukhari_matn.txt",encoding="utf-8") for w in s.split()]
+cq=Counter(Q); nq=len(Q)
+
+for ad, B in [("tam metin", TAM), ("yalniz matn", MAT)]:
+    feats=[w for w,_ in Counter(Q+B).most_common(TOPF)]
+    yok=[f for f in feats if cq[f]==0]
+    nadir=[f for f in feats if 0<cq[f]/nq*1000<0.1]
+    kapsam=sum(cq[f] for f in feats)/nq
+    print(f"\n=== ozellik kumesi: Kur'an + Buhari({ad}) ===")
+    print(f"  Kur'an'da HIC gecmeyen ozellik : {len(yok)} / {TOPF}")
+    print(f"  Kur'an'da binde 0.1'den seyrek : {len(nadir)} / {TOPF}")
+    print(f"  ozelliklerin Kur'an metnini kaplama orani: %{kapsam*100:.1f}")
+    if yok: print("  ornekler:", " · ".join(yok[:8]))
+```
+
+### Çıktı (2026-08-28)
+
+```
+=== I-80 YENIDEN URETIM · 2026-08-28T18:54Z ===
+
+Kuran (Tanzil Uthmani)        77,881 jeton
+Kuran (Tanzil Simple)         78,248 jeton
+Buhari (tam metin)           517,131 jeton
+Buhari (yalniz matn)         371,542 jeton
+
+### 1 · KORPUS ICI DAGILIM (ayni dil, ayni ozellik kumesi)
+
+  Kuran (Tanzil Uthmani)   0.764   (31 blok)
+  Buhari (tam metin)       1.051   (206 blok)
+     oran 0.727  ->  Kur'an %27 daha homojen
+
+  Kuran (Tanzil Uthmani)   0.956   (31 blok)
+  Buhari (yalniz matn)     1.031   (148 blok)
+     oran 0.927  ->  Kur'an %7 daha homojen
+
+  Kuran (Tanzil Simple)    0.815   (31 blok)
+  Buhari (tam metin)       1.051   (206 blok)
+     oran 0.775  ->  Kur'an %22 daha homojen
+
+### 2 · BOYUT KONTROLU (Buhari, Kur'an buyuklugune indirgenmis)
+
+  Buhari (tam metin)
+     Kur'an: 77,881 jeton -> 31 blok | karsi korpus 517,131 jeton
+     Kur'an ic dagilim        : 0.764
+     ayni buyuklukte dilim x200: ort 1.096  sd 0.007  %95 [1.081, 1.106]
+     z = -46.8   p = 0.0050   altinda mi: EVET
+
+  Buhari (yalniz matn)
+     Kur'an: 77,881 jeton -> 31 blok | karsi korpus 371,542 jeton
+     Kur'an ic dagilim        : 0.956
+     ayni buyuklukte dilim x200: ort 1.081  sd 0.009  %95 [1.064, 1.093]
+     z = -14.3   p = 0.0050   altinda mi: EVET
+
+
+tam metin  : 517,131 jeton
+isnad      : 143,952 jeton  (%28)
+matn       : 371,542 jeton  (%72)
+
+### isnad tek basina ne kadar dagilimli (kendi ozellik kumesinde)
+  isnad  1.102   (57 blok)
+  matn   1.030   (148 blok)
+  tam    1.053   (206 blok)
+
+### DENETIM: ayni korpusun iki yarisi (olcut saglamligi)
+  matn ilk yari  : 1.046
+  matn ikinci yari: 1.053
+
+
+=== ozellik kumesi: Kur'an + Buhari(tam metin) ===
+  Kur'an'da HIC gecmeyen ozellik : 33 / 150
+  Kur'an'da binde 0.1'den seyrek : 21 / 150
+  ozelliklerin Kur'an metnini kaplama orani: %33.2
+  ornekler: بن · حدثنا · ابو · يا · حدثني · اخبرنا · عمر · سعيد
+
+=== ozellik kumesi: Kur'an + Buhari(yalniz matn) ===
+  Kur'an'da HIC gecmeyen ozellik : 10 / 150
+  Kur'an'da binde 0.1'den seyrek : 16 / 150
+  ozelliklerin Kur'an metnini kaplama orani: %36.7
+  ornekler: بن · يا · ابو · عمر · عائشة · شيئا · الصلاة · الرجل
+```

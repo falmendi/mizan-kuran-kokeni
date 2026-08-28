@@ -127,7 +127,7 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 | **Tanah — Westminster Leningrad Codex (WLC), OSIS XML, 39 kitap** | tamamı; `norm_he` ile ünsüz iskelete indirgenmiş | `openscriptures/morphhb`, GitHub, açık lisans | aynı | Aile A/B/C/D'nin İbranice ayağı |
 | **Tanah — MAM / Halep geleneği** | karşılaştırma sürümü | Sefaria API | aynı | İbranice sürüm hassasiyeti; WLC ile sonuç farkı yok |
 | **Yeni Ahit — Nestle 1904 morfolojik metin (`nestle-mat.txt`)** | tamamı; `norm_gr` ile aksansız küçük harfe indirgenmiş | dijital nüsha | aynı | Aile A/B/C/D'nin Yunanca ayağı |
-| ⚠ **Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)** | **222 blok × 2.500 jeton** (≈555 bin jeton); iç Delta 1,043 | **`DEVIR-NOTU.md` §3'te yalnız *"açık hadis korpusları"* yazıyor: ad, nüsha, sürüm ve adres YOK** | **K-118 — İ-80 açıldı** | Kalemi değil, **`04 dil` kümesinin manşetini** taşıyor: *"Kur'an %27 daha homojen, z = −40"*. Diğer beş korpusun hepsinin adresi var, bunun yok |
+| **Buhârî — LK-Hadith-Corpus** (Leeds Üniversitesi + Kral Suud Üniversitesi) | 97 bab · **7.345 hadis** · **517.131 jeton**; Buhârî klasörü elle denetlenmiş *"gold standard"*; **isnâd ve matn ayrı sütunlarda** | açık erişim depo; künye **Altammami, Atwell & Alsalka, *IJASAT* / IMAN 2019** | **K-121** *(K-118'de adressizdi, İ-80)* | **Manşet yeniden üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7 ve z = −14,3** — 54/150 özellik Kur'an'da ölü. Katsayı etkisi sıfır |
 
 **B · `11c` Yeni Ahit ve patristik tanıklar** — simetri testinin ikinci yarısı. Kaynak dosya: `11c-yeni-ahit-simetri.md` (205 Yunanca metin bloğu).
 
@@ -270,7 +270,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
-| Birincil metin korpusu, kaynağı beyanlı | **5 / 6** — Kur'an (Hafs + Tanzil ×2) · Tanah (WLC + MAM) · Yeni Ahit (Nestle 1904). ⚠ **Buhârî'nin adresi yok** (İ-80) |
+| Birincil metin korpusu, kaynağı beyanlı | **6 / 6** — Kur'an (Hafs + Tanzil ×2) · Tanah (WLC + MAM) · Yeni Ahit (Nestle 1904) · **Buhârî (LK-Hadith-Corpus, K-121'de künyelendi ve testi yeniden koşuldu)** |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
 | Katsayı taşıyan kalem, dayanağı hiç açılmamış | **1 / 24** *(**K-113 DÜZELTMESİ:** bu satır `0 / 24 ✅` diyordu; K-015 turu ilk kez **mekanik** koşturulunca **`Recasting` (−0.10)** açıkta çıktı — Zellentin *Unlocking the Medinan Qurʾan* 315-389 ve Witztum 2011 hiç okunmadı, **İ-75**. Ayrıca **K-115:** `Embriyoloji` kaleminin **aktarım halkası** (Sergius 536) altı yerde kullanılıp hiç künyelenmemişti; Brock/GEDSH ile kapatıldı, açık kalan yalnız Hunayn *Risâle* rakamı (**İ-77**))* |

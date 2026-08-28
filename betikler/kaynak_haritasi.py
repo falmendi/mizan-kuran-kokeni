@@ -210,12 +210,12 @@ OKUMA = [
   "karşılaştırma sürümü; WLC ile sonuç farkı yok", None, "04", "Sefaria API"),
  ("**Yeni Ahit — Nestle 1904 morfolojik metin**",
   "tamamı; aksansız küçük harfe indirgenmiş", None, "04", "dijital nüsha"),
- ("⚠ **Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)**",
-  "222 blok × 2.500 jeton (≈555 bin jeton); iç Delta 1,043. "
-  "**`04 dil` kümesinin manşetini taşıyor** (Kur'an %27 daha homojen, z = −40). "
-  "**Kaynağı hiçbir yerde yok:** `DEVIR-NOTU.md` §3'te yalnız \"açık hadis korpusları\" yazıyor — "
-  "ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin var (İ-80)",
-  None, "04", "⚠ adressiz"),
+ ("**Buhârî — LK-Hadith-Corpus** (Leeds Üniversitesi + Kral Suud Üniversitesi)",
+  "97 bab · **7.345 hadis** · **517.131 jeton**; Buhârî klasörü elle denetlenmiş \"gold standard\"; "
+  "**isnâd ve matn ayrı sütunlarda**. Künye: Altammami, Atwell & Alsalka, *IJASAT* / IMAN 2019. "
+  "K-121'de indirildi ve `04 dil` testi yeniden koşuldu: **manşet üretildi** (%27, z = −46,8), "
+  "**ama isnâd çıkarılınca %7'ye ve z = −14,3'e düşüyor** — 54/150 özellik Kur'an'da ölü",
+  None, "04", "açık erişim depo"),
 
  # --- B · 11c YENI AHIT VE PATRISTIK (simetri testinin IKINCI yarisi) ---
  ("**SBLGNT — yerel MorphGNT korpusu**",
@@ -327,11 +327,6 @@ ACIK = [
   "Üç akademik uç aynı gün hız sınırı verdi; **dolanılmadı**", "04", None),
 
  # --- I-69 taramasindan (K-118) ---
- ("Buhârî korpusunun kaynağı", "adressiz",
-  "222 blok × 2.500 jeton; `04 dil` manşetini (Kur'an %27 daha homojen, z = −40) taşıyor. "
-  "`DEVIR-NOTU.md` §3'te yalnız \"açık hadis korpusları\" yazıyor: ad, nüsha, sürüm, adres yok. "
-  "Diğer beş korpusun hepsinin adresi var (İ-80)",
-  "04", "Stilometrik homojenlik"),
  ("Origenes, *Comm. in Matthaeum Series* 134 (GCS 38) · Metzger, *A Textual Commentary* · "
   "Khrysostomos PG sütunları (PG 63 · PG 58)", "erişilemedi",
   "`11c` analizine **dâhil edilmedi**; dosyanın kendi [DOĞRULANMADI] listesinde açık",

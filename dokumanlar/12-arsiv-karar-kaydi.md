@@ -4010,6 +4010,104 @@ Dördü de yazıldı. Ve `b04`'ünki bu turun bulgusunu taşıyor: *"kontrol kor
 
 ---
 
+## K-121 · 2026-08-28 · **İ-80 KAPANDI: korpus künyelendi, test yeniden koşuldu — MANŞET ÜRETİLDİ, VE MANŞETİN DÖRTTE ÜÇÜ BİR ÖLÇÜM ARTEFAKTI ÇIKTI**
+
+**İstek (Faik):** *"sen git künyeleri bul benden ne bekliyorsun?"* Haklıydı. Beş açık kalemin dördü arama işiydi.
+
+### 1 · Korpus künyelendi
+
+K-118 şunu bulmuştu: `04 dil` kümesinin manşetini taşıyan Buhârî korpusunun **adresi hiçbir yerde yoktu**. Bugün adresi var:
+
+| | |
+|---|---|
+| **Kaynak** | **LK-Hadith-Corpus** — Leeds Üniversitesi + Kral Suud Üniversitesi |
+| **Künye** | Altammami, Atwell & Alsalka, *IJASAT* / IMAN 2019 |
+| **Kapsam** | Altı kanonik kitap; **Buhârî klasörü elle denetlenmiş, "gold standard"** |
+| **Alınan** | 97 bab · **7.345 hadis** · 25,5 MB |
+| **Kritik özellik** | **İsnâd ve metin AYRI sütunlarda** |
+| Kur'an tarafı | **Tanzil.net** Uthmânî ve Simple (CC BY 3.0), doğrudan indirildi |
+
+Ölçülen hacim **517.131 jeton**; arşivin taşıdığı rakam ≈555 bin. Aynı büyüklük sınıfı, yani aynı türden korpus.
+
+### 2 · Test değiştirilmeden yeniden koşuldu — ve manşet ÜRETİLDİ
+
+`04c`'deki `stilo.py` ve `stilo2.py` **tek satırı değiştirilmeden** alındı (birim 2.500 jeton · özellik en sık 150 jeton · Burrows's Delta · korpus içi ortalama):
+
+| | Arşivin yazdığı | Yeniden üretim |
+|---|---|---|
+| Kur'an iç dağılım | 0,76 | **0,764** |
+| Buhârî iç dağılım | 1,043 | **1,051** |
+| Fark | %27 daha homojen | **%27 daha homojen** |
+| Boyut kontrolü | z = −40 | **z = −46,8** |
+
+**Sonuç yeniden üretiliyor.** Bu, arşivin lehine bir bulgu: kayıtsız korpusla hesaplanan sayı, künyeli korpusla da çıkıyor.
+
+### 3 · ⚠ AMA: isnâd zincirleri çıkarılınca etki DÖRTTE BİRE düşüyor
+
+Yeni korpusun isnâdı ayrı taşıması, arşivin **hiç yapmadığı** bir kontrolü mümkün kıldı. Hadis metninin **%28'i isnâd zinciridir** (*ḥaddathanā fulān ʿan fulān…*) ve Kur'an'da bunun **karşılığı yoktur**. Benzeri benzerle karşılaştırmak için isnâd çıkarılmalı:
+
+| Karşılaştırma | Kur'an | Buhârî | Fark | Boyut kontrolü |
+|---|---|---|---|---|
+| Kur'an ↔ Buhârî **tam metin** | 0,764 | 1,051 | **%27** | **z = −46,8** |
+| Kur'an ↔ Buhârî **yalnız metin (matn)** | 0,956 | 1,031 | **%7** | **z = −14,3** |
+| Kur'an (Tanzil Simple) ↔ tam metin | 0,815 | 1,051 | %22 | — |
+
+**İşaret korunuyor, büyüklük dörtte bire iniyor.**
+
+### 4 · Mekanizma: özellik kümesi kirlenmesi
+
+Düşüş Buhârî tarafından gelmiyor (1,051 → 1,031, %2). **Kur'an tarafından geliyor: 0,764 → 0,956.** Sebebi şu:
+
+> Özellik kümesi **birleşik korpusun** en sık 150 jetonu. Tam metin kullanılınca bu 150'nin **33'ü Kur'an'da HİÇ geçmiyor** — ve tam da isnâd sözcükleri: `بن` · `حدثنا` · `حدثني` · `أخبرنا`, artı râvi adları (`أبو` · `عمر` · `سعيد`). Binde 0,1'den seyrek 21 tane daha. **Toplam 54/150 özellik Kur'an için ölü.**
+>
+> Her Kur'an bloğunda sıfır olan bir özellik, Kur'an tarafında **sıfır varyans** üretir ve ortalama ikili Delta'yı **mekanik olarak** aşağı çeker. Bu üslup bulgusu değil, aritmetik.
+
+İsnâd çıkarılınca ölü özellik **54 → 26**'ya iniyor, ve Kur'an'ın gerçek varyasyonu görünür hâle geliyor.
+
+**Ölçüt sağlamlık denetimi geçti:** aynı korpusun iki yarısı 1,046 ve 1,053. Ölçüm oynak değil; oynayan şey karşılaştırmanın kurulumu.
+
+### 5 · Katsayı etkisi: SIFIR — ve bu bir tesadüf değil
+
+`Stilometrik homojenlik (kendi ölçümümüz)` kalemi tabloda **`+0.00`, sıfır bantlı**. Yani arşiv bu ölçümü **hiçbir zaman kanıt saymamıştı**; "kendi ölçümümüz" etiketi ve sıfır değeri tam bu yüzden konmuştu.
+
+> **Arşivin kendi ihtiyatı doğru çıktı.** Ölçüm manşet olarak duruyordu ama terazide yeri yoktu. Bugün manşetin dörtte üçünün artefakt olduğu görüldü ve **model kılını kıpırdatmadı**. `L ∈ [−1.300, −0.775]`.
+
+### 6 · Yayınlanacak ifade değişiyor
+
+Bundan sonra yazılacak cümle:
+
+> Kur'an, Buhârî'nin **anlatı metniyle** karşılaştırıldığında **%7 daha homojen** (boyut kontrolünde z = −14,3). Tam hadis metniyle karşılaştırma **%27** verir, ama bu farkın büyük kısmı isnâd zincirlerinin özellik kümesini kirletmesinden gelir; Kur'an'da karşılığı olmayan 54 özellik ölçümü tek yönlü besliyor.
+
+`04b`, `04c`, portal `b04` ve `b12d` buna göre düzeltildi.
+
+### 6b · ⚠ VE K-118'İN KENDİ İFADESİ FAZLA GENİŞTİ — düzeltiliyor
+
+K-118 şöyle yazmıştı: *"ad, nüsha, sürüm, adres yok."* Portal taranınca görüldü ki **`b05`'in künye tablosunda bir sürüm dizesi vardı**:
+
+| Metin | Sürüm | Birim | Kelime |
+|---|---|---|---|
+| Buhârî *(kontrol)* | **`ara-bukhari`** | 7.589 hadis | 556.035 |
+
+Yani "hiçbir yerde yok" **yanlıştı**. Doğrusu: **`DEVIR-NOTU.md` §3'te ve `12d`'de adres yoktu; portalın künye tablosunda bir sürüm dizesi vardı, ama o dize tek başına korpusu geri getirmiyor** — hangi derlemeden geldiği yazılı değil ve `ara-bukhari` kamuya açık bir tanımlayıcı olarak bulunamadı. Açığın **sınıfı** doğruydu (yeniden üretilemezlik), **kapsamı** abartılmıştı.
+
+> Ve bu, K-108'in beş kör noktasıyla aynı sınıf: **bir kontrol kendi tanımı içinde başarılıydı, tanım dardı.** K-118'in taraması `DEVIR` ve `12d`'ye bakıyordu, portalın künye tablosuna bakmıyordu.
+
+**Bunun ikinci ve daha önemli sonucu:** K-121'in kullandığı korpus (LK, **7.345 hadis / 517.131 jeton**) arşivin kullandığından (**7.589 hadis / 556.035 kelime**) **farklı**. Yani bu bir *yeniden koşma* değil, **bağımsız bir korpusla replikasyon**. Manşetin aynı çıkması bu yüzden **daha güçlü** bir sonuç: sayı tek bir veri kümesinin özelliği değil.
+
+### 7 · Aynı turda kapanan ve ilerleyen künyeler
+
+| Kalem | Sonuç |
+|---|---|
+| **İ-75** Zellentin | ⚠ Bölüm (Brill, 315-389) kapalı, **ama Zellentin'in monografisi `Law Beyond Israel` (OUP 2022) AÇIK ERİŞİM, CC BY-NC-ND 4.0**, DOI `10.1093/oso/9780199675579.001.0001`. `Recasting` tezinin birincil dayanağı artık erişilebilir. `12b`'nin "künye ikinci elden, sayfa doğrulanmadı" satırı da bununla kapanabilir |
+| **İ-76** Görke | **Künye pinlendi:** Görke, "Prospects and limits in the study of the historical Muhammad", in Boekhoff-van der Voort, Versteegh & Wagemakers (eds), *The Transmission and Dynamics of the Textual Sources of Islam: Essays in Honour of Harald Motzki*, Leiden: Brill, 2011: **137-151**. Yazarın kendi sitesinde PDF var ama `robots.txt` engelli — **dolanılmadı** (K-049). Ayrıca Görke & Motzki, *Der Islam* 89 (2012): 2-59 |
+| **İ-76** Powers | **Daha iyi bir kaynak bulundu:** Powers, "Sinless, Sonless and Seal of Prophets: Muḥammad and Kor 33, 36-40, Revisited", *Arabica* (2021) — kalemin hedef pasajının **tam üstünde**. Ayrıca "The Abolition of Adoption in Islam, Reconsidered", *Droit et Religions* 4 (2009-10): 97-107, academia'da açık |
+| **İ-72** Meho 1935 | **KAPANDI.** Aranan metin: **Parry Collection no. 6840**, 12.311 on heceli dize, **5-12 Temmuz 1935**, Bijelo Polje, Parry ve Lord'a yazdırılmış. Harvard CURIOSity kataloğu `30-PN6840`. Basılı tenkitli baskısı: *Serbocroatian Heroic Songs* c. III-IV (Harvard UP 1974) — **bu aynı zamanda İ-70'in Foley/SCHS ayağı** |
+| **İ-77** Hunayn | Rakamın kaynağı **künyelendi**: Ḥunayn ibn İshâk, *Risâle* — tenkitli baskı ve İngilizce çeviri: **Lamoreaux, *Ḥunayn ibn Isḥāq on His Galen Translations*, BYU Press 2016** (paralel Arapça-İngilizce). "26" rakamı üçüncül kaynaklarda Risâle'ye atfen dolaşıyor; **birinci elden doğrulanmadı**, kalem açık kalıyor — ama arşiv rakamı zaten K-115'te kaldırmıştı, hiçbir şey buna dayanmıyor |
+| **İ-70** Stewart | *JQS* 24/1 (2022) EUP'ta ücretli, yazarın academia sayfasında **yok**. Çekirdek zaten K-105'te Klar cildinden karşılanmıştı; bu bir **künye kesinliği** meselesi, kanıt boşluğu değil |
+| **İ-63** Reynolds | İkinci bağımsız değerlendirme okundu (SBTS, 2026). **Kitap açık erişim değil.** Ve K-090 gereği değerlendirme okumak kitabı okumak değildir: kalem açık kalıyor |
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4082,12 +4180,12 @@ Dördü de yazıldı. Ve `b04`'ünki bu turun bulgusunu taşıyor: *"kontrol kor
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | ~~İ-68~~ | ~~Bant kuralı uygulansın mı?~~ | **F** | **KAPANDI (K-105).** Üçüncü yol seçilmişti (K-097): bant genişletmek yerine kaynakları okumak. **Dördü de okundu; A sınıfı sıfıra indi; kuralın uygulanacak kalemi kalmadı.** Kural yazılı kalıyor, kapsamı bugün boş. Bant genişletme **yapılmadı ve gerekmedi** |
 | **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |
-| **İ-72** | *Smailagić Meho*'nun **1935** metni (12.311 dize) — MPCOL aynı seride | F | **AÇIK.** *(K-104: Faik **1950 yeniden icrasını** buldu — MPCOL-134398, Text 35, **8.488 dize**. Değerli bir belge ama **12.311'in yerine geçmez**; aranan 1935 malzemesi.)* |
+| ~~İ-72~~ | *Smailagić Meho*'nun **1935** metni (12.311 dize) | ~~F~~ → C | **KAPANDI (K-121)** — **Parry Collection no. 6840**; 12.311 on heceli dize, 5-12 Temmuz 1935, Bijelo Polje, Parry ve Lord'a yazdırılmış. Harvard CURIOSity `30-PN6840`; basılı tenkitli baskı *SCHS* c. III-IV (Harvard UP 1974). Arşivin rakamı **doğruymuş**; aranan şey künyesiydi ve künye bulundu |
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
-| **İ-80** | ⚠ **Buhârî korpusunun kaynağı:** `04 dil` kümesinin manşetini (Kur'an %27 daha homojen, z = −40) taşıyan 555 bin jetonluk korpusun adı, nüshası ve adresi hiçbir yerde yok. Diğer beş korpusun hepsinin var. **Katsayı oynatılmadı, açık ilan edildi** | C | **yeni (K-118)** |
+| ~~İ-80~~ | Buhârî korpusunun kaynağı: `04 dil` manşetini taşıyan korpusun adresi yoktu | C | **KAPANDI (K-121)** — LK-Hadith-Corpus (Leeds + Kral Suud, Altammami vd. 2019) ile künyelendi ve test yeniden koşuldu. **Manşet üretildi** (%27, z = −46,8) **ama isnâd çıkarılınca %7'ye, z = −14,3'e düşüyor**; fark bir özellik kümesi artefaktı (54/150 özellik Kur'an'da ölü). Katsayı etkisi sıfır: kalem zaten `+0.00` |
 | ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
 | **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |

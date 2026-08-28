@@ -459,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 120 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 121 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -968,6 +968,29 @@ S.b04 = {
     {b:"Bu yöntemin akademik emsali", et:"1994 ve 1999", g:`
 <p>Yöntem yeni değil. Witztum, Rips ve Rosenberg 1994'te <em>Statistical Science</em> dergisinde Tekvin'de gizli kodlar bildirdi (9/3: 429-438). McKay, Bar-Natan, Bar-Hillel ve Kalai 1999'da aynı dergide çürüttü (14/2: 150-173): aynı prosedürü <em>Savaş ve Barış</em>'ın İbranice çevirisinin ilk 78.064 harfine uygulayıp "milyonda bir" anlamlılık ürettiler.</p>
 <p>Buradaki çalışma o mantığı üç kutsal metne <strong>aynı çerçevede</strong> uyguluyor. Böylece sonuç hangi yöne çıkarsa çıksın tek taraflı olamıyor. Çoklu karşılaştırma düzeltmesi de önceden ilan edildi: eşik <span class="mono">p &lt; 0,0042</span>.</p>`},
+    {b:"Stilometri: manşet replike edildi, ve dörtte üçü artefakt çıktı", id:"derin-stilo", et:"⚠ düzeltme", g:`
+<p>Bu bölümün en çok alıntılanan cümlesi şuydu: <em>"Kur'an, Buhârî'den %27 daha homojen; boyut kontrolünde z = −40."</em> Ölçümün dayandığı kontrol korpusunun <strong>kamuya açık künyesi yoktu</strong>, yani kimse sayıyı tekrar üretemezdi. O yüzden test <strong>bağımsız ve künyeli bir korpusla</strong> yeniden koşuldu.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Korpus</th><th>Kaynak</th><th class="sag">Hacim</th></tr></thead>
+<tbody>
+<tr><td>Kur'an</td><td><span class="mono">Tanzil.net</span> Uthmânî + Simple <span class="terim">(CC BY 3.0)</span></td><td class="sag mono">77.881 jeton</td></tr>
+<tr><td>Buhârî</td><td><strong>LK-Hadith-Corpus</strong> <span class="terim">(Leeds Ü. + Kral Suud Ü.; Altammami, Atwell &amp; Alsalka 2019)</span></td><td class="sag mono">517.131 jeton</td></tr>
+</tbody></table></div>
+<p>Betik <strong>tek satırı değiştirilmeden</strong> koşuldu. Ve <strong>manşet üretildi:</strong> Kur'an 0,764 · Buhârî 1,051 · <strong>%27</strong> · <strong>z = −46,8</strong>. Farklı bir korpusla aynı sonucun çıkması, sayının tek bir veri kümesinin özelliği olmadığını gösteriyor.</p>
+<h4 style="margin-top:24px">Ama yeni korpus, hiç yapılmamış bir kontrolü mümkün kıldı</h4>
+<p>Hadis metninin <strong>%28'i isnâd zinciridir</strong> (<em>ḥaddathanā fulān ʿan fulān…</em>) ve Kur'an'da bunun karşılığı yoktur. Yeni korpus isnâdı ayrı sütunda taşıyor, yani ilk kez <strong>benzeri benzerle</strong> karşılaştırmak mümkün:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Karşılaştırma</th><th class="sag">Kur'an</th><th class="sag">Buhârî</th><th class="sag">Fark</th><th class="sag">Boyut kontrolü</th></tr></thead>
+<tbody>
+<tr><td>tam hadis metni</td><td class="sag mono">0,764</td><td class="sag mono">1,051</td><td class="sag mono">%27</td><td class="sag mono">z = −46,8</td></tr>
+<tr><td><strong>yalnız anlatı (matn)</strong></td><td class="sag mono">0,956</td><td class="sag mono">1,031</td><td class="sag mono"><strong>%7</strong></td><td class="sag mono"><strong>z = −14,3</strong></td></tr>
+</tbody></table></div>
+<h4 style="margin-top:24px">Neden düştü: özellik kümesi kirlenmesi</h4>
+<p>Dikkat: düşüş <strong>Buhârî tarafından gelmiyor</strong> (1,051 → 1,031, %2). <strong>Kur'an tarafından geliyor</strong> (0,764 → 0,956). Sebep şu:</p>
+<p>Ölçüm, birleşik korpusun en sık <strong>150 jetonunu</strong> özellik olarak alıyor. Tam hadis metni kullanılınca bu 150'nin <strong>33'ü Kur'an'da hiç geçmiyor</strong> — ve tam da isnâd sözcükleri: <span class="mono">بن</span> · <span class="mono">حدثنا</span> · <span class="mono">حدثني</span> · <span class="mono">أخبرنا</span>, artı râvi adları. 21 tanesi daha binde 0,1'den seyrek. <strong>54/150 özellik Kur'an için ölü.</strong></p>
+<p>Her Kur'an bloğunda sıfır olan bir özellik, Kur'an tarafında <strong>sıfır varyans</strong> üretir ve ortalama farkı <strong>mekanik olarak</strong> aşağı çeker. Bu bir üslup bulgusu değil, aritmetik. İsnâd çıkarılınca ölü özellik <strong>54 → 26</strong>'ya iniyor ve Kur'an'ın gerçek değişkenliği görünür oluyor.</p>
+<p class="alt">Ölçütün kendisi sağlam: aynı korpusun iki yarısı 1,046 ve 1,053.</p>
+<div class="uyari n"><b>YENİ İFADE</b><div>Kur'an, Buhârî'nin <strong>anlatı metniyle</strong> karşılaştırıldığında <strong>%7 daha homojen</strong> (z = −14,3). Yön korunuyor, büyüklük dörtte bire iniyor.<br><br><strong>Terazide etkisi sıfır:</strong> bu kalem zaten <span class="mono">+0.00</span>, sıfır bantlı. Arşiv bu ölçümü hiçbir zaman kanıt saymamıştı — <a href="#/tr/b08">motorun</a> ihtiyatı doğru çıktı.</div></div>`},
     {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
 <ul>
   <li><strong>Ön-kayıtlı bir testin pozitif çıkması:</strong> hipotez, sayım birimi ve metin sürümü veri görülmeden yazılıp sonra çalıştırıldığında, kontrol korpuslarında çıkmayan bir sonuç vermesi.</li>
@@ -975,7 +998,7 @@ S.b04 = {
   <li>Stilometrik homojenliğin, <strong>biçimsel kısıtla tamamen</strong> açıklanabildiğinin gösterilmesi. Bunun için biçimsel kısıtlı <em>ama çok yazarlı</em> bir Arapça korpus gerekiyor; şu an elde yok.</li>
   <li>Kontrol korpuslarının birinde aynı testin aynı sonucu vermesi — bu, testin metne değil <strong>yönteme</strong> duyarlı olduğunu gösterirdi.</li>
 </ul>
-<p class="alt">Ve bir açık: kontrol korpuslarından birinin (Arapça hadis külliyatı) <strong>kaynağı kayıtlı değil</strong>. Bu, testi çürütmüyor ama <a href="#/tr/b12d">bağımsız olarak tekrarlanmasını</a> bugün engelliyor.</p>`},
+<p class="alt">Bu açık kapandı: kontrol korpusu artık künyeli ve test bağımsız bir korpusla <strong>replike edildi</strong> — ve replikasyon, manşetin dörtte üçünün bir ölçüm artefaktı olduğunu gösterdi.</p>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"16 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px">Kalem: <strong>Aramîce ödünçlemelerde arkaik fonoloji</strong> <span class="mono">+0.15</span></h4>
@@ -999,6 +1022,7 @@ S.b04 = {
 </ul>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
+<li><span class="cip notr">açık erişim depo</span><div><strong><strong>Buhârî — LK-Hadith-Corpus</strong> (Leeds Üniversitesi + Kral Suud Üniversitesi)</strong> — 97 bab · <strong>7.345 hadis</strong> · <strong>517.131 jeton</strong>; Buhârî klasörü elle denetlenmiş "gold standard"; <strong>isnâd ve matn ayrı sütunlarda</strong>. Künye: Altammami, Atwell & Alsalka, <em>IJASAT</em> / IMAN 2019. K-121'de indirildi ve <code>04 dil</code> testi yeniden koşuldu: <strong>manşet üretildi</strong> (%27, z = −46,8), <strong>ama isnâd çıkarılınca %7'ye ve z = −14,3'e düşüyor</strong> — 54/150 özellik Kur'an'da ölü</div></li>
 <li><span class="cip notr">tanzil.net</span><div><strong><strong>Kur'an — Tanzil Uthmânî ve Tanzil Simple (iki imlâ)</strong></strong> — ikisi de tamamı; sürüm hassasiyeti testi imlâya dayanıklı çıktı</div></li>
 <li><span class="cip notr">dijital nüsha</span><div><strong><strong>Kur'an — <code>t_quran.json</code> (Hafs/rasm tabanı), 114 sure</strong></strong> — tamamı; <code>parse.py</code> <code>norm_ar</code> normalizasyonuyla</div></li>
 <li><span class="cip notr">Sefaria API</span><div><strong><strong>Tanah — MAM / Halep geleneği</strong></strong> — karşılaştırma sürümü; WLC ile sonuç farkı yok</div></li>
@@ -1007,13 +1031,11 @@ S.b04 = {
 <li><span class="cip notr">önizleme</span><div><strong>Klar (ed.), Structural Dividers in the Qur'an</strong> — 109 sayfalık önizleme</div></li>
 <li><span class="cip notr">önizleme</span><div><strong>Klar, "Structural Dividers in the Qur'an", giriş bölümü (2021): 1-24</strong> — tamamı</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Stefanidis, "The Qur'an Made Linear", JQS (2008)</strong> — erişilemedi; üç akademik uç hız sınırı verdi</div></li>
-<li><span class="cip acik">⚠ adressiz</span><div><strong>⚠ <strong>Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)</strong></strong> — 222 blok × 2.500 jeton (≈555 bin jeton); iç Delta 1,043. <strong><code>04 dil</code> kümesinin manşetini taşıyor</strong> (Kur'an %27 daha homojen, z = −40). <strong>Kaynağı hiçbir yerde yok:</strong> <code>DEVIR-NOTU.md</code> §3'te yalnız "açık hadis korpusları" yazıyor — ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin var (İ-80)</div></li>
 </ul>
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
 <li><span class="cip acik">erişilemedi</span><div><strong>Stefanidis, "The Qur'an Made Linear", JQS (2008)</strong><br>Üç akademik uç aynı gün hız sınırı verdi; <strong>dolanılmadı</strong></div></li>
-<li><span class="cip acik">adressiz</span><div><strong>Buhârî korpusunun kaynağı</strong> <span class="terim">— kalem: Stilometrik homojenlik</span><br>222 blok × 2.500 jeton; <code>04 dil</code> manşetini (Kur'an %27 daha homojen, z = −40) taşıyor. <code>DEVIR-NOTU.md</code> §3'te yalnız "açık hadis korpusları" yazıyor: ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin adresi var (İ-80)</div></li>
 </ul>
 `}
   ],
@@ -1080,9 +1102,10 @@ S.b05 = {
 <tr><td>Kur'an</td><td>Hafs</td><td class="sag mono">6.236 ayet</td><td class="sag mono">77.429</td><td class="sag mono">325.386</td></tr>
 <tr><td>Tanah</td><td>Leningrad</td><td class="sag mono">23.213 ayet</td><td class="sag mono">306.801</td><td class="sag mono">1.203.071</td></tr>
 <tr><td>Yeni Ahit</td><td>Nestle 1904</td><td class="sag mono">7.943 ayet</td><td class="sag mono">137.779</td><td class="sag mono">680.215</td></tr>
-<tr><td>Buhârî <em>(kontrol)</em></td><td>ara-bukhari</td><td class="sag mono">7.589 hadis</td><td class="sag mono">556.035</td><td class="sag mono">2.152.235</td></tr>
+<tr><td>Buhârî <em>(kontrol)</em></td><td><span class="mono">ara-bukhari</span> <span class="terim">→ replikasyon: LK-Hadith-Corpus</span></td><td class="sag mono">7.589 hadis</td><td class="sag mono">556.035</td><td class="sag mono">2.152.235</td></tr>
 </tbody></table></div>
-<p>Sürüm bağımlılığı ayrıca sınandı: Yeni Ahit için ikinci bir sürümle (SBLGNT) koşulan test neredeyse aynı sonucu verdi (1.355 eşit çift, 380/500 biçim). Bir örüntünün sürüm değişikliğine dayanması, önceden ilan edilmiş üç ölçütten biriydi.</p>`},
+<p>Sürüm bağımlılığı ayrıca sınandı: Yeni Ahit için ikinci bir sürümle (SBLGNT) koşulan test neredeyse aynı sonucu verdi (1.355 eşit çift, 380/500 biçim). Bir örüntünün sürüm değişikliğine dayanması, önceden ilan edilmiş üç ölçütten biriydi.</p>
+<div class="uyari n"><b>KONTROL METNİNİN KENDİ KÜNYESİ</b><div><span class="mono">ara-bukhari</span> bir sürüm dizesiydi ama <strong>kamuya açık bir tanımlayıcı değil</strong>: o dizeyle korpus geri getirilemiyordu. Test bu yüzden <strong>bağımsız ve künyeli bir korpusla</strong> yeniden koşuldu — <strong>LK-Hadith-Corpus</strong> (Leeds Üniversitesi + Kral Suud Üniversitesi; Altammami, Atwell &amp; Alsalka 2019; 97 bab · 7.345 hadis · 517.131 jeton). Farklı korpus, aynı sonuç: bu bir yeniden koşma değil <strong>replikasyon</strong>. Ayrıntısı <a href="#/tr/b04">4. bölümde</a>.</div></div>`},
     {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
 <ul>
   <li>Betimleyici bir ölçümün <strong>gerçekten ayırt ettiğinin</strong> gösterilmesi: iki modelin o ölçüm için farklı beklenti ürettiğinin, ölçüm yapılmadan önce yazılmış bir gerekçeyle kanıtlanması.</li>
@@ -2113,10 +2136,10 @@ S.b12 = {
 <h4 style="margin-top:22px">İkinci vaka</h4>
 <p>Bir kitap bölümü, bir kaleme dayanak olarak anılıyordu. Cilt temin edilip <strong>hedef sayfalar, bölümün tamamı ve cilt geneli</strong> tarandığında alıntı <strong>hiçbir yerde bulunamadı</strong>. Kalemin tek dayanağı çürüdü.</p>
 <div class="uyari n"><b>VE BİR ÜÇÜNCÜSÜ</b><div>Bir künyeyi <strong>düzeltmek, içeriğini doğrulamak değildir</strong>. Bir turda bir eserin künyesi düzeltilmişti; bu, o eserin okunduğu anlamına gelmiyordu ve kalem hâlâ dayanaksızdı. Kural buradan çıktı, ve bugün <a href="#/tr/b12d">mekanik olarak</a> sınanıyor.</div></div>`},
-    {b:"Karar defteri nedir?", et:"120 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"121 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 120 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 121 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -2266,10 +2289,10 @@ S.b12d = {
 <tr><td>Tanah</td><td>Westminster Leningrad Codex (OSIS XML, 39 kitap)</td><td><span class="mono">openscriptures/morphhb</span></td></tr>
 <tr><td>Tanah <span class="terim">(karşılaştırma)</span></td><td>MAM / Halep geleneği</td><td>Sefaria API</td></tr>
 <tr><td>Yeni Ahit</td><td>Nestle 1904 morfolojik metin</td><td>dijital nüsha</td></tr>
-<tr><td><strong>⚠ Buhârî</strong></td><td>222 blok × 2.500 jeton ≈ 555 bin jeton</td><td><strong>YOK</strong></td></tr>
+<tr><td>Buhârî</td><td>97 bab · 7.345 hadis · 517.131 jeton <span class="terim">(replikasyon korpusu)</span></td><td><strong>LK-Hadith-Corpus</strong> <span class="terim">Leeds Ü. + Kral Suud Ü.</span></td></tr>
 </tbody></table></div>
-<p>Son satır bu çalışmanın en büyük <strong>yeniden üretilebilirlik açığı</strong>. Buhârî korpusu, dil kümesinin manşetini taşıyor: <em>"Kur'an %27 daha homojen; boyut kontrolünde z = −40."</em> Ve devir notunda o korpusun kaynağı için yazan tek şey şu: <em>"açık hadis korpusları"</em>. Ad yok, nüsha yok, sürüm yok, adres yok.</p>
-<div class="uyari n"><b>KARAR</b><div>Katsayı oynatılmadı, test geri çekilmedi: korpus mevcut ve sonuç ondan çıktı. Eksik olan <strong>denetlenebilirlik</strong>. Bir denetçi bugün o sayıyı tekrar üretemez. Açık kalem olarak ilan edildi.</div></div>`},
+<p>Son satır bu çalışmanın en büyük <strong>yeniden üretilebilirlik açığıydı</strong>. Buhârî korpusu dil kümesinin manşetini taşıyor, ve devir notunda kaynağı için yazan tek şey <em>"açık hadis korpusları"</em>ydı. Portalın künye tablosunda bir sürüm dizesi vardı (<span class="mono">ara-bukhari</span>) ama o dize kamuya açık bir tanımlayıcı değil: kimse onunla korpusu geri getiremezdi.</p>
+<div class="uyari n"><b>KAPANDI — VE BİR ŞEY BULDU</b><div>Test <strong>bağımsız, künyeli bir korpusla replike edildi</strong>. Manşet üretildi (%27, z = −46,8), <strong>ama isnâd zincirleri çıkarılınca %7'ye ve z = −14,3'e düştü</strong>: farkın büyük kısmı bir özellik kümesi artefaktıydı. <a href="#/tr/b04">Ayrıntısı 4. bölümde.</a><br><br>Yani açığı kapatmak, kapatılan şeyin kendisi hakkında bir bulgu üretti. Katsayı etkisi sıfır: kalem zaten <span class="mono">+0.00</span>.</div></div>`},
     {b:"\"Dayanağı hiç açılmamış kalem\" turu artık mekanik", id:"derin-k015", et:"kural", g:`
 <p>Arşivin en eski kurallarından biri şudur: <strong>birincil metni okunmamış bir kaynak katsayı taşıyamaz.</strong> Kural yazılıydı ama uygulaması elle bakmaya kalmıştı, yani hiç sınanmamıştı.</p>
 <p>Kaynak haritası kurulunca kural ilk kez <strong>mekanik olarak</strong> koştu: her kalem, arkasındaki okuma kaydına bağlandı, ve bağı olmayanlar listelendi. İlk koşuşta <strong>bir tane</strong> çıktı ve açık ilan edildi.</p>
@@ -2351,7 +2374,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-120). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-121). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],

@@ -23,7 +23,28 @@ frontmatter-karari: K-063
 | Kur'an | 30 | **0,760** |
 | Buhârî (çok râvi, aynı dil) | 222 | 1,043 |
 
-Kur'an %27 daha homojen. **Boyut kontrolü:** Buhârî'den Kur'an büyüklüğünde 200 bitişik dilim → ortalama 1,093 (sd 0,008); Kur'an **z = −40**. Kur'an içinde kısa/uzun ayet ayrımı da heterojenlik göstermiyor (0,790 / 0,771) — yani sonuç iki ayrı üslubun ortalanmasından doğmuyor.
+Kur'an %27 daha homojen. **Boyut kontrolü:** Buhârî'den Kur'an büyüklüğünde 200 bitişik dilim → ortalama 1,093 (sd 0,008); Kur'an **z = −40**.
+
+> ### ⚠ K-121 DÜZELTMESİ — bu sayının dörtte üçü bir ölçüm artefaktı
+>
+> Test, **künyeli korpuslarla yeniden koşuldu** (Kur'an: Tanzil.net Uthmânî/Simple, CC BY 3.0 · Buhârî: **LK-Hadith-Corpus**, Leeds + Kral Suud, Altammami vd. 2019, 97 bab, 7.345 hadis, 517.131 jeton). Betik **değiştirilmedi**.
+>
+> **Manşet üretildi:** Kur'an 0,764 · Buhârî 1,051 · %27 · **z = −46,8**. Yani kayıtsız korpusla hesaplanan sayı, künyeli korpusla da çıkıyor.
+>
+> **Ama yeni korpus isnâdı ayrı taşıyor, ve arşiv bu kontrolü hiç yapmamıştı.** Hadis metninin **%28'i isnâd zinciridir** ve Kur'an'da karşılığı yoktur. İsnâd çıkarılınca:
+>
+> | Karşılaştırma | Kur'an | Buhârî | Fark | Boyut kontrolü |
+> |---|---|---|---|---|
+> | tam hadis metni | 0,764 | 1,051 | %27 | z = −46,8 |
+> | **yalnız matn** | **0,956** | **1,031** | **%7** | **z = −14,3** |
+>
+> **Mekanizma:** düşüş Buhârî'den değil **Kur'an'dan** geliyor (0,764 → 0,956). Özellik kümesi birleşik korpusun en sık 150 jetonu; tam metin kullanılınca bunların **33'ü Kur'an'da hiç geçmiyor** (`بن` · `حدثنا` · `حدثني` · `أخبرنا` ve râvi adları), 21'i binde 0,1'den seyrek. **54/150 özellik Kur'an için ölü**, ve her blokta sıfır olan bir özellik sıfır varyans üretip ortalama Delta'yı **mekanik olarak** aşağı çeker. İsnâd çıkarılınca ölü özellik 54 → 26.
+>
+> **Ölçüt sağlam:** aynı korpusun iki yarısı 1,046 / 1,053.
+>
+> **Yayınlanacak ifade:** *Kur'an, Buhârî'nin anlatı metniyle karşılaştırıldığında %7 daha homojen (z = −14,3).* Tam metinle %27 çıkar ama farkın büyük kısmı özellik kümesi kirlenmesidir.
+>
+> **Katsayı etkisi SIFIR:** `Stilometrik homojenlik (kendi ölçümümüz)` kalemi zaten `+0.00`, sıfır bantlı. Arşiv bu ölçümü hiçbir zaman kanıt saymamıştı — ihtiyat doğru çıktı. Kur'an içinde kısa/uzun ayet ayrımı da heterojenlik göstermiyor (0,790 / 0,771) — yani sonuç iki ayrı üslubun ortalanmasından doğmuyor.
 
 ### Ama kritik itiraz: kafiye kısıtı
 Kur'an baştan sona secili, Buhârî nesir. Biçimsel kısıt tek başına üslup çeşitliliğini bastırabilir. Bunu test etmek için **biçimsel kısıtlı ama çok yazarlı** bir Arapça korpus gerekti: klasik Arap şiiri (`arbml/ashaar`, 254.630 şiir, şair ve dönem etiketli).
