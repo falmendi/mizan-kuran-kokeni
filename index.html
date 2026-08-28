@@ -192,6 +192,43 @@ td.sag,th.sag{text-align:end;font-variant-numeric:tabular-nums}
 .cip.acik{color:var(--askin);border-color:var(--askin-zayif);background:var(--askin-zayif)}
 .cip.notr{color:var(--sonuk);border-color:var(--cizgi);background:var(--yuzey2)}
 
+/* ── MODEL DURUMU ÇİPLERİ (K-110) ────────────────────────────────
+   AYRI bir anlam ekseni: "kanıt bu modeli eledi mi?" — kırmızıdan yeşile.
+   Kanıt renkleriyle (teal=doğal lehine / bronz=aşkın lehine) KARIŞTIRILMAMALI;
+   o yüzden ayrı sınıflar ve tablo altında kendi açıklaması var.
+   Renkler dataviz doğrulayıcısından geçti (all-pairs, iki mod):
+     CVD en kötü çift ΔE 9.6 · normal görüş ΔE 24.8 · metin kontrastı ≥ 5.3:1
+   Renk TEK BAŞINA anlam taşımıyor: her çipin ayrı bir ŞEKLİ var
+   (elmas = elendi · halka = kısmen · dolu daire = ayakta) ve etiketi yazılı. */
+:root{
+  --m-elendi:#c0392b; --m-elendi-metin:#a8281c; --m-elendi-zemin:#FDF0EE; --m-elendi-cizgi:#F2D4CF;
+  --m-kismen:#e2a010; --m-kismen-metin:#8a5a00; --m-kismen-zemin:#FBF3E0; --m-kismen-cizgi:#EEDFB4;
+  --m-ayakta:#00836B; --m-ayakta-metin:#00695A; --m-ayakta-zemin:#E9F4F1; --m-ayakta-cizgi:#C6E2DA;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --m-elendi:#e2705f; --m-elendi-metin:#f0938a; --m-elendi-zemin:#2A1E1D; --m-elendi-cizgi:#4A2B27;
+    --m-kismen:#e5b345; --m-kismen-metin:#e8bf5f; --m-kismen-zemin:#2A2418; --m-kismen-cizgi:#4A3F22;
+    --m-ayakta:#2fa693; --m-ayakta-metin:#5CC4B0; --m-ayakta-zemin:#16302C; --m-ayakta-cizgi:#265048;
+  }
+}
+:root[data-theme="dark"]{
+  --m-elendi:#e2705f; --m-elendi-metin:#f0938a; --m-elendi-zemin:#2A1E1D; --m-elendi-cizgi:#4A2B27;
+  --m-kismen:#e5b345; --m-kismen-metin:#e8bf5f; --m-kismen-zemin:#2A2418; --m-kismen-cizgi:#4A3F22;
+  --m-ayakta:#2fa693; --m-ayakta-metin:#5CC4B0; --m-ayakta-zemin:#16302C; --m-ayakta-cizgi:#265048;
+}
+.cip.m-elendi{color:var(--m-elendi-metin);border-color:var(--m-elendi-cizgi);background:var(--m-elendi-zemin)}
+.cip.m-kismen{color:var(--m-kismen-metin);border-color:var(--m-kismen-cizgi);background:var(--m-kismen-zemin)}
+.cip.m-ayakta{color:var(--m-ayakta-metin);border-color:var(--m-ayakta-cizgi);background:var(--m-ayakta-zemin)}
+/* ikincil kodlama: ŞEKİL — renk körlüğünde de ayrışsın */
+.cip.m-elendi::before{background:var(--m-elendi);border-radius:1px;transform:rotate(45deg);width:6px;height:6px}
+.cip.m-kismen::before{background:transparent;border:1.5px solid var(--m-kismen);width:7px;height:7px}
+.cip.m-ayakta::before{background:var(--m-ayakta);width:6px;height:6px}
+
+/* tablo altı anahtarı */
+.durum-anahtar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+  margin:-14px 0 26px;font-family:var(--f-mono);font-size:11px;color:var(--sonuk)}
+
 /* ── alıntı ── */
 blockquote{margin:24px 0;padding:2px 0 2px 20px;border-inline-start:2px solid var(--cizgi-koyu)}
 blockquote p{font-size:15.5px;line-height:1.62;font-style:italic}
@@ -388,7 +425,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 109 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 110 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -1201,12 +1238,13 @@ S.b10 = {
 <div class="tablo-sar"><table>
 <thead><tr><th>Model</th><th>Hüküm</th></tr></thead>
 <tbody>
-<tr><td><strong>H1</strong> · bilinçli uydurma</td><td><span class="cip dusuk">zayıfladı</span> Aleyhte pasajlar ve okuryazarlık kısıtı onu doğrudan zorluyor</td></tr>
-<tr><td><strong>H3</strong> · doğrudan derleme</td><td><span class="cip dusuk">büyük ölçüde elendi</span> Bu arşivin kendi taramalarıyla</td></tr>
-<tr><td><strong>H4</strong> · radikal kolektif üretim</td><td><span class="cip dusuk">elendi</span> Erken tek arketip; ılımlı biçimi (redaksiyon penceresi) açık</td></tr>
-<tr><td><strong>H2 + H5</strong> · sözlü sentez + deha + samimi deneyim</td><td><span class="cip notr">ayakta, en çok desteklenen</span> Aldatma içermiyor</td></tr>
-<tr><td><strong>H6</strong> · aşkın kaynak</td><td><span class="cip acik">elenmedi</span> Ama ayırt edici öngörüsü bulunamadı</td></tr>
+<tr><td><strong>H1</strong> · bilinçli uydurma</td><td><span class="cip m-kismen">zayıfladı</span> Aleyhte pasajlar ve okuryazarlık kısıtı onu doğrudan zorluyor</td></tr>
+<tr><td><strong>H3</strong> · doğrudan derleme</td><td><span class="cip m-elendi">büyük ölçüde elendi</span> Bu arşivin kendi taramalarıyla</td></tr>
+<tr><td><strong>H4</strong> · radikal kolektif üretim</td><td><span class="cip m-elendi">elendi</span> Erken tek arketip; ılımlı biçimi (redaksiyon penceresi) açık</td></tr>
+<tr><td><strong>H2 + H5</strong> · sözlü sentez + deha + samimi deneyim</td><td><span class="cip m-ayakta">ayakta, en çok desteklenen</span> Aldatma içermiyor</td></tr>
+<tr><td><strong>H6</strong> · aşkın kaynak</td><td><span class="cip m-ayakta">elenmedi</span> Ama ayırt edici öngörüsü bulunamadı</td></tr>
 </tbody></table></div>
+<div class="durum-anahtar"><span><span class="cip m-elendi">elendi</span></span><span><span class="cip m-kismen">kısmen elendi</span></span><span><span class="cip m-ayakta">ayakta</span></span><span style="opacity:.75">bu renkler <strong>modelin elenip elenmediğini</strong> gösterir, terazinin hangi yöne bastığını değil</span></div>
 <div class="uyari"><b>ÖNEMLİ</b><div>Bu sonuç <strong>"Kur'an uydurmadır" demek değildir.</strong> Uydurmanın teknik biçimleri (bilinçli uydurma, doğrudan derleme, radikal geç üretim) tam da verinin zayıflattığı modellerdir. Aralık yalnız şunu söyler: eldeki tarihsel veri, metni sözlü sentez ve samimi deneyimle açıklamayı, aşkın kaynakla açıklamaktan kurala göre 6-20 kat daha az zorlar. O kadar: ne daha az, ne daha çok.</div></div>
 
 <h2 id="yanlislayici">Bu sonucu ne çürütür</h2>
@@ -1252,13 +1290,14 @@ S.b10 = {
 <div class="tablo-sar"><table>
 <thead><tr><th>Model</th><th>Hüküm</th><th>Gerekçe</th></tr></thead>
 <tbody>
-<tr><td><strong>H1</strong><br><span class="terim">bilinçli uydurma</span></td><td><span class="cip dusuk">zayıfladı</span></td><td>Yazarın aleyhine ayetler, bu modelin "beklemediği" sütununun tam içeriği ve metinde duruyorlar. Hicaz okuryazarlık kısıtı ayrıca zorluyor. <strong>Elenmedi:</strong> bilinçli bir yazar aleyhte malzemeyi stratejik olarak da koyabilir.</td></tr>
-<tr><td><strong>H2</strong><br><span class="terim">sözlü sentez</span></td><td><span class="cip notr">en çok desteklenen</span></td><td>Paralellikler ortak muhit kovasında, doğrudan bağımlılık kovasında değil. Dört taramada ortak hata bulunamadı. Motifler yüzyıllar önce dolaşımda. Yesrib Yahudi cemaati epigrafide ve edebiyatta belgeli.</td></tr>
-<tr><td><strong>H3</strong><br><span class="terim">doğrudan derleme</span></td><td><span class="cip dusuk">büyük ölçüde elendi</span></td><td>Filolojik bağımlılığın altın standardı, yani kaynaktaki bir hatanın türev metinde yinelenmesi, hiçbir dosyada gösterilemedi. İslam öncesi Arapça İncil çevirisi ve Hıristiyan-Arap edebiyatı belgelenmiş değil. Altı paralellik tek tek elendi.</td></tr>
-<tr><td><strong>H4</strong><br><span class="terim">kolektif üretim</span></td><td><span class="cip dusuk">radikal biçimi elendi</span></td><td>Ortak imlâ argümanı ve dört ata kodeksin soy ağacı tek erken yazılı arketip gerektiriyor. Yaklaşık 400 metinlik grafiti külliyatında anlam düzeyinde varyant yok. <strong>Ilımlı biçimi ayakta:</strong> sınırlı geç redaksiyon.</td></tr>
-<tr><td><strong>H5</strong><br><span class="terim">deha + samimi deneyim</span></td><td><span class="cip notr">çizilmedi</span></td><td>Varsayılan rakip. Sözlü kompozisyon kapasitesi ampirik olarak belgeli. Kendi yanlışlayıcısı test edildi ve tetiklenmedi: sekiz "mucize" iddiasının hiçbiri anlam kilidinden geçemedi.</td></tr>
-<tr><td><strong>H6</strong><br><span class="terim">aşkın kaynak</span></td><td><span class="cip acik">elenmedi, ayırt edilemedi</span></td><td><strong>Lehine:</strong> radikal geç derleme modelinin elenmesi, Hicaz lehçesi delili, arkaik dil katmanı. <strong>Aleyhine:</strong> kilitli kozmoloji dönemin Yakın Doğu kozmografyasını paylaşıyor. Bu modeli <em>ayırt edici</em> kılacak hiçbir şey bulunamadı.</td></tr>
+<tr><td><strong>H1</strong><br><span class="terim">bilinçli uydurma</span></td><td><span class="cip m-kismen">zayıfladı</span></td><td>Yazarın aleyhine ayetler, bu modelin "beklemediği" sütununun tam içeriği ve metinde duruyorlar. Hicaz okuryazarlık kısıtı ayrıca zorluyor. <strong>Elenmedi:</strong> bilinçli bir yazar aleyhte malzemeyi stratejik olarak da koyabilir.</td></tr>
+<tr><td><strong>H2</strong><br><span class="terim">sözlü sentez</span></td><td><span class="cip m-ayakta">en çok desteklenen</span></td><td>Paralellikler ortak muhit kovasında, doğrudan bağımlılık kovasında değil. Dört taramada ortak hata bulunamadı. Motifler yüzyıllar önce dolaşımda. Yesrib Yahudi cemaati epigrafide ve edebiyatta belgeli.</td></tr>
+<tr><td><strong>H3</strong><br><span class="terim">doğrudan derleme</span></td><td><span class="cip m-elendi">büyük ölçüde elendi</span></td><td>Filolojik bağımlılığın altın standardı, yani kaynaktaki bir hatanın türev metinde yinelenmesi, hiçbir dosyada gösterilemedi. İslam öncesi Arapça İncil çevirisi ve Hıristiyan-Arap edebiyatı belgelenmiş değil. Altı paralellik tek tek elendi.</td></tr>
+<tr><td><strong>H4</strong><br><span class="terim">kolektif üretim</span></td><td><span class="cip m-kismen">radikal biçimi elendi</span></td><td>Ortak imlâ argümanı ve dört ata kodeksin soy ağacı tek erken yazılı arketip gerektiriyor. Yaklaşık 400 metinlik grafiti külliyatında anlam düzeyinde varyant yok. <strong>Ilımlı biçimi ayakta:</strong> sınırlı geç redaksiyon.</td></tr>
+<tr><td><strong>H5</strong><br><span class="terim">deha + samimi deneyim</span></td><td><span class="cip m-ayakta">çizilmedi</span></td><td>Varsayılan rakip. Sözlü kompozisyon kapasitesi ampirik olarak belgeli. Kendi yanlışlayıcısı test edildi ve tetiklenmedi: sekiz "mucize" iddiasının hiçbiri anlam kilidinden geçemedi.</td></tr>
+<tr><td><strong>H6</strong><br><span class="terim">aşkın kaynak</span></td><td><span class="cip m-ayakta">elenmedi, ayırt edilemedi</span></td><td><strong>Lehine:</strong> radikal geç derleme modelinin elenmesi, Hicaz lehçesi delili, arkaik dil katmanı. <strong>Aleyhine:</strong> kilitli kozmoloji dönemin Yakın Doğu kozmografyasını paylaşıyor. Bu modeli <em>ayırt edici</em> kılacak hiçbir şey bulunamadı.</td></tr>
 </tbody></table></div>
+<div class="durum-anahtar"><span><span class="cip m-elendi">elendi</span></span><span><span class="cip m-kismen">kısmen elendi</span></span><span><span class="cip m-ayakta">ayakta</span></span><span style="opacity:.75">bu renkler <strong>modelin elenip elenmediğini</strong> gösterir, terazinin hangi yöne bastığını değil</span></div>
 <p>Çalışma üç yaygın iddiayı incelemek için kurulmuştu. Teknik karşılıkları ve hükümleri şöyle: <strong>"Muhammed uydurdu"</strong> H1'dir ve veri onu zayıflatıyor. <strong>"Tevrat ve İncil'den derlendi"</strong> H3'tür ve veri onu büyük ölçüde eliyor. <strong>"Kur'an uydurmadır"</strong> ise H1, H3 ve radikal H4'ün toplamıdır; üçü de zayıflamış durumda. Ayakta kalan doğal model bunların hiçbiri değil: H2 ile H5'in bileşimi, ve o bileşim <strong>aldatma içermiyor</strong>.</p>`},
     {b:"Yanlışlayıcılardan biri kısmen test edildi", et:"Ṣanʿāʾ 1", g:`
 <p>İkinci yanlışlayıcı, 19. surenin erken bir yazmada çıkması, kısmen sınandı. Ṣanʿāʾ 1 palimpsestinin standart dışı alt metni sureyi <strong>19:1'den yaklaşık 19:74'e kadar</strong> taşıyor. Doğum anlatısı ve hurma ağacı pasajı dahil, dokuz varyantla, ikisi doğrudan hurma pasajında.</p>
@@ -1383,10 +1422,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"109 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"110 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 109 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 110 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1588,7 +1627,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-109). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-110). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],
@@ -1732,24 +1771,7 @@ function anaHtml(){
       '<a class="dugme" href="#/'+DIL+'/yontem">Yöntemi oku</a>' +
       '<a class="dugme" href="#/'+DIL+'/b10">Sonuca atla</a>' +
     '</div>' +
-    '<figure class="eksen" aria-label="Dört toplama kuralının değerleri sayı doğrusunda">' +
-      '<svg viewBox="0 0 860 116" role="img">' +
-        '<line x1="30" y1="62" x2="830" y2="62" stroke="var(--cizgi)" stroke-width="2"/>' +
-        '<rect x="80" y="54" width="262.5" height="16" rx="8" fill="var(--dogal-zayif)"/>' +
-        '<line x1="730" y1="32" x2="730" y2="86" stroke="var(--sonuk)" stroke-width="1.5" stroke-dasharray="3 4"/>' +
-        '<text x="730" y="104" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--sonuk)">0</text>' +
-        '<g font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">' +
-          '<text x="105" y="104" text-anchor="middle">−1.25</text>' +
-          '<text x="355" y="104" text-anchor="middle">−0.75</text>' +
-          '<text x="605" y="104" text-anchor="middle">−0.25</text>' +
-        '</g>' +
-        '<g data-ipucu="Ham toplam · L = −1.300 · başabaş önsel %95,2"><circle cx="80" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="80" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g>' +
-        '<g data-ipucu="Kaynağa göre gruplu · L = −0.915 · başabaş önsel %89,2"><circle cx="272.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="272.5" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g>' +
-        '<g data-ipucu="Mevcut kural · L = −0.810 · başabaş önsel %86,6"><circle cx="325" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="323" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g>' +
-        '<g data-ipucu="İşarete göre ayrık · L = −0.775 · başabaş önsel %85,6"><circle cx="342.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="370" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g>' +
-      '</svg>' +
-      '<figcaption class="eksen-not"><span>← doğal açıklamalar lehine</span><span>dört toplama kuralı</span><span>aşkın kaynak lehine →</span></figcaption>' +
-    '</figure>' +
+    '<figure class="eksen" aria-label="Dört toplama kuralının değerleri sayı doğrusunda; alt ölçek kaç kata bir olduğunu gösterir"><svg viewBox="0 0 860 190" role="img"><line x1="30" y1="62" x2="830" y2="62" stroke="var(--cizgi)" stroke-width="2"/><rect x="80" y="54" width="262.5" height="16" rx="8" fill="var(--dogal-zayif)"/><line x1="730" y1="32" x2="730" y2="86" stroke="var(--sonuk)" stroke-width="1.5" stroke-dasharray="3 4"/><text x="730" y="104" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--sonuk)">0</text><g font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)"><text x="80" y="104" text-anchor="middle">−1.30</text><text x="355" y="104" text-anchor="middle">−0.75</text><text x="605" y="104" text-anchor="middle">−0.25</text></g><g data-ipucu="Ham toplam · L = −1.300 · doğal açıklama lehine 20:1 · başabaş önsel %95,2"><circle cx="80" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="80" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g><g data-ipucu="Kaynağa göre gruplu · L = −0.915 · doğal açıklama lehine 8:1 · başabaş önsel %89,2"><circle cx="272.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="272.5" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g><g data-ipucu="Mevcut kural · L = −0.810 · doğal açıklama lehine 6,5:1 · başabaş önsel %86,6"><circle cx="325" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="323" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g><g data-ipucu="İşarete göre ayrık · L = −0.775 · doğal açıklama lehine 6:1 · başabaş önsel %85,6"><circle cx="342.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="370" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g><line x1="30" y1="130" x2="830" y2="130" stroke="var(--cizgi)" stroke-width="1"/><text x="30" y="122" font-family="IBM Plex Mono,monospace" font-size="9.5" letter-spacing=".08em" fill="var(--sonuk)">AYNI ŞEY, GÜNLÜK DİLDE: KAÇ KATA BİR</text><g><line x1="730.0" y1="126" x2="730.0" y2="134" stroke="var(--cizgi-koyu)" stroke-width="1"/><text x="730.0" y="148" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">eşit</text></g><g><line x1="579.5" y1="126" x2="579.5" y2="134" stroke="var(--cizgi-koyu)" stroke-width="1"/><text x="579.5" y="148" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">2:1</text></g><g><line x1="429.0" y1="126" x2="429.0" y2="134" stroke="var(--cizgi-koyu)" stroke-width="1"/><text x="429.0" y="148" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">4:1</text></g><g><line x1="230.0" y1="126" x2="230.0" y2="134" stroke="var(--cizgi-koyu)" stroke-width="1"/><text x="230.0" y="148" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">10:1</text></g><g><line x1="79.5" y1="126" x2="79.5" y2="134" stroke="var(--cizgi-koyu)" stroke-width="1"/><text x="79.5" y="148" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">20:1</text></g><rect x="80" y="126" width="262.5" height="8" rx="4" fill="var(--dogal-zayif)"/><text x="211" y="166" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--dogal)" font-weight="500">bandımız: 6 ila 20 kat</text><g opacity=".85"><path d="M28 182 L16 182 M21 178 L16 182 L21 186" stroke="var(--sonuk)" stroke-width="1.2" fill="none" stroke-linecap="round"/><text x="30" y="186" font-family="IBM Plex Mono,monospace" font-size="10" fill="var(--sonuk)">&#8220;kesin hüküm&#8221; sayılan 100:1, bu grafiğin çok solunda kalır</text></g></svg><figcaption class="eksen-not"><span>← doğal açıklamalar lehine</span><span>dört toplama kuralı</span><span>aşkın kaynak lehine →</span></figcaption></figure>' +
   '</div>' +
 
   '<div class="serit"><div class="ic">' +

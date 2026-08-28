@@ -3433,6 +3433,53 @@ K-108 sayının beş yaşama biçimini saymıştı. **Altıncısı bu:**
 
 **Ama zararın cinsi öncekilerden farklı:** bayat bir tablo **okunmak** zorundadır, bayat bir grafik **bakılır.** Hata büyüklük olarak küçüktü (en fazla 0,05 `L`, kabaca noktanın çapı kadar), ama portalın ilk ekranındaydı ve okurun sayılara dair ilk izlenimini kuruyordu.
 
+---
+
+## K-110 · 2026-08-28 · **OKURA GÖRÜNEN İKİ DÜZELTME (Faik'in isteği): eksene günlük-dil ölçeği, hüküm tablosuna kırmızı-yeşil durum paleti. Ve renk körlüğü tuzağı ölçülerek yakalandı**
+
+**İstek (Faik):** *"sıradan bir insan o grafiğe baktığında ne anlamalı? −0… ne demek, uzak mı yakın mı?"* ve *"renk paletini kırmızıdan yeşile götürelim: elendi kırmızı, olası yeşil."*
+
+### 1 · Eksen: teknik sayı tek başına hiçbir şey söylemiyordu
+
+Grafik `−0.775` yazıyordu; birimi, çapası, karşılığı yoktu. **Okur uzak mı yakın mı olduğunu anlayamazdı, çünkü karşılaştıracağı bir şey verilmemişti.** Bu, K-072'de Faik'in yaptığı eleştirinin aynısı: iç dil kamu sayfasına düz-Türkçe katmanı olmadan sızmış. Orada kodlardı, burada logaritma.
+
+**Eklenen:** aynı çizginin altında ikinci bir ölçek, *"AYNI ŞEY, GÜNLÜK DİLDE: KAÇ KATA BİR"* — `20:1 · 10:1 · 4:1 · 2:1 · eşit`, bandın altında **"bandımız: 6 ila 20 kat"**, ve ipuçları artık `L` ile birlikte kat karşılığını da söylüyor.
+
+> **Ve bir dürüstlük satırı eklendi:** *"'kesin hüküm' sayılan 100:1, bu grafiğin çok solunda kalır."* Hesaplanınca 100:1'in `x = −270`'e, yani **tuvalin tamamen dışına** düştüğü görüldü. Bu bilgi arşivin lehine değil; okur artık ne kadar **güçlü olmadığımızı** da görüyor. Ölçeği genişletip noktaları sıkıştırmak yerine, eksenin bunu gösteremediğini yazmak tercih edildi.
+
+### 2 · Hüküm tablosu: renkler yanlış ekseni gösteriyordu
+
+Model hüküm tablosu, sayfanın **kanıt** paletini kullanıyordu (teal = doğal lehine, bronz = aşkın lehine). Sonuç saçmaydı: **"büyük ölçüde elendi" yeşil, "en çok desteklenen" gri** görünüyordu.
+
+**Sebep bir anlam çakışması:** o sütun kanıtın yönünü değil, **modelin elenip elenmediğini** söylüyor. İki ayrı eksen, tek palet.
+
+**Ayrı bir durum paleti tanımlandı** (`m-elendi` · `m-kismen` · `m-ayakta`) ve tablonun altına kendi anahtarı kondu: *"bu renkler modelin elenip elenmediğini gösterir, terazinin hangi yöne bastığını değil."*
+
+| Model | Yeni hüküm rengi |
+|---|---|
+| H3 doğrudan derleme · H4 radikal kolektif | **elendi** (kırmızı) |
+| H1 bilinçli uydurma | **kısmen elendi** (amber) |
+| H2+H5 · H5 · H6 | **ayakta** (yeşil) |
+
+> **H6 yeşil, ve bu bilerek.** O sütunun sorusu *"elendi mi?"* ve H6 için cevap **hayır**. Terazinin H6 aleyhine bastığını `L` grafiği söylüyor; hüküm tablosunun işi o değil. İki ekseni ayırmanın bedeli de kazancı da bu.
+
+### 3 · ⚠ Kırmızı-yeşil renk körlüğünde ÇÖKÜYOR — ölçülerek yakalandı
+
+İstenen palet göz kararı uygulanmadı, **doğrulayıcıdan geçirildi**. Düz kırmızı-yeşil ikilisi **deuteranopi altında ΔE 3,0-4,3** verdi, yani erkeklerin yaklaşık %8'i için o iki çip **aynı renk**. "Kırmızı kötü, yeşil iyi" en yaygın erişilebilirlik tuzağıdır ve tam da buraya düşülüyordu.
+
+**Çözüm iki katmanlı:**
+
+1. **Yeşil ucu maviye kaydırıldı** (sayfanın kendi teal'i `#00836B`). Doğrulama sonucu: CVD en kötü çift **ΔE 9,6** (geçti) · normal görüş **ΔE 24,8** (geçti) · metin kontrastı **≥ 5,3:1** (WCAG AA).
+2. **Renk tek başına bırakılmadı: her çipin ayrı ŞEKLİ var** — elmas (elendi) · halka (kısmen) · dolu daire (ayakta). Siyah beyaz baskıda ya da tam renk körlüğünde bile ayrışıyor.
+
+Koyu tema için ayrı adımlar seçildi ve kendi zeminine karşı ayrıca doğrulandı (otomatik çevirme yapılmadı).
+
+### 4 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen tek şey aynı sayıların okunabilirliği.
+
+**Kayda geçen yöntem notu:** bu turda hiçbir renk seçilmedi, **hesaplandı**. Faik'in istediği palet doğrudan uygulansaydı sayfa erişilebilirlik açısından bozulacaktı; ölçüm bunu isteğin ruhunu bozmadan düzeltti (uçlar hâlâ kırmızı ve yeşil, sadece yeşil biraz mavi tarafta).
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
