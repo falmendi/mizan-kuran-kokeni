@@ -3778,6 +3778,73 @@ Sebep organik: §14 her Faik sorusunda büyüdü (K-076, K-078, K-092). Ama sonu
 
 **Katsayı hareketi: SIFIR.** `09` kümesi −0.420, `L ∈ [−1.300, −0.775]`. Değişen şey **okurun sayıyı yeniden üretebilmesi**.
 
+---
+
+## K-117 · 2026-08-28 · **BÜTÜN DERİN KATMANLAR TARANDI. VE SİMETRİ TESTİNİN OKUMASI SİMETRİK KAYDEDİLMEMİŞ: `11` ailesinin 290 KB'lık okumasının TAMAMI okuma kaydının dışındaydı**
+
+**İstek (Faik):** *"doğru şekilde kararı sen ver, ardından aynı review'ı diğer bölümlerin derine in'leri için de yap."*
+
+### 1 · 9. bölüm için verilen kararlar
+
+**(a) İki deniz bloğu KISALTILMADI.** K-021 geçmişi yeniden yazmayı yasaklıyor, ve o bloğun uzunluğu hak edilmiş: içinde arşivin **kendi hatasının düzeltmesi** (Taberî'ye yanlış atıf), bir **kova taşıması** (C→B) ve **soranın beklentisinin tersine** çıkan bir bulgu var. Oran uğruna kesmek yanlış şeyi optimize etmek olurdu.
+
+**(b) Ama sıra değişti.** Sorun uzunlukta değil **yerdeydi**: okur "Derine in"i açınca ikinci sırada 11 bin karakterlik bir monografiye çarpıyordu. Yeni sıra okurun ihtiyacına göre: kilit terim → **vitrin vakası (Galen)** → paraleller → müfessirin kaynağı → **sayı nasıl çıktı** → yanlışlayıcı → yeni adaylar → dağlar → **derin dalış (iki deniz)** → kaynaklar.
+
+**(c) İki yeni adayın bloğu yazıldı.** K-114'ün `banān` ve `dharrah` satırları tabloda duruyordu ama **gidecek yerleri yoktu**; okur "geçemedi" görüp gerekçeyi göremiyordu. Kusurdu, tercih değil.
+
+**(d) Tekrar eden kaynak listesi kaldırıldı.** Elle yazılmış "6 künye" bloğunun üretilmiş listede **olmayan tek şeyi açık künyelerdi**. Üreticiye `ACIK` listesi eklendi (`kaynak_haritasi.py`), elle yazılan blok kaldırıldı. **Elle bakılan bir yüzey daha eksildi** — K-107/K-113 dersi.
+
+### 2 · Bütün bölümlerin derin katmanı tarandı
+
+12 bölüm, tarayıcıda tek tek açıldı, blok sayısı ve karakter hacmi ölçüldü.
+
+| Bölüm | Blok | Derin katman | Arkasındaki kaynak |
+|---|---|---|---|
+| `b02` anlam kilidi | **1** | 625 kar | protokolün kendisi |
+| **`b11` simetri testi** | **1** | **502 kar** | **290 KB (11 · 11b · 11c · 11d · 11e · 11-EK)** |
+| `b08` motor | 2 | 793 kar | betikler |
+| `b12d` okuma kaydı | 2 | 1.057 kar | 12d |
+| `b01` · `b05` · `b06` · `b07` | 3 | 1.4-2.6 bin | orta |
+| `b10` nihai hesap | 6 | 5.044 kar | dengeli |
+| `b04` sayısal | 6 | 8.125 kar | dengeli |
+| `b09` bilimsel temalar | 10 | 22.347 kar | en ağır |
+
+**`b11` en kötü oran, ve farkla:** arkasında **290 KB** doküman varken portalda **502 karakter**. Bu, arşivin **yöntemsel merkezi** — "aynı ölçüyü üç metne birden uyguladık" iddiasının kanıtı.
+
+### 3 · ⚠ VE ASIL BULGU: `11` ailesinin okumasının TAMAMI kayıt dışıydı
+
+`b11`'in neden bu kadar ince olduğunu araştırırken çıktı. `12d` okuma kaydı `11` ailesi için **sıfır satır** taşıyor. Ölçtüm:
+
+| | |
+|---|---|
+| Doküman hacmi | **290 KB** (`11` · `11b` · `11c` · `11d` · `11e` · `11-EK`) |
+| Ayrı birincil kaynak ailesi | **19** (Raşi 55 · İbn Ezra 73 · Radak 49 · Ramban 39 · Ralbag 31 · Metsudat 32 · Septuaginta 27 · Aristoteles 25 · Talmud 25 · Midraş 23 · Anaksimandros 15 · Vulgata 12 · Plinius 11 · Batlamyus 6 · Lucretius 6 · Epikuros 7 …) |
+| Doğrudan alıntılanan **İbranice metin bloğu** | **1.786** |
+| Ayrı ayet lokusu | **61** |
+| **`12d`'deki satır sayısı** | **0** |
+
+> **Bu, K-095'in bulduğu desenin en büyük örneği.** K-095 `03b`'de sekiz kayıtsız okuma bulmuştu; bu bir **bölüm ailesinin tamamı**.
+>
+> **Ve zehirli tarafı şu:** kayıt dışı kalan şey, tam da **simetri testinin** okuması. Yani *"aynı ölçüyü Tevrat ve İncil'e de uyguladık"* iddiasının dayanağı. **Simetri testinin kendi okuması simetrik kaydedilmemiş.**
+
+**Sonuçları:** `12d`'nin *"39 tam okuma"* sayımı eksik bir tabandan hesaplanıyordu · K-113'ün kurduğu bölüm-kaynak listesinde `11` **hiç yoktu** · ve K-113'ün K-015 turu bu okumaları **göremezdi**.
+
+**Yapıldı:** yedi satır `12d`'ye eklendi, `kaynak_haritasi.py`ye girdi, ve **`b11` portalda ilk kez bir kaynak bloğu kazandı** (7 okuma).
+
+### 4 · İkinci bulgu: `12d` §8'in uygunluk sayacı bayattı
+
+Satır *"Katsayı taşıyan kalem, dayanağı hiç açılmamış: **0 / 24** ✅"* diyordu. **K-113 bunu üç karar önce çürütmüştü** (`Recasting` açıkta, İ-75). Düzeltildi: **1 / 24**, K-115'in Sergius bulgusuyla birlikte.
+
+> Yine aynı sınıf: **bir kapanış ilanı, onu çürüten karardan sonra da yerinde durmuş.**
+
+### 5 · Karara bağlanan: `b02` ve `b11` derin katmanı
+
+**İkisi de yetersiz ve bu bir kusur, tercih değil** — ama bugün yazılmadı, çünkü içerik üretmek gerekiyor, taşımak değil. **İ-78** ve **İ-79** olarak açıldı. `b11` için malzeme `11d` §H'de hazır (iki soruluk dönem taraması, MÖ 3. yy Kudüs / MS 7. yy Hicaz karşılaştırması); `b02` için `00-yontem-el-kitabi` §4.
+
+### 6 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: okuma kaydının tabanı, `b11`'in görünürlüğü, `b09`'un okunabilirliği.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3854,6 +3921,8 @@ Sebep organik: §14 her Faik sorusunda büyüdü (K-076, K-078, K-092). Ama sonu
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
+| **İ-78** | `b11` (simetri testi) derin katmanı **502 karakter**, arkasında **290 KB** doküman var — portalın en kötü kapsama oranı. Malzeme `11d` §H'de hazır (iki soruluk dönem taraması + MÖ 3. yy Kudüs / MS 7. yy Hicaz karşılaştırması) | C | yeni (K-117) |
+| **İ-79** | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter — oysa protokol bütün bölümlerin dayandığı yöntem. Malzeme `00-yontem-el-kitabi` §4 | C | yeni (K-117) |
 | **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
 | **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |

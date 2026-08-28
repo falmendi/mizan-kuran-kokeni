@@ -133,6 +133,33 @@ OKUMA = [
  ("Brock, \"Sergios of Reshʿayna (d. 536)\", *GEDSH*",
   "maddenin tamamı; Galen'in Süryaniceye aktarımı ve Hunayn'ın atfı",
   "Embriyoloji donemde mevcut", None, "açık erişim"),
+
+ # ---------------------------------------------------------------------------
+ # 11 SIMETRI TESTI  (K-117) — bu okumalarin HICBIRI 12d'de yoktu.
+ # 11 ailesi 290 KB, 19 birincil kaynak ailesi, 1.786 Ibranice metin blogu,
+ # 61 ayri ayet lokusu. Okuma kaydi bu bolumu bastan sona atlamis.
+ # K-095'in bulduğu desenin en buyuk ornegi: arsiv KENDI okumasini eksik saymis,
+ # ve tam da SIMETRI testinin okumasini — yani "ayni olcuyu uc metne birden
+ # uyguladik" iddiasinin dayanagini.
+ # ---------------------------------------------------------------------------
+ ("Klasik Yahudi şerh hattı: **Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David**",
+  "61 ayrı ayet lokusu üzerine şerhler; 1.786 İbranice metin bloğu doğrudan alıntılandı "
+  "(Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.)",
+  None, "11", "dijital külliyat"),
+ ("**Septuaginta** ve **Vulgata**", "karşılaştırmalı okumalar; 27 + 12 anma", None, "11", "dijital külliyat"),
+ ("**Talmud** (Berakhot 58b vd.) ve **Midraş** (Bereşit Rabba)",
+  "takımyıldız, gök kubbe ve yaratılış pasajları", None, "11", "dijital külliyat"),
+ ("**Plinius, *Naturalis Historia* 2.56**",
+  "güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda — MS 77 tarihli açık ifade",
+  None, "11", "birincil metin"),
+ ("**Aristoteles, *Meteorologica* I.9 ve *De Caelo* II.14**",
+  "su döngüsü ve yerin küreselliği kanıtları; MÖ 4. yy'dan MS 7. yy'a Yunan-Süryani müfredatının çekirdeği",
+  None, "11", "birincil metin"),
+ ("**Batlamyus, *Almagest* I.4-I.6**",
+  "küresel yer · merkezî yer · nokta-oranlı yer; başlıklar doğrulandı", None, "11", "birincil metin"),
+ ("**Anaksimandros · Epikuros · Lucretius** tanıklıkları",
+  "yerin desteksiz asılı olması ve sayısız dünya doktrini; dönem taramasının Yunan ayağı "
+  "*(Epikuros'un tam § künyesi DOĞRULANMADI listesinde)*", None, "11", "ikincil üzerinden"),
  ("INTERPOL, *A History of Fingerprints*", "parmak izinin işaret olarak kullanım tarihi; MS 650 *Yung-Hwui*; Grew 1684 → Galton 1892",
   None, "09", "açık erişim"),
  ("Zemahşerî, el-Keşşâf", "86:7 — \"el-ʿazm ve'l-ʿasab erkekten, et ve kan kadından\"",
@@ -167,3 +194,42 @@ OKUMA = [
  ("Foley 2005 · SCHS c. 3-4, c. 6", "TEMİN EDİLEMEDİ; birincil el yazması K-102/104'te geldi",
   "Medjedovic sozlu kapasite", None, "erişilemedi"),
 ]
+
+# ---------------------------------------------------------------------------
+# ACIK KUNYELER  (K-117)
+#
+# OKUMA yalniz OKUNANI listeler. Ama bir bolumun kaynak sayfasi okunmayani da
+# gostermek zorunda — arsivin kurali bu (El Kitabi §3: "okunamayan her kaynak
+# DOGRULANMADI etiketiyle deftere islenir ve sayisi yayimlanir").
+#
+# K-116'da 09'un elle yazilmis kunye listesi kaldirildi; icindeki TEK
+# benzersiz bilgi bir ACIK kunyeydi (Ibn Sina). Uretici onu tasiyamiyordu.
+# Simdi tasiyor.
+#
+# (kaynak, durum, neden acik, bolum, ilgili kalem | None)
+# ---------------------------------------------------------------------------
+ACIK = [
+ ("İbn Sînâ, *el-Kânûn fi't-tıbb*, c. 2, s. 558", "okunmadı",
+  "Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı",
+  "09", "Embriyoloji donemde mevcut"),
+ ("Hunayn b. İshâk, *Risâle*", "okunmadı",
+  "Sergius'a atfedilen Galen çevirilerinin **sayısı** buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)",
+  "09", "Embriyoloji donemde mevcut"),
+ ("Zellentin, \"Law in the Medinan Qurʾan\", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389", "okunmadı",
+  "`Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te hiç okunmadığı mekanik olarak tespit edildi (İ-75)",
+  "03", "Recasting"),
+ ("Witztum, Joseph (2011)", "künye eksik",
+  "*Recasting* teriminin kaynağı; `12b` 564'te künye eksik olarak kayıtlı",
+  "03", "Recasting"),
+ ("Görke · Powers (2011)", "okunmadı",
+  "`Uygun vahiy` kaleminin kaynak-eleştirel ayağı; çekirdeği (33:50 metnin kendisinde) birincil ve sağlam (İ-76)",
+  "07", "Uygun vahiy"),
+ ("Goudarzi, \"The Eucharist in the Qurʾan\", ICMR 34/2 (2023) — tam metin", "erişilemedi",
+  "Yayıncı, kurum deposu, iki akademik ağ ve bir açık erişim tarayıcısı denendi; açık erişim kopya yok",
+  "03", None),
+ ("Sinai, bir cildin 10. bölümü (365-402)", "erişilemedi",
+  "Yalnız yazardan istenebiliyor", "03", None),
+ ("Stefanidis, \"The Qur'an Made Linear\", JQS (2008)", "erişilemedi",
+  "Üç akademik uç aynı gün hız sınırı verdi; **dolanılmadı**", "04", None),
+]
+

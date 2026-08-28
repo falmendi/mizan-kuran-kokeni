@@ -103,6 +103,13 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 | **Halîl b. Ahmed *Kitâbü'l-Ayn* · Sâhib b. Abbâd *el-Muhît* · Lane** | `ذرّة` maddesi (`ذر`) | hawramani | K-114 | **Negatif bulgu:** "küçük karıncalar" ve "güneş ışığındaki toz zerrecikleri" — ikisi de çıplak gözle görülür |
 | **INTERPOL, *A History of Fingerprints*** | tamamı | açık erişim PDF | K-114 | MS 650 *Yung-Hwui*; Babil ve Han kil tabletleri; Grew 1684 → Galton 1892 |
 | **Brock, "Sergios of Reshʿayna (d. 536)"**, *GEDSH* | maddenin tamamı | `gedsh.bethmardutho.org` (açık erişim) | K-115 | Galen'in Süryaniceye aktarımı **künyelendi**; arşivin "26 eser" rakamı maddede yok, çıkarıldı |
+| **Klasik Yahudi şerh hattı: Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David** | **61 ayrı ayet lokusu**; 1.786 İbranice metin bloğu doğrudan alıntılandı (Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.) | `sefaria.org` | **K-117** | ⚠ **Bu satır ve altındaki altısı bugüne kadar kayda HİÇ girmemişti** — `11` ailesinin (290 KB) okumalarının tamamı |
+| **Septuaginta · Vulgata** | karşılaştırmalı okumalar | dijital külliyat | **K-117** | Aynı |
+| **Talmud (Berakhot 58b vd.) · Midraş (Bereşit Rabba)** | takımyıldız, gök kubbe ve yaratılış pasajları | dijital külliyat | **K-117** | Aynı |
+| **Plinius, *Naturalis Historia* 2.56** | güneş ve ay tutulması pasajı, MS 77 | birincil metin | **K-117** | Aynı |
+| **Aristoteles, *Meteorologica* I.9 · *De Caelo* II.14** | su döngüsü ve küresellik kanıtları | birincil metin | **K-117** | Aynı |
+| **Batlamyus, *Almagest* I.4-I.6** | küresel yer · merkezî yer · nokta-oranlı yer | birincil metin | **K-117** | Başlıklar doğrulandı |
+| **Anaksimandros · Epikuros · Lucretius** | yerin desteksiz asılması; sayısız dünya doktrini | ikincil üzerinden | **K-117** | Epikuros'un tam § künyesi `DOĞRULANMADI` |
 | **`ashaar` veri kümesi model kartı** | kaynak ve dönem etiketleri | HuggingFace | K-071 | Etiketler aldiwan.net beyanı, doğrulama yok; kalıcı çekince |
 
 ---
@@ -192,7 +199,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
-| Katsayı taşıyan kalem, dayanağı hiç açılmamış | **0 / 24** ✅ *(K-105: dördü de birinci elden kaynağına oturdu — Stein K-099 · Aziz K-101 · Međedović K-102/K-103 · Tür dönüşümü K-105. **K-086 bant kuralının uygulanacak kalemi kalmadı**)* |
+| Katsayı taşıyan kalem, dayanağı hiç açılmamış | **1 / 24** *(**K-113 DÜZELTMESİ:** bu satır `0 / 24 ✅` diyordu; K-015 turu ilk kez **mekanik** koşturulunca **`Recasting` (−0.10)** açıkta çıktı — Zellentin *Unlocking the Medinan Qurʾan* 315-389 ve Witztum 2011 hiç okunmadı, **İ-75**. Ayrıca **K-115:** `Embriyoloji` kaleminin **aktarım halkası** (Sergius 536) altı yerde kullanılıp hiç künyelenmemişti; Brock/GEDSH ile kapatıldı, açık kalan yalnız Hunayn *Risâle* rakamı (**İ-77**))* |
 | Temin listesi | **BOŞ** *(K-105; B.20 kapandı)* — açık kalan tek şey `JQS` 24/1 (2022) makalesinin **künye borcu**, katsayı borcu değil |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**

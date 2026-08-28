@@ -4,7 +4,7 @@ Elle liste yazilmaz; tek dogruluk kaynagi kaynak_haritasi.py + kalemler.py."""
 import sys, collections, re
 sys.path.insert(0, __file__.rsplit("/",1)[0] if "/" in __file__ else ".")
 from kalemler import M
-from kaynak_haritasi import OKUMA, KUME_BOLUM
+from kaynak_haritasi import OKUMA, KUME_BOLUM, ACIK
 
 KALEM_KUME = {ad: kume for kume, ks in M.items() for ad,_,_,_ in ks}
 KALEM_L    = {ad: L    for kume, ks in M.items() for ad,L,_,_ in ks}
@@ -75,6 +75,17 @@ def portal_blok(b):
         for x in xs:
             h.append('<li><span class="cip %s">%s</span><div><strong>%s</strong> — %s</div></li>'
                      % (CIP.get(x["erisim"],"notr"), x["erisim"], x["kaynak"], x["okunan"]))
+        h.append('</ul>')
+    # ACIK kunyeler: okunmayan da gorunur olmali (El Kitabi §3)
+    ac = [x for x in ACIK if x[3] == b]
+    if ac:
+        h.append('<h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>')
+        h.append('<p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>')
+        h.append('<ul class="kunye">')
+        for kaynak, durum, neden, _, kalem in ac:
+            ek = ' <span class="terim">— kalem: %s</span>' % kalem if kalem else ''
+            h.append('<li><span class="cip acik">%s</span><div><strong>%s</strong>%s<br>%s</div></li>'
+                     % (durum, kaynak, ek, neden))
         h.append('</ul>')
     ham = "\n".join(h)
     # markdown `kod` -> <code>kod</code>  (kacistan ONCE, yoksa backtick metne sizar)
