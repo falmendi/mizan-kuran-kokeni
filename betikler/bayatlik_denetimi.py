@@ -187,3 +187,33 @@ if os.path.isdir("dokumanlar") and os.path.isdir("yayin"):
             fark += 1
 print(("  (temiz — %d dosya)" % bakildi) if fark == 0 else "",
       "\nAYNA AYRISMASI: %d\n" % fark)
+
+# ---------------------------------------------------------------------------
+# 5 · PORTAL METIN ICI SAYI TARAMASI  (K-108)
+#
+# §3 kartlari veri yapisi olarak denetliyor. Ama portal ayni sayilari
+# GOVDE METNI icinde de tasiyor ve orada duz metin taramasi da gormuyor,
+# cunku sayi bicimi farkli ("73 kayit", "K-001…K-073", "6:1 – 18:1").
+# Uc bayatlik boyle bulundu: yayindaki surumu BASTAN SONA okuyunca.
+# Ders: bir yuzeyin BUTUN bicimlerini tanimadan "temiz" denemez.
+# ---------------------------------------------------------------------------
+print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
+if os.path.exists(PORTAL):
+    h = io.open(PORTAL, encoding="utf-8").read()
+    # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
+    KARAR = 108
+    kotu = 0
+    kontroller = [
+        (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
+        (r'et:"(\d+) kayıt"', str(KARAR), "karar defteri sayaci (baslik)"),
+        (r"K-001…K-(\d+)", "%03d" % KARAR, "karar numarasi araligi (sozluk)"),
+        (r"(\d+) kararlık", str(KARAR), "ayak bilgisi"),
+        (r"(\d+) karar", str(KARAR), "genel karar sayaci"),
+        (r"lehine 6:1 – (\d+):1", "20", "oran rozeti (10^1.300 = 19,95)"),
+    ]
+    for pat, dogru, ad in kontroller:
+        bulunanlar = set(re.findall(pat, h))
+        for b in bulunanlar:
+            if b != dogru:
+                print("  ⚠ %-34s bulunan=%-6s olmasi gereken=%s" % (ad, b, dogru)); kotu += 1
+    print("  (temiz)" if kotu == 0 else "", "\nPORTAL METIN SUPHELI: %d\n" % kotu)

@@ -3326,12 +3326,47 @@ K-108 cihaza senkronlanırken paket `denetim/…` önekiyle hazırlandı — **b
 
 **Etki: yine sıfır katsayı hareketi.** Hesap `kalemler.py`'den gelir ve gölge ağaçta katsayı yoktu.
 
+### 7e · ⚠ VE PORTALI BAŞTAN SONA OKUYUNCA ÜÇ TANE DAHA — bunları hiçbir tarama bulamazdı
+
+Portal yeniden yayımlanmadan önce **yayındaki sürüm 1.972 satır, baştan sona okundu.** §7b'nin kart taraması temiz demişti; okuma üç bayatlık daha buldu:
+
+| Yer | Bayat | Doğru |
+|---|---|---|
+| Bölüm 12, derin katman başlığı ve gövdesi | *"Bugün defterde **73 kayıt** var"* | **108** |
+| Sözlük, `K-` maddesi | *"K-001…**K-073**"* | **K-001…K-108** |
+| Ana sayfa rozeti | *"doğal açıklama lehine 6:1 – **18:1**"* | **20:1** (10^1.300 = 19,95; 18:1 eski `L = −1.250` değerinden kalmıştı) |
+
+**Karar sayacı otuz beş karar geriydi** ve portalın kendi ayak bilgisi aynı sayfada 108 diyordu. **Yine bir yüzey kendisiyle çelişiyordu** — §7b'dekiyle aynı hastalık, farklı yerde.
+
+> **Neden hiçbir tarama bulamazdı — ve bu dördüncü kör nokta:**
+> §1'in düz metin taraması sayıyı **bu biçimde** aramıyordu (`"73 kayıt"`, `"K-001…K-073"`, `"6:1 – 18:1"`). §3'ün kart taraması bunlara bakmıyordu, çünkü **kart değiller**: JS şablon dizesinin içindeki düz cümleler.
+>
+> **Aynı sayı, aynı dosyada, üç farklı biçimde yaşıyor** — kart dizisi, gövde cümlesi, sözlük maddesi — ve her biçim kendi tarayıcısını gerektiriyor.
+
+**Bulan şey tarama değil, okumaydı.** Yayın öncesi doğrulama zorunluluğu (yayımlanan sürümü baştan sona okumadan üzerine yazma) bu turda **denetim aracına dönüştü**: mekanik taramanın üç turu temiz derken, insan okuması üç bayatlık buldu.
+
+**Kalıcı çözüm:** betiğe **§5 · Portal Metin İçi Sayı Taraması** eklendi — aynı sayının bütün yazılış biçimlerini ayrı ayrı yakalıyor (`defterde N kayıt`, `et:"N kayıt"`, `K-001…K-NNN`, `N kararlık`, `lehine 6:1 – N:1`). **Regresyon testi: dört hata da geri konduğunda dördü de yakalanıyor.**
+
+> ### Bu turun asıl dersi
+>
+> **K-108 beş ayrı kör nokta buldu ve beşinin de yapısı aynı:** kontrol kendi tanımı içinde başarılıydı, tanım dardı.
+>
+> | # | Kontrol ne sordu | Ne sorması gerekiyordu |
+> |---|---|---|
+> | §3 | dosyada işaret var mı | işaretin **kapsamı** bu satırı örtüyor mu |
+> | §7b | düz metinde eski sayı var mı | **veri yapısında** da var mı |
+> | §7c | dosya bozulmadan indi mi | doğru **yere** indi mi |
+> | §7c | betik temiz mi dedi | betik **kaç yüzeyi** taradı (cihazda 9'unu atlıyordu) |
+> | §7e | kartlar kanonik mi | aynı sayının **öteki biçimleri** kanonik mi |
+>
+> **Ortak ilaç da aynı: her kör nokta bulunduğunda, onu bir daha mümkün kılmayan mekanik kontrol yazıldı** (§2, §3, §4, §5 + sıralı arama). Betik bu turda **iki turdan beş tura** çıktı.
+
 ### 8 · Sayaç dürüstlüğü
 
 K-107 §5 *"bulunmayanlar da kayda geçiyor"* diyerek temiz çıkanları saymıştı. **O listeye iki düzeltme:**
 
 1. O turda *"bütün eski sayıları doğru etiketli"* denen dosyalar arasında `11-simetri` de vardı. **Değildi.**
-2. *"Portalın 70 sayısal yeri tek hata vermedi"* denmişti. **Üç hata vardı** (§7b) ve taramanın biçimi onları göremezdi.
+2. *"Portalın 70 sayısal yeri tek hata vermedi"* denmişti. **Beş hata vardı** — ikisi kartlarda (§7b), üçü gövde metninde (§7e) — ve taramanın biçimi hiçbirini göremezdi.
 3. K-107 *"disk = proje"* senkronunu tamamlanmış saymıştı. **Tamamlanmamıştı** (§7c): K-108'in kendi senkronu dosyaları gölge bir dizine indirdi, `yayin/` aynası geride kaldı, ve **md5 doğrulaması bunu gösteremeyecek biçimde tanımlanmıştı.**
 
 K-021 gereği o cümleler silinmiyor; **buradan düzeltiliyor.** Ve kayda geçen asıl şey şu: **temiz beyanı, bulgu beyanından daha dikkatli verilmeli.** "Şunu buldum" yanlışsa düzeltilir; **"orada bir şey yok" yanlışsa aramayı durdurur.**
