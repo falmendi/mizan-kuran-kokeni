@@ -25,14 +25,14 @@ Ayrıcalıklı nokta tahmin yoktur (K-025); dört toplama kuralı birlikte rapor
 
 | Toplama kuralı | `L` | Başabaş önsel |
 |---|---|---|
-| İşarete göre ayrık | −0.760 | **%85,2** |
-| Mevcut (baskın + 0.3·Σ) | −0.795 | %86,2 |
-| Kaynağa göre gruplu | −0.865 | %88,0 |
-| Ham toplam (indirim yok) | −1.250 | %94,7 |
+| İşarete göre ayrık | −0.775 | **%85,6** |
+| Mevcut (baskın + 0.3·Σ) | −0.810 | %86,6 |
+| Kaynağa göre gruplu | −0.915 | %89,2 |
+| Ham toplam (indirim yok) | −1.300 | %95,2 |
 
-**Okunuşu:** eldeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre **yaklaşık 6 ilâ 18 kat daha az zorlar**. Masaya önseli **%85,2'nin üzerinde** gelen okur, kural seçiminden bağımsız olarak veriden sonra da %50'nin üstünde kalabilir. Tek sayı zorunluysa yalnız **"alt sınır %85,2"** yazılır — nokta tahmin değil.
+**Okunuşu:** eldeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre **yaklaşık 6 ilâ 18 kat daha az zorlar**. Masaya önseli **%85,6'nin üzerinde** gelen okur, kural seçiminden bağımsız olarak veriden sonra da %50'nin üstünde kalabilir. Tek sayı zorunluysa yalnız **"alt sınır %85,6"** yazılır — nokta tahmin değil.
 
-**Sağlamlık:** işaret dört kuralda da korunur; Monte Carlo'da (n=200k) işaretin dönme olasılığı en kötümser kuralda **≈%1,8**. **Karar: KOŞULLU SAĞLAM.** Kırılganlıklar açıkça kayıtlıdır: **birincil** — `03/05/11` içerik-paralelliği kümesinin düşmanca katsayıları dört kuralın dördünde de işareti çevirir (sonuç bu kümenin katsayılarına yaslanır); **ikincil** — `06/07`, yalnız kaynağa-göre kuralda (+0.105).
+**Sağlamlık:** işaret dört kuralda da korunur; Monte Carlo'da (n=200k) işaretin dönme olasılığı en kötümser kuralda **≈%1,6**. **Karar: KOŞULLU SAĞLAM.** Kırılganlıklar açıkça kayıtlıdır: **birincil** — `03/05/11` içerik-paralelliği kümesinin düşmanca katsayıları dört kuralın dördünde de işareti çevirir (sonuç bu kümenin katsayılarına yaslanır); **ikincil** — `06/07`, yalnız kaynağa-göre kuralda (+0.105).
 
 ### Asıl bulgu: veri, doğal modellerin KENDİ ARASINDA karar verdi
 
@@ -54,7 +54,7 @@ Ayrıcalıklı nokta tahmin yoktur (K-025); dört toplama kuralı birlikte rapor
 cd betikler && python3 sentez_hesap.py
 ```
 
-Beklenen ilk satırlar: `TOPLAM L  -0.795 -0.760 -0.865 -1.250` · `Basabas onsel 86.2% 85.2% 88.0% 94.7%`. Python 3.10+, yalnız standart kütüphane. Kalem tablosunun **tek doğruluk kaynağı `betikler/kalemler.py`**'dir (K-020); markdown tabloları ondan türetilmiştir, çelişkide betik esastır.
+Beklenen ilk satırlar: `TOPLAM L  -0.810 -0.775 -0.915 -1.300` · `Basabas onsel 86.6% 85.6% 89.2% 95.2%`. Python 3.10+, yalnız standart kütüphane. Kalem tablosunun **tek doğruluk kaynağı `betikler/kalemler.py`**'dir (K-020); markdown tabloları ondan türetilmiştir, çelişkide betik esastır.
 
 **2 · Sayısal-yapı testleri (korpus gerektirir):** 14 betik (`parse.py`, `aile_*.py`, `stilo*.py`, `stres.py`, `surum.py`, `norm_test.py`, `ek*.py`, `tani.py`) kamuya açık kaynaklardan yeniden kurulan bir `corpora.pkl` ister: Kur'an (tanzil.net + api.alquran.cloud) · Yunanca Yeni Ahit (SBLGNT/MorphGNT) · Tanah (WLC, `openscriptures/morphhb`; MAM, Sefaria API) · Buhârî kontrol korpusu (açık hadis korpusları) · klasik Arap şiiri (HuggingFace `arabic_poetry`). Normalizasyon `dokumanlar/04-sayisal-on-kayit.md`'deki ön-kayda bağlıdır — **değiştirilirse ön-kayıt ihlal edilir**.
 
@@ -72,7 +72,7 @@ Beklenen ilk satırlar: `TOPLAM L  -0.795 -0.760 -0.865 -1.250` · `Basabas onse
 | 08/10 · Model ve sentez | `08-ON-model-durumu.md` · `08-10-sentez.md` |
 | 09 · Bilimsel temalar | `09-bilimsel-temalar-embriyoloji.md` |
 | 11 · Simetri kontrolleri | `11-simetri-kontrolu-sentez.md` · `11-EK` · `11b` · `11c` · `11d` · `11e` |
-| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**99 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
+| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**101 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
 | Okur sürümü | `13-okur-surumu.md` — çalışmanın tek-belge okur anlatımı |
 | Betikler ve çıktılar | `betikler/` (22) · `sonuclar/` (4 JSON) |
 | Web | `index.html` — **Mizan portalı**, arşivin tek web kapısı (16 sayfa; K-074/K-075) |
@@ -107,4 +107,4 @@ Hata bildirimi ve karşı-kanıt katkısı özellikle davetlidir — bu arşivin
 
 ## English abstract
 
-**The Qur'an Analysis Open Research Archive** (v0.9, in Turkish) is a pre-registered, decision-logged and independently audited Bayesian weighing of six evidence clusters bearing on the origins of the Qur'an — textual transmission history, linguistic structure, numerical structure, content parallels with Late Antique literature, biographical feasibility, and "scientific" themes — against six explanation models, from single-author fabrication (H1) to transcendent source (H6). Thirty-four graded evidence items are aggregated under four rules reported as a range with no privileged point estimate: **log₁₀ likelihood ratio L ∈ [−1.250, −0.760]**, i.e. the examined historical evidence strains a natural explanation (oral synthesis from the Late Antique milieu + extraordinary compositional capability + sincere subjective experience, H2+H5) roughly **6–18× less** than the transcendent-source model; the break-even prior for H6 is **85.2–94.7%**. The sign survives all four rules, Monte Carlo noise (worst-case flip probability ≈1.8%), and all but one cluster's adversarial coefficients — the primary registered fragility. Equally central results: the data adjudicate **among the natural models** — direct textual dependency on the Bible (H3) and radical late-redaction models are effectively eliminated *by this study's own sweeps* (zero shared errors in four searches; a single early written archetype), while H6 is not eliminated but no discriminating prediction for it was found (all eight "scientific miracle" claims fail a six-step semantic-lock protocol). The archive declares its falsifiers, logs all 94 decisions with rationales, marks its own limits (including ~25 load-bearing citations still awaiting verification), and reproduces its headline numbers from a single dependency-free script: `cd betikler && python3 sentez_hesap.py`. **It does not measure the existence of God; the metaphysical question closes with the reader's prior, not with this data.**
+**The Qur'an Analysis Open Research Archive** (v0.9, in Turkish) is a pre-registered, decision-logged and independently audited Bayesian weighing of six evidence clusters bearing on the origins of the Qur'an — textual transmission history, linguistic structure, numerical structure, content parallels with Late Antique literature, biographical feasibility, and "scientific" themes — against six explanation models, from single-author fabrication (H1) to transcendent source (H6). Thirty-four graded evidence items are aggregated under four rules reported as a range with no privileged point estimate: **log₁₀ likelihood ratio L ∈ [−1.300, −0.775]**, i.e. the examined historical evidence strains a natural explanation (oral synthesis from the Late Antique milieu + extraordinary compositional capability + sincere subjective experience, H2+H5) roughly **6–18× less** than the transcendent-source model; the break-even prior for H6 is **85.6–95.2%**. The sign survives all four rules, Monte Carlo noise (worst-case flip probability ≈1.8%), and all but one cluster's adversarial coefficients — the primary registered fragility. Equally central results: the data adjudicate **among the natural models** — direct textual dependency on the Bible (H3) and radical late-redaction models are effectively eliminated *by this study's own sweeps* (zero shared errors in four searches; a single early written archetype), while H6 is not eliminated but no discriminating prediction for it was found (all eight "scientific miracle" claims fail a six-step semantic-lock protocol). The archive declares its falsifiers, logs all 94 decisions with rationales, marks its own limits (including ~25 load-bearing citations still awaiting verification), and reproduces its headline numbers from a single dependency-free script: `cd betikler && python3 sentez_hesap.py`. **It does not measure the existence of God; the metaphysical question closes with the reader's prior, not with this data.**

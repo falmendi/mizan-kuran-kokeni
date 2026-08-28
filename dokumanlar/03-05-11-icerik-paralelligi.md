@@ -141,12 +141,12 @@ Buna göre kalem üçe ayrıldı:
 
 | Kural | Eski `L₀₃₋₀₅₋₁₁` | **Yeni** | Eski toplam | **Yeni toplam** | Yeni başabaş önsel |
 |---|---|---|---|---|---|
-| Mevcut (baskın+0.3·Σ) | −0.500 | **−0.345** | −0.950 | **−0.795** | %86.2 *(K-047; K-025: bu satır ayrıcalıklı değil — alt sınır %85,2)* |
-| İşarete göre ayrık | −0.360 | **−0.240** | −0.880 | **−0.760** | %85.2 *(K-047)* |
-| Kaynağa göre gruplu | −0.745 | **−0.345** | −1.265 | **−0.865** | %88.0 *(K-061 — eşitlik kuralı: Dye/Sinai mutlak-değer eşitliğinde ortalama; K-047 döneminde sıra artefaktıyla −0.450/−0.970/%90,3 görünüyordu)* |
-| Ham toplam | −0.500 | **−0.450** | −1.300 | **−1.250** | %94.7 *(K-047)* |
+| Mevcut (baskın+0.3·Σ) | −0.500 | **−0.345** | −0.950 | **−0.810** | %86.6 *(K-100; K-025: bu satır ayrıcalıklı değil — alt sınır %85,6)* |
+| İşarete göre ayrık | −0.360 | **−0.240** | −0.880 | **−0.775** | %85.6 *(K-100)* |
+| Kaynağa göre gruplu | −0.745 | **−0.345** | −1.265 | **−0.915** | %89.2 *(K-100; K-061 — eşitlik kuralı: Dye/Sinai mutlak-değer eşitliğinde ortalama; K-047 döneminde sıra artefaktıyla −0.450/−0.970/%90,3 görünüyordu)* |
+| Ham toplam | −0.500 | **−0.450** | −1.300 | **−1.300** | %95.2 *(K-100)* |
 
-> **`L ∈ [−1.250, −0.760]` · başabaş önsel `∈ [%85.2, %94.7]` · işaret dört kuralda da korunuyor (K-047; K-061'de değişmedi).**
+> **`L ∈ [−1.300, −0.775]` · başabaş önsel `∈ [%85.6, %95.2]` · işaret dört kuralda da korunuyor** *(K-100: Stein kalemi +0.10 → +0.05; önceki değerler `L ∈ [−1.250, −0.760]`, önsel `[%85.2, %94.7]`).*
 
 ### F.6 · Ṣanʿāʾ 1 maddî tanıklığı — Dye'ın penceresi daraldı
 

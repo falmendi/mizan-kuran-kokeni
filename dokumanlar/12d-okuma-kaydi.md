@@ -55,6 +55,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Flowers, Adam, "Reconsidering Qurʾanic Genre", *JQS* 20.2 (2018): 19-46**, DOI `10.3366/jqs.2018.0336` | tamamı (28 s.); kullanılan yerler ss. 19, 32, 35-36, 42-43 ve dn. 45 | Faik temin etti (yazarın academia yüklemesi) | K-098 | 34 sözce ve dokuz tür **doğrulandı**, ama sayı Flowers'ın kendisinde daha yumuşak, dokuz tür **üç katmanlı**, makale bir **yöntem önerisi**; ve **dn. 45 arşivin çıkarımına açıkça şerh düşüyor**. Sayı numarası tartışması kapandı: **20.2** |
 | **Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence"**, in Neuwirth/Sinai/Marx (eds.), *The Qurʾān in Context*, Brill 2010: 255-280 | tamamı (26 s.); kullanılan yerler ss. 256-257, 263, 266, 268, 271, 273 | Faik temin etti (yazarın academia yüklemesi) | K-099 | Çekirdek dayandı, **üç düzeltme**: "ticarî okuryazarlık" **Nöldeke'nin tavizi** · arşivin atladığı cümle *("Mekke ve Medine'de okuryazarların varlığı epeyce makul", Yahudi/Hıristiyan bağıyla)* **kalemin aleyhine** · Hicaz hükmü üç kez kayıtlı **ekstrapolasyon**. Katsayı önerisi Faik'te |
 | **Stewart, Devin J., "Speech Genres and Interpretation of the Qurʾan", *Religions* 12/7 (2021): 529**, DOI `10.3390/rel12070529` | tamamı (34 s.); kullanılan yerler ss. 9, 11, 12, 14, 22-23, 28 | Faik temin etti (açık erişim) | K-099 | **Arşivin andığı makale DEĞİL** (o *JQS* 24/1, 2022). Komşu çalışma; tür listesinin kaynağı, İbn Hişâm'la kâhin repertuvarı teyidi, ve **Stewart'ın kendi ihtiyat kaydı**: İslamî gelenek kâhin icraları hakkında *"sınırlı malzeme muhafaza eder"* |
+| **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis", *Epilepsy & Behavior* 103 Part A (2020), no. 106654**, DOI `10.1016/j.yebeh.2019.106654` | tamamı (6 s.); kullanılan yerler §§3.2, 3.3, 3.5 ve sonuç | Faik temin etti (**açık erişim, CC BY-NC-ND** — K-097'nin "ücretli" notu yanlıştı) | K-101 | Çekirdek dayandı, üç somut delil eklendi (`oseeb`/`omeeb` hatası · terminolojik sessizlik · Gibbon/Carlyle/Watt reddi); **üç ihtiyat kaydı**: analiz hadisi klinik veri sayıyor, on epizottan biri nöbeti taklit ediyor, sonuç bir **çağrı** |
 
 ### 1b · `03b` TARAMASINDA TAM METİN OKUNAN SEKİZ KAYNAK — **K-095'te bu kayda eklendi**
 
@@ -154,7 +155,6 @@ Bant kuralının değdiği dört kalemin arkasındaki beş kaynak. **Hiçbiri ok
 
 | Kaynak | Hangi kalem | Künye | Erişim |
 |---|---|---|---|
-| **Aziz, "Did Prophet Mohammad (PBUH) have epilepsy?"**, *Epilepsy & Behavior* 103A (2020) no. 106654 | Patolojik model **+0.10** | tam · PMID `31822396` | Elsevier ücretli; **özü okundu, gövdesi değil** |
 | **Stewart, "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45 | Tür dönüşümü **−0.10** | tam · DOI `10.3366/jqs.2022.0489` | EUP ücretli; öz açık |
 | **Foley 2005** · ***SCHS* c. 3-4, c. 6** | Međedović **−0.35** | **aday, teyit yok** | Wiley ücretli; *SCHS* basılı (Harvard UP 1974, 1980) |
 
@@ -176,15 +176,15 @@ Dürüstlük gereği açıkça yazılıyor:
 
 | | Sayı |
 |---|---|
-| Tam okunan modern makale/bölüm | **37** — sayfa aralığı beyanlı **29** *(+Stein ve Stewart 2021, K-099)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
+| Tam okunan modern makale/bölüm | **38** — sayfa aralığı beyanlı **30** *(+Aziz, K-101)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
-| Katsayı taşıyan kalem, dayanağı hiç açılmamış | **3 / 24** *(K-099: Stein kalemi kapandı; kalan Tür dönüşümü · Međedović · Patolojik model)* |
-| Bunların künyesi tespit edildi, temin bekliyor | **3 kaynak** — 2 tam künye, 1 aday *(§6b; Flowers K-098, Stein K-099'da okundu)* |
+| Katsayı taşıyan kalem, dayanağı hiç açılmamış | **2 / 24** *(K-101: Aziz kalemi de kapandı; kalan **Tür dönüşümü** ve **Međedović**)* |
+| Bunların künyesi tespit edildi, temin bekliyor | **2 kaynak** — 1 tam künye (Stewart *JQS* 2022), 1 aday (Foley/*SCHS*) |
 
 **Oran, olduğu gibi.** Anılan 491 künyenin küçük bir kısmı birinci elden ve yer belirtilerek okundu. Bu, çalışmanın kendi beyanıyla tutarlıdır: `12b` zaten 205 künyeyi `[künye eksik]`, 115 kalemi `[DOĞRULANMADI]` olarak işaretler. Bu dosya o tabloyu tersinden gösterir ve okura şunu söyler: **neyin arkasında birinci elden bir metin var, neyin arkasında henüz yok.**
 

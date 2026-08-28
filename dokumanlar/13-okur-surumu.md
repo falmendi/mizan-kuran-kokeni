@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **99 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **101 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
@@ -53,7 +53,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 99 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 101 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -230,14 +230,14 @@ Terazide bu bölüm, "dönemin ortak yanlışı" ilkesi gereği doğal model leh
 
 | Toplama kuralı | `L` (log₁₀) | Başabaş önsel |
 |---|---:|---:|
-| İşarete göre ayrık | −0.760 | **%85,2** |
-| Mevcut (baskın + 0.3·Σ) | −0.795 | %86,2 |
-| Kaynağa göre gruplu | −0.865 | %88,0 |
-| Ham toplam | −1.250 | %94,7 |
+| İşarete göre ayrık | −0.775 | **%85,6** |
+| Mevcut (baskın + 0.3·Σ) | −0.810 | %86,6 |
+| Kaynağa göre gruplu | −0.915 | %89,2 |
+| Ham toplam | −1.300 | %95,2 |
 
-**Okunuşu.** Negatif işaret: incelenen tarihsel veri toplamda **doğal modeller lehine** basıyor — kurala göre **6:1 ile 18:1 arasında**. "Başabaş önsel" şu demektir: masaya vahiy inancıyla oturan bir okur, önseli **%85,2'nin üzerindeyse**, bu verilerin tamamından sonra da %50'nin üstünde kalır. Nihai bir yüzde ilan edilmez — **önsel okuyucunundur**; bizim işimiz okun ne kadar oynadığını ölçmekti. Tek sayı zorunluysa yalnız şu yazılır: **alt sınır %85,2.**
+**Okunuşu.** Negatif işaret: incelenen tarihsel veri toplamda **doğal modeller lehine** basıyor — kurala göre **6:1 ile 20:1 arasında**. "Başabaş önsel" şu demektir: masaya vahiy inancıyla oturan bir okur, önseli **%85,6'nın üzerindeyse**, bu verilerin tamamından sonra da %50'nin üstünde kalır. Nihai bir yüzde ilan edilmez — **önsel okuyucunundur**; bizim işimiz okun ne kadar oynadığını ölçmekti. Tek sayı zorunluysa yalnız şu yazılır: **alt sınır %85,6.**
 
-**Ne kadar sağlam?** İşaret dört kuralın dördünde korunur. Monte Carlo'da bütün kalemler bantlarında oynatıldığında işaretin dönme olasılığı en kötümser kuralda **≈%1,8**. Karar: **KOŞULLU SAĞLAM** — ve koşullar gizlenmez: **birincil kırılganlık**, içerik-paralelliği kümesidir (düşmanca katsayılarla dört kuralda da işaret döner: +0.185/+0.080/+0.640/+0.500); **ikincil**, 06/07 kümesi, yalnız kaynağa-göre kuralda (+0.105).
+**Ne kadar sağlam?** İşaret dört kuralın dördünde korunur. Monte Carlo'da bütün kalemler bantlarında oynatıldığında işaretin dönme olasılığı en kötümser kuralda **≈%1,6**. Karar: **KOŞULLU SAĞLAM** — ve koşullar gizlenmez: **birincil kırılganlık**, içerik-paralelliği kümesidir (düşmanca katsayılarla dört kuralda da işaret döner: +0.170/+0.065/+0.590/+0.450); **ikincil**, 06/07 kümesi, yalnız kaynağa-göre kuralda (+0.055).
 
 **Asıl bulgu — tek sayıdan daha önemlisi: veri, doğal modellerin kendi arasında karar verdi.**
 
@@ -249,7 +249,7 @@ Terazide bu bölüm, "dönemin ortak yanlışı" ilkesi gereği doğal model leh
 | H2+H5 · sözlü edinim + deha + samimi deneyim | **Ayakta — en çok desteklenen.** Aldatma içermez |
 | H6 · aşkın kaynak | **Elenmedi** — ama ayırt edici öngörüsü bulunamadı |
 
-> **Bu sonuç "Kur'an uydurmadır" DEMEK DEĞİLDİR.** "Uydurma"nın teknik biçimleri (H1, H3, radikal H4) tam da verinin zayıflattığı modellerdir. Aralık şunu der: *eldeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre 6-18 kat daha az zorlar.* O kadar — ne daha az, ne daha çok.
+> **Bu sonuç "Kur'an uydurmadır" DEMEK DEĞİLDİR.** "Uydurma"nın teknik biçimleri (H1, H3, radikal H4) tam da verinin zayıflattığı modellerdir. Aralık şunu der: *eldeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre 6-20 kat daha az zorlar.* O kadar — ne daha az, ne daha çok.
 
 **Bu sonucu ne çürütür?** (Peşinen ilan edilmiş yanlışlayıcılar:) Bir paralellikte gerçek **ortak hata** bulunması (H3'ü diriltir, işareti çevirebilir) · Q 19:1-63'ün **640 öncesi** bir yazmada çıkması · klasik tefsirde kilitlenmiş, **dönemde karşılığı olmayan, modern bilgiyle örtüşen** bir anlam · sansürsüz erken epigrafide **anlam düzeyinde** yinelenen ayrılık · ön-kayıtlı sayısal testte kontrol korpuslarında çıkmayan bir yapı.
 
@@ -293,7 +293,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (99 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (101 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
 
 ---
 
@@ -317,12 +317,12 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 
 | | Çarpım şablonu | Bu çalışma |
 |---|---|---|
-| Sonuç biçimi | tek taraflı 1/10²⁰⁺ "kesinlik" | iki kefeli aralık: `L ∈ [−1.250, −0.760]` (6–18×) |
+| Sonuç biçimi | tek taraflı 1/10²⁰⁺ "kesinlik" | iki kefeli aralık: `L ∈ [−1.300, −0.775]` (6–20×) |
 | İki kefe | hayır | evet, kalem kalem |
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 99 karar, düzeltmeleriyle |
+| Hata defteri | yok | 101 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---
@@ -348,8 +348,8 @@ Gerisi önseldir. Ve önsel, hesabın değil, **okuyucunun** hakkıdır.
 | **H1…H6** | Altı açıklama modelinin kod adları: **H1** bilinçli uydurma · **H2** çağın malzemesinden sözlü sentez · **H3** Tevrat-İncil'den doğrudan derleme · **H4** kolektif üretim + geç redaksiyon · **H5** olağanüstü kompozisyon + samimi öznel deneyim · **H6** aşkın kaynak (vahiy). |
 | **kanıt kalemi** | Puanlanan tek tek kanıt maddesi; bu çalışmada 34 tane. |
 | **kanıt kümesi** | Kalemlerin altı ana başlığı: korunmuşluk · dil · sayısal yapı · paralellikler · imkânlar · bilimsel temalar. |
-| **L (log oran)** | Kanıt gücünü 10'un katları olarak yazan puan: −1 = "doğal açıklama lehine 10 kat", +1 = tersi. Buradaki toplam −0.760 ile −1.250 arası, yani 6:1–18:1. |
-| **başabaş önseli** | Kanıt eklendikten sonra iki tarafın 50-50'ye geldiği başlangıç ihtimali. Burada %85,2–%94,7: başlangıçta bundan fazlasını veren okuyucuda sonuç Tanrısal kaynakta kalır. |
+| **L (log oran)** | Kanıt gücünü 10'un katları olarak yazan puan: −1 = "doğal açıklama lehine 10 kat", +1 = tersi. Buradaki toplam −0.775 ile −1.300 arası, yani 6:1–20:1. |
+| **başabaş önseli** | Kanıt eklendikten sonra iki tarafın 50-50'ye geldiği başlangıç ihtimali. Burada %85,6–%95,2: başlangıçta bundan fazlasını veren okuyucuda sonuç Tanrısal kaynakta kalır. |
 | **ön-kayıt** | Bir testin kurallarının, sonuç görülmeden **önce** yazılıp kilitlenmesi — sonucu beğenmeyince kuralı değiştirmeyi imkânsız kılar. |
 | **künye** | Bir kaynağın kimlik satırı (yazar, eser, sayfa). `[DOĞRULANMADI]` = henüz aslından okunamamış künye. |
 | **K-numarası** | Karar defterinin kayıt numarası (K-001…K-072): hangi karar, neden, ne zaman. |

@@ -22,15 +22,15 @@ frontmatter-karari: K-063
 
 | Toplama kuralı | `L` | `BF_eff` | Başabaş önsel |
 |---|---|---|---|
-| Mevcut (baskın + 0.3·Σ) | **−0.795** | 0.160 | **%86.2** |
-| İşarete göre ayrık | −0.760 | 0.174 | %85.2 |
-| Kaynağa göre gruplu | −0.865 | 0.136 | %88.0 *(K-061)* |
-| Ham toplam (indirim yok) | −1.250 | 0.056 | %94.7 |
+| Mevcut (baskın + 0.3·Σ) | **−0.810** | 0.155 | **%86.6** |
+| İşarete göre ayrık | −0.775 | 0.168 | %85.6 |
+| Kaynağa göre gruplu | −0.915 | 0.122 | %89.2 *(K-100)* |
+| Ham toplam (indirim yok) | −1.300 | 0.050 | %95.2 |
 
-> ### `L ∈ [−1.250, −0.760]` · başabaş önsel `∈ [%85.2, %94.7]` *(K-047; K-061'de değişmedi)*
+> ### `L ∈ [−1.300, −0.775]` · başabaş önsel `∈ [%85.6, %95.2]` *(K-100 — Stein kalemi +0.10 → +0.05; K-047'den K-099'a `[−1.250, −0.760]` / `[%85.2, %94.7]` idi)*
 > **İşaret dört kuralda da korunuyor.**
 
-**Okunuşu:** Ayrıcalıklı nokta tahmin **yok** (K-025). Bu masaya önsel inancı **alt sınırın (%85,2) üzerinde** gelen bir okur, kural seçiminden bağımsız olarak altı kümenin verisinden sonra da %50'nin üstünde kalabilir; %94,7'nin üzerinde gelen okur dört kuralın dördünde de üstünde kalır. Kabaca, kurala göre **6:1 ile 18:1 arasında** doğal model lehine.
+**Okunuşu:** Ayrıcalıklı nokta tahmin **yok** (K-025). Bu masaya önsel inancı **alt sınırın (%85,6) üzerinde** gelen bir okur, kural seçiminden bağımsız olarak altı kümenin verisinden sonra da %50'nin üstünde kalabilir; %95,2'nin üzerinde gelen okur dört kuralın dördünde de üstünde kalır. Kabaca, kurala göre **6:1 ile 20:1 arasında** doğal model lehine.
 
 **Nihai yüzde ilan edilmiyor** (Sözleşme kural 6). Önsel okuyucunun; bizim işimiz oku ne kadar oynattığını göstermek.
 
@@ -51,13 +51,13 @@ frontmatter-karari: K-063
 
 | Test | Sonuç |
 |---|---|
-| **Toplama kuralı** | Dört kuralın dördünde de işaret korunuyor: **%85,2 · %86,2 · %88,0 · %94,7** (sırasıyla işarete göre · mevcut · kaynağa göre · ham; K-061). **Ayrıcalıklı nokta tahmin yok** (K-025) |
+| **Toplama kuralı** | Dört kuralın dördünde de işaret korunuyor: **%85,6 · %86,6 · %89,2 · %95,2** (sırasıyla işarete göre · mevcut · kaynağa göre · ham; K-100). **Ayrıcalıklı nokta tahmin yok** (K-025) |
 | **Monte Carlo** (n=200.000, bantlar içinde bağımsız) | Ortanca −0.933; %5–95 aralığı [−1.606, −0.185]; başabaş önsel [%60,5, %97,6]; **P(işaret döner) ≈ %1,8** — dört kuralın en kötümseri; diğerleri %0,5–1,4 (K-022, K-047, K-061) |
 | **Sistematik eğilim** | Bandı sıfırdan geniş **25 kalemin** hepsinde, aynı yönde, bandın bu kadarı sapmalı ki işaret dönsün (geçişi düzgün iki kural): **%28–32** (`b* ≈ 0.28`; K-061). Mevcut ve kaynağa-göre kuralların eşikleri raporlanmaz — geçişleri süreksiz (K-022) |
 | **Küme bazlı düşmanca** | **Birincil kırılganlık `03/05/11`** — dört kuralın dördünde de çeviriyor (+0.185 / +0.080 / +0.640 / +0.500; mevcut / işarete / kaynağa / ham). **İkincil: `06/07`, yalnız kaynağa-göre kuralda** (+0.105; K-061 bulgusu). Diğer dört küme hiçbir kuralda çeviremiyor |
 
 ### Dürüst kayıt: marjın seyri
-Önceki turda `b* ≈ 0.50` idi; `03/05/11` uzlaştırması güvenlik payını küçülttü. K-021/K-022: yayınlanan `0.34` hem ızgara artefaktıydı hem en iyimser kuraldan seçilmişti; mevcut kuralda eşikte L sıfırı geçmiyor, **atlıyor** — o kuralın eşiği raporlanmaz. **K-061 (12c denetimi):** kaynağa-göre kuralın değeri, K-047'nin yarattığı Dye/Sinai mutlak-değer eşitliğinde ilan edilmemiş liste sırasına bağlı çıktı; eşitlik kuralı (ortalama) ilan edildi, değer −0.970→**−0.865** (sonucu yumuşatan yönde). Mekanik bant taraması gürültü marjını **güçlendirdi** (en kötümser MC %2,2→%1,8) ama **ikincil bir kırılganlık noktası** açığa çıkardı (06/07, yalnız kaynağa-göre). **`KOŞULLU SAĞLAM` korundu.**
+Önceki turda `b* ≈ 0.50` idi; `03/05/11` uzlaştırması güvenlik payını küçülttü. K-021/K-022: yayınlanan `0.34` hem ızgara artefaktıydı hem en iyimser kuraldan seçilmişti; mevcut kuralda eşikte L sıfırı geçmiyor, **atlıyor** — o kuralın eşiği raporlanmaz. **K-061 (12c denetimi):** kaynağa-göre kuralın değeri, K-047'nin yarattığı Dye/Sinai mutlak-değer eşitliğinde ilan edilmemiş liste sırasına bağlı çıktı; eşitlik kuralı (ortalama) ilan edildi, değer −0.970→**−0.865** (sonucu yumuşatan yönde). Mekanik bant taraması gürültü marjını **güçlendirdi** (en kötümser MC %2,2→%1,8) ama **ikincil bir kırılganlık noktası** açığa çıkardı (06/07, yalnız kaynağa-göre). **K-100 (Faik'in kararı, Stein +0.10 → +0.05):** MC en kötümser **%1,8 → %1,6**, ikincil kırılganlık **+0.105 → +0.055** (yarıya indi, kalkmadı), yayın `b*` ≈0.28 → **≈0.30**. **`KOŞULLU SAĞLAM` korundu.**
 
 ### Karar: **KOŞULLU SAĞLAM**
 İşaret gürültüye ve kural seçimine karşı sağlam. **Birincil kırılganlık noktası `03/05/11`** — küme derinleştirildikten *sonra* da öyle kalıyor; sonuç bu kümenin katsayılarına dayanıyor. İkincil, kural-bağımlı nokta: `06/07` (yalnız kaynağa-göre kuralda).
@@ -128,7 +128,7 @@ Tek bir sayı, çalışmanın en zayıf çıktısıdır. Asıl sonuç şu: **ver
 
 **Ayakta kalan doğal model bunların hiçbiri değil: `H2 + H5`** — Geç Antik çevreden sözlü edinim + olağanüstü kompozisyon kabiliyeti + samimi öznel dinî deneyim.
 
-Bu ayrım kritiktir: `H2+H5` **aldatma içermez.** "Uydurma" iddiasının teknik biçimi H1'dir ve veri onu desteklemiyor. Yani **`L ∈ [−1.250, −0.760]` aralığı "Kur'an uydurmadır" demiyor**; "elimizdeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre yaklaşık 6 ilâ 18 kat daha az zorlar" diyor.
+Bu ayrım kritiktir: `H2+H5` **aldatma içermez.** "Uydurma" iddiasının teknik biçimi H1'dir ve veri onu desteklemiyor. Yani **`L ∈ [−1.300, −0.775]` aralığı "Kur'an uydurmadır" demiyor**; "elimizdeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre yaklaşık 6 ilâ 20 kat daha az zorlar" diyor.
 
 ---
 

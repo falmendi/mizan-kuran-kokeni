@@ -2667,7 +2667,116 @@ Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı. **Ama bu turda
 
 **Uygulama:** `06/07` B.1'deki Stein kaydı birincil metinden yeniden yazıldı, katsayı tablosuna uyarı kondu · `04b` C'ye Stewart 2021 kaydı ve *JQS* 2022'nin okunmadığı notu eklendi · `12b`'de iki künye güncellendi, B.20 üçe indi · `12d`'de iki okuma §1'e girdi, tam okuma **35 → 37**, A sınıfı **4 → 3**.
 
-**Karar veren/uygulayan: Claude (Faik'in temin ettiği iki makaleyle).** **Durum:** uygulandı; Stein kalemi A sınıfından çıktı; **katsayı önerisi Faik'te (İ-71)**; katsayı hareketi sıfır.
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği iki makaleyle).** **Durum:** uygulandı; Stein kalemi A sınıfından çıktı; ~~katsayı önerisi Faik'te (İ-71)~~ → **KABUL EDİLDİ (K-100)**; katsayı hareketi sıfır.
+
+## K-100 · 2026-08-28 · **FAİK'İN KARARI: STEIN KALEMİ +0.10 → +0.05. K-050'DEN BERİ İLK KATSAYI HAREKETİ. Alt sınır %85,2 → %85,6**
+
+**Karar (Faik):** *"kabul"* — İ-71 onaylandı.
+
+### 1 · Neden bu bir eşik
+
+**Elli karar boyunca hiçbir katsayı oynamadı.** K-050'den (Little 2025) K-099'a kadar okunan her kaynak, tartışılan her kalem, yapılan her denetim **sıfır katsayı hareketiyle** kapandı. Arşiv bunu bir doygunluk göstergesi olarak kaydetmişti. **Bu tur o seriyi bitiriyor** — ve bitiren şey bir tartışma değil, **bir kaynağın birinci elden okunması** oldu.
+
+### 2 · Değişen ne
+
+| | Önce | Sonra |
+|---|---|---|
+| Kalem `Okuryazarlik Stein` | **+0.10** · bant [−0.05, +0.25] | **+0.05** · bant **[−0.10, +0.20]** |
+| Bant türetimi | mekanik C (±0.15) | **mekanik C (±0.15)** — K-061 konvansiyonu korundu, `L` değiştiği için bant onunla birlikte kaydı |
+
+**Bant elle konmadı.** K-061'in kuralı gereği kayıtlı olmayan bant saf mekanik `L±h`'tir; `L` düşünce bant da kendiliğinden kaydı. Bu, kuralın kendi işleyişidir, ayrı bir karar değildir.
+
+### 3 · Bütün sayılar yeniden üretildi
+
+`kalemler.py` tek doğruluk kaynağıdır (K-020); değişiklik oraya yazıldı ve **bütün türetilmiş yüzeyler betiklerden yeniden koşuldu** (K-089).
+
+| Kural | Önce `L` | **Sonra `L`** | Önce önsel | **Sonra önsel** |
+|---|---|---|---|---|
+| İşarete göre ayrık | −0.760 | **−0.775** | %85,2 | **%85,6** |
+| Mevcut (baskın+0.3·Σ) | −0.795 | **−0.810** | %86,2 | **%86,6** |
+| Kaynağa göre gruplu | −0.865 | **−0.915** | %88,0 | **%89,2** |
+| Ham toplam | −1.250 | **−1.300** | %94,7 | **%95,2** |
+
+**`L ∈ [−1.300, −0.775]` · başabaş önsel `∈ [%85,6, %95,2]` · işaret dört kuralda da korunuyor.**
+**ALT SINIR: %85,2 → %85,6** *(K-047'den beri ilk kez değişti.)*
+
+**Küme katkısı:** `L₀₆₋₀₇` −0.365 → **−0.380** (mevcut kural); kaynağa-göre kuralda −0.400 → **−0.450** (Stein o kümede kendi kaynak grubunda tek olduğu için tam 0.05 geçiyor).
+
+### 4 · Sağlamlık — üç yerde birden İYİLEŞTİ
+
+| Ölçü | Önce | **Sonra** |
+|---|---|---|
+| `P(işaret döner)`, en kötümser kural | %1,83 | **%1,63** |
+| dört kuralda | %0,52 – 1,83 | **%0,39 – 1,63** |
+| İkincil kırılganlık (`06/07`, kaynağa-göre) | **+0.105** | **+0.055** *(yarıya indi, kalkmadı)* |
+| Yayın `b*` | ≈0.28 · [0.28, 0.32] | **≈0.30 · [0.30, 0.32]** |
+| `03/05/11` düşmanca (birincil kırılganlık) | +0.185/+0.080/+0.640/+0.500 | **+0.170/+0.065/+0.590/+0.450** |
+
+**Hüküm `KOŞULLU SAĞLAM` olarak korunuyor.** Birincil kırılganlık noktası hâlâ `03/05/11` ve hâlâ dört kuralın dördünde de çeviriyor. İkincil nokta `06/07` hâlâ kaynağa-göre kuralda çeviriyor, yalnız marjı yarıya indi.
+
+**K-061'in açık gerilimi (İ-64) de hafifledi:** C-derece bir kalemin stres testinde çekilebildiği üst uç Stein'da +0.25'ten **+0.20**'ye indi.
+
+### 5 · Yönü açıkça kaydediyorum (K-042)
+
+**Bu hareket manşeti GÜÇLENDİRDİ.** Düşen kalem arşivin **pozitif** (aşkın kaynak lehine) kanadındaydı; düşünce toplam daha negatif oldu.
+
+> **Ve bu, kararın nasıl verildiğine bakılmadan okunursa yanıltıcıdır.** Hareketi doğuran şey manşeti güçlendirme arzusu değil, **bir kaynağın kendi sonuç paragrafının yarısının arşivde bulunmadığının fark edilmesiydi** (K-099). Aynı okuma turu, aynı gün, `03/05/11` bloğunun aktarım-kanalı tartışmasına da **manşetin aleyhine** malzeme verdi (Stein'ın Yahudi/Hıristiyan eğitim kanalı cümlesi) ve o da kaydedildi. **Bir okumanın iki yönde birden çalışması, iki yönlü titizliğin çalıştığının kanıtıdır, ihlalinin değil.**
+
+### 6 · Güncellenen yüzeyler
+
+`kalemler.py` (kanonik) · `08-ON-model-durumu.md` (kalem tablosu, dört kural, ρ duyarlılığı, `b` taraması, MC, kırılganlık, K-061 gerilim notu) · `08-10-sentez.md` · `03-05-11-icerik-paralelligi.md` F.5 · `06-07-biyografik-imkanlar.md` (kalem tablosu + `L₀₆₋₀₇`) · `11-simetri-kontrolu-sentez.md` · `00-ARSIV-YAPISI-VE-SENKRONIZASYON.md` · `13-okur-surumu.md` · `DEVIR-NOTU.md` §6 · portal (70 sayısal yer) · `README.md` · `.zenodo.json` · `CITATION.cff`.
+
+**Tarihsel kayıtlara dokunulmadı (K-021):** karar defterinin K-001…K-099 girdileri, `12c` bağımsız denetim raporu, `12-K061` kararı ve emekli taslaklar kendi dönemlerinin sayılarını **taşımaya devam ediyor**. Bunlar bayat değil, **tarihtir**.
+
+**Karar veren: Faik.** **Uygulayan: Claude.** **Durum:** uygulandı; **alt sınır %85,6**; hüküm `KOŞULLU SAĞLAM` korundu.
+
+## K-101 · 2026-08-28 · **AZIZ OKUNDU: çekirdek dayandı ve üç somut delil kazandı — ama analizin kendisi arşivin başka bir yerde reddettiği yönteme dayanıyor. A sınıfı ikiye indi**
+
+**Temin:** Faik, **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis", *Epilepsy & Behavior* 103 Part A (2020), makale no. 106654**, DOI `10.1016/j.yebeh.2019.106654` makalesini yükledi (6 s.). Baştan sona okundu.
+
+**Künye düzeltmesi:** makale **açık erişim** (CC BY-NC-ND). K-097'nin *"Elsevier ücretli"* notu **yanlıştı**; düzeltildi.
+
+### 1 · Çekirdek dayandı ve GÜÇLENDİ
+
+Arşivin alıntısı doğrulandı. Üstüne üç somut delil kayda girdi:
+
+- **Filolojik hata (§3.2).** Muir, Hishâmî'nin `omeeb` (أميب) yazımını esas almış; **Arapça'da böyle bir kelime yok.** Doğrusu `oseeb` (أصيب). Khan hatayı tespit etmiş, Muir dipnotu kaldırmış **ama iddiayı sürdürmüş**. Ayrıca Pococke, Ebü'l-Fidâ'yı Latince'ye çevirirken cümleyi tamamlamak için *"hypochondriacal"* kelimesini **eklemiş**; Prideaux o Latince'den çevirmiş. **İddianın zinciri iki çeviri hatasından geçiyor.**
+- **Terminolojik sessizlik (§3.3).** Taberî, İbn İshak ve İbn Sa'd, Peygamber'in hayatına dair bölümlerde *sara'a* ya da eşdeğerini **hiç kullanmıyor** — üstelik terim biliniyordu: Buhârî'de saralı bir kadının Peygamber'e gelişini anlatan hadis var. **Terim vardı ve uygulanmadı.**
+- **Karşı taraf kalabalık.** Gibbon (*"Yunanlıların saçma bir iftirası"*), Carlyle, Davenport ve **Watt** reddediyor. Watt'ın cümlesi arşivde K-084'te ayrıca birinci elden okunmuştu; iki kaynak birbirini destekliyor.
+
+### 2 · ⚠ AMA BİRİNCİ İHTİYAT KAYDI ARŞİVİN İÇİNDE BİR GERİLİM
+
+**Aziz'in bütün analizi hadis rivayetlerini KLİNİK VERİ olarak okumaya dayanıyor** ve bunu gizlemiyor: kaynağı *"hacimli *Hadîs*"*, ve 2 numaralı dipnotu bir **hadis güvenilirliği savunmasıdır** (isnâd, derecelendirme, Sprenger'in övgüsü).
+
+**Oysa arşiv aynı dosyada Muramoto'yu** — *"geriye dönük teşhisin kaynak yakınlığı şartı: en erken sîre 125-170 yıl sonra, sistematik olarak ihlal ediliyor"* — **epilepsi iddiasına karşı kullanıyor.** Aynı ölçüt Aziz'in kendi yöntemini de vurur. Arşiv iki kaynağı yan yana koymuş ama ikisinin **aynı ölçütün iki yanında** durduğunu fark etmemiş.
+
+**Aziz bunu kısmen kabul ediyor** (§3.4): kaynak malzeme *"1200 yıllık tarihsel kayıtlar"* ve ILAE tanımının **üç şartından yalnız birini** tartışabiliyor.
+
+> **HÜKÜM: kalemin YÖNÜ ayakta, GEREKÇESİ düzeltildi.** Eleme *"nöroloji çürüttü"* değil, **"veri hiçbir yöne teşhis taşıyamaz"** biçimindedir. Doğal modelin bu alt-varyantı savunucusuna kapalı kalır — çünkü onu kuracak veri de yoktur. Yön aynı, dayanak farklı. **Katsayı oynatılmadı.**
+
+### 3 · İki ihtiyat kaydı daha
+
+- **On epizottan biri nöbeti taklit ediyor.** Aziz'in kendi ifadesi (PRE-10): *"Bu PRE bir nöbetin bazı özelliklerini taklit ediyor... Ayrıntı yok."* Onu **tek nöbet epilepsi sayılmaz** (ILAE 2014) argümanıyla eliyor. Meşru bir klinik hamle, ama arşivin taşıdığından **dar** bir eleme.
+- **Sonuç bir kapanış değil, bir çağrı:** *"Bugüne dek nöroloji camiası bu tartışmaya katılmadı... bütün ilerlemeleriyle nöroloji camiasının **havayı temizlemesinin vakti geldi**. Bu, el değmemiş tarihsel kaynakları eleyerek ve **tarafsız bir nörolojik bakışla** çözümleyerek yapılmalıdır."* Arşiv bunu yerleşik bir eleme gibi sunuyordu.
+
+**Kaynağın niteliği (K-042):** tek yazarlı derleme makalesi; yazar Karaçi'de nörolog; metin baştan sona hürmet üslubuyla. Argümanı geçersiz kılmaz, ama kalemin derecesini yükseltmeyi de haklı çıkarmaz. Kayda geçiyor.
+
+### 4 · A SINIFI İKİYE İNDİ
+
+| Kalem | Durum |
+|---|---|
+| ~~Okuryazarlık (Stein)~~ | ✅ K-099'da okundu, K-100'de katsayısı düştü |
+| ~~Patolojik model (Aziz)~~ | ✅ **K-101'de okundu** |
+| **Tür dönüşümü** | ❌ Stewart *JQS* 24/1 (2022) bekliyor — **temin listesinin birinci sırası** |
+| **Međedović** | ❌ *SCHS* c. III/IV ve VI bekliyor — **ama K-095'e göre en az gerekli olanı** (bandı K-061 muafiyetinde, sayısal fark çıkmıyor) |
+
+**Bant kuralı (K-086) artık yalnız iki kaleme değiyor.** Dört kalemlik senaryo (K-095) geçerliliğini yitirdi; kural uygulanacaksa yeniden hesaplanmalı.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6** (K-100'de değişti).
+
+**Uygulama:** `06/07` C.2'deki Aziz kaydı birincil metinden yeniden yazıldı, katsayı tablosuna not kondu · `12b` künyesi ve erişim sınıfı düzeltildi, B.20 **ikiye** indi · `12d`'ye tam okuma satırı girdi (**37 → 38**), A sınıfı **3 → 2**.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; kalem A sınıfından çıktı; katsayı hareketi sıfır.
 
 ## Açık iş listesi
 
@@ -2740,8 +2849,8 @@ Alt sınır **%85,2**. K-050'den beri hiçbir katsayı oynamadı. **Ama bu turda
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
-| **İ-70** | **Temin (K-097):** ~~Flowers 2018~~ **✅ K-098** · ~~Stein 2010~~ **✅ K-099** · **Stewart *JQS* 24/1 (2022) — TEK BAŞINA ÖNCELİKLİ** · Aziz 2020 · Foley/*SCHS* | **F** | **3 kaldı** |
-| **İ-71** | **Stein kaleminin katsayısı:** +0.10 → +0.05 önerisi (K-099; kaynağın kendi sonucu kalemin aleyhine çıktı) | **F** | **Faik'te** |
+| **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** |
+| ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |

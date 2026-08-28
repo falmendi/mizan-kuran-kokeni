@@ -40,7 +40,7 @@ Bant elle seçilmiyor; **kanıt derecesinden türetiliyor**. Derece hem bandın 
 
 > ### K-061 · BANT KONVANSİYONU İLAN EDİLDİ (12c denetimi, D-02)
 > `KAYITLI` olmayan her bant **saf mekanik `L±h`**'tir; **tavan yalnız katsayıyı sınırlar, bant uçlarını kırpmaz** (K-028 ve K-047'nin fiilî emsali). 12c denetiminin bulduğu 6 uyumsuz bant (Imbert ters-etki · Tür dönüşümü · Recasting · Paralellik külliyatı · Âzar · Stein) mekanik değerlere çekildi; `KAYITLI` üçlü (Međedović · "Uygun vahiy" · 86:7) muaf.
-> **Açık gerilim (İ-64, Faik'te):** bu konvansiyonda C-derece bir kalem stres testinde ±0.25'e kadar çekilebiliyor (Stein üst ucu +0.25) — kuralın "zayıf kalem büyük değer taşıyamaz" ruhuyla gerilim. Alternatif (uç-kırpma) K-028/K-047 bantlarını geriye dönük değiştirirdi; tercih edilmedi ama açık soru olarak kayıtlı.
+> **Açık gerilim (İ-64, Faik'te; K-100'de hafifledi):** bu konvansiyonda C-derece bir kalem stres testinde ±0.25'e kadar çekilebiliyor (Stein üst ucu ~~+0.25~~ **K-100 sonrası +0.20**) — kuralın "zayıf kalem büyük değer taşıyamaz" ruhuyla gerilim. Alternatif (uç-kırpma) K-028/K-047 bantlarını geriye dönük değiştirirdi; tercih edilmedi ama açık soru olarak kayıtlı.
 
 **Daha önce gerekçesiyle kaydedilmiş bantlara dokunulmadı** (aşağıda `KAYITLI`).
 
@@ -94,11 +94,11 @@ Bu bantların **26'sı sonuç görüldükten sonra ilan edildi** (K-011 dönemin
 
 *(K-021: bu alt tablo K-016 öncesi 7 kalemi taşıyordu. `kalemler.py`'den yeniden üretildi; dereceler ve gerekçeler `03-05-11-icerik-paralelligi.md` §F'den. Diğer beş kümenin tabloları zaten güncel.)*
 
-### Küme `06/07 biyografik` → **L = −0.365**
+### Küme `06/07 biyografik` → **L = −0.380** *(K-100)*
 | Kalem | L | Bant | Der. | Not |
 |---|---|---|---|---|
 | Ümmî: hiçbir yöne kanıt vermiyor | 0.00 | [0, 0] | A | Anlam kilidi. **Apolojetik bir sütun kendi tarafımızdan kaldırıldı** |
-| Hicaz okuryazarlık kısıtı (Stein) | +0.10 | [−0.05, +0.25] *(K-061)* | C | H1/H3'ü zorluyor, **H5'e dokunmuyor** |
+| Hicaz okuryazarlık kısıtı (Stein) | **+0.05** | **[−0.10, +0.20]** *(K-100; mekanik C, ±0.15)* | C | H1/H3'ü zorluyor, **H5'e dokunmuyor**. **K-100 (Faik'in kararı):** birincil metin K-099'da okundu; Stein'ın kendi sonucu Mekke/Medine'de okuryazarları *"epeyce makul"* buluyor ve Yahudi/Hıristiyan cemaatlerine bağlıyor → **+0.10 → +0.05** |
 | Sözlü kompozisyon kapasitesi (Međedović) | **−0.35** | **[−0.60, −0.15]** `KAYITLI` | B | 13.326 dizelik icra ampirik olarak belgeli |
 | Aleyhte pasajlar / samimiyet | 0.00 | [−0.15, +0.15] | A | **H5 karşısında atıl** — H5 samimiyeti zaten içeriyor |
 | "Uygun vahiy" (33:37, 33:50, Buhârî 4788) | **−0.25** | **[−0.50, −0.10]** `KAYITLI` | B | Görke 2018 popüler versiyonu çürütüyor; 33:50 metinde kalıyor |
@@ -125,18 +125,18 @@ Bu bantların **26'sı sonuç görüldükten sonra ilan edildi** (K-011 dönemin
 | 04 dil | +0.200 | **+0.165** |
 | 04 sayısal | 0.000 | **0.000** |
 | 03/05/11 içerik paralelliği | — | **−0.345** ← K-016 uzlaştırma + K-047 (Dye −0.15) |
-| 06/07 biyografik | −0.400 | **−0.365** |
+| 06/07 biyografik | −0.450 | **−0.380** |
 | 09 bilimsel temalar | −0.700 | **−0.420** |
-| | | **TOPLAM = −0.795** (mevcut kural) · aralık **[−1.250, −0.760]** *(K-047; K-061'de değişmedi)* |
+| | | **TOPLAM = −0.810** (mevcut kural) · aralık **[−1.300, −0.775]** *(K-100)* |
 
 | Kural | `L` | Başabaş önsel |
 |---|---|---|
-| İşarete göre ayrık | −0.760 | **%85,2** |
-| Mevcut (baskın+0.3·Σ) | −0.795 | %86,2 |
-| Kaynağa göre gruplu | −0.865 | %88,0 *(K-061; eşitlik kuralı öncesi −0.970/%90,3 — sıra artefaktıydı)* |
-| Ham toplam | −1.250 | %94,7 |
+| İşarete göre ayrık | −0.775 | **%85,6** |
+| Mevcut (baskın+0.3·Σ) | −0.810 | %86,6 |
+| Kaynağa göre gruplu | −0.915 | %89,2 *(K-100; K-061 öncesi −0.970/%90,3 sıra artefaktıydı)* |
+| Ham toplam | −1.300 | %95,2 |
 
-**İşaret dördünde de korunuyor.** Ayrıcalıklı bir nokta tahmin **yoktur** (K-025). Tek sayı zorunlu olduğunda kullanılacak ifade **"alt sınır %85,2"**dır (K-047; K-061'de değişmedi) — *nokta tahmin* değil.
+**İşaret dördünde de korunuyor.** Ayrıcalıklı bir nokta tahmin **yoktur** (K-025). Tek sayı zorunlu olduğunda kullanılacak ifade **"alt sınır %85,6"**dır (K-100; K-047'den K-099'a kadar %85,2 idi) — *nokta tahmin* değil.
 
 *(bkz. §4-EK ve `03-05-11` §F)*
 
@@ -152,16 +152,16 @@ Hiçbir küme çıkarıldığında işaret dönmüyor. **En etkilisi 09** (çık
 
 | ρ | 0.00 | 0.15 | **0.30** | 0.50 | 1.00 (ham toplam) |
 |---|---|---|---|---|---|
-| Toplam L | −0.600 | −0.698 | **−0.795** | −0.925 | −1.250 |
-| Başabaş önsel | %79.9 | %83.3 | **%86.2** | %89.4 | %94.7 |
+| Toplam L | −0.600 | −0.705 | **−0.810** | −0.950 | −1.300 |
+| Başabaş önsel | %79.9 | %83.5 | **%86.6** | %89.9 | %95.2 |
 
-**Sonuç: ρ tüm aralıkta işareti korumakla birlikte, K-018 sonrası liste ile duyarlılık ARTTI** — başabaş önsel %79,9 ile %94,7 arasında geziniyor (K-016 öncesi %86-90'dı; K-047 ile yeniden koşuldu). Sebep: uzlaştırma sonrası küme içi kalem sayısı arttı ve karşıt yönlü kalemler çoğaldı, dolayısıyla indirim daha çok şeyi bastırıyor. **İşaret hiçbir ρ'da dönmüyor** ama "ρ hiç fark etmiyor" hükmü **artık geçerli değil** — düzeltildi (İ-18).
+**Sonuç: ρ tüm aralıkta işareti korumakla birlikte, K-018 sonrası liste ile duyarlılık ARTTI** — başabaş önsel %79,9 ile %95,2 arasında geziniyor (K-016 öncesi %86-90'dı; K-047 ile yeniden koşuldu). Sebep: uzlaştırma sonrası küme içi kalem sayısı arttı ve karşıt yönlü kalemler çoğaldı, dolayısıyla indirim daha çok şeyi bastırıyor. **İşaret hiçbir ρ'da dönmüyor** ama "ρ hiç fark etmiyor" hükmü **artık geçerli değil** — düzeltildi (İ-18).
 
 ### 4.3 Monte Carlo — kalemler bandı içinde bağımsız, n=200.000
 - Ortanca L = **−0.933**
 - %5–%95 aralığı = **[−1.606, −0.185]**
-- Başabaş önsel %5–%95 = **[%60.5, %97.6]**
-- **P(işaret döner) ≈ %1,8** (K-061 sonrası; dört kuralda **%0,52–1,83**: mevcut 1,83 · işarete 0,59 · kaynağa 1,40 · ham 0,52) — *(üç haneli rakam yayınlanmaz [K-020]; K-047 değeri ≈%2,2 / %1,00–2,20, K-046 değeri ≈%1,7, K-028 değeri ≈%2,6 idi. K-061'in mekanik bantları gürültü marjını GENİŞLETTİ — üç C kaleminin H6-uçları daraldı.)*
+- Başabaş önsel %5–%95 = **[%61.6, %97.7]** *(K-100)*
+- **P(işaret döner) ≈ %1,6** (K-100 sonrası; dört kuralda **%0,39–1,63**: mevcut 1,63 · işarete 0,47 · kaynağa 1,08 · ham 0,39) — *(üç haneli rakam yayınlanmaz [K-020]; K-047 değeri ≈%2,2 / %1,00–2,20, K-046 değeri ≈%1,7, K-028 değeri ≈%2,6 idi. K-061'in mekanik bantları gürültü marjını GENİŞLETTİ; **K-100 onu yeniden daralttı** — Stein kalemi +0.10'dan +0.05'e indi, H6 ucu +0.25'ten +0.20'ye çekildi.)*
 
 *Varsayım:* kalemler bağımsız. Bu **iyimser** taraftır — sistematik bir eğilimim varsa kalemler bağımsız değildir. *(12c gözlemi: [0,0] bantlı 9 kalem MC'ye hiç varyans taşımıyor; "argüman kalktı" kalemleri için doğru tasarım, Ümmî/Peters gibi gerçek-belirsizlik-simetrik kalemlerde hafif iyimserlik payı — sentez §6 sınırlar listesinde.)*
 
@@ -170,21 +170,21 @@ Tek bir ortak sapma katsayısı `b`, **34 kalemin hepsine aynı anda** uygulanı
 
 | b | 0.00 | 0.20 | 0.30 | **0.3750** | 0.40 | 0.60 | 1.00 |
 |---|---|---|---|---|---|---|---|
-| L | −0.795 | −0.405 | −0.210 | **≈0** | +0.272 | +0.998 | +1.820 |
-| Başabaş önsel | %86.2 | %71.8 | %61.9 | **%50** | %34.8 | %9.1 | %1.5 |
+| L | −0.810 | −0.420 | −0.225 | **≈0** | +0.257 | +0.983 | +1.805 |
+| Başabaş önsel | %86.6 | %72.5 | %62.7 | **%50** | %35.6 | %9.4 | %1.6 |
 
-**Bu kuralda işaret dönme eşiği `b* = 0.3750`** (K-061) — ama K-022 md. 2 gereği süreksiz kuralın eşiği YAYINLANMAZ; yayın değeri geçişi düzgün iki kuraldan gelir: **`b* ≈ 0.28`, aralık [0.28, 0.32]** (§5 md. 2). Sonucun tersine dönmesi için bandı sıfırdan geniş 25 kalemin her birinde, aynı yönde, **bandın %28–38'i kadar** (kurala göre) sistematik sapma gerekiyor.
+**Bu kuralda işaret dönme eşiği `b* = 0.3750`** (K-061; **K-100'de de 0.3750**) — ama K-022 md. 2 gereği süreksiz kuralın eşiği YAYINLANMAZ; yayın değeri geçişi düzgün iki kuraldan gelir: **`b* ≈ 0.30`, aralık [0.30, 0.32]** (§5 md. 2; K-100). Sonucun tersine dönmesi için bandı sıfırdan geniş 25 kalemin her birinde, aynı yönde, **bandın %30–38'i kadar** (kurala göre) sistematik sapma gerekiyor.
 
 **Eşik kurala göre değişiyor** (K-021'de bulundu; değerler K-061 sonrası, `sentez_hesap.py` §3):
 
 | Kural | `b*` | b boyunca en büyük sıçrama |
 |---|---|---|
 | Mevcut | 0.3750 | **süreksiz** (0.3346) |
-| İşarete göre ayrık | 0.3161 | 0.0003 (düzgün) |
-| **Kaynağa göre gruplu** | **0.2269** | **süreksiz** (0.1753) |
-| Ham toplam | 0.2841 | 0.0004 (düzgün) |
+| İşarete göre ayrık | **0.3223** | 0.0003 (düzgün) |
+| **Kaynağa göre gruplu** | **0.2418** | **süreksiz** (0.1753) |
+| Ham toplam | **0.2955** | 0.0004 (düzgün) |
 
-**KARAR (K-022; K-028, K-046, K-047 ve K-061'de güncellendi):** `b*` tek sayı olarak raporlanmaz. Yayında **`b* ≈ 0.28`**, düzgün iki kuralda **[0.28, 0.32]** (süreksiz kuralların eşikleri kendi sıçramaları yüzünden raporlanmaz — K-022 md. 2). **Mevcut kural eşik tahmininde kullanılmaz.** *(K-025 sonrası not: mevcut kural `L` için de ayrıcalıklı değil; dört kural birlikte raporlanıyor. Tarihçe: K-016 öncesi eşik 0.50; yayınlanan 0.34 ızgara artefaktıydı [K-021]; K-047 değerleri 0.3096/0.2809 idi.)*
+**KARAR (K-022; K-028, K-046, K-047 ve K-061'de güncellendi):** `b*` tek sayı olarak raporlanmaz. Yayında **`b* ≈ 0.30`**, düzgün iki kuralda **[0.30, 0.32]** *(K-100; önceki ≈0.28 / [0.28, 0.32])* (süreksiz kuralların eşikleri kendi sıçramaları yüzünden raporlanmaz — K-022 md. 2). **Mevcut kural eşik tahmininde kullanılmaz.** *(K-025 sonrası not: mevcut kural `L` için de ayrıcalıklı değil; dört kural birlikte raporlanıyor. Tarihçe: K-016 öncesi eşik 0.50; yayınlanan 0.34 ızgara artefaktıydı [K-021]; K-047 değerleri 0.3096/0.2809, K-061 değerleri 0.3161/0.2841 idi.)*
 
 ### 4.5 Küme bazlı düşmanca — **birincil ve ikincil kırılganlık**
 
@@ -192,14 +192,14 @@ Tek bir ortak sapma katsayısı `b`, **34 kalemin hepsine aynı anda** uygulanı
 |---|---|---|---|---|
 | 01 metin aktarımı | −0.385 | −0.280 | −0.315 | −0.350 |
 | 04 dil | −0.555 | −0.450 | −0.520 | −0.800 |
-| 04 sayısal | −0.795 | −0.760 | −0.865 | −1.250 |
+| 04 sayısal | −0.810 | −0.775 | −0.915 | −1.300 |
 | **03/05/11 içerik paralelliği** | **+0.185** | **+0.080** | **+0.640** | **+0.500** |
-| 06/07 biyografik | −0.035 | −0.175 | **+0.105** | −0.350 |
+| 06/07 biyografik | −0.050 | −0.190 | **+0.055** | −0.400 |
 | 09 bilimsel temalar | −0.570 | −0.535 | −0.570 | −0.850 |
 
 > **K-025 · K-013'ün bir hükmü düştü.** K-013 *"kırılganlık azalmıyor, yer değiştiriyor… işarete duyarlı kuralda hiçbiri kolayca çeviremiyor"* demişti. Bant-duyarlı testte **yanlış çıktı: `03/05/11` DÖRT KURALIN DÖRDÜNDE DE işareti çeviriyor.** K-002 ve K-009'un "projenin gerçek yükü `03/05/11`'dedir" hükmü böylece güçlendi.
 >
-> **K-061 · İKİNCİL KIRILGANLIK bulundu:** mekanik bantlar + eşitlik kuralıyla **`06/07` yalnız kaynağa-göre kuralda çeviriyor (+0.105)** — sürücüleri Stein'ın C-bandı üst ucu (+0.25) ve patolojik-model B bandı (+0.35); iki kararın bileşkesi (yalnız bant değişikliğiyle tam 0.000 bıçak sırtı, yalnız eşitlik kuralıyla +0.005 kıl payı). Emsal: K-013'ün kaba testinde de aynı küme aynı kuralda çeviriyordu. **Güncel kırılganlık hükmü:** *birincil nokta `03/05/11` (dört kuralın dördünde, kural-bağımsız); ikincil nokta `06/07` (yalnız kaynağa-göre, kural-bağımlı).*
+> **K-061 · İKİNCİL KIRILGANLIK bulundu:** mekanik bantlar + eşitlik kuralıyla **`06/07` yalnız kaynağa-göre kuralda çeviriyor (K-061'de +0.105; **K-100 sonrası +0.055** — kırılganlık YARIYA İNDİ ama kalktı değil)** — sürücüleri Stein'ın C-bandı üst ucu (K-100 sonrası +0.20) ve patolojik-model B bandı (+0.35); iki kararın bileşkesi (yalnız bant değişikliğiyle tam 0.000 bıçak sırtı, yalnız eşitlik kuralıyla +0.005 kıl payı). Emsal: K-013'ün kaba testinde de aynı küme aynı kuralda çeviriyordu. **Güncel kırılganlık hükmü:** *birincil nokta `03/05/11` (dört kuralın dördünde, kural-bağımsız); ikincil nokta `06/07` (yalnız kaynağa-göre, kural-bağımlı).*
 
 ---
 
@@ -216,15 +216,15 @@ Tek bir ortak sapma katsayısı `b`, **34 kalemin hepsine aynı anda** uygulanı
 | 04 dil | +0.165 | +0.095 | +0.095 | +0.200 |
 | 04 sayısal | 0.000 | 0.000 | 0.000 | 0.000 |
 | 03/05/11 içerik | −0.345 | −0.240 | −0.345 | −0.450 |
-| 06/07 biyografik | −0.365 | −0.295 | −0.400 | −0.400 |
+| 06/07 biyografik | −0.380 | −0.310 | −0.450 | −0.450 |
 | 09 bilimsel temalar | −0.420 | −0.420 | −0.490 | −0.700 |
-| **TOPLAM L** | **−0.795** | **−0.760** | **−0.865** | **−1.250** |
-| **Başabaş önsel** | **%86.2** | **%85.2** | **%88.0** | **%94.7** |
+| **TOPLAM L** | **−0.810** | **−0.775** | **−0.915** | **−1.300** |
+| **Başabaş önsel** | **%86.6** | **%85.6** | **%89.2** | **%95.2** |
 
 > **⚠ K-021 düzeltmesi.** Bu tablo K-020'ye kadar `kural_karsilastirma.py`'nin **kendi kopyasından** üretiliyordu ve o kopya **K-016 öncesi** durumda kalmıştı. Betik artık `kalemler.py`'yi import ediyor; dört kural da `sentez_hesap.py` §1 ile birebir aynı.
-> **⚠ K-061 düzeltmesi.** Kaynağa-göre sütunu, K-047'nin yarattığı Dye/Sinai mutlak-değer eşitliğinde **liste sırasına** bağlıydı (−0.970/%90,3 ile −0.760/%85,2 arasında sıra artefaktı). Eşitlik kuralı (ortalama) ilan edildi; değer **−0.865/%88,0**.
+> **⚠ K-061 düzeltmesi.** Kaynağa-göre sütunu, K-047'nin yarattığı Dye/Sinai mutlak-değer eşitliğinde **liste sırasına** bağlıydı (−0.970/%90,3 ile −0.760/%85,2 arasında sıra artefaktı). Eşitlik kuralı (ortalama) ilan edildi; değer o tarihte **−0.865/%88,0** oldu. *(K-100 sonrası güncel değer **−0.915/%89,2**.)*
 
-> **`L ∈ [−1.250, −0.760]` · başabaş önsel `∈ [%85.2, %94.7]` · işaret dört kuralda da korunuyor.** *(K-047; K-061'de değişmedi; `sentez_hesap.py` §1)*
+> **`L ∈ [−1.300, −0.775]` · başabaş önsel `∈ [%85.6, %95.2]` · işaret dört kuralda da korunuyor.** *(K-100; `sentez_hesap.py` §1. Önceki: `[−1.250, −0.760]` / `[%85.2, %94.7]`, K-047'den K-099'a.)*
 
 ### Neden hiçbiri "doğru" değil — iki farklı korelasyon türü var
 
@@ -240,7 +240,7 @@ Tek bir ortak sapma katsayısı `b`, **34 kalemin hepsine aynı anda** uygulanı
 ### KARAR (K-013 · Faik'in devriyle Claude)
 **Tek kural seçilmiyor.** Bölüm çıktısı, dört kuralın ürettiği **aralık** olarak raporlanır.
 
-> **⚠ K-025 · bu kararın kaçağı kapatıldı.** K-013 doğru hükmü verip hemen ardına *"nokta tahmin gerektiğinde mevcut kural kullanılır"* eklemişti. Varsayım oradan geri sızdı ve **"nokta tahmin %86,6" yayınlanan raporun manşetine çıktı**. **Ayrıcalıklı nokta tahmin kaldırıldı.** Dört değer birlikte raporlanır; tek sayı zorunluysa **"alt sınır"** yazılır (%85,2), *nokta tahmin* değil.
+> **⚠ K-025 · bu kararın kaçağı kapatıldı.** K-013 doğru hükmü verip hemen ardına *"nokta tahmin gerektiğinde mevcut kural kullanılır"* eklemişti. Varsayım oradan geri sızdı ve **"nokta tahmin %86,6" yayınlanan raporun manşetine çıktı**. **Ayrıcalıklı nokta tahmin kaldırıldı.** Dört değer birlikte raporlanır; tek sayı zorunluysa **"alt sınır"** yazılır (K-100 sonrası **%85,6**), *nokta tahmin* değil.
 
 ### Bunun K-009'a etkisi
 *(Tarihsel bölüm — kaba testin karşılaştırılabilirliği K-021'de bozuldu; bant-duyarlı hâli [§4.5] esastır. Güncel hüküm §4.5 ve §5 md. 3'tedir.)*
@@ -251,9 +251,9 @@ Tek bir ortak sapma katsayısı `b`, **34 kalemin hepsine aynı anda** uygulanı
 
 **Üç katmanlı hüküm (K-061 sonrası):**
 
-1. **Gürültüye karşı sağlam — güçlendi.** Bağımsız belirsizlik altında işaretin dönme olasılığı mevcut kuralda **≈%1,8**; dört kuralda **%0,52–1,83**. **Yayınlanan rakam dördünün en kötümseri.**
+1. **Gürültüye karşı sağlam — güçlendi.** Bağımsız belirsizlik altında işaretin dönme olasılığı mevcut kuralda **≈%1,6**; dört kuralda **%0,39–1,63** *(K-100; önceki ≈%1,8 ve %0,52–1,83)*. **Yayınlanan rakam dördünün en kötümseri.**
 2. **Sistematik eğilime karşı sağlam — eşik kurala bağlı.** İşaretin dönmesi için bandı sıfırdan geniş **25 kalemin** hepsinde aynı yönde, bandın yaklaşık **üçte biri** kadar sapma gerekiyor; **geçişin düzgün olduğu kurallarda eşik %28–32** (K-061). Bu, tek tek hataların değil, **yöntemsel bir yanlılığın** eşiğidir. Mevcut ve kaynağa-göre kuralların eşikleri kendi süreksizlikleri yüzünden raporlanmaz (K-022).
-3. **Kırılganlık: birincil nokta `03/05/11` — kural-bağımsız; ikincil nokta `06/07` — kural-bağımlı.** `03/05/11` tek başına bandının H6 ucuna çekildiğinde **dört kuralın dördünde de** işaret dönüyor (+0.185/+0.080/+0.640/+0.500). `06/07` yalnız kaynağa-göre kuralda çeviriyor (+0.105; K-061'in bulgusu, §4.5). Diğer dört küme hiçbir kuralda çeviremiyor.
+3. **Kırılganlık: birincil nokta `03/05/11` — kural-bağımsız; ikincil nokta `06/07` — kural-bağımlı.** `03/05/11` tek başına bandının H6 ucuna çekildiğinde **dört kuralın dördünde de** işaret dönüyor (K-100 sonrası **+0.170/+0.065/+0.590/+0.450**). `06/07` yalnız kaynağa-göre kuralda çeviriyor (**K-100 sonrası +0.055**; K-061'in bulgusu +0.105 idi, §4.5). Diğer dört küme hiçbir kuralda çeviremiyor.
 
 **Karar: `KOŞULLU SAĞLAM`** (K-022'de kondu; K-047 ve K-061'de korundu). Sonuç, `03/05/11` kümesinin katsayılarına dayanıyor — K-002'nin öngörüsü ("projenin gerçek yükü 03/05/11'dedir") sayısal olarak doğrulanmış durumda; kalan araştırma emeğinin ağırlığı bu kümeye verilmelidir. Kanonik tablodaki belirleyici kalemler: *paralellik külliyatı* (−0.30), *Dye Q19 provenans* (−0.15, K-047), *Gilliot informant/targum* (−0.15), *Sinai karşı-hücumu* (+0.15).
 

@@ -46,7 +46,7 @@ M={
  ("Yazili Arapca kanal belgelenmemis",+0.10,(-0.15,0.35),"Arapca kanal"),
  ("'Hata/karisiklik' terki",0.0,(0.0,0.0),"alan")],
 "06/07 biyografik":[
- ("Ummi",0.0,(0.0,0.0),"anlam kilidi"),("Okuryazarlik Stein",+0.10,(-0.05,0.25),"epigrafi"),
+ ("Ummi",0.0,(0.0,0.0),"anlam kilidi"),("Okuryazarlik Stein",+0.05,(-0.10,0.20),"epigrafi"),  # K-100 (Faik): birincil metin okundu (K-099); Stein'in kendi sonucu Mekke/Medine okuryazarlarini "epeyce makul" buluyor -> +0.10 -> +0.05, bant mekanik C (+-0.15)
  ("Medjedovic sozlu kapasite",-0.35,(-0.60,-0.15),"sozlu kompozisyon"),
  ("Aleyhte pasajlar (H5'e atil)",0.0,(-0.15,0.15),"metin-ici"),
  ("Uygun vahiy",-0.25,(-0.50,-0.10),"metin-ici"),

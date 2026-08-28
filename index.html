@@ -388,7 +388,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 99 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 101 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -411,14 +411,14 @@ D.tr = {
     {ad:"04 dil", d:0.165, not:"Erken Hicaz lehçesinin izleri; metin iddia edilen zaman ve mekâna oturuyor", s:"b04"},
     {ad:"04 sayısal", d:0.000, not:"Ön-kayıtlı testler hiçbir yöne yazmadı", s:"b04"},
     {ad:"03/05/11 paralellikler", d:-0.345, not:"Ortak muhitten sözlü edinim; modelin birincil kırılganlık noktası", s:"b03"},
-    {ad:"06/07 imkânlar ve deha", d:-0.365, not:"Okuryazarlık zemini, erişim kanalları, ölçülmüş sözlü kapasite", s:"b07"},
+    {ad:"06/07 imkânlar ve deha", d:-0.380, not:"Okuryazarlık zemini, erişim kanalları, ölçülmüş sözlü kapasite", s:"b07"},
     {ad:"09 bilimsel temalar", d:-0.420, not:"Arşivin en negatif kümesi", s:"b09"}
   ],
   kurallar: [
-    {ad:"İşarete göre ayrık", L:-0.760, bb:85.2},
-    {ad:"Mevcut (baskın + 0.3·Σ)", L:-0.795, bb:86.2},
-    {ad:"Kaynağa göre gruplu", L:-0.865, bb:88.0},
-    {ad:"Ham toplam", L:-1.250, bb:94.7}
+    {ad:"İşarete göre ayrık", L:-0.775, bb:85.6},
+    {ad:"Mevcut (baskın + 0.3·Σ)", L:-0.810, bb:86.6},
+    {ad:"Kaynağa göre gruplu", L:-0.915, bb:89.2},
+    {ad:"Ham toplam", L:-1.300, bb:95.2}
   ],
   sira: ["ana","yontem","b02","b01","b03","b05","b04","b06","b07","b09","b11","b08","b10","b12","b12d","hesap","sozluk"],
   gruplar: [["b02","Ölçme kuralı"],["b01","Kanıt kümeleri"],["b11","Denetim ve sonuç"]],
@@ -783,7 +783,7 @@ S.b05 = {
 
 /* ─────────── BÖLÜM 06 ─────────── */
 S.b06 = {
-  no:"06", kisa:"Tarihsel imkânlar", ozet:"Okuryazarlık zemini ve erişim kanalları", agirlik:-0.365,
+  no:"06", kisa:"Tarihsel imkânlar", ozet:"Okuryazarlık zemini ve erişim kanalları", agirlik:-0.380,
   baslik:"Öğrenip yazmış olabilir mi?",
   deck:"Bu bölümde çalışma, apolojetik envanterin en ünlü sütununu kendi eliyle söküyor, çünkü iki yönlü titizlik bunu gerektiriyordu.",
   kisaca:[
@@ -817,8 +817,8 @@ S.b06 = {
 <p>Terimin sözlük tarihi ilginç bir boşlukla başlıyor: <strong>en eski Arapça sözlükte</strong>, Halîl b. Ahmed'e nispet edilen <em>Kitâbü'l-Ayn</em>'da, ilgili kökün maddesi var, ama <em>ümmî</em> türevinin tanımı <strong>yok</strong>.</p>
 <p>Açık sözlük tanımları sonraki hatta başlıyor. Zeccâc: "ümmetin hilkati üzere olan, yazıyı öğrenmemiş". İbn Sîde: "yazmayan". İkinci bir anlam da veriyor: "ağır dilli, kaba, az konuşan". Muṭarrizî ise terimi Arap ümmetine nispet ediyor: "yazmaz ve okumazdı", sonra istiare yoluyla genelleşmiş.</p>
 <p>Ebû Mûsâ el-Medînî ise <em>ümmî peygamber</em> tamlaması için <strong>altı ayrı etimoloji</strong> sıralıyor. Yani gelenek içinde bile terim tek anlamlı değil; bu çok anlamlılık belgeli.</p>`},
-    {b:"Terazideki yeri nasıl hesaplandı?", et:"−0.365", g:`
-<p>Bu bölümün kalemleri 7. bölümün kalemleriyle aynı kümede toplanıyor (imkânlar ve kapasite). Küme toplamı <span class="mono">−0.365</span>.</p>
+    {b:"Terazideki yeri nasıl hesaplandı?", et:"−0.380", g:`
+<p>Bu bölümün kalemleri 7. bölümün kalemleriyle aynı kümede toplanıyor (imkânlar ve kapasite). Küme toplamı <span class="mono">−0.380</span>.</p>
 <p>İçindeki başlıca kalemler: okuryazarlık zemini <span class="mono">+0.10</span> · ölçülmüş sözlü kompozisyon emsali <span class="mono">−0.35</span> · patolojik açıklamaların elenmesi <span class="mono">+0.10</span> · "işine gelen vahiy" <span class="mono">−0.25</span>.</p>
 <p><strong>İkincil kırılganlık kaydı:</strong> bu küme, dört toplama kuralından yalnız birinde (kaynağa göre gruplu) düşmanca katsayılarla işareti çevirebiliyor. Birincil kırılganlık değil ama kayıtlı.</p>`}
   ],
@@ -832,7 +832,7 @@ S.b06 = {
 
 /* ─────────── BÖLÜM 07 ─────────── */
 S.b07 = {
-  no:"07", kisa:"Olağanüstü deha", ozet:"Sözlü kompozisyonun ölçülmüş sınırı", agirlik:-0.365,
+  no:"07", kisa:"Olağanüstü deha", ozet:"Sözlü kompozisyonun ölçülmüş sınırı", agirlik:-0.380,
   baslik:"İnsan kapasitesinin gerçek sınırı",
   deck:"Popüler tartışma burada Goethe ya da Shakespeare ile kıyas kurar. İlginç ama spekülatif. Arşivin elinde daha iyi bir şey var: ölçülmüş bir emsal.",
   kisaca:[
@@ -901,10 +901,10 @@ S.b08 = {
 <div class="tablo-sar"><table>
 <thead><tr><th>Kural</th><th>Ne yapıyor</th><th class="sag">L</th><th class="sag">Başabaş önsel</th></tr></thead>
 <tbody>
-<tr><td>İşarete göre ayrık</td><td>Artı ve eksi kalemleri ayrı gruplayıp indirim uyguluyor</td><td class="sag mono">−0.760</td><td class="sag mono">%85,2</td></tr>
-<tr><td>Mevcut</td><td>Küme içindeki baskın kalem + diğerlerinin 0.3 katı</td><td class="sag mono">−0.795</td><td class="sag mono">%86,2</td></tr>
-<tr><td>Kaynağa göre gruplu</td><td>Aynı kaynaktan gelen kalemleri birlikte indirimliyor</td><td class="sag mono">−0.865</td><td class="sag mono">%88,0</td></tr>
-<tr><td>Ham toplam</td><td>Hiç indirim yok; bütün kalemler doğrudan toplanıyor</td><td class="sag mono">−1.250</td><td class="sag mono">%94,7</td></tr>
+<tr><td>İşarete göre ayrık</td><td>Artı ve eksi kalemleri ayrı gruplayıp indirim uyguluyor</td><td class="sag mono">−0.775</td><td class="sag mono">%85,6</td></tr>
+<tr><td>Mevcut</td><td>Küme içindeki baskın kalem + diğerlerinin 0.3 katı</td><td class="sag mono">−0.810</td><td class="sag mono">%86,6</td></tr>
+<tr><td>Kaynağa göre gruplu</td><td>Aynı kaynaktan gelen kalemleri birlikte indirimliyor</td><td class="sag mono">−0.915</td><td class="sag mono">%89,2</td></tr>
+<tr><td>Ham toplam</td><td>Hiç indirim yok; bütün kalemler doğrudan toplanıyor</td><td class="sag mono">−1.300</td><td class="sag mono">%95,2</td></tr>
 </tbody></table></div>
 <p>İşaret dört kuralda da korunuyor. Ayrıcalıklı nokta tahmin ilan etmek arşiv kuralıyla yasak; tek sayı zorunluysa yalnız alt sınır yazılır.</p>
 
@@ -1156,27 +1156,27 @@ S.b09 = {
 
 /* ─────────── BÖLÜM 10 ─────────── */
 S.b10 = {
-  no:"10", kisa:"Nihai hesap", ozet:"Aralık, duyarlılık, yanlışlayıcılar", agirlik:-0.795,
+  no:"10", kisa:"Nihai hesap", ozet:"Aralık, duyarlılık, yanlışlayıcılar", agirlik:-0.810,
   baslik:"Nihai hesap",
   deck:"Otuz dört kalem, dört kural. Sonuç tek bir sayı değil, bir aralık. Asıl bulgu da aralığın kendisinden daha önemli.",
   kisaca:[
-    "İşaret dört kuralın dördünde de aynı yönde: eldeki tarihsel veri toplamda doğal açıklamalar lehine basıyor, kurala göre 6'ya 1 ile 18'e 1 arasında.",
+    "İşaret dört kuralın dördünde de aynı yönde: eldeki tarihsel veri toplamda doğal açıklamalar lehine basıyor, kurala göre 6'ya 1 ile 20'ye 1 arasında.",
     "Asıl bulgu şu: veri, <strong>doğal modellerin kendi arasında da karar verdi</strong>. Derleme ve geç kolektif üretim elendi; bilinçli uydurma zayıfladı.",
     "Aşkın kaynak elenmedi, ama onu ayırt edecek bir iz de bulunamadı. Karar okuyucunun başlangıç kanaatine kalıyor."
   ],
-  sayilar:[["−0.760","en iyimser kural","d"],["−1.250","en kötümser kural","d"],["%85,2","alt sınır (başabaş önsel)",""],["≈%1,8","işaretin dönme olasılığı",""]],
+  sayilar:[["−0.775","en iyimser kural","d"],["−1.300","en kötümser kural","d"],["%85,6","alt sınır (başabaş önsel)",""],["≈%1,6","işaretin dönme olasılığı",""]],
   govde:`
 <h2 id="aralik">Dört kural, tek aralık</h2>
 <div class="tablo-sar"><table>
 <thead><tr><th>Toplama kuralı</th><th class="sag">L (log₁₀)</th><th class="sag">Başabaş önsel</th></tr></thead>
 <tbody>
-<tr><td>İşarete göre ayrık</td><td class="sag mono">−0.760</td><td class="sag mono"><strong>%85,2</strong></td></tr>
-<tr><td>Mevcut (baskın + 0.3·Σ)</td><td class="sag mono">−0.795</td><td class="sag mono">%86,2</td></tr>
-<tr><td>Kaynağa göre gruplu</td><td class="sag mono">−0.865</td><td class="sag mono">%88,0</td></tr>
-<tr><td>Ham toplam</td><td class="sag mono">−1.250</td><td class="sag mono">%94,7</td></tr>
+<tr><td>İşarete göre ayrık</td><td class="sag mono">−0.775</td><td class="sag mono"><strong>%85,6</strong></td></tr>
+<tr><td>Mevcut (baskın + 0.3·Σ)</td><td class="sag mono">−0.810</td><td class="sag mono">%86,6</td></tr>
+<tr><td>Kaynağa göre gruplu</td><td class="sag mono">−0.915</td><td class="sag mono">%89,2</td></tr>
+<tr><td>Ham toplam</td><td class="sag mono">−1.300</td><td class="sag mono">%95,2</td></tr>
 </tbody></table></div>
-<p><strong>Okunuşu.</strong> Negatif işaret, incelenen tarihsel verinin toplamda doğal modeller lehine bastığı anlamına geliyor: kurala göre 6'ya 1 ile 18'e 1 arasında. "Başabaş önsel" ise şu demek: masaya vahiy inancıyla oturan bir okur, başlangıç kanaati yüzde 85,2'nin üzerindeyse, bu verilerin tamamından sonra da yüzde 50'nin üstünde kalır.</p>
-<p>Nihai bir yüzde ilan edilmiyor; <strong>önsel okuyucunundur</strong>. Bu çalışmanın işi okun ne kadar oynadığını ölçmekti. Tek sayı zorunluysa yalnız şu yazılır: alt sınır yüzde 85,2. <a href="#/tr/hesap">Kendi rakamınla dene →</a></p>
+<p><strong>Okunuşu.</strong> Negatif işaret, incelenen tarihsel verinin toplamda doğal modeller lehine bastığı anlamına geliyor: kurala göre 6'ya 1 ile 20'ye 1 arasında. "Başabaş önsel" ise şu demek: masaya vahiy inancıyla oturan bir okur, başlangıç kanaati yüzde 85,6'nin üzerindeyse, bu verilerin tamamından sonra da yüzde 50'nin üstünde kalır.</p>
+<p>Nihai bir yüzde ilan edilmiyor; <strong>önsel okuyucunundur</strong>. Bu çalışmanın işi okun ne kadar oynadığını ölçmekti. Tek sayı zorunluysa yalnız şu yazılır: alt sınır yüzde 85,6. <a href="#/tr/hesap">Kendi rakamınla dene →</a></p>
 
 <h2 id="kumeler">Kümelerin katkısı</h2>
 <div class="grafik" data-grafik="kumeler"></div>
@@ -1200,7 +1200,7 @@ S.b10 = {
 <tr><td><strong>H2 + H5</strong> · sözlü sentez + deha + samimi deneyim</td><td><span class="cip notr">ayakta, en çok desteklenen</span> Aldatma içermiyor</td></tr>
 <tr><td><strong>H6</strong> · aşkın kaynak</td><td><span class="cip acik">elenmedi</span> Ama ayırt edici öngörüsü bulunamadı</td></tr>
 </tbody></table></div>
-<div class="uyari"><b>ÖNEMLİ</b><div>Bu sonuç <strong>"Kur'an uydurmadır" demek değildir.</strong> Uydurmanın teknik biçimleri (bilinçli uydurma, doğrudan derleme, radikal geç üretim) tam da verinin zayıflattığı modellerdir. Aralık yalnız şunu söyler: eldeki tarihsel veri, metni sözlü sentez ve samimi deneyimle açıklamayı, aşkın kaynakla açıklamaktan kurala göre 6-18 kat daha az zorlar. O kadar: ne daha az, ne daha çok.</div></div>
+<div class="uyari"><b>ÖNEMLİ</b><div>Bu sonuç <strong>"Kur'an uydurmadır" demek değildir.</strong> Uydurmanın teknik biçimleri (bilinçli uydurma, doğrudan derleme, radikal geç üretim) tam da verinin zayıflattığı modellerdir. Aralık yalnız şunu söyler: eldeki tarihsel veri, metni sözlü sentez ve samimi deneyimle açıklamayı, aşkın kaynakla açıklamaktan kurala göre 6-20 kat daha az zorlar. O kadar: ne daha az, ne daha çok.</div></div>
 
 <h2 id="yanlislayici">Bu sonucu ne çürütür</h2>
 <p class="alt">Peşinen ilan edilmiş beş yanlışlayıcı.</p>
@@ -1217,11 +1217,11 @@ S.b10 = {
   derin:[
     {b:"Başabaş önsel tam olarak ne demek?", et:"okuma kılavuzu", g:`
 <p>Kanıt, başlangıç kanaatini bir yöne doğru iter. "Başabaş önsel", itmeden sonra iki tarafın tam eşitlendiği başlangıç noktasıdır.</p>
-<p>Bu çalışmada dört kural için dört başabaş noktası var: %85,2 · %86,2 · %88,0 · %94,7. Okuma şöyle:</p>
+<p>Bu çalışmada dört kural için dört başabaş noktası var: %85,6 · %86,6 · %89,2 · %95,2. Okuma şöyle:</p>
 <ul>
-  <li>Başlangıç kanaatin <strong>%94,7'nin üzerindeyse</strong>: dört kuralın dördünde de sonuç senin için aşkın kaynak tarafında kalır.</li>
-  <li><strong>%85,2 ile %94,7 arasındaysa</strong>: kurala göre değişir. Sonuç kural seçimine duyarlı hâle gelir.</li>
-  <li><strong>%85,2'nin altındaysa</strong>: dört kuralın dördünde de doğal açıklama tarafında kalırsın.</li>
+  <li>Başlangıç kanaatin <strong>%95,2'nin üzerindeyse</strong>: dört kuralın dördünde de sonuç senin için aşkın kaynak tarafında kalır.</li>
+  <li><strong>%85,6 ile %95,2 arasındaysa</strong>: kurala göre değişir. Sonuç kural seçimine duyarlı hâle gelir.</li>
+  <li><strong>%85,6'nin altındaysa</strong>: dört kuralın dördünde de doğal açıklama tarafında kalırsın.</li>
 </ul>
 <p>Bu yüzden tek sayı zorunluysa yalnız alt sınır yazılır; en muhafazakâr ifade odur.</p>`},
     {b:"Kırılganlık haritası", et:"düşmanca test", g:`
@@ -1265,7 +1265,7 @@ S.b10 = {
   <li>Bant ve kural düzeltmeleriyle bugünkü <span class="mono">%28-32</span> aralığına geldi.</li>
 </ul>
 <p>Yani uzlaştırma ve sonraki kararlar sonucu aşkın kaynak lehine kaydırdı <em>ve</em> güvenlik payını küçülttü. İkisi birlikte kaydedildi.</p>
-<p>Bağımsız denetim ayrıca kaynağa göre gruplu kuralın değerinin bir <strong>liste sırası artefaktına</strong> dayandığını buldu: iki kalemin mutlak değeri eşit olduğunda hangisinin önce geldiği sonucu etkiliyordu. Eşitlik kuralı ilan edilince o değer <span class="mono">%90,3</span>'ten <span class="mono">%88,0</span>'a yumuşadı.</p>`}
+<p>Bağımsız denetim ayrıca kaynağa göre gruplu kuralın değerinin bir <strong>liste sırası artefaktına</strong> dayandığını buldu: iki kalemin mutlak değeri eşit olduğunda hangisinin önce geldiği sonucu etkiliyordu. Eşitlik kuralı ilan edilince o değer <span class="mono">%90,3</span>'ten <span class="mono">%88,0</span>'a yumuşadı; K-100'de Stein kalemiyle birlikte <span class="mono">%89,2</span> oldu.</p>`}
   ],
   notlar:[
     ["Başabaş önsel","Kanıt eklendikten sonra iki tarafın eşitlendiği başlangıç kanaati."],
@@ -1399,7 +1399,7 @@ S.b12d = {
     "Yarım kalan okumalar da burada: bir kitabın hangi dersine kadar gidildiği, bir makalenin hangi sayfalarının elde olduğu açıkça yazılı.",
     "Erişilemeyenler de burada, denenen yollarla birlikte. Kapalı hiçbir kaynak teknik yollarla dolanılmadı."
   ],
-  sayilar:[["37","tam okunan makale ya da bölüm","29'u sayfa aralığı beyanlı"],["8","sayfa aralığı beyanlı kısmî okuma",""],["5","erişilemedi",""],["491","kaynakçadaki toplam künye",""]],
+  sayilar:[["38","tam okunan makale ya da bölüm","30'u sayfa aralığı beyanlı"],["8","sayfa aralığı beyanlı kısmî okuma",""],["5","erişilemedi",""],["491","kaynakçadaki toplam künye",""]],
   govde:`
 <p>Her satırın sonundaki <span class="mono">K</span> numarası, o okumanın kayıtlı olduğu karardır. Karar defterinden aynı numaraya bakarak okumanın nasıl yapıldığını ve ne sonuç verdiğini görebilirsiniz. Yani buradaki hiçbir satır beyandan ibaret değil, hepsi kendi kaydına bağlı.</p>
 
@@ -1428,6 +1428,7 @@ S.b12d = {
 <tr><td>Flowers, <em>Reconsidering Qurʾanic Genre</em>, <em>JQS</em> 20.2 (2018)</td><td>19-46'nın tamamı; sonuç, yapısal döküm ve 45. dipnot</td><td>temin</td><td class="sag mono">K-098</td></tr>
 <tr><td>Stein, <em>Literacy in Pre-Islamic Arabia</em> (2010)</td><td>255-280'in tamamı; sonuç paragrafı ve üç ihtiyat kaydı</td><td>temin</td><td class="sag mono">K-099</td></tr>
 <tr><td>Stewart, <em>Speech Genres and Interpretation of the Qurʾan</em> (2021)</td><td>34 sayfanın tamamı; tür listesi ve sonuç</td><td>açık erişim</td><td class="sag mono">K-099</td></tr>
+<tr><td>Aziz, <em>Did Prophet Mohammad (PBUH) have epilepsy?</em> (2020)</td><td>6 sayfanın tamamı; filolojik hata, terminolojik sessizlik ve sonuç</td><td>açık erişim</td><td class="sag mono">K-101</td></tr>
 <tr><td>Watt, <em>Muhammad: Prophet and Statesman</em> (1961)</td><td>237-240, "Peygamber miydi?" bölümünün tamamı</td><td>temin</td><td class="sag mono">K-084</td></tr>
 <tr><td>Cellard, <em>JNES</em> 80/1 (2021)</td><td>1-30'un tamamı; seksen folyonun kodikolojik analizi</td><td>temin</td><td class="sag mono">K-085</td></tr>
 <tr><td>Dye, <em>Lieux saints communs…</em> (2012)</td><td>55-121'in tamamı, Fransızca</td><td>temin</td><td class="sag mono">K-086</td></tr>
@@ -1528,7 +1529,7 @@ S.hesap = {
     <div class="h-deger"><span id="onsel-goster">%50,0</span><small>önselin: "vahiydir" ihtimalin</small></div>
     <input type="range" id="onsel" min="1" max="99" step="0.1" value="50" aria-label="Başlangıç kanaatin, yüzde olarak">
   </div>
-  <div class="h-isaret"><span>%1 · şüpheci</span><span>başabaşlar: %85,2 · %86,2 · %88,0 · %94,7</span><span>%99 · mutmain</span></div>
+  <div class="h-isaret"><span>%1 · şüpheci</span><span>başabaşlar: %85,6 · %86,6 · %89,2 · %95,2</span><span>%99 · mutmain</span></div>
   <div class="sonuclar" id="sonuclar"></div>
   <p class="grafik-not" id="hesap-yorum"></p>
 </div>
@@ -1539,9 +1540,9 @@ S.hesap = {
 
 <h2 id="okuma">Sonucu nasıl okumalı</h2>
 <ul>
-  <li>Başlangıç kanaatin <strong>%94,7'nin üzerindeyse</strong>: dört kuralın dördünde de sonuç senin için aşkın kaynak tarafında kalır.</li>
-  <li><strong>%85,2 ile %94,7 arasındaysa</strong>: kural seçimine duyarlı hâle gelirsin: bazı kurallarda üstte, bazılarında altta.</li>
-  <li><strong>%85,2'nin altındaysa</strong>: dört kuralın dördünde de doğal açıklama tarafında kalırsın.</li>
+  <li>Başlangıç kanaatin <strong>%95,2'nin üzerindeyse</strong>: dört kuralın dördünde de sonuç senin için aşkın kaynak tarafında kalır.</li>
+  <li><strong>%85,6 ile %95,2 arasındaysa</strong>: kural seçimine duyarlı hâle gelirsin: bazı kurallarda üstte, bazılarında altta.</li>
+  <li><strong>%85,6'nin altındaysa</strong>: dört kuralın dördünde de doğal açıklama tarafında kalırsın.</li>
 </ul>
 <div class="uyari"><b>SINIR</b><div>Bu hesap <strong>Tanrı'nın varlığı hakkında bir şey söylemez.</strong> Yalnız şunu söyler: belirli bir metnin kökenine dair eldeki tarihsel veri, senin başlangıç kanaatini ne kadar oynatır. Metafizik soru veriyle kapanmaz.</div></div>`,
   notlar:[
@@ -1562,8 +1563,8 @@ S.sozluk = {
     ["TERİM","Aşkın kaynak","Doğanın ve insanın ötesinden gelen kaynak; bu portalda \"Tanrısal kaynak / vahiy\" demektir."],
     ["KOD","H1…H6","Altı açıklama modelinin kod adları: H1 bilinçli uydurma · H2 sözlü sentez · H3 doğrudan derleme · H4 kolektif üretim · H5 deha + samimi deneyim · H6 aşkın kaynak."],
     ["TERİM","Kanıt kalemi","Puanlanan tek tek kanıt maddesi; bu çalışmada 34 tane. Altı ana başlıkta (\"küme\") toplanırlar."],
-    ["TERİM","L (log oran)","Kanıt gücünü onun katları olarak yazan puan: −1 = doğal açıklama lehine 10 kat, +1 = tersi. Buradaki toplam −0.760 ile −1.250 arası."],
-    ["TERİM","Başabaş önseli","Kanıt eklendikten sonra iki tarafın eşitlendiği başlangıç ihtimali. Burada %85,2 ile %94,7 arası."],
+    ["TERİM","L (log oran)","Kanıt gücünü onun katları olarak yazan puan: −1 = doğal açıklama lehine 10 kat, +1 = tersi. Buradaki toplam −0.775 ile −1.300 arası."],
+    ["TERİM","Başabaş önseli","Kanıt eklendikten sonra iki tarafın eşitlendiği başlangıç ihtimali. Burada %85,6 ile %95,2 arası."],
     ["TERİM","Ön-kayıt","Bir testin kurallarının, sonuç görülmeden <em>önce</em> yazılıp kilitlenmesi. Sonucu beğenmeyince kural değiştirmeyi imkânsız kılar."],
     ["TERİM","Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa. \"Doğrulanmadı\" = henüz aslından okunamamış künye."],
     ["TERİM","Anlam kilidi","Bir ayete modern anlam vermeden önce, kelimenin kendi çağındaki anlamını en eski sözlük ve tefsirlerle sabitleme kuralı."],
@@ -1684,9 +1685,9 @@ function hesapKur(){
     });
     kutu.innerHTML = h;
     var m;
-    if (ustte === 4) m = "Dört kuralın <strong>dördünde de</strong> sonuç aşkın kaynak tarafında kalıyor: başlangıç kanaatin en yüksek başabaş noktasının (%94,7) üzerinde.";
-    else if (ustte === 0) m = "Dört kuralın <strong>dördünde de</strong> sonuç doğal açıklama tarafında kalıyor: başlangıç kanaatin en düşük başabaş noktasının (%85,2) altında.";
-    else m = "Sonuç <strong>kural seçimine duyarlı</strong>: dört kuralın " + ustte + " tanesinde aşkın kaynak tarafında, " + (4-ustte) + " tanesinde doğal açıklama tarafında kalıyorsun. Başlangıç kanaatin başabaş bandının (%85,2 – %94,7) içinde.";
+    if (ustte === 4) m = "Dört kuralın <strong>dördünde de</strong> sonuç aşkın kaynak tarafında kalıyor: başlangıç kanaatin en yüksek başabaş noktasının (%95,2) üzerinde.";
+    else if (ustte === 0) m = "Dört kuralın <strong>dördünde de</strong> sonuç doğal açıklama tarafında kalıyor: başlangıç kanaatin en düşük başabaş noktasının (%85,6) altında.";
+    else m = "Sonuç <strong>kural seçimine duyarlı</strong>: dört kuralın " + ustte + " tanesinde aşkın kaynak tarafında, " + (4-ustte) + " tanesinde doğal açıklama tarafında kalıyorsun. Başlangıç kanaatin başabaş bandının (%85,6 – %95,2) içinde.";
     yorum.innerHTML = m + " Bu çalışma bu ikisi arasında seçim yapmaz; yalnız okun ne kadar oynadığını ölçer.";
   }
   kaydirac.addEventListener("input", hesapla);
@@ -1712,7 +1713,7 @@ function anaHtml(){
     '<p class="deck">Bu portal bir soruyu tek bir cevaba indirmez. Altı açıklama modelini yan yana koyar, altı kanıt kümesini iki kefeli bir terazide tartar ve okun ne kadar oynadığını gösterir. <strong>Nihai yüzdeyi ilan etmez</strong>; o, okuyucunun başlangıç kanaatine kalır.</p>' +
     '<div class="rozetler">' +
       '<span class="rozet">34 kanıt kalemi · 4 toplama kuralı</span>' +
-      '<span class="rozet">L ∈ [−1.250, −0.760]</span>' +
+      '<span class="rozet">L ∈ [−1.300, −0.775]</span>' +
       '<span class="rozet">doğal açıklama lehine 6:1 – 18:1</span>' +
       '<span class="rozet y">koşullu sağlam</span>' +
     '</div>' +
@@ -1732,10 +1733,10 @@ function anaHtml(){
           '<text x="355" y="104" text-anchor="middle">−0.75</text>' +
           '<text x="605" y="104" text-anchor="middle">−0.25</text>' +
         '</g>' +
-        '<g data-ipucu="Ham toplam · L = −1.250 · başabaş önsel %94,7"><circle cx="105" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="105" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g>' +
-        '<g data-ipucu="Kaynağa göre gruplu · L = −0.865 · başabaş önsel %88,0"><circle cx="297" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="297" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g>' +
-        '<g data-ipucu="Mevcut kural · L = −0.795 · başabaş önsel %86,2"><circle cx="332" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="330" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g>' +
-        '<g data-ipucu="İşarete göre ayrık · L = −0.760 · başabaş önsel %85,2"><circle cx="350" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="378" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g>' +
+        '<g data-ipucu="Ham toplam · L = −1.300 · başabaş önsel %95,2"><circle cx="105" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="105" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g>' +
+        '<g data-ipucu="Kaynağa göre gruplu · L = −0.915 · başabaş önsel %89,2"><circle cx="297" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="297" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g>' +
+        '<g data-ipucu="Mevcut kural · L = −0.810 · başabaş önsel %86,6"><circle cx="332" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="330" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g>' +
+        '<g data-ipucu="İşarete göre ayrık · L = −0.775 · başabaş önsel %85,6"><circle cx="350" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="378" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g>' +
       '</svg>' +
       '<figcaption class="eksen-not"><span>← doğal açıklamalar lehine</span><span>dört toplama kuralı</span><span>aşkın kaynak lehine →</span></figcaption>' +
     '</figure>' +

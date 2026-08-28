@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 
 **Durum:** kapandı. 09 numaralı bloğun "en kritik açık uç #4"ü (karşılaştırmalı kontrol yapılmadı) **giderildi**.
 
-> ⚠ **İki okuma uyarısı (K-068):** (1) **Etiket** — bu dosya, K-013 §0.2'deki düzeltmeden önceki eski konvansiyonla yazılmıştır: metindeki "H1", **aşkın kaynak** (bugünkü şemada **H6**) anlamındadır. (2) **Sayılar** — §4-§5'teki toplamlar üç-küme dönemine ait **TARİHSEL ARA DURUMDUR** (−0.845 / %87,5); güncel kanonik değerler `08-ON-model-durumu.md` §3 / `sentez_hesap.py`'dedir (dört kural: −0.795 / −0.760 / −0.865 / −1.250 · alt sınır %85,2).
+> ⚠ **İki okuma uyarısı (K-068):** (1) **Etiket** — bu dosya, K-013 §0.2'deki düzeltmeden önceki eski konvansiyonla yazılmıştır: metindeki "H1", **aşkın kaynak** (bugünkü şemada **H6**) anlamındadır. (2) **Sayılar** — §4-§5'teki toplamlar üç-küme dönemine ait **TARİHSEL ARA DURUMDUR** (−0.845 / %87,5); güncel kanonik değerler `08-ON-model-durumu.md` §3 / `sentez_hesap.py`'dedir (dört kural: −0.810 / −0.775 / −0.915 / −1.300 · alt sınır %85,6 — K-100).
 
 **Ne yapıldı:** 09'da Kur'an'a uygulanan altı adımlı anlam kilidi protokolü, aynı sertlikte iki metne daha uygulandı — İbranice Kutsal Kitap ve Yunanca Yeni Ahit — ve her ikisi için hem "mucize" iddiaları hem karşı-yön ayetleri incelendi. Ayrıca (b) koşulu (dönem bilgi ortamı) MÖ 8.–MS 2. yy için bağımsız olarak tarandı.
 
