@@ -134,7 +134,7 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 
 | Kaynak | Okunan | Erişim | Karar | Ne çıktı |
 |---|---|---|---|---|
-| **SBLGNT — yerel MorphGNT korpusu** | analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan çıkarıldı, ikinci elden değil | yerel korpus dosyaları | K-026 vd., **K-118'de kayda alındı** | **Kritik metin bulgusu: Luka 17:36 SBLGNT'de YOK** (`63-Lk.txt`: … 33 34 35 **37**). Bir web sorgusu "içeriyor" demişti; **birincil dosya web'i düzeltti** |
+| **SBLGNT / MorphGNT** — Tauber, J. K., ed. (2017), *MorphGNT: SBLGNT Edition* sür. 6.12, DOI `10.5281/zenodo.376200`; metin: Holmes (ed.), *The Greek New Testament: SBL Edition* (2010) | analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan çıkarıldı, ikinci elden değil; yedi sütunlu biçim, kolon 4 = basılı metin | `github.com/morphgnt/sblgnt`, morfoloji CC BY-SA 3.0 | K-026 vd., **K-118'de kayda alındı, K-124'te künyelendi** | **Kritik metin bulgusu: Luka 17:36 SBLGNT'de YOK** (`63-Lk.txt`: … 33 34 35 **37**). Bir web sorgusu "içeriyor" demişti; **birincil dosya web'i düzeltti** |
 | **Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII** | homilinin ilgili kısmı | NPNF çevirisi | aynı | İbr. 11:3'ü yoktan yaratma olarak okur; "atom" okumasının karşısında |
 | **Basileios, *Hexaemeron* I.2** | ilgili § | NPNF çevirisi | aynı | Atomculuğu **adıyla reddediyor** |
 | **Origenes, *De Principiis* II.1.4** | ilgili § | ANF çevirisi | aynı | Madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik |

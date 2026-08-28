@@ -4227,6 +4227,80 @@ yayin/index.html
 
 ---
 
+## K-124 · 2026-08-28 · **DEPO ADI SEÇİLDİ, VE YAYIN ÖNCESİ TARAMA GİT GEÇMİŞİNDE GERÇEK KİMLİK BULDU**
+
+**İstek (Faik):** GitHub bağlayıcısı bağlandı, push isteniyor, depo henüz yok. *"Reponun en doğru ismi ne olurdu?"*
+
+### 1 · Ad kararı: `mizan-kuran-kokeni`
+
+Arşivin **iki** adı vardı: `CITATION.cff`'teki resmî başlık (*"Kur'an Analizi — Açık Araştırma Arşivi"*) ve portalın adı (**Mizan**). Depo ikisini birden taşıyor.
+
+**Seçilen:** `mizan-kuran-kokeni` · **herkese açık** (Faik'in kararı).
+
+| Gerekçe | |
+|---|---|
+| **Marka sürekliliği** | Mizan portalda, artifact'ta ve dokümanlarda zaten kurulu |
+| **Ad işi tarif ediyor** | Yöntemin kendisi bir terazi: kalemler, ağırlıklar, dört toplama kuralı, nokta tahmin yasağı, çift taraflı titizlik |
+| **Sonuç ima etmiyor** | "köken" nötr; "mucize" ya da "eleştiri" olsaydı arşivin kendi kuralını çiğnerdi |
+| **Bulunabilirlik** | `kuran-kokeni` arama terimi; Türkçe ad içeriğin Türkçe olduğunu dürüstçe bildiriyor |
+| **Kararlılık** | DOI ve Pages bağlantıları adı sabitliyor; **şimdi** seçilmesi gerekiyordu |
+
+### 2 · ⚠ VE TARAMA BİR ŞEY BULDU: git geçmişinde gerçek kimlik
+
+Push öncesi rutin kişisel iz taraması (K-077 sınıfı) koşuldu. **Çalışma ağacı temiz çıktı:** e-posta yok, gerçek ad yok, yerel makine yolu yok.
+
+**Ama git meta verisi temiz değildi:**
+
+| Yazar | Commit |
+|---|---|
+| `Kuran Analizi Arsivi <arsiv@yerel>` | 36 |
+| `Kur'an Analizi Arşivi <arsiv@localhost>` | 13 |
+| **`Faik Almendi <faik@almendi.com>`** | **10** |
+| `Mizan Arsivi <arsiv@localhost>` | 7 |
+
+Bugünkü on commit (K-108 → K-116), cihazda açık kimlikle atılmıştı. **Herkese açık push edilse gerçek ad ve e-posta kalıcı olarak görünür olurdu** — git geçmişi klonlanabilir, e-posta taranabilir.
+
+> **Ve bu K-062'nin kendi kararının ihlaliydi:** *"nötr git kimliği"* yazılıydı, uygulanmıyordu. Kural vardı, kontrolü yoktu.
+>
+> Taramanın kapsamı darmış: **dosya içeriğine bakıyordu, git meta verisine bakmıyordu.** K-108'in beş kör noktasıyla aynı sınıf.
+
+### 3 · Yapılan: kimlik tekleştirildi
+
+Faik'in kararı: **nötr kimliğe çevir.** Uygulandı:
+
+- Yedek alındı, sonra `filter-branch --env-filter` ile **66 commit'in** yazar ve committer alanları tek kimliğe çekildi: `Mizan Arsivi <mizan@arsiv.local>`
+- **İçerik yedekle birebir aynı** (`diff -rq` temiz): tarih, sıra, mesajlar, dosyalar değişmedi — yalnız **imza alanı**
+- Eski `refs/original` silindi, reflog süresi doldurdu, `gc --prune=now`, `fsck` temiz
+- Depo kimliği sabitlendi, sonraki commit'ler de nötr
+
+> **Bu, K-021'in yasakladığı "tarihi yeniden yazmak" DEĞİL.** O kural **karar defteri** için: bir kararın gerekçesi sonradan değiştirilemez. Burada değişen şey kararların içeriği değil, commit'in **imza alanı** — ve içerik bit düzeyinde doğrulandı.
+
+**İ-65 açık kalıyor.** Kimlik kararı (müstear/gerçek) hâlâ Faik'te; nötr git geçmişi o kararı **açık bırakıyor**: sonradan gerçek ad seçilirse `CITATION.cff`'e yazılır, git geçmişine dokunmak gerekmez.
+
+### 4 · İkinci bulgu: bir künye geçici konteyner yolu taşıyordu
+
+`12b` 70. satır, Yeni Ahit metin tabanı için şunu diyordu: *"yerel korpus `/home/claude/korpus/sblgnt/`"*. **Okur için erişilemez bir adres**, ve tam olarak K-077'nin nötrleştirdiği sınıf.
+
+Künyelendi:
+
+> **Tauber, J. K., ed. (2017), *MorphGNT: SBLGNT Edition*, sürüm 6.12 [veri kümesi]**, `github.com/morphgnt/sblgnt`, DOI `10.5281/zenodo.376200`. Yedi sütunlu biçim, kolon 4 = noktalamalı basılı metin. Altta yatan metin: **Holmes, M. W. (ed.), *The Greek New Testament: SBL Edition* (2010)**; morfolojik ayrıştırma **CC BY-SA 3.0**.
+
+`12b`, `12d` ve `kaynak_haritasi.py` güncellendi; portal blokları yeniden üretildi.
+
+> Bu, K-121'in Buhârî bulgusuyla **aynı desen**: bir korpus kullanılmış, sonucu yayımlanmış, ama adresi okurun gidebileceği bir yere işaret etmiyormuş. İkisi de artık künyeli.
+
+### 5 · Push için hazır olan ve olmayan
+
+**Hazır:** depo adı, görünürlük kararı, nötr git geçmişi (66 commit, `main` dalı), lisanslar (CC BY 4.0 + MIT), `CITATION.cff`, `.gitignore`, temiz çalışma ağacı.
+
+**Hazır değil:** **GitHub bağlayıcısı bu oturuma ulaşmıyor** (`ListConnectors` yalnız Gmail, Takvim, Drive görüyor; yenilendi, değişmedi), ve konteynerde `gh` yok. **Uzak depo yok, push yapılmadı.**
+
+### 6 · Etki
+
+**Katsayı hareketi: SIFIR.** Değişen: yayın kimliği güvenli, bir künye daha kapandı, ve arşivin kişisel iz taramasının **kapsamı** genişledi — dosya içeriği yetmiyor, git meta verisi de taranmalı.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

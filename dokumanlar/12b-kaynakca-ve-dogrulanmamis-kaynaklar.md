@@ -67,7 +67,7 @@ frontmatter-karari: K-063
 - **Hafs an-Âsım, harekeli Kur'an; `risan/quran-json` (6236 ayet, 114 sure)** · `04` · Sayısal blokta dondurulmuş Kur'an korpusu.
 - **`mam.pkl`** (MAM / Halep türetilmiş korpus dosyası) · `08ÖN` §8 · Konteyner korpus dosyası olarak anılıyor. **[künye eksik]**
 - **`openscriptures/morphhb`** — Westminster Leningrad Codex (39 kitap) · `04` · Sayısal blokta dondurulmuş Tanah korpusu.
-- **SBLGNT** (yerel korpus `/home/claude/korpus/sblgnt/`, MorphGNT formatı, kolon 4 = basılı metin) · `04`, `08ÖN`, `11c` · YA anlam kilidi analizinin birincil metin tabanı; ayrıca sürüm-hassasiyeti kontrolü.
+- **SBLGNT / MorphGNT** — Tauber, J. K., ed. (2017), *MorphGNT: SBLGNT Edition*, sürüm 6.12 [veri kümesi], `github.com/morphgnt/sblgnt`, DOI `10.5281/zenodo.376200`. Yedi sütunlu biçim; **kolon 4 = noktalamalı basılı metin**. Altında yatan metin: **Holmes, M. W. (ed.), *The Greek New Testament: SBL Edition* (2010)**; morfolojik ayrıştırma **CC BY-SA 3.0**, SBLGNT metni kendi lisansıyla (`sblgnt.com/license/`) · `04`, `08ÖN`, `11c` · YA anlam kilidi analizinin birincil metin tabanı; ayrıca sürüm-hassasiyeti kontrolü. *(**K-124 DÜZELTMESİ:** bu satır yalnız geçici konteyner yolu `/home/claude/korpus/sblgnt/` diyordu — okur için erişilemez ve K-077'nin nötrleştirdiği sınıfın aynısı.)*
 - **Septuaginta (LXX)** · `11EK`, `11b`, `11c`, `11d` · Eyüp 26:7, 38:16, 38:31; İşa 40:22; Yar 1:6; 2 Mak 7:28. *(`11c`'de "Elpenor bilingual LXX" kaydıyla.)*
 - **Sefaria** (metin + sözlük API) · `03`, `03c`, `11EK`, `11b`, `11c` · İbranice/Aramice birincil metinlerin çekildiği kanal; Mişna Sanhedrin 4:5 nüsha karşılaştırması.
 - **Targum Onkelos** · `11EK`, `11b` · Lev 17:11; Lev 11:6; Yar 1:6.

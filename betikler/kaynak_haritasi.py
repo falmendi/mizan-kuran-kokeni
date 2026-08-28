@@ -218,10 +218,11 @@ OKUMA = [
   None, "04", "açık erişim depo"),
 
  # --- B · 11c YENI AHIT VE PATRISTIK (simetri testinin IKINCI yarisi) ---
- ("**SBLGNT — yerel MorphGNT korpusu**",
+ ("**SBLGNT / MorphGNT** — Tauber, J. K., ed. (2017), *MorphGNT: SBLGNT Edition* sür. 6.12, "
+  "DOI `10.5281/zenodo.376200`; metin: Holmes (ed.), *The Greek New Testament: SBL Edition* (2010)",
   "analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan; **Luka 17:36 SBLGNT'de YOK** "
   "(`63-Lk.txt`: …33 34 35 37) — bir web sorgusu \"içeriyor\" demişti, birincil dosya düzeltti",
-  None, "11", "yerel korpus"),
+  None, "11", "github.com/morphgnt/sblgnt · CC BY-SA 3.0"),
  ("**Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII**",
   "İbr. 11:3'ü yoktan yaratma olarak okur; \"atom\" okumasının karşısında", None, "11", "NPNF çevirisi"),
  ("**Basileios, *Hexaemeron* I.2**",

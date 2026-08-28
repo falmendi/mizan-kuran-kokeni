@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 123
+    KARAR = 124
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -542,3 +542,43 @@ try:
     print()
 except Exception as _e:
     print("  ? tur kosulamadi: %s\n" % _e)
+
+
+# ---------------------------------------------------------------------------
+# 13 · GIT META VERISINDE KISISEL IZ  (K-124)
+#
+# NEDEN: K-077 kisisel iz taramasi kurmustu ama YALNIZ DOSYA ICERIGINE
+# bakiyordu. Yayin oncesi tarama (K-124) calisma agacini temiz buldu, ve
+# git gecmisinde 10 commit'in gercek ad + e-posta tasidigini gordu.
+# K-062 "notr git kimligi" yazmisti; kural vardi, kontrolu yoktu.
+#
+# Herkese acik bir depoda git gecmisi klonlanabilir ve e-posta taranabilir;
+# push'tan SONRA duzeltmek mumkun degil.
+# ---------------------------------------------------------------------------
+print("### 13 · GIT META VERISINDE KISISEL IZ (K-124)\n")
+_ygit = None
+for _d in ("yayin", "."):
+    _y = os.path.join(KOK, _d, ".git") if _d != "." else os.path.join(KOK, ".git")
+    if os.path.isdir(_y):
+        _ygit = os.path.dirname(_y); break
+if not _ygit:
+    print("  (git deposu yok — atlandi)\n")
+else:
+    try:
+        _out = subprocess.run(
+            ["git", "-C", _ygit, "log", "--all", "--format=%an <%ae>%n%cn <%ce>"],
+            capture_output=True, text=True, timeout=60).stdout
+        _kimlikler = sorted(set(x.strip() for x in _out.splitlines() if x.strip()))
+        # notr sayilan kaliplar: yerel/ornek alan adlari
+        _NOTR = re.compile(r"@(arsiv\.local|localhost|yerel|example\.com|users\.noreply\.github\.com)>$")
+        _supheli = [k for k in _kimlikler if not _NOTR.search(k)]
+        print("  ayri commit kimligi : %d" % len(_kimlikler))
+        for _k in _kimlikler:
+            print("     %s%s" % (_k, "   ⚠" if _k in _supheli else ""))
+        if _supheli:
+            print("\n  ⚠ NOTR OLMAYAN KIMLIK: %d  (yayin oncesi temizlenmeli — K-062, K-124)" % len(_supheli))
+        else:
+            print("\n  (temiz)")
+        print()
+    except Exception as _e:
+        print("  ? tur kosulamadi: %s\n" % _e)
