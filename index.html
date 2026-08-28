@@ -459,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 119 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 120 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -603,6 +603,26 @@ S.b01 = {
     {b:"Terazideki yeri nasıl hesaplandı?", et:"+0.170", g:`
 <p>Bu kümede iki kalem artı yönde yazıyor: erken tek arketipin varlığı ve grafiti kanalının sessizliği. İkisi de aynı olguya değdiği için korelasyon indirimi uygulanıyor: ham toplam <span class="mono">+0.100</span> iken indirimli değer <span class="mono">+0.170</span>.</p>
 <p>Artı işaretin anlamı şu: geç kolektif üretim modeli (H4'ün radikal biçimi) bu veriyi beklemezdi; aşkın kaynak varsayımı ise erken sabitlenmiş bir metinle uyumludur. Kanıt bu yönde yazıyor.</p>`},
+    {b:"Grafiti kanıtı: neden bu kadar ağırlık taşıyor", id:"derin-grafiti", et:"kanıt tipi", g:`
+<p>Yazma kanıtı ile grafiti kanıtı aynı şeyi ölçmüyor, ve fark bu bölümün en az bilinen tarafı.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th></th><th>Resmî yazmalar</th><th>Grafitiler</th></tr></thead>
+<tbody>
+<tr><td>Kim yazdı</td><td>Eğitimli kâtip</td><td>Sıradan kişi, yol kenarında</td></tr>
+<tr><td>Denetim</td><td>Var: kopya bir örneğe karşı okunur</td><td><strong>Yok</strong></td></tr>
+<tr><td>Amaç</td><td>Metni korumak</td><td>Dua, anma, imza</td></tr>
+<tr><td>Kanıt değeri</td><td>Metin hattının kendisi</td><td><strong>Hafızadaki metin</strong>: insanlar neyi ezberden biliyordu</td></tr>
+</tbody></table></div>
+<p>Bu yüzden grafitiler <strong>bağımsız bir kanal</strong>. Bir standartlaştırma operasyonu resmî nüshaları düzeltebilir; taşa kazınmış kişisel yazıları düzeltemez. Yaklaşık 400 alıntıda <strong>anlam düzeyinde tek bir sapma yok</strong>.</p>
+<div class="uyari n"><b>DÜRÜST SINIR</b><div><strong>Biçim</strong> düzeyinde varyantlar var (imlâ farkları, eksik harfler) ve bunlar ayrı bir kalem olarak terazide <em>eksi</em> yazıyor. Ayrıca kaynağın kendisi bir ters etki uyarısı taşıyor: grafitilerin çoğu <em>kısa</em> alıntılar, ve kısa alıntı sapma göstermeye daha az fırsat verir. İkisi de kayıtlı ve ikisi de bu bölümün ağırlığını <strong>düşürüyor</strong>.</div></div>`},
+    {b:"Ṣanʿāʾ palimpsesti: abartılmadan, küçümsenmeden", id:"derin-sana", et:"iki yönlü", g:`
+<p>Bu belge iki taraf tarafından da yanlış anlatılıyor, ve doğrusu ikisinden de ilginç.</p>
+<h4 style="margin-top:22px">Küçümseyen anlatı</h4>
+<p><em>"Yalnız önemsiz bağlaç farkları."</em> Yanlış. Silinmiş alt metin <strong>standart dışı gerçek bir metin hattıdır</strong>: sure sırası farklı, bazı yerlerde kelime seçimi farklı, ve 19. sureyi kapsıyor.</p>
+<h4 style="margin-top:22px">Abartan anlatı</h4>
+<p><em>"Demek ki metin sonradan uyduruldu."</em> Bu da yanlış. Kodeksin kendi analizi, alt metnin <strong>sahabe kodeksleri geleneğine</strong> bağlandığını gösteriyor — yani bilinen bir erken çeşitlilik, bilinmeyen bir kaynak değil. Ve üst metin, arketip penceresi içinde.</p>
+<div class="uyari n"><b>DÜRÜST TABLO</b><div>Erken dönemde sahabe kodeksleri <strong>gerçekten farklıydı</strong> ve standartlaşma <strong>gerçek bir olaydı</strong>. Buna rağmen bütün kolların indiği arketip erken ve tek. Bu iki cümle çelişmiyor; ikisi birlikte doğru tabloyu veriyor. Palimpsest bu çalışmada terazide <strong>eksi</strong> yazıyor.</div></div>
+<p class="alt">Kaynağın kendi sınırları da kaydedildi: coğrafî atıf stemmatik analizden <em>çıkmıyor</em>, ve örneklem "altmışı biraz aşkın" varyant. İkisi de yazarın kendi ihtiyat kayıtları ve bu arşive ilk okumada girmemişti.</p>`},
     {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
 <ul>
   <li>19:1-63'ün <strong>640 öncesi</strong> tarihlenen bir yazmada çıkması.</li>
@@ -611,25 +631,25 @@ S.b01 = {
 </ul>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"8 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>C14+rasm arketip</strong> <span class="mono">+0.20</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Radyokarbon ve resm: tek erken arketip</strong> <span class="mono">+0.20</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Little, "On the Historicity of ʿUthmān's Canonization", JIQSA 10/1 (2025): 102-172</strong> — tamamı</div></li>
 <li><span class="cip dusuk">temin</span><div><strong>Sidky, "On the Regionality of Qurʾānic Codices", JIQSA 5 (2020): 133-210</strong> — tamamı, 78 s.</div></li>
 <li><span class="cip dusuk">açık erişim</span><div><strong>van Putten, "'The Grace of God' as evidence for a written Uthmanic archetype", BSOAS 82/2 (2019): 271-288</strong> — tamamı; ortak imlâ argümanı, iki istisnasıyla</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Grafiti anlam varyanti 0</strong> <span class="mono">+0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Grafitilerde anlam varyantı sıfır</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Imbert, üç grafiti yayını (Arabica 2000 · REMMM 2011 · CRAI 2013)</strong> — üçü de tamamı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Grafiti bicim varyantlari</strong> <span class="mono">-0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Grafitilerde biçim varyantları</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Imbert, aynı üç yayın — biçim varyantları ve peygamberî figür gelişimi</strong> — §3 tablosu · CRAI G2 · REMMM G5</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Imbert ters-etki</strong> <span class="mono">-0.05</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Imbert'in ters etki uyarısı</strong> <span class="mono">-0.05</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Imbert, aynı üç yayın — ters-etki okuması</strong> — üçü de tamamı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>San'a' C-1</strong> <span class="mono">-0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Ṣanʿāʾ C-1 palimpsesti</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Cellard, "The Ṣanʿāʾ Palimpsest: Materializing the Codices", JNES 80/1 (2021): 1-30</strong> — tamamı; seksen folyonun kodikolojik analizi</div></li>
 </ul>
@@ -789,37 +809,37 @@ S.b03 = {
 </ul>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"31 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>Ayrintili Incili anlatinin kanali: mekanizma GOSTERILMIYOR</strong> <span class="mono">-0.05</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Ayrıntılı İncilî anlatının kanalı: mekanizma gösterilmiyor</strong> <span class="mono">-0.05</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Al-Jallad & Sidky, aynı makale — KAPSAM SINIRI paragrafı</strong> — yazarların kendi sınırı: diriliş ve ayrıntılı eskatoloji "alansal yayılımla" geçemeyecek kadar yabancı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Azar < Ibranice Elizer (baskin gorus) YENI</strong> <span class="mono">-0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Âzer adı: İbranice Eliezer'den (baskın görüş)</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">kütüphane taraması</span><div><strong>Firestone, Encyclopaedia of the Qurʾān I: 192-193, "Azar" maddesi</strong> — maddenin tamamı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Dye Q19 provenans+formation [Sana'a 1]</strong> <span class="mono">-0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Dye: Q 19'un provenansı ve oluşumu</strong> <span class="mono">-0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Dye, "Lieux saints communs, partagés ou confisqués" (2012): 55-121</strong> — tamamı, 67 s., Fransızca</div></li>
 <li><span class="cip dusuk">açık erişim</span><div><strong>Dye, "The Qur'anic Mary and the Chronology of the Qur'ān" (2023): 159-201</strong> — tamamı ve altı ek</div></li>
 <li><span class="cip notr">kısmî</span><div><strong>Dye, "The Qur'ān and its Hypertextuality in Light of Redaction Criticism"</strong> — s. 12 ve dn. 51-52</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Gilliot informant/targum</strong> <span class="mono">-0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Gilliot: bilgi verici ve targum kanalı</strong> <span class="mono">-0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Gilliot ×2 — REMMM 129: 31-56 · in Reynolds (ed.), The Qur'ān in its Historical Context</strong> — iki metin de tam, sayfa kaydı yok</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Paralellik kulliyati (kova 3)</strong> <span class="mono">-0.30</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Paralellik külliyatı (ortak Geç Antik havuz)</strong> <span class="mono">-0.30</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Tesei, "'And they ask you about Dhū-l-Qarnayn'", RSO 98/4 (2025): 43-50</strong> — tamamı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Sinai karsi-hucumu</strong> <span class="mono">+0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Sinai'nin karşı hücumu</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Sinai, "The Christian Elephant in the Meccan Room", JIQSA 9/1 (2024): 57-118</strong> — tamamı; Excursus 1 (94-109) ve 2 (110-113) ayrı ayrı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Tektanrici ortam: organik yayilim mekanizmasi belgelendi</strong> <span class="mono">+0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Tektanrıcı ortam: organik yayılım mekanizması belgelendi</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Al-Jallad & Sidky, "Late Antique Allāh", AAE (2026): 1-10</strong> — tamamı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Yazili Arapca kanal belgelenmemis</strong> <span class="mono">+0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Yazılı Arapça kanal belgelenmemiş</strong> <span class="mono">+0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Tamer (ed.), Die Koranhermeneutik von Günter Lüling, De Gruyter 2019</strong> — tam cilt, sayfa kaydı yok</div></li>
 </ul>
@@ -850,8 +870,8 @@ S.b03 = {
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">okunmadı</span><div><strong>Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), <em>Unlocking the Medinan Qurʾan</em>, Brill 2022: 315-389</strong> <span class="terim">— kalem: Recasting</span><br><code>Recasting</code> kaleminin (−0.10) birincil dayanağı; K-113'te hiç okunmadığı mekanik olarak tespit edildi (İ-75)</div></li>
-<li><span class="cip acik">künye eksik</span><div><strong>Witztum, Joseph (2011)</strong> <span class="terim">— kalem: Recasting</span><br><em>Recasting</em> teriminin kaynağı; <code>12b</code> 564'te künye eksik olarak kayıtlı</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), <em>Unlocking the Medinan Qurʾan</em>, Brill 2022: 315-389</strong> <span class="terim">— kalem: Medine hukukunun yeniden dökümü (recasting)</span><br><code>Recasting</code> kaleminin (−0.10) birincil dayanağı; K-113'te hiç okunmadığı mekanik olarak tespit edildi (İ-75)</div></li>
+<li><span class="cip acik">künye eksik</span><div><strong>Witztum, Joseph (2011)</strong> <span class="terim">— kalem: Medine hukukunun yeniden dökümü (recasting)</span><br><em>Recasting</em> teriminin kaynağı; <code>12b</code> 564'te künye eksik olarak kayıtlı</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Goudarzi, "The Eucharist in the Qurʾan", ICMR 34/2 (2023) — tam metin</strong><br>Yayıncı, kurum deposu, iki akademik ağ ve bir açık erişim tarayıcısı denendi; açık erişim kopya yok</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Sinai, bir cildin 10. bölümü (365-402)</strong><br>Yalnız yazardan istenebiliyor</div></li>
 </ul>
@@ -948,24 +968,32 @@ S.b04 = {
     {b:"Bu yöntemin akademik emsali", et:"1994 ve 1999", g:`
 <p>Yöntem yeni değil. Witztum, Rips ve Rosenberg 1994'te <em>Statistical Science</em> dergisinde Tekvin'de gizli kodlar bildirdi (9/3: 429-438). McKay, Bar-Natan, Bar-Hillel ve Kalai 1999'da aynı dergide çürüttü (14/2: 150-173): aynı prosedürü <em>Savaş ve Barış</em>'ın İbranice çevirisinin ilk 78.064 harfine uygulayıp "milyonda bir" anlamlılık ürettiler.</p>
 <p>Buradaki çalışma o mantığı üç kutsal metne <strong>aynı çerçevede</strong> uyguluyor. Böylece sonuç hangi yöne çıkarsa çıksın tek taraflı olamıyor. Çoklu karşılaştırma düzeltmesi de önceden ilan edildi: eşik <span class="mono">p &lt; 0,0042</span>.</p>`},
+    {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li><strong>Ön-kayıtlı bir testin pozitif çıkması:</strong> hipotez, sayım birimi ve metin sürümü veri görülmeden yazılıp sonra çalıştırıldığında, kontrol korpuslarında çıkmayan bir sonuç vermesi.</li>
+  <li>Hicâzî lehçe izlerinin, <strong>daha geç bir katmandan</strong> geldiğinin gösterilmesi: kafiye ve izoglos kanıtının sonradan standartlaştırmayla açıklanabilmesi.</li>
+  <li>Stilometrik homojenliğin, <strong>biçimsel kısıtla tamamen</strong> açıklanabildiğinin gösterilmesi. Bunun için biçimsel kısıtlı <em>ama çok yazarlı</em> bir Arapça korpus gerekiyor; şu an elde yok.</li>
+  <li>Kontrol korpuslarının birinde aynı testin aynı sonucu vermesi — bu, testin metne değil <strong>yönteme</strong> duyarlı olduğunu gösterirdi.</li>
+</ul>
+<p class="alt">Ve bir açık: kontrol korpuslarından birinin (Arapça hadis külliyatı) <strong>kaynağı kayıtlı değil</strong>. Bu, testi çürütmüyor ama <a href="#/tr/b12d">bağımsız olarak tekrarlanmasını</a> bugün engelliyor.</p>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"16 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>Aramice arkaik</strong> <span class="mono">+0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Aramîce ödünçlemelerde arkaik fonoloji</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>van Putten, "Classical and Modern Standard Arabic" (2020)</strong> — 69 vd.; Aramîce ödünçlemelerin arkaik fonolojisi</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>On-kayitli test — NULL</strong> <span class="mono">+0.00</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Ön-kayıtlı sayısal testler: hiçbir yöne yazmadı</strong> <span class="mono">+0.00</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">dijital külliyat</span><div><strong><code>ashaar</code> veri kümesi model kartı</strong> — kaynak ve dönem etiketleri</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Tur donusumu</strong> <span class="mono">-0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Tür dönüşümü (kâhin secîsinden)</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Flowers, "Reconsidering Qurʾanic Genre", JQS 20.2 (2018): 19-46</strong> — tamamı, 28 s.; sonuç, yapısal döküm ve dn. 45</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Stewart, "Approaches to the Investigation of Speech Genres", JQS 24/1 (2022)</strong> — TEMİN EDİLEMEDİ; kalemin dayanağı K-105'te Klar cildinden karşılandı</div></li>
 <li><span class="cip dusuk">temin</span><div><strong>Stewart, "Introductory Oaths and the Question of Composite Surahs", in Klar (2021): 267-337</strong> — tamamı, 70 s.; 274, 285-286, 288, 324-326</div></li>
 <li><span class="cip dusuk">açık erişim</span><div><strong>Stewart, "Speech Genres and Interpretation of the Qurʾan", Religions 12/7 (2021)</strong> — tamamı, 34 s.; tür listesi ve sonuç</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>van Putten Hicazi</strong> <span class="mono">+0.15</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>van Putten: Hicâzî lehçe izleri</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>van Putten, Quranic Arabic, Brill 2022</strong> — 374 s. tamamı; kafiye ve iki izoglos tablosu</div></li>
 </ul>
@@ -1023,6 +1051,27 @@ S.b05 = {
 <p><strong>Betimleyici</strong> bir ölçüm, nesneyi tarif eder: uzunluk, dağılım, sıklık. <strong>Ayırt edici</strong> bir ölçüm ise rakip açıklamaları birbirinden ayırır.</p>
 <p>Örnek: "Kur'an 77 bin kelimedir" betimleyicidir; hem insanî üretim hem aşkın kaynak varsayımı bu sayıyla uyumludur. Buna karşılık "metnin fonetiği erken Hicaz lehçesinin izlerini taşıyor" ayırt edicidir, çünkü geç ya da dış üretim modelleri bunu beklemez.</p>
 <p>Terazide yalnız ayırt edici gözlemler yer alır. Betimleyici olanlar bağlam için anlatılır, puanlanmaz.</p>`},
+    {b:"\"Ayırt etmiyor\" ne demek, ve nasıl sınanır", id:"derin-ayirt", et:"ölçüt", g:`
+<p>Bir gözlemin terazide yeri olması için <strong>iki modelin farklı beklenti üretmesi</strong> gerekiyor. Bu, sezgisel bir kural değil; kalem olup olmadığını belirleyen ölçüt.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Gözlem</th><th>İnsanî üretim ne bekler</th><th>Aşkın kaynak ne bekler</th><th>Kalem mi</th></tr></thead>
+<tbody>
+<tr><td>Kur'an ~77 bin kelime</td><td>Herhangi bir uzunluk</td><td>Herhangi bir uzunluk</td><td><strong>Hayır</strong></td></tr>
+<tr><td>Kök çeşitliliği ya da cümle uzunluğu dağılımı</td><td>Dilin ve türün belirlediği aralık</td><td>Aynı aralık</td><td><strong>Hayır</strong></td></tr>
+<tr><td>Metnin tamamı secîli</td><td>Dönemin edebî biçimi</td><td>Herhangi bir biçim olabilirdi</td><td>Zayıf; ayrıca <a href="#/tr/b04">4. bölümde</a> ölçüldü</td></tr>
+<tr><td>Bütün kıraat kolları tek erken arketipe iniyor</td><td>Geç kolektif derleme modelinde <em>beklenmez</em></td><td>Erken sabit metinle uyumlu</td><td><strong>Evet</strong> <span class="mono">+0.20</span></td></tr>
+</tbody></table></div>
+<p>Fark şurada: son satırda iki model <strong>gerçekten ayrışıyor</strong>. İlk ikisinde ayrışmıyor, o yüzden ne kadar çarpıcı görünürse görünsün terazide sıfır.</p>
+<div class="uyari n"><b>YAYGIN HATA</b><div>Popüler karşılaştırmaların çoğu bu ölçütü hiç sormadan sayı sıralar. Bir sayı ilginç olabilir ve aynı anda <strong>hiçbir şey ayırt etmiyor</strong> olabilir. Bu bölümün tek işi, o ayrımı görünür kılmak.</div></div>`},
+    {b:"Kelime sayısı neden her yerde farklı", id:"derin-sayim", et:"konvansiyon", g:`
+<p>Kur'an'ın kelime sayısı için popüler kaynaklarda 77 binden 78 bine kadar farklı rakamlar dolaşıyor. Bu bir hata değil, <strong>tanım farkı</strong>: neyin tek kelime sayılacağı imlâya ve ayrıştırma yöntemine bağlı.</p>
+<ul>
+  <li>Bitişik yazılan edat ve zamirler ayrı sayılırsa sayı büyür.</li>
+  <li>Besmeleler sayılırsa 113 birim eklenir.</li>
+  <li>Resm ile imlâ arasındaki farklar bazı birimleri böler ya da birleştirir.</li>
+</ul>
+<p>Bu çalışma tek bir konvansiyona bağlı kalıyor (dil işleme külliyatının ayrıştırmasıyla <span class="mono">77.430</span>) ve rakamı yalnız <strong>oran hesaplarının paydası</strong> olarak kullanıyor. Kanıt olarak hiç kullanmıyor, çünkü yukarıdaki ölçüte göre ayırt etmiyor.</p>
+<p class="alt">Aynı disiplin sayısal testlerde de var: hangi sayım biriminin kullanılacağı <strong>veri görülmeden</strong> yazılıyor. Sayım birimini sonradan seçmek, sonucu seçmektir.</p>`},
     {b:"Dört korpusun künyesi", et:"ölçüm tabanı", g:`
 <p>Sayısal testlerin koştuğu metinler ve sürümleri. Buhârî bir kutsal metin karşılaştırması değil, <strong>kontrol metnidir</strong>: aynı dil, yakın dönem kaydı, tartışmasız insan telifi.</p>
 <div class="tablo-sar"><table>
@@ -1034,6 +1083,13 @@ S.b05 = {
 <tr><td>Buhârî <em>(kontrol)</em></td><td>ara-bukhari</td><td class="sag mono">7.589 hadis</td><td class="sag mono">556.035</td><td class="sag mono">2.152.235</td></tr>
 </tbody></table></div>
 <p>Sürüm bağımlılığı ayrıca sınandı: Yeni Ahit için ikinci bir sürümle (SBLGNT) koşulan test neredeyse aynı sonucu verdi (1.355 eşit çift, 380/500 biçim). Bir örüntünün sürüm değişikliğine dayanması, önceden ilan edilmiş üç ölçütten biriydi.</p>`},
+    {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li>Betimleyici bir ölçümün <strong>gerçekten ayırt ettiğinin</strong> gösterilmesi: iki modelin o ölçüm için farklı beklenti ürettiğinin, ölçüm yapılmadan önce yazılmış bir gerekçeyle kanıtlanması.</li>
+  <li>Kelime sayısı konvansiyonunun bir <strong>oran hesabını</strong> anlamlı biçimde değiştirdiğinin gösterilmesi — bu durumda payda seçimi kanıt hâline gelir ve ayrıca gerekçelenmesi gerekir.</li>
+  <li>Korpus künyelerinden birinin yanlış olduğunun gösterilmesi.</li>
+</ul>
+<p class="alt">Bu bölümün terazide ağırlığı yok, dolayısıyla çürütülmesi bir katsayıyı oynatmaz. Ama <strong>ölçütü</strong> çürütmek dolaylı olarak bütün bölümleri etkiler: "ayırt etmeyen gözlem kalem olmaz" kuralı bu çalışmanın omurgasında.</p>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"1 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
@@ -1088,31 +1144,60 @@ S.b06 = {
 <p>Terimin sözlük tarihi ilginç bir boşlukla başlıyor: <strong>en eski Arapça sözlükte</strong>, Halîl b. Ahmed'e nispet edilen <em>Kitâbü'l-Ayn</em>'da, ilgili kökün maddesi var, ama <em>ümmî</em> türevinin tanımı <strong>yok</strong>.</p>
 <p>Açık sözlük tanımları sonraki hatta başlıyor. Zeccâc: "ümmetin hilkati üzere olan, yazıyı öğrenmemiş". İbn Sîde: "yazmayan". İkinci bir anlam da veriyor: "ağır dilli, kaba, az konuşan". Muṭarrizî ise terimi Arap ümmetine nispet ediyor: "yazmaz ve okumazdı", sonra istiare yoluyla genelleşmiş.</p>
 <p>Ebû Mûsâ el-Medînî ise <em>ümmî peygamber</em> tamlaması için <strong>altı ayrı etimoloji</strong> sıralıyor. Yani gelenek içinde bile terim tek anlamlı değil; bu çok anlamlılık belgeli.</p>`},
+    {b:"Altı ayet, dört çoğul: kilit nasıl kuruldu", id:"derin-ummi", et:"anlam kilidi", g:`
+<p>Bu, <a href="#/tr/b02">anlam kilidi protokolünün</a> bu çalışmanın kendi lehine olan bir argümanı düşürdüğü yer. Adımlar tek tek:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Adım</th><th>Bulunan</th></tr></thead>
+<tbody>
+<tr><td><strong>1 · Metin</strong></td><td>Terim Kur'an'da <strong>altı</strong> yerde geçiyor</td></tr>
+<tr><td><strong>2 · Dağılım</strong></td><td><strong>Dördü çoğul</strong> (<span class="terim">ümmiyyûn / ümmiyyîn</span>) — bir kişiyi değil bir <strong>topluluğu</strong> niteliyor</td></tr>
+<tr><td><strong>3 · Sözlük ve tefsir</strong></td><td>Anlam merkezi: <em>kendisine kitap verilmemiş halktan olan</em>. Karşıtı okuryazar değil, <strong>kitap ehli</strong></td></tr>
+<tr><td><strong>4 · Kilit</strong></td><td>Terim bir <strong>topluluk niteliği</strong>; kişisel okuryazarlık beyanı değil</td></tr>
+<tr><td><strong>5 · Sonuç</strong></td><td>"Okuma yazma bilmeyen bir adam bunu nasıl yazsın?" argümanı <strong>bu terimden türetilemez</strong></td></tr>
+</tbody></table></div>
+<p>Hz. Muhammed'in fiilen okuryazar olup olmadığı ayrı ve bağımsız bir sorudur, ve elimizdeki kaynaklarla karara bağlanamaz. Kilit o soruyu cevaplamıyor; yalnız <strong>terimin o soruya cevap vermediğini</strong> gösteriyor.</p>
+<div class="uyari n"><b>KAYIT</b><div>Kalem terazide <span class="mono">0.00</span>. Bu, çalışmanın lehte bir argümanı <strong>kendi eliyle kaldırdığı</strong> yerlerden biri. İki yönlü titizlik kuralı, yalnız karşı tarafa uygulanan bir ölçü olsaydı ölçü olmazdı.</div></div>`},
+    {b:"Kendi kalemimizi nasıl zayıflattık", id:"derin-stein", et:"düzeltme", g:`
+<p>Okuryazarlık zemini kalemi bir uzman çalışmasına dayanıyordu, ama uzun süre <strong>özetinden</strong>. Metnin kendisi okunduğunda üç düzeltme çıktı, ve <strong>üçü de kalemin aleyhine</strong>:</p>
+<ol>
+  <li><strong>"Ticarî okuryazarlık" niteliği yazarın kendi tezi değil</strong>, aktardığı bir tavizdi.</li>
+  <li><strong>Arşivin atladığı bir cümle vardı:</strong> yazar, geleneğin anlattığı gibi Mekke ve Medine'de okuyup yazabilen insanların bulunmasını <em>"epeyce makul"</em> buluyor, ve bunu Yahudi ve Hıristiyan varlığıyla ilişkilendiriyor. Bu cümle <strong>doğrudan kalemin aleyhine</strong>.</li>
+  <li><strong>Hicaz hükmü bir ekstrapolasyon</strong>, ve yazar bunu metninde üç kez kaydediyor: epigrafik kanıt başka bölgelerden geliyor.</li>
+</ol>
+<p>Kalem düşürüldü ve terazideki değeri <span class="mono">+0.05</span>'e indi.</p>
+<div class="uyari n"><b>KURAL BURADAN ÇIKTI</b><div>Bu, arşivin <strong>"özetten güç nitelendirme" yasağını</strong> doğuran iki vakadan biri. Bir kaynağın ne kadar güçlü olduğu, özetinden anlaşılamaz: özet sonucu verir, <strong>kaydı vermez</strong>. Ve kayıt, çoğu zaman sonucun yarısıdır.</div></div>`},
     {b:"Terazideki yeri nasıl hesaplandı?", et:"−0.380", g:`
 <p>Bu bölümün kalemleri 7. bölümün kalemleriyle aynı kümede toplanıyor (imkânlar ve kapasite). Küme toplamı <span class="mono">−0.380</span>.</p>
 <p>İçindeki başlıca kalemler: okuryazarlık zemini <span class="mono">+0.05</span> · ölçülmüş sözlü kompozisyon emsali <span class="mono">−0.35</span> · patolojik açıklamaların elenmesi <span class="mono">+0.10</span> · "işine gelen vahiy" <span class="mono">−0.25</span>.</p>
 <p><strong>İkincil kırılganlık kaydı:</strong> bu küme, dört toplama kuralından yalnız birinde (kaynağa göre gruplu) düşmanca katsayılarla işareti çevirebiliyor. Birincil kırılganlık değil ama kayıtlı.</p>`},
+    {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li><span class="terim">Ümmî</span> teriminin, modern öncesi tanıklarda <strong>kişisel okuryazarlık</strong> anlamına sabitlendiğinin gösterilmesi. Bu, kaldırılan argümanı geri getirirdi — ve bu çalışmanın <em>lehine</em> işlerdi.</li>
+  <li>Hicaz okuryazarlık zemininin, epigrafik kanıtla <strong>doğrudan</strong> kurulması: bugünkü hüküm bir ekstrapolasyon ve kaynağın kendisi bunu üç kez kaydediyor.</li>
+  <li>Yazılı bir Arapça kanalın belgelenmesi: 7. yüzyıl Hicaz'ında kitaptan çalışan bir yazarı mümkün kılacak bir kütüphane, bir çeviri hattı ya da bir yazma tanığı.</li>
+  <li>Sözlü erişim kanalının <strong>kapalı</strong> olduğunun gösterilmesi — bu ters yönde çürütme olurdu ve bugünkü eksi kalemleri zayıflatırdı.</li>
+</ul>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"7 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>Medjedovic sozlu kapasite</strong> <span class="mono">-0.35</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Međedović: ölçülmüş sözlü kompozisyon kapasitesi</strong> <span class="mono">-0.35</span></h4>
 <ul class="kunye">
 <li><span class="cip acik">erişilemedi</span><div><strong>Foley 2005 · SCHS c. 3-4, c. 6</strong> — TEMİN EDİLEMEDİ; birincil el yazması K-102/104'te geldi</div></li>
 <li><span class="cip dusuk">birincil belge</span><div><strong>Međedović, "Osman Delibegović i Pavičević Luka" — saha el yazması, iki cilt, 721 s.</strong> — kapsam beyanlı; son satır numarası 13.345</div></li>
 <li><span class="cip dusuk">birincil belge</span><div><strong>Međedović, "Smailagić Meho" Text No. 35 — 1950 yeniden icrası, daktilo, 341 s.</strong> — kapsam beyanlı; 8.488 dize + ozanın röportajı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Okuryazarlik Stein</strong> <span class="mono">+0.05</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Hicaz okuryazarlık zemini (Stein)</strong> <span class="mono">+0.05</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Stein, "Literacy in Pre-Islamic Arabia" (2010): 255-280</strong> — tamamı, 26 s.; sonuç paragrafı ve üç ihtiyat kaydı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Patolojik model elendi</strong> <span class="mono">+0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Patolojik açıklama modeli elendi</strong> <span class="mono">+0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Aziz, "Did Prophet Mohammad have epilepsy? A neurological analysis" (2020)</strong> — tamamı, 6 s.; filolojik hata, terminolojik sessizlik, sonuç</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Ummi</strong> <span class="mono">+0.00</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>"Ümmî" argümanı (kendi elimizle kaldırıldı)</strong> <span class="mono">+0.00</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Kitâbü'l-Ayn</strong> — <code>أمم</code> ve <code>أمي</code> maddeleri</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Uygun vahiy</strong> <span class="mono">-0.25</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>"İşine gelen vahiy" itirazı (33:37, 33:50)</strong> <span class="mono">-0.25</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">inceleme nesnesi</span><div><strong>Kur'an metni — 33:37 ve 33:50</strong> — "yalnız sana mahsus olmak üzere, diğer mü'minlere değil"; faile özel istisna metnin kendisinde</div></li>
 </ul>
@@ -1163,32 +1248,56 @@ S.b07 = {
 <p>Yazılı kültürün dehalarıyla kıyas, iki bakımdan zayıf: onlar yazarak çalışıyorlar (yani süreç farklı) ve kıyas nicel değil.</p>
 <p>Sözlü ozan emsali ikisini birden çözüyor. Süreç aynı: yazı yok, icra var, hafıza ve kalıplı kompozisyon var. Ve ölçüm var: dize sayısı, kayıt tarihi, icracının okuryazarlık durumu, hepsi belgeli.</p>
 <p>Bu, "bir insan bu ölçekte sözlü eser üretebilir mi?" sorusunu tartışma olmaktan çıkarıp <strong>cevaplanmış</strong> hâle getiriyor.</p>`},
+    {b:"Emsalin sınırı: üç belge, üç sayı", id:"derin-avdo", et:"birincil kaynak", g:`
+<p>Bu kalem uzun süre <strong>ikinci elden</strong> taşındı: rakamlar literatürde dolaşıyordu, arşiv onları aktarıyordu. Sonra üç birincil belge okundu ve tablo netleşti.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Belge</th><th>Ne</th><th class="sag">Dize</th></tr></thead>
+<tbody>
+<tr><td>Saha el yazması, 1935</td><td>İki cilt, 721 sayfa; kenarında beşer beşer satır numaraları, sonunda ozanın adı ve yazıcının imzası</td><td class="sag mono">13.345</td></tr>
+<tr><td>Literatürde dolaşan rakam</td><td>Aynı esere atfen</td><td class="sag mono">13.326</td></tr>
+<tr><td>Aynı ozan, 1950, tel kayıt</td><td>Aynı şarkı, on beş yıl sonra, daktilo edilmiş 341 sayfa</td><td class="sag mono">8.488</td></tr>
+</tbody></table></div>
+<p>İki not. Birincisi: 13.345 ile 13.326 arasındaki fark, numaralandırmanın nerede bittiğiyle ilgili bir ayrıntı; <strong>arşivin taşıdığı rakam doğruymuş</strong>, ve bir turda yapılan "bu sayı yazdırılmış olmalı" çıkarımı <strong>yanlıştı</strong> — düzeltildi.</p>
+<p>İkincisi ve daha önemlisi: <strong>8.488 sayısı kalemi sınırlıyor.</strong> Ozan on beş yıl bu şarkıyı hiç söylememiş. Kendi sözleriyle: dinleyicisi yokmuş, <em>"ağaların adlarını"</em> atlamış, ve <em>"muktedir değildim, biraz zayıftım, yıllar çok"</em> diyor.</p>
+<div class="uyari n"><b>NE ÖĞRETİYOR</b><div>Kapasite gerçek ama <strong>sabit değil</strong>: yaşa, tekrara ve dinleyiciye bağlı. Bu, kalemi yıkmıyor — sekiz bin dize de devasa, ve <em>"insan bunu üretemez"</em> itirazı ampirik olarak düşmüş durumda. Ama <em>"insan böyle bir şeyi her zaman yapabilir"</em> imasını sınırlıyor, ve bu sınır kayda geçti.</div></div>`},
+    {b:"Neden \"deha\" tartışması değil de ölçüm", id:"derin-neden", et:"yöntem", g:`
+<p>Popüler tartışma bu noktada isim sayar: Goethe, Shakespeare, Homeros. İlginç ama <strong>işe yaramaz</strong>, çünkü hiçbiri şu soruyu cevaplamıyor: <em>okuma yazma bilmeyen bir insan, yazı olmadan, ne kadar uzun ve tutarlı bir metin üretebilir?</em></p>
+<p>Goethe okuryazardı ve yazarak çalışıyordu. Shakespeare de. Karşılaştırma yanlış eksende: mesele zekâ değil, <strong>sözlü kompozisyon tekniği</strong>.</p>
+<p>Sözlü ozan geleneği tam bu soruyu cevaplıyor, ve cevabı spekülasyon değil <strong>kayıt</strong>: iki eser, on üç bin ve on iki bin dize, tel kayıt cihazıyla ve el yazmasıyla belgeli. İlyada ölçeğinde, tek bir insanın, yazı olmadan.</p>
+<div class="uyari n"><b>DİKKAT</b><div>Bu emsal, Kur'an'ın <strong>sözlü kompozisyon ürünü olduğunu göstermiyor</strong>. Yalnızca <em>"insan kapasitesi buna yetmez"</em> önermesini düşürüyor. Bir itirazı düşürmek, karşıtını kanıtlamak değildir; kalem tam da bu ölçüde, ne fazlası.</div></div>`},
     {b:"Aleyhte pasajlar neden atıl?", et:"kanıt oranı", g:`
 <p>Bir gözlemin kanıt değeri, iki model altındaki beklenirliklerinin <em>oranıdır</em>. Oran bire yakınsa gözlem ayırt etmiyor demektir, ne kadar çarpıcı olursa olsun.</p>
 <p>Aleyhte pasajlar için: aşkın kaynak varsayımında beklenir mi? Evet. Samimi deneyim modelinde beklenir mi? Evet; samimi bir kişi kendi eksiğini de aktarır. Oran ≈ 1.</p>
 <p>Bilinçli sahtekâr modeline karşı ise oran gerçekten yüksek. Ama o model zaten başka gerekçelerle zayıflamış durumda; bu pasajlar onu bir kez daha zayıflatıyor, tartıyı oynatmıyor.</p>
 <p><strong>Genel ders:</strong> bir delilin gücü, hangi rakibe karşı kullanıldığına bağlıdır. Yanlış rakibe karşı en güçlü delil bile boştur.</p>`},
+    {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li>Sözlü ozan kayıtlarının <strong>güvenilmez</strong> olduğunun gösterilmesi: metnin kayıt sırasında yazıyla desteklendiği, ya da dize sayılarının şişirildiği.</li>
+  <li>Sözlü destan ile Kur'an arasındaki farkın, <strong>ölçülebilir bir eksende</strong> emsali geçersiz kıldığının gösterilmesi (örneğin formül yoğunluğu: destan geleneği yüksek formül tekrarına dayanır).</li>
+  <li>Patolojik açıklama modelinin <strong>modern klinik değerlendirmeyle</strong> desteklenmesi — bu, elenen kalemi geri getirirdi ve terazide artı yazan bir kalemi silerdi.</li>
+  <li>Aleyhte pasajların, samimi deneyim modeline karşı <strong>gerçekten ayırt edici</strong> olduğunun gösterilmesi: bugün atıl sayılıyorlar, çünkü her iki model de onları eşit ölçüde bekliyor.</li>
+</ul>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"8 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>Medjedovic sozlu kapasite</strong> <span class="mono">-0.35</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Međedović: ölçülmüş sözlü kompozisyon kapasitesi</strong> <span class="mono">-0.35</span></h4>
 <ul class="kunye">
 <li><span class="cip acik">erişilemedi</span><div><strong>Foley 2005 · SCHS c. 3-4, c. 6</strong> — TEMİN EDİLEMEDİ; birincil el yazması K-102/104'te geldi</div></li>
 <li><span class="cip dusuk">birincil belge</span><div><strong>Međedović, "Osman Delibegović i Pavičević Luka" — saha el yazması, iki cilt, 721 s.</strong> — kapsam beyanlı; son satır numarası 13.345</div></li>
 <li><span class="cip dusuk">birincil belge</span><div><strong>Međedović, "Smailagić Meho" Text No. 35 — 1950 yeniden icrası, daktilo, 341 s.</strong> — kapsam beyanlı; 8.488 dize + ozanın röportajı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Okuryazarlik Stein</strong> <span class="mono">+0.05</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Hicaz okuryazarlık zemini (Stein)</strong> <span class="mono">+0.05</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Stein, "Literacy in Pre-Islamic Arabia" (2010): 255-280</strong> — tamamı, 26 s.; sonuç paragrafı ve üç ihtiyat kaydı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Patolojik model elendi</strong> <span class="mono">+0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Patolojik açıklama modeli elendi</strong> <span class="mono">+0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Aziz, "Did Prophet Mohammad have epilepsy? A neurological analysis" (2020)</strong> — tamamı, 6 s.; filolojik hata, terminolojik sessizlik, sonuç</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Ummi</strong> <span class="mono">+0.00</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>"Ümmî" argümanı (kendi elimizle kaldırıldı)</strong> <span class="mono">+0.00</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Kitâbü'l-Ayn</strong> — <code>أمم</code> ve <code>أمي</code> maddeleri</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Uygun vahiy</strong> <span class="mono">-0.25</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>"İşine gelen vahiy" itirazı (33:37, 33:50)</strong> <span class="mono">-0.25</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">inceleme nesnesi</span><div><strong>Kur'an metni — 33:37 ve 33:50</strong> — "yalnız sana mahsus olmak üzere, diğer mü'minlere değil"; faile özel istisna metnin kendisinde</div></li>
 </ul>
@@ -1199,7 +1308,7 @@ S.b07 = {
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">okunmadı</span><div><strong>Görke · Powers (2011)</strong> <span class="terim">— kalem: Uygun vahiy</span><br><code>Uygun vahiy</code> kaleminin kaynak-eleştirel ayağı; çekirdeği (33:50 metnin kendisinde) birincil ve sağlam (İ-76)</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>Görke · Powers (2011)</strong> <span class="terim">— kalem: "İşine gelen vahiy" itirazı (33:37, 33:50)</span><br><code>Uygun vahiy</code> kaleminin kaynak-eleştirel ayağı; çekirdeği (33:50 metnin kendisinde) birincil ve sağlam (İ-76)</div></li>
 </ul>
 `}
   ],
@@ -1263,6 +1372,85 @@ S.b08 = {
 </tbody></table></div>
 <p><strong>Turnusol testi:</strong> aynı şablon aynı faktörlerle İlyada'ya ya da Mahabharata'ya uygulansa onlar için de astronomik sayılar üretir. <em>Her başyapıtı ilahî yapan bir yöntem, hiçbirini ilahî yapamaz.</em> Simetrisi de doğru: tek kefeli bir "hata listesi" hesabı da aynı şablonla her metni insan işi ilan eder ve aynı beş kusurla yanılır.</p>`,
   derin:[
+    {b:"Otuz dört kalemin tamamı", id:"derin-kalem", et:"tam tablo", g:`
+<p>Üst katmandaki <span class="mono">34</span> sayısı burada açılıyor. Hiçbir kalem gizli değil; değeri, bandı ve kümesi ile birlikte:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Küme</th><th>Kalem</th><th class="sag">Değer</th><th class="sag">Bant</th></tr></thead>
+<tbody>
+<tr><td rowspan="5"><strong>01 metin aktarimi</strong></td><td>Ṣanʿāʾ C-1 palimpsesti</td><td class="sag mono">-0.10</td><td class="sag mono">-0.20 … +0.00</td></tr>
+<tr><td>Grafitilerde biçim varyantları</td><td class="sag mono">-0.10</td><td class="sag mono">-0.35 … +0.15</td></tr>
+<tr><td>Imbert'in ters etki uyarısı</td><td class="sag mono">-0.05</td><td class="sag mono">-0.20 … +0.10</td></tr>
+<tr><td>Grafitilerde anlam varyantı sıfır</td><td class="sag mono">+0.15</td><td class="sag mono">-0.10 … +0.40</td></tr>
+<tr><td>Radyokarbon ve resm: tek erken arketip</td><td class="sag mono">+0.20</td><td class="sag mono">+0.05 … +0.35</td></tr>
+<tr><td rowspan="5"><strong>04 dil</strong></td><td>Tür dönüşümü (kâhin secîsinden)</td><td class="sag mono">-0.10</td><td class="sag mono">-0.25 … +0.05</td></tr>
+<tr><td>Stilometrik homojenlik (kendi ölçümümüz)</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>İʿcâz doktrini geç doğdu</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>van Putten: Hicâzî lehçe izleri</td><td class="sag mono">+0.15</td><td class="sag mono">+0.00 … +0.30</td></tr>
+<tr><td>Aramîce ödünçlemelerde arkaik fonoloji</td><td class="sag mono">+0.15</td><td class="sag mono">+0.00 … +0.30</td></tr>
+<tr><td rowspan="1"><strong>04 sayisal</strong></td><td>Ön-kayıtlı sayısal testler: hiçbir yöne yazmadı</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td rowspan="10"><strong>03/05/11 icerik</strong></td><td>Paralellik külliyatı (ortak Geç Antik havuz)</td><td class="sag mono">-0.30</td><td class="sag mono">-0.55 … -0.05</td></tr>
+<tr><td>Dye: Q 19'un provenansı ve oluşumu</td><td class="sag mono">-0.15</td><td class="sag mono">-0.40 … +0.10</td></tr>
+<tr><td>Gilliot: bilgi verici ve targum kanalı</td><td class="sag mono">-0.15</td><td class="sag mono">-0.40 … +0.10</td></tr>
+<tr><td>Medine hukukunun yeniden dökümü (recasting)</td><td class="sag mono">-0.10</td><td class="sag mono">-0.25 … +0.05</td></tr>
+<tr><td>Âzer adı: İbranice Eliezer'den (baskın görüş)</td><td class="sag mono">-0.10</td><td class="sag mono">-0.25 … +0.05</td></tr>
+<tr><td>Ayrıntılı İncilî anlatının kanalı: mekanizma gösterilmiyor</td><td class="sag mono">-0.05</td><td class="sag mono">-0.20 … +0.10</td></tr>
+<tr><td>"Hata ve karışıklık" tezinin terk edilmesi</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>Yazılı Arapça kanal belgelenmemiş</td><td class="sag mono">+0.10</td><td class="sag mono">-0.15 … +0.35</td></tr>
+<tr><td>Sinai'nin karşı hücumu</td><td class="sag mono">+0.15</td><td class="sag mono">+0.00 … +0.30</td></tr>
+<tr><td>Tektanrıcı ortam: organik yayılım mekanizması belgelendi</td><td class="sag mono">+0.15</td><td class="sag mono">+0.00 … +0.30</td></tr>
+<tr><td rowspan="7"><strong>06/07 biyografik</strong></td><td>Međedović: ölçülmüş sözlü kompozisyon kapasitesi</td><td class="sag mono">-0.35</td><td class="sag mono">-0.60 … -0.15</td></tr>
+<tr><td>"İşine gelen vahiy" itirazı (33:37, 33:50)</td><td class="sag mono">-0.25</td><td class="sag mono">-0.50 … -0.10</td></tr>
+<tr><td>"Ümmî" argümanı (kendi elimizle kaldırıldı)</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>Aleyhte pasajlar (samimi deneyim modeline karşı atıl)</td><td class="sag mono">+0.00</td><td class="sag mono">-0.15 … +0.15</td></tr>
+<tr><td>Siyer kaynak temeli (Peters)</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>Hicaz okuryazarlık zemini (Stein)</td><td class="sag mono">+0.05</td><td class="sag mono">-0.10 … +0.20</td></tr>
+<tr><td>Patolojik açıklama modeli elendi</td><td class="sag mono">+0.10</td><td class="sag mono">-0.15 … +0.35</td></tr>
+<tr><td rowspan="6"><strong>09 bilimsel temalar</strong></td><td>Embriyoloji: bilgi dönemde mevcuttu</td><td class="sag mono">-0.30</td><td class="sag mono">-0.45 … -0.15</td></tr>
+<tr><td>Kozmoloji: kilitli anlamlar dönemin kozmografyası</td><td class="sag mono">-0.30</td><td class="sag mono">-0.45 … -0.15</td></tr>
+<tr><td>86:7'nin anatomik okuması</td><td class="sag mono">-0.10</td><td class="sag mono">-0.30 … +0.00</td></tr>
+<tr><td>Güçlü kova üç metinde de boş</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>Bucaille ve Moore'un iç tutarsızlıkları</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+<tr><td>Gelenek içi en erken itiraz (Ḳatâde, ö. 117/735)</td><td class="sag mono">+0.00</td><td class="sag mono">—</td></tr>
+</tbody></table></div>
+<p>Bandı <span class="mono">—</span> olan dokuz kalem <strong>sıfır bantlıdır</strong>: bunlar "argüman kalktı" kayıtları. Değer taşımıyorlar ama tabloda duruyorlar, çünkü <em>ne denendiği</em> de sonucun parçası. Kalan <strong>25</strong> kalem oynayabiliyor ve stres testleri onların üzerinde koşuyor.</p>
+<p class="alt">Tek doğruluk kaynağı <span class="mono">kalemler.py</span>. Bu tablo elle yazılmadı; hesap betiklerinin okuduğu aynı dosyadan üretildi, yani portalın gösterdiği sayı ile hesabın kullandığı sayı <strong>aynı nesne</strong>.</p>`},
+    {b:"Bant ve tavan: kimin nereye kadar hakkı var", id:"derin-bant", et:"derece cetveli", g:`
+<p>Bir kalemin ne kadar büyük olabileceğini yazan kişi değil, <strong>kaynağının derecesi</strong> belirliyor. Cetvel mekanik ve önceden ilan edilmiş:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Derece</th><th>Ne demek</th><th class="sag">Bant</th><th class="sag">Tavan</th></tr></thead>
+<tbody>
+<tr><td><strong>S</strong></td><td>Fizikî ya da birincil: el yazması, radyokarbon raporu, kitabe, sikke</td><td class="sag mono">±0.10</td><td class="sag mono">0.60</td></tr>
+<tr><td><strong>A</strong></td><td>Hakemli akademik uzlaşı, ya da eleştirel edisyonu bulunan erken kaynak</td><td class="sag mono">±0.15</td><td class="sag mono">0.50</td></tr>
+<tr><td><strong>B</strong></td><td>Canlı akademik tartışma; azınlık pozisyonu; tek uzmana dayanan tez</td><td class="sag mono">±0.25</td><td class="sag mono">0.45</td></tr>
+<tr><td><strong>C</strong></td><td>Zayıf dayanak; ikincil aktarım</td><td class="sag mono">±0.15</td><td class="sag mono">0.15</td></tr>
+<tr><td><strong>D</strong></td><td>Doğrulanamamış ya da apolojetik</td><td class="sag mono">0</td><td class="sag mono">0</td></tr>
+</tbody></table></div>
+<p>İki ayrıntı önemli. <strong>Not kaynağa değil iddiaya verilir:</strong> A derece bir kitapta geçen zayıf bir yan iddia C alabilir. Ve <strong>bant genişliği değil, bandın konumu da mekanik:</strong> kalem değeri merkez, derece bandı yarıçap. Bu, "bandı biraz genişletsem sonuç döner mi" oyununu baştan kapatıyor.</p>
+<div class="uyari n"><b>AÇIK KUSUR</b><div>Kalemlerin <strong>26'sının bandı sonradan ilan edildi</strong>, ön-kayıtlı değil. Bu, sonucun bilinen kusurlarından biri ve arşivde açıkça kayıtlı. Mekanik cetvel bu kusuru <em>azaltıyor</em> (bant artık kişisel yargı değil), ama <em>kaldırmıyor</em>: cetvelin kendisi de sonuçlar görüldükten sonra yazıldı.</div></div>`},
+    {b:"Kırılganlık haritası: hangi küme nerede çeviriyor", id:"derin-kirilgan", et:"düşmanca test", g:`
+<p>En sert test şu: her kümenin katsayıları tek tek <strong>düşman eline veriliyor</strong>. Yani o kümedeki bütün kalemler, bantlarının aşkın kaynak lehine olan ucuna çekiliyor, geri kalanı yerinde bırakılıyor. Sonuç işareti döndürebiliyor mu?</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Küme</th><th>Hangi kuralda çeviriyor</th><th class="sag">Marj</th></tr></thead>
+<tbody>
+<tr><td><strong>03/05/11 içerik</strong></td><td>Birincil kırılganlık noktası: paralellikler kümesi</td><td class="sag">en dar</td></tr>
+<tr><td><strong>06/07 biyografik</strong></td><td>Yalnız <em>kaynağa göre gruplu</em> kuralda</td><td class="sag mono">+0.055</td></tr>
+<tr><td>Diğer dört küme</td><td><strong>Hiçbir kuralda çevirmiyor</strong></td><td class="sag">—</td></tr>
+</tbody></table></div>
+<p>Bu tablo iyi haber değil, <strong>haritanın kendisi</strong>. Sonucun nereden kırılabileceğini gösteriyor: iki küme, ve biri yalnız tek bir toplama kuralı altında. Okur bu iki kümeye ayrıca şüpheyle bakmalı, ve bu çalışma onları saklamak yerine adres olarak veriyor.</p>
+<p class="alt">Rakam da hareket etti: <span class="mono">06/07</span> marjı bir turda <span class="mono">+0.105</span>'ten <span class="mono">+0.055</span>'e indi. Bir kalemin katsayısı düşürülünce kırılganlık <strong>yarıya</strong> indi; yani harita canlı, ve her turda yeniden çiziliyor.</p>`},
+    {b:"Neden tek bir sayı yok, ve neden olmayacak", id:"derin-nokta", et:"arşiv kuralı", g:`
+<p>Bu, arşivin en çok sorulan sorusu ve cevabı bir <strong>yasak</strong>.</p>
+<p>Dört toplama kuralının hiçbiri olasılık teorisinden türetilmiş değil. Hepsi <em>makul</em>, hiçbiri <em>zorunlu</em>. Aralarından birini seçip "asıl sonuç bu" demek, seçimin kendisini gizlemek olurdu. O yüzden kural şöyle yazıldı:</p>
+<div class="uyari n"><b>K-025</b><div>Ayrıcalıklı nokta tahmin ilan etmek <strong>yasaktır</strong>. Dördü birlikte raporlanır. Tek bir sayı zorunluysa yazılabilecek tek ifade <strong>alt sınırdır</strong>: <span class="mono">%85,6</span>.</div></div>
+<p>Alt sınırın seçilmesi keyfî değil: dört kuralın <em>en kötümseri</em>. Yani bu çalışma, kendi sonucunun en zayıf hâlini manşet yapıyor. Aynı disiplin Monte Carlo'da da işliyor: yayınlanan işaret dönme oranı da dördün <strong>en kötüsü</strong>.</p>`},
+    {b:"Bu modeli ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li>Dört kuraldan <strong>herhangi birinde</strong> işaretin dönmesi. Bugün dördü de aynı yönü gösteriyor; biri döndüğü an sonuç "koşullu sağlam" olmaktan çıkar.</li>
+  <li>Bir kalemin <strong>tavanını aştığının</strong> gösterilmesi, ya da derecesinin yanlış verildiğinin kanıtlanması.</li>
+  <li>Kırılganlık haritasındaki iki kümeden birinin, <strong>düşmanca uçlara çekilmeden</strong> de çevirdiğinin gösterilmesi.</li>
+  <li>Kalemler arasında sayılmamış bir <strong>bağımlılık</strong> bulunması: aynı kanıtın iki kalem olarak sayıldığı bir yer. Korelasyon indirimi tam bunun için var, ama kaçmış bir çift bulunabilir.</li>
+  <li>Bir kalemin arkasındaki kaynağın hiç okunmamış olduğunun gösterilmesi. <strong>Bu tur artık mekanik koşuyor</strong> ve şu an bir tane buluyor: <span class="mono">Recasting</span>, açık ilan edilmiş durumda.</li>
+</ul>`},
     {b:"Korelasyon indirimi nedir?", et:"mekanizma", g:`
 <p>İki kalem aynı olguya değiyorsa, ikisini de tam değerle toplamak o olguyu iki kez saymak olur. Örneğin "dil olağanüstü", "üslup benzersiz" ve "hafıza kapasitesi şaşırtıcı" üç ayrı gözlem gibi durur, ama büyük ölçüde aynı olgunun üç adıdır.</p>
 <p>Bu yüzden kalemler kümelere ayrılıyor ve küme içinde indirim uygulanıyor: baskın kalem tam değerini korurken diğerleri kısmen sayılıyor. İndirim oranının seçimi bir yargıdır; tam da bu yüzden dört farklı kural birden koşuluyor.</p>`},
@@ -1487,19 +1675,19 @@ S.b09 = {
 <div class="uyari n"><b>KAPANIŞ</b><div>Satır artık askıdaki öneri değil, <strong>kapanmış karar</strong>. Her iki bulgu da bu kararın içine sayıldı; kalemi yeniden açmak için bunlar ikinci kez gerekçe olarak kullanılamaz. Yeniden açılış <strong>yeni birincil veri</strong> gerektirir.</div></div>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"28 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
-<h4 style="margin-top:22px">Kalem: <strong>86:7 anatomik</strong> <span class="mono">-0.10</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>86:7'nin anatomik okuması</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Râzî, Mefâtîhu'l-gayb</strong> — 86:7 — aynı doktrini aktarıyor</div></li>
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Taberî</strong> — 23:14 — İbn Mes'ûd kıraati "ʿazman ve ʿasaban, sonra ona et giydirdik"</div></li>
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Zemahşerî, el-Keşşâf</strong> — 86:7 — "el-ʿazm ve'l-ʿasab erkekten, et ve kan kadından"</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Embriyoloji donemde mevcut</strong> <span class="mono">-0.30</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Embriyoloji: bilgi dönemde mevcuttu</strong> <span class="mono">-0.30</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Brock, "Sergios of Reshʿayna (d. 536)", <em>GEDSH</em></strong> — maddenin tamamı; Galen'in Süryaniceye aktarımı ve Hunayn'ın atfı</div></li>
 <li><span class="cip dusuk">tenkitli baskı</span><div><strong>Galenos, De semine, CMG V 3,1 (De Lacy 1992)</strong> — I 9,2-10 (ss. 93, 95) ve I 10,13 (s. 101)</div></li>
 <li><span class="cip notr">kısmî</span><div><strong>Soranos, Gynaecia 1.39.1</strong> — pasajın künyesi; baskı sayfası doğrulanmadı</div></li>
 </ul>
-<h4 style="margin-top:22px">Kalem: <strong>Kozmoloji donemde mevcut</strong> <span class="mono">-0.30</span></h4>
+<h4 style="margin-top:22px">Kalem: <strong>Kozmoloji: kilitli anlamlar dönemin kozmografyası</strong> <span class="mono">-0.30</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">açık erişim</span><div><strong>Fondation Cousteau'nun 2 Kasım 1991 tarihli yazısı</strong> — yazının tamamı, fotokopi ve çeviri</div></li>
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Kur'an Korpusu</strong> — <code>البحرين</code> beş geçişi (18:60 · 25:53 · 27:61 · 35:12 · 55:19)</div></li>
@@ -1530,8 +1718,8 @@ S.b09 = {
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">okunmadı</span><div><strong>İbn Sînâ, <em>el-Kânûn fi't-tıbb</em>, c. 2, s. 558</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı</div></li>
-<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, <em>Risâle</em></strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Sergius'a atfedilen Galen çevirilerinin <strong>sayısı</strong> buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>İbn Sînâ, <em>el-Kânûn fi't-tıbb</em>, c. 2, s. 558</strong> <span class="terim">— kalem: Embriyoloji: bilgi dönemde mevcuttu</span><br>Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, <em>Risâle</em></strong> <span class="terim">— kalem: Embriyoloji: bilgi dönemde mevcuttu</span><br>Sergius'a atfedilen Galen çevirilerinin <strong>sayısı</strong> buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
 </ul>
 `}
   ],
@@ -1908,10 +2096,27 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"119 kayıt", g:`
+    {b:"Üç sınıf, üç muamele: kaynak triyajı işlerken", id:"derin-triyaj", et:"örnek", g:`
+<p>Sınıflandırma soyut kalmasın diye üç somut örnek:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Kaynak</th><th>Sınıf</th><th>Ne yapıldı</th></tr></thead>
+<tbody>
+<tr><td>van Putten, <em>Quranic Arabic</em> (Brill 2022)</td><td>Kullanılabilir zemin</td><td>374 sayfa birinci elden okundu. Sonuç: kafiye kanıtı <strong>dayandı</strong>, ama arşivin izoglos sayıları <strong>yanlıştı</strong> ve düzeltildi</td></tr>
+<tr><td>Sayısal "kod" literatürü</td><td>Alanda reddedilmiş</td><td>İddialar veri olarak değil, <strong>inceleme nesnesi</strong> olarak alındı ve <a href="#/tr/b04">ön-kayıtla yeniden test edildi</a></td></tr>
+<tr><td>Bilimsel mucize literatürü</td><td>Apolojetik</td><td>Aynı muamele: iddia kaynağı, veri kaynağı değil. Sonuç <a href="#/tr/b09">9. bölümde</a></td></tr>
+</tbody></table></div>
+<p class="alt">Sınıf, kaynağın <strong>itibarına</strong> değil <strong>yöntemine</strong> göre veriliyor. Ve not kaynağa değil iddiaya verilir: itibarlı bir kitapta geçen zayıf bir yan iddia düşük not alabilir.</p>`},
+    {b:"Yasağın doğduğu iki vaka", id:"derin-yasak", et:"hata defteri", g:`
+<p>Kural şudur: <strong>hiçbir kaynağın gücü özetinden nitelendirilemez.</strong> İki kez yanılarak öğrenildi, ve ikisi de defterde duruyor.</p>
+<h4 style="margin-top:22px">Birinci vaka</h4>
+<p>Bir uzman çalışması, arşivin <a href="#/tr/b06">okuryazarlık kalemini</a> taşıyordu, ama özetinden. Metin okununca sonuç paragrafının <strong>aktarılmamış bir yarısı</strong> olduğu görüldü, ve o yarı kalemin aleyhineydi. Kalem düşürüldü.</p>
+<h4 style="margin-top:22px">İkinci vaka</h4>
+<p>Bir kitap bölümü, bir kaleme dayanak olarak anılıyordu. Cilt temin edilip <strong>hedef sayfalar, bölümün tamamı ve cilt geneli</strong> tarandığında alıntı <strong>hiçbir yerde bulunamadı</strong>. Kalemin tek dayanağı çürüdü.</p>
+<div class="uyari n"><b>VE BİR ÜÇÜNCÜSÜ</b><div>Bir künyeyi <strong>düzeltmek, içeriğini doğrulamak değildir</strong>. Bir turda bir eserin künyesi düzeltilmişti; bu, o eserin okunduğu anlamına gelmiyordu ve kalem hâlâ dayanaksızdı. Kural buradan çıktı, ve bugün <a href="#/tr/b12d">mekanik olarak</a> sınanıyor.</div></div>`},
+    {b:"Karar defteri nedir?", et:"120 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 119 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 120 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -2041,6 +2246,34 @@ S.b12d = {
 <p>Kaynakçada <strong>491 künye</strong> var. Birinci elden ve yer belirtilerek okunanların sayısı bunun küçük bir kısmı. Bu, çalışmanın kendi beyanıyla tutarlı: kaynakça zaten 205 künyeyi eksik, 115 kalemi doğrulanmamış olarak işaretliyor. Burada yeni olan tek şey, aynı tablonun tersinden ve tek bakışta görünmesi.</p>
 <p>Saklanmadı, çünkü bu arşivin kuralı iki yönlü işliyor: kendi lehine çalışan bulguları nasıl sınıyorsa, kendi eksiğini de aynı yere yazıyor.</p>`,
   derin:[
+    {b:"Bu kaydın kendi boşlukları: üç ölçüm", id:"derin-bosluk", et:"kendi denetimi", g:`
+<p>Bir okuma kaydının en zor kısmı, <strong>kaydedilmemiş okumayı</strong> bulmaktır: kayıtta olmayan şeyi aramak, olmayan bir yere bakmak demek. Bu defter kendi boşluğunu üç kez ölçtü, ve her seferinde büyüdü.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Ölçüm</th><th>Bulunan</th><th>Nasıl bulundu</th></tr></thead>
+<tbody>
+<tr><td>Birinci</td><td>Bir dosyanın (<span class="mono">03b</span>) tek satırı <strong>sekiz tam metin okumasını</strong> taşıyordu ve bu kayda hiç girmemişti</td><td>Tesadüf: başka bir iş yapılırken</td></tr>
+<tr><td>İkinci</td><td>Bir <strong>bölüm ailesinin tamamı</strong> (<span class="mono">11</span>): 290 KB doküman, 19 birincil kaynak ailesi, 1.786 İbranice metin bloğu, 61 ayet lokusu — defterde <strong>sıfır satır</strong></td><td>Tesadüf: portalın en ince sayfası araştırılırken</td></tr>
+<tr><td>Üçüncü</td><td><strong>Beş okuma ailesi</strong>: dört test korpusu · Yeni Ahit ve patristik tanıklar (205 metin bloğu) · dönem taraması (46 birincil bağlantı) · İbranice tanıkların kalanı · <span class="mono">ʿalaqa</span> sözlük hattı</td><td><strong>Arandı.</strong> Sistematik tarama</td></tr>
+</tbody></table></div>
+<p>Üçüncü ölçümde <strong>32 satır</strong> eklendi. Ve desen artık makineye bağlandı: denetim betiğinin bir turu, kaynak haritasındaki her kaydın bu defterde karşılığı olduğunu her koşuşta sınıyor. İlk koşuşunda iki gerçek boşluk buldu.</p>
+<div class="uyari n"><b>NEDEN BURADA YAZIYOR</b><div>Bir kaydın güvenilirliği, hatasız olmasından değil, <strong>hatasını nasıl bulduğunu göstermesinden</strong> gelir. İlk iki boşluk tesadüfen bulundu; üçüncüsü arandı. Aradaki fark, bu defterin kendisi hakkında söyleyebileceği en önemli şey.</div></div>`},
+    {b:"Verinin kendisi nereden geldi", id:"derin-korpus", et:"⚠ bir açık", g:`
+<p>Sayısal ve dilsel bölümlerin bütün sayıları dört külliyattan çıkıyor. Bunların kaynağı da bir okuma kaydıdır, ve aynı disiplinle yazılıyor:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Korpus</th><th>Sürüm</th><th>Kaynak</th></tr></thead>
+<tbody>
+<tr><td>Kur'an</td><td>Hafs/resm tabanı + Tanzil Uthmânî ve Simple</td><td><span class="mono">tanzil.net</span></td></tr>
+<tr><td>Tanah</td><td>Westminster Leningrad Codex (OSIS XML, 39 kitap)</td><td><span class="mono">openscriptures/morphhb</span></td></tr>
+<tr><td>Tanah <span class="terim">(karşılaştırma)</span></td><td>MAM / Halep geleneği</td><td>Sefaria API</td></tr>
+<tr><td>Yeni Ahit</td><td>Nestle 1904 morfolojik metin</td><td>dijital nüsha</td></tr>
+<tr><td><strong>⚠ Buhârî</strong></td><td>222 blok × 2.500 jeton ≈ 555 bin jeton</td><td><strong>YOK</strong></td></tr>
+</tbody></table></div>
+<p>Son satır bu çalışmanın en büyük <strong>yeniden üretilebilirlik açığı</strong>. Buhârî korpusu, dil kümesinin manşetini taşıyor: <em>"Kur'an %27 daha homojen; boyut kontrolünde z = −40."</em> Ve devir notunda o korpusun kaynağı için yazan tek şey şu: <em>"açık hadis korpusları"</em>. Ad yok, nüsha yok, sürüm yok, adres yok.</p>
+<div class="uyari n"><b>KARAR</b><div>Katsayı oynatılmadı, test geri çekilmedi: korpus mevcut ve sonuç ondan çıktı. Eksik olan <strong>denetlenebilirlik</strong>. Bir denetçi bugün o sayıyı tekrar üretemez. Açık kalem olarak ilan edildi.</div></div>`},
+    {b:"\"Dayanağı hiç açılmamış kalem\" turu artık mekanik", id:"derin-k015", et:"kural", g:`
+<p>Arşivin en eski kurallarından biri şudur: <strong>birincil metni okunmamış bir kaynak katsayı taşıyamaz.</strong> Kural yazılıydı ama uygulaması elle bakmaya kalmıştı, yani hiç sınanmamıştı.</p>
+<p>Kaynak haritası kurulunca kural ilk kez <strong>mekanik olarak</strong> koştu: her kalem, arkasındaki okuma kaydına bağlandı, ve bağı olmayanlar listelendi. İlk koşuşta <strong>bir tane</strong> çıktı ve açık ilan edildi.</p>
+<p class="alt">Denetim betiği bu turu her koşuşta tekrarlıyor. Yani kural artık "yazılı" değil, <strong>çalışır durumda</strong>. Bugünkü sonuç: katsayı taşıyan 24 kalemden 23'ünün arkasında kayıtlı birincil okuma var.</p>`},
     {b:"Erişim etiği: kapalı kapıyı zorlamamak", id:"erisim-etigi", et:"kural", g:`
 <p>Bir metin makineye kapalıysa üç seçenek vardı ve her seferinde bu üçünden biri seçildi: açık erişim kopyası aramak, kitabı ya da makaleyi temin etmek, ya da "erişilemedi" yazıp denenen yolları kaydetmek.</p>
 <p>Dördüncü bir yol, yani teknik araçlarla duvarı dolanmak, <strong>hiç kullanılmadı</strong>. Bu kural bir turda açıkça yazıldı, sonraki bir turda da uygulandı: üç akademik uç aynı gün hız sınırı verdi, kaynak alınabilirdi, alınmadı ve durum olduğu gibi deftere geçti.</p>
@@ -2118,7 +2351,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-119). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-120). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],

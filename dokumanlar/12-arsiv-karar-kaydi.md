@@ -3959,6 +3959,57 @@ Düzeltme iki turlu oldu: ilk regex `**Yazar, *Eser* s.**` gibi **iç içe vurgu
 
 ---
 
+## K-120 · 2026-08-28 · **İ-67 KAPANDI: on üç bölümün derin katmanı tamamlandı — ve iki yapısal boşluk çıktı, ikisi de artık mekanik**
+
+**İstek (Faik):** *"tamam edelim."*
+
+### 1 · Yedi bölüme 16 blok
+
+| Bölüm | Eklenen | Önce → Sonra |
+|---|---|---|
+| **`b08` motor** | **34 kalemin tam tablosu** (değer + bant + küme) · derece cetveli (S/A/B/C/D, bant ve tavan) · kırılganlık haritası · nokta tahmin yasağının gerekçesi · yanlışlayıcı | 917 → **11.119** |
+| **`b12d` okuma kaydı** | Defterin **kendi boşluğunun üç ölçümü** · dört test korpusunun künyesi ve **Buhârî açığı** · K-015 turunun mekanikleşmesi | 1.182 → **4.988** |
+| **`b04` sayısal** | Yanlışlayıcı (kontrol korpusu açığı dahil) | 13.804 → **14.864** |
+| **`b05` üç metin** | *"Ayırt etmiyor"* ölçütünün dört satırlık tablosu · kelime sayısı konvansiyonu · yanlışlayıcı | 2.304 → **5.413** |
+| **`b01` metin aktarımı** | Grafiti kanıtının **neden ayrı bir kanal** olduğu · Ṣanʿāʾ palimpsesti iki yönlü | 3.225 → **5.867** |
+| **`b06` biyografik imkânlar** | `Ümmî` kilidinin beş adımı · **kendi kalemimizi nasıl zayıflattığımız** (üç düzeltme, üçü de aleyhte) · yanlışlayıcı | 3.587 → **7.127** |
+| **`b07` deha** | Üç belge üç sayı (13.345 / 13.326 / 8.488) · *"neden deha tartışması değil de ölçüm"* · yanlışlayıcı | 4.161 → **7.669** |
+| **`b12` kaynaklar** | Kaynak triyajı işlerken (üç somut örnek) · **yasağın doğduğu iki vaka** | 3.505 → **5.579** |
+
+**İ-67 kapandı.** On üç bölümün hepsinde derin katman var; en incesi artık 4.988 karakter (`b12d`), en kalını 31.575 (`b09`).
+
+### 2 · ⚠ Birinci yapısal boşluk: portal ham kod anahtarları gösteriyordu
+
+`b08` tablosu üretilince görüldü ki kalem adları okura şöyle görünüyor: **`Ummi` · `Katade` · `Medjedovic sozlu kapasite` · `Okuryazarlik Stein`**. Bunlar `kalemler.py`'nin **kanonik ASCII anahtarları**; hesap betikleri onlara göre çalışıyor ve K-020 gereği değiştirilemezler.
+
+Ama portal bir **okur yüzeyi**. Ve bu, aynı anahtarların zaten **sekiz bölümün kaynak listesi başlıklarında** da göründüğü anlamına geliyordu.
+
+**Çözüm anahtarı değil etiketi ekledi:** `kaynak_uret.KALEM_ADI`, 34 kalem için Türkçe görünen ad. Anahtar kanonik kaldı, hesap dokunulmadı, okur Türkçe görüyor.
+
+> **Yine ekran görüntüsü yakaladı.** Ölçüm göremezdi: karakter sayısı doğruydu, tablo 34 satırdı, sözdizimi temizdi. K-109 · K-119 · K-120, aynı dersin üç tekrarı.
+
+### 3 · ⚠ İkinci yapısal boşluk: dört bölümde yanlışlayıcı yoktu
+
+Bölüm yapısı taranınca çıktı: **`b04` · `b05` · `b06` · `b07`** sayfalarında *"Bu bölümü ne çürütür"* bloğu **hiç yoktu**. Üçü katsayı taşıyan bölüm.
+
+Bu, arşivin kendi sözleşmesinin ihlali: **yanlışlanamaz bir iddia kanıt taşıyamaz** (El Kitabı §1). Kural yazılıydı, dosyalarda uygulanıyordu, ama **okur yüzeyinde dört bölümde görünmüyordu**.
+
+Dördü de yazıldı. Ve `b04`'ünki bu turun bulgusunu taşıyor: *"kontrol korpuslarından birinin kaynağı kayıtlı değil; bu testi çürütmüyor ama bağımsız olarak tekrarlanmasını bugün engelliyor."*
+
+### 4 · İki yeni denetim turu
+
+**Tur 10 · kalem etiketi tamlığı.** Yeni bir kalem eklenip etiketi unutulursa okur yine ham anahtar görür. Tur bunu mekanik kılıyor. **Sınandı:** bir etiket silindi, tur yakaladı, geri alındı.
+
+**Tur 11 · portal bölüm yapısı.** Katsayı taşıyan her bölüm sayfası bir yanlışlayıcı bloğu taşımalı. **Sınandı:** `b06`'nın yanlışlayıcısı kaldırıldı, tur yakaladı, geri alındı.
+
+> Denetim betiği artık **on bir tur**. Yedisi K-108'den önce yoktu; bugün eklenen ikisi de bu turun kendi bulgularını mekanikleştiriyor.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: portalın 13 bölümünün hepsinde derin katman var, 34 kalemin tamamı okura açık, katsayı taşıyan yedi bölümün yedisinde de yanlışlayıcı var, ve iki yeni mekanik kontrol.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -4027,7 +4078,7 @@ Düzeltme iki turlu oldu: ilk regex `**Yazar, *Eser* s.**` gibi **iç içe vurgu
 | ~~İ-31~~ | *Life of Adam and Eve* + *Hazineler Mağarası* — secde/İblis paraleli | C | **KAPANDI (K-049)** — iki birincil tanık okundu, envantere kova-2 satırı eklendi; Kur'an'ın ateş/çamur gerekçesi Süryani tanıkla örtüşüyor; katsayı değişmedi |
 | İ-26 | Al-Jallad, *JSS* 70/2 (2025): 693-748 · Al-Jallad & Sidky *JNES* 83 (2024) · Goudarzi *Der Islam* 101/1 (2024) · Sinai 2019 (AOS) — K-027'de görüldü, okunmadı | C | yeni |
 | ~~İ-66~~ | ~~Portal tasarım yönü seçimi~~ | F | **kapandı — K-074 (A · Mizan)** |
-| İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
+| ~~İ-67~~ | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | **KAPANDI (K-120)** — yedi bölüme 16 blok; en ince derin katman 502 → 4.988 karakter. Ve iki yapısal boşluk bulundu (ham kod anahtarları · dört bölümde yanlışlayıcı yokluğu), ikisi de **tur 10 ve 11** olarak mekanikleştirildi |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | ~~İ-68~~ | ~~Bant kuralı uygulansın mı?~~ | **F** | **KAPANDI (K-105).** Üçüncü yol seçilmişti (K-097): bant genişletmek yerine kaynakları okumak. **Dördü de okundu; A sınıfı sıfıra indi; kuralın uygulanacak kalemi kalmadı.** Kural yazılı kalıyor, kapsamı bugün boş. Bant genişletme **yapılmadı ve gerekmedi** |
 | **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |

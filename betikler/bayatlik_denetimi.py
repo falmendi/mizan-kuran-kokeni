@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 119
+    KARAR = 120
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -433,3 +433,78 @@ if _bulunan9:
 else:
     print("  (temiz)")
 print()
+
+
+# ---------------------------------------------------------------------------
+# 10 · KALEM ETIKETI TAMLIGI  (K-120)
+#
+# NEDEN: kalemler.py'nin anahtarlari ASCII ve kanonik (K-020); hesap onlara
+# gore calisiyor. Portal ise okur yuzeyi. K-120'de portalda "Ummi",
+# "Katade", "Medjedovic sozlu kapasite" gibi ham anahtarlar goruldu —
+# EKRAN GORUNTUSU yakaladi, olcum goremezdi.
+#
+# Cozum etiket haritasiydi (kaynak_uret.KALEM_ADI). Risk: yeni bir kalem
+# eklenince etiketi unutulur ve okur yine ham anahtar gorur. Bu tur onu
+# mekanik kilar.
+# ---------------------------------------------------------------------------
+print("### 10 · KALEM ETIKETI TAMLIGI (K-120)\n")
+try:
+    _ku = _yukle("kaynak_uret.py")
+    if not _ku:
+        print("  ? kaynak_uret.py bulunamadi\n")
+    else:
+        _eksik10 = _ku.etiketsiz_kalemler()
+        _kal10 = _yukle("kalemler.py")
+        _n10 = sum(len(v) for v in _kal10.M.values()) if _kal10 else 0
+        print("  kalem sayisi        : %d" % _n10)
+        print("  gorunen adi tanimli : %d" % (_n10 - len(_eksik10)))
+        if _eksik10:
+            print("\n  ⚠ GORUNEN ADI OLMAYAN KALEM: %d" % len(_eksik10))
+            for _a in _eksik10:
+                print("     %s" % _a)
+        else:
+            print("  (temiz)")
+        print()
+except Exception as _e:
+    print("  ? tur kosulamadi: %s\n" % _e)
+
+
+# ---------------------------------------------------------------------------
+# 11 · PORTAL BOLUM YAPISI  (K-120)
+#
+# NEDEN: I-67 turunda goruldu ki bazi bolumlerde "Bu bolumu ne curutur"
+# blogu hic yoktu — b04, b05, b06, b07. Ucu katsayi tasiyan bolum.
+# Yanlislayici, bu arsivin kendi sozlesmesinde zorunlu (El Kitabi §1):
+# yanlislanamaz bir iddia kanit tasiyamaz. Yoklugu elle fark edildi;
+# bir daha elle fark edilmesini beklemek yontem degil.
+#
+# KURAL: kalem tasiyan her bolum sayfasi bir yanlislayici blogu tasimali.
+# ---------------------------------------------------------------------------
+print("### 11 · PORTAL BOLUM YAPISI (K-120)\n")
+_yp = _bul("portal.html")
+if not _yp:
+    print("  ? portal.html bulunamadi\n")
+else:
+    _tp = open(os.path.join(KOK, _yp), encoding="utf-8").read()
+    _bas = [(m.start(), m.group(1)) for m in re.finditer(r'^S\.(b\d+\w*)\s*=\s*\{', _tp, re.M)]
+    _bas.append((len(_tp), None))
+    # kalem tasiyan bolumler: agirlik:null DEGIL
+    _eksik11 = []
+    _sayi11 = 0
+    for (_i, _bo), (_j, _) in zip(_bas, _bas[1:]):
+        if _bo is None: break
+        _s = _tp[_i:_j]
+        _ag = re.search(r'agirlik:\s*([^,\n]+)', _s)
+        _tasir = bool(_ag) and _ag.group(1).strip() not in ("null", "0", "0.0")
+        if not _tasir: continue
+        _sayi11 += 1
+        _bl = [m.group(1) for m in re.finditer(r'\{b:"((?:[^"\\]|\\.)*)"', _s)]
+        if not any(("çürütür" in _x) or ("yanlışlayıcı" in _x.lower()) for _x in _bl):
+            _eksik11.append(_bo)
+    print("  kalem tasiyan bolum sayfasi : %d" % _sayi11)
+    print("  yanlislayici blogu olan     : %d" % (_sayi11 - len(_eksik11)))
+    if _eksik11:
+        print("\n  ⚠ YANLISLAYICI BLOGU OLMAYAN BOLUM: %s" % ", ".join(_eksik11))
+    else:
+        print("  (temiz)")
+    print()

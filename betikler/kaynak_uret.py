@@ -68,7 +68,9 @@ def portal_blok(b):
          'kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, '
          '<span class="mono">kaynak_haritasi.py</span>\'den üretiliyor.</p>']
     for kalem, xs in g.items():
-        bas = ('Kalem: <strong>%s</strong> <span class="mono">%+0.2f</span>' % (kalem, KALEM_L.get(kalem,0.0))
+        # K-120: okur yuzeyinde kanonik ASCII anahtar degil, Turkce etiket
+        bas = ('Kalem: <strong>%s</strong> <span class="mono">%+0.2f</span>'
+               % (KALEM_ADI.get(kalem, kalem), KALEM_L.get(kalem,0.0))
                if kalem else '<strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span>')
         h.append('<h4 style="margin-top:22px">%s</h4>' % bas)
         h.append('<ul class="kunye">')
@@ -83,7 +85,7 @@ def portal_blok(b):
         h.append('<p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>')
         h.append('<ul class="kunye">')
         for kaynak, durum, neden, _, kalem in ac:
-            ek = ' <span class="terim">— kalem: %s</span>' % kalem if kalem else ''
+            ek = (' <span class="terim">— kalem: %s</span>' % KALEM_ADI.get(kalem, kalem)) if kalem else ''
             h.append('<li><span class="cip acik">%s</span><div><strong>%s</strong>%s<br>%s</div></li>'
                      % (durum, kaynak, ek, neden))
         h.append('</ul>')
@@ -98,3 +100,81 @@ def portal_blok(b):
     # Blok bir JS SABLON DIZESI icine giriyor: backtick ve ${ kacisla yazilmali.
     # (Ilk denemede `ashaar` kaynak adindaki backtick sablonu kirdi — node --check yakaladi.)
     return ham.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
+
+# ---------------------------------------------------------------------------
+# KALEM GORUNEN ADLARI  (K-120)
+#
+# kalemler.py TEK DOGRULUK KAYNAGI (K-020) ve anahtarlari ASCII; hesap
+# betikleri bu anahtarlara gore calisiyor, degistirilemezler. Ama portal bir
+# OKUR yuzeyi: "Ummi", "Katade", "Medjedovic sozlu kapasite" gibi anahtarlar
+# okura ham koddan sizmis gibi duruyor (ekran goruntusu yakaladi).
+#
+# Cozum: anahtar degil ETIKET ekleniyor. Anahtar kanonik kalir, okur Turkce
+# gorur. Eksik etiket sessizce gecmesin diye denetim turu 10 bunu sinar.
+# ---------------------------------------------------------------------------
+KALEM_ADI = {
+ # 01 metin aktarimi
+ "San'a' C-1":                    "Ṣanʿāʾ C-1 palimpsesti",
+ "Grafiti bicim varyantlari":     "Grafitilerde biçim varyantları",
+ "Imbert ters-etki":              "Imbert'in ters etki uyarısı",
+ "Grafiti anlam varyanti 0":      "Grafitilerde anlam varyantı sıfır",
+ "C14+rasm arketip":              "Radyokarbon ve resm: tek erken arketip",
+ # 04 dil
+ "Tur donusumu":                  "Tür dönüşümü (kâhin secîsinden)",
+ "Stilometri (kendi olcumumuz)":  "Stilometrik homojenlik (kendi ölçümümüz)",
+ "I'caz gec":                     "İʿcâz doktrini geç doğdu",
+ "van Putten Hicazi":             "van Putten: Hicâzî lehçe izleri",
+ "Aramice arkaik":                "Aramîce ödünçlemelerde arkaik fonoloji",
+ # 04 sayisal
+ "On-kayitli test — NULL":        "Ön-kayıtlı sayısal testler: hiçbir yöne yazmadı",
+ # 03/05/11 icerik
+ "Paralellik kulliyati (kova 3)": "Paralellik külliyatı (ortak Geç Antik havuz)",
+ "Dye Q19 provenans+formation [Sana'a 1]":
+                                  "Dye: Q 19'un provenansı ve oluşumu",
+ "Gilliot informant/targum":      "Gilliot: bilgi verici ve targum kanalı",
+ "Recasting":                     "Medine hukukunun yeniden dökümü (recasting)",
+ "Azar < Ibranice Elizer (baskin gorus) YENI":
+                                  "Âzer adı: İbranice Eliezer'den (baskın görüş)",
+ "Ayrintili Incili anlatinin kanali: mekanizma GOSTERILMIYOR":
+                                  "Ayrıntılı İncilî anlatının kanalı: mekanizma gösterilmiyor",
+ "'Hata/karisiklik' terki":       "\"Hata ve karışıklık\" tezinin terk edilmesi",
+ "Yazili Arapca kanal belgelenmemis":
+                                  "Yazılı Arapça kanal belgelenmemiş",
+ "Sinai karsi-hucumu":            "Sinai'nin karşı hücumu",
+ "Tektanrici ortam: organik yayilim mekanizmasi belgelendi":
+                                  "Tektanrıcı ortam: organik yayılım mekanizması belgelendi",
+ # 06/07 biyografik
+ "Medjedovic sozlu kapasite":     "Međedović: ölçülmüş sözlü kompozisyon kapasitesi",
+ "Uygun vahiy":                   "\"İşine gelen vahiy\" itirazı (33:37, 33:50)",
+ "Ummi":                          "\"Ümmî\" argümanı (kendi elimizle kaldırıldı)",
+ "Aleyhte pasajlar (H5'e atil)":  "Aleyhte pasajlar (samimi deneyim modeline karşı atıl)",
+ "Kaynak temeli Peters":          "Siyer kaynak temeli (Peters)",
+ "Okuryazarlik Stein":            "Hicaz okuryazarlık zemini (Stein)",
+ "Patolojik model elendi":        "Patolojik açıklama modeli elendi",
+ # 09 bilimsel temalar
+ "Embriyoloji donemde mevcut":    "Embriyoloji: bilgi dönemde mevcuttu",
+ "Kozmoloji donemde mevcut":      "Kozmoloji: kilitli anlamlar dönemin kozmografyası",
+ "86:7 anatomik":                 "86:7'nin anatomik okuması",
+ "Kova A=0 uc metinde de":        "Güçlü kova üç metinde de boş",
+ "Bucaille/Moore [K-005]":        "Bucaille ve Moore'un iç tutarsızlıkları",
+ "Katade":                        "Gelenek içi en erken itiraz (Ḳatâde, ö. 117/735)",
+}
+
+
+def kalem_tablosu():
+    """b08 icin 34 kalemin tam tablosunu HTML olarak uretir."""
+    satir = []
+    for kume, ks in M.items():
+        ilk = True
+        for ad, L, bant, _ in sorted(ks, key=lambda x: x[1]):
+            kutu = ('<td rowspan="%d"><strong>%s</strong></td>' % (len(ks), kume)) if ilk else ""
+            oyn = "—" if bant[0] == bant[1] else "%+0.2f … %+0.2f" % bant
+            satir.append('<tr>%s<td>%s</td><td class="sag mono">%+0.2f</td><td class="sag mono">%s</td></tr>'
+                         % (kutu, KALEM_ADI.get(ad, ad), L, oyn))
+            ilk = False
+    return "\n".join(satir)
+
+
+def etiketsiz_kalemler():
+    """Gorunen adi tanimlanmamis kalemler (denetim turu 10 bunu okur)."""
+    return sorted(ad for ks in M.values() for ad, _, _, _ in ks if ad not in KALEM_ADI)
