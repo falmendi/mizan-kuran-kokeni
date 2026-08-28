@@ -32,7 +32,7 @@ Ayrıcalıklı nokta tahmin yoktur (K-025); dört toplama kuralı birlikte rapor
 
 **Okunuşu:** eldeki tarihsel veri, metni H2+H5 ile açıklamayı H6 ile açıklamaktan kurala göre **yaklaşık 6 ilâ 18 kat daha az zorlar**. Masaya önseli **%85,6'nin üzerinde** gelen okur, kural seçiminden bağımsız olarak veriden sonra da %50'nin üstünde kalabilir. Tek sayı zorunluysa yalnız **"alt sınır %85,6"** yazılır — nokta tahmin değil.
 
-**Sağlamlık:** işaret dört kuralda da korunur; Monte Carlo'da (n=200k) işaretin dönme olasılığı en kötümser kuralda **≈%1,6**. **Karar: KOŞULLU SAĞLAM.** Kırılganlıklar açıkça kayıtlıdır: **birincil** — `03/05/11` içerik-paralelliği kümesinin düşmanca katsayıları dört kuralın dördünde de işareti çevirir (sonuç bu kümenin katsayılarına yaslanır); **ikincil** — `06/07`, yalnız kaynağa-göre kuralda (+0.105).
+**Sağlamlık:** işaret dört kuralda da korunur; Monte Carlo'da (n=200k) işaretin dönme olasılığı en kötümser kuralda **≈%1,6**. **Karar: KOŞULLU SAĞLAM.** Kırılganlıklar açıkça kayıtlıdır: **birincil** — `03/05/11` içerik-paralelliği kümesinin düşmanca katsayıları dört kuralın dördünde de işareti çevirir (sonuç bu kümenin katsayılarına yaslanır); **ikincil** — `06/07`, yalnız kaynağa-göre kuralda (**+0.055**; K-100 öncesi +0.105).
 
 ### Asıl bulgu: veri, doğal modellerin KENDİ ARASINDA karar verdi
 
@@ -72,7 +72,7 @@ Beklenen ilk satırlar: `TOPLAM L  -0.810 -0.775 -0.915 -1.300` · `Basabas onse
 | 08/10 · Model ve sentez | `08-ON-model-durumu.md` · `08-10-sentez.md` |
 | 09 · Bilimsel temalar | `09-bilimsel-temalar-embriyoloji.md` |
 | 11 · Simetri kontrolleri | `11-simetri-kontrolu-sentez.md` · `11-EK` · `11b` · `11c` · `11d` · `11e` |
-| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**106 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
+| 12 · Kararlar, kaynakça, denetim | `12-arsiv-karar-kaydi.md` (**107 karar**) · `12b-kaynakca-ve-dogrulanmamis-kaynaklar.md` · **`12d-okuma-kaydi.md`** · `12c-bagimsiz-denetim-2026-08-26.md` |
 | Okur sürümü | `13-okur-surumu.md` — çalışmanın tek-belge okur anlatımı |
 | Betikler ve çıktılar | `betikler/` (22) · `sonuclar/` (4 JSON) |
 | Web | `index.html` — **Mizan portalı**, arşivin tek web kapısı (16 sayfa; K-074/K-075) |

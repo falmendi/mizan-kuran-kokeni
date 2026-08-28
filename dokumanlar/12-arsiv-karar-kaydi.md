@@ -3105,6 +3105,73 @@ Ama `12d` §5'teki satır hâlâ *"Temin listesinde (B.20, 2. sıra)"* diyordu. 
 
 **Karar veren/uygulayan: Claude (Faik'in sorusu üzerine).** **Durum:** uygulandı; adres kaydedilmedi ve aranmadı; `12d` §5 düzeltildi.
 
+## K-107 · 2026-08-28 · **TAM BAYATLIK DENETİMİ (Faik'in isteği): 18 canlı yüzey mekanik olarak tarandı. ON BİR gerçek bayatlık, ve biri DOKSAN KARARDIR orada duruyordu**
+
+**İstek (Faik):** *"dökümanları gözden geçir tam bir review yap… bayat bir şey kalmış mı?"*
+
+### 1 · Yöntem — mekanik, göz kararı değil
+
+Kanonik değerler `sentez_hesap.py`'den alındı, sonra **18 canlı yüzey** (rapor dosyaları · portal · yayın paketi) eski değer örüntüleri için tarandı: dört kuralın `L`'leri, başabaş önseller, MC olasılıkları, `b*`, küme katkıları, doğrulama sayaçları. Ayrıca sayaçlar ve durum beyanları ayrı bir turda kontrol edildi. Betik: `/tmp/denetim.py` (tek seferlik).
+
+**Ham tarama 65 eşleşme verdi; ayıklamadan sonra 11 gerçek bayatlık kaldı.** Kalan 54'ü **doğru tarihsel atıftı** (*"K-047'den K-099'a %85,2 idi"*, *"K-061'de +0.105"* gibi) ve K-021 gereği dokunulmadı. **Ayıklama işin asıl kısmıydı:** bir eski sayının orada olması bayatlık değildir; **etiketsiz** olması bayatlıktır.
+
+### 2 · ⚠ EN AĞIRI: `04b`'nin "Güncel toplam" tablosu, K-012'den beri
+
+Dosyada **"Güncel toplam"** başlıklı bir tablo duruyordu ve şunları diyordu:
+
+| | Bayat hâli | Kanonik |
+|---|---|---|
+| 03/05/11 | −0,500 | **−0,345** |
+| 06/07 | −0,365 | **−0,380** |
+| **TOPLAM** | **−0,530** | **−0,810** |
+| **Başabaş önsel** | **%77,2** | **%86,6** |
+| `09 bilimsel temalar` satırı | **YOK** | −0,420 |
+
+**Üç ayrı kusur bir arada:** sayılar K-012 dönemine ait (doksandan fazla karar öncesi), başlık *"Güncel"* diyor, ve tablo **altı kümeden yalnız beşini** gösteriyor — yani yalnız bayat değil, **eksik**.
+
+> **Ve bunun öğretici yanı şu:** **aynı tablo `06-07-biyografik-imkanlar.md`'de de var** ve orada *"~~Güncel~~ toplam — **TARİHSEL ARA DURUM (12c işareti)**"* diye bayraklanmış, üstüne *"K-004 hatasının kaynağı bu tabloydu"* notu düşülmüş. **Aynı tablo, iki dosya, biri bayraklı biri bayraksız.** Bağımsız denetim (12c) birini yakalamış, ikizini görmemiş.
+
+**Düzeltildi:** tablo `sentez_hesap.py`'den yeniden üretildi, eksik küme eklendi, ve eski hâli üstünde uyarı kutusuyla kayda geçirildi.
+
+### 3 · Kalan on bayatlık
+
+| # | Yer | Bayat | Doğru |
+|---|---|---|---|
+| 2 | `08-10` küme katkıları tablosu | 06/07 = −0.365 | **−0.380** |
+| 3 | `08-10` ikincil kırılganlık | +0.105 | **+0.055** |
+| 4 | `08-10` sistematik eğilim | `b* ≈ 0.28` · %28-32 | **≈0.30 · %30-32** |
+| 5 | `README.md` ikincil kırılganlık | +0.105 | **+0.055** |
+| 6 | `13-okur` sınırlar listesi | 21 tam + 4 kısmen | **16 tam + 3 kısmen** |
+| 7 | `13-okur` doğrulama paragrafı | 21 tam + 4 kısmen | **16 tam + 3 kısmen** |
+| 8 | `13-okur` küme toplamı | 06/07 = −0.365 | **−0.380** |
+| 9 | `DURUM.md` **bayrak tanımı** | *"K-061 sayılarıyla tutarlı"* | **K-100 sayılarıyla** |
+| 10 | `DEVIR` §5 İ-17 kalanı | #64/#65 açık gösteriliyor | **K-084'te kapandı** |
+| 11 | `DEVIR` açık kalemler listesi | "K-077 sonrası"; K-076 kararı Faik'te | **K-107 sonrası**; K-096'da kapandı |
+
+**9 numara özellikle dikkat çekici:** `DURUM.md`'nin ✅ bayrağı *"içerik güncel, **K-061 sayılarıyla tutarlı**"* diye tanımlanmıştı. K-100 sayıları değiştirince **bayrağın kendi tanımı bayat kaldı** — yani "bayat değil" diyen etiketin kendisi bayattı.
+
+**Ayrıca `11-simetri` §4**'e tarihsel işaret kondu: bölümün tablosu kendi döneminin değerleriyle koşulmuş ve öyle ilan edilmemişti. Silinmedi; bölümün kalıcı katkısı **testin yönünün düzeltilmesidir**, sayıları değil.
+
+### 4 · Desen: bayatlık NEREDE birikiyor
+
+Yedi vakalık geçmişe bakınca (K-072 · K-075 · K-084 Ek · K-092 · K-095 · K-106 · K-107) düzen şu:
+
+1. **Ara özet tabloları.** Bir dosya, kendi kümesini anlattıktan sonra *"peki bu bütünün neresinde?"* diye bir tablo koyuyor. O tablo **başka bir dosyanın işidir** ve güncellenmiyor. (`04b` · `06-07` · `13-okur`.)
+2. **Etiketlerin kendisi.** Bayrak tanımları, sayaç açıklamaları, "kalan işler" listeleri — içeriği izlemesi gereken **üstyapı** de bayatlıyor. (`DURUM.md` · `DEVIR` §5.)
+3. **Kapanışın bütün yüzeylere işlenmemesi.** Bir kalem kapanıyor ama üç yerde açık görünmeye devam ediyor. (K-092 · K-106 · bu turda #10.)
+
+> **Yapısal ders:** K-089 *"türetilmiş yüzeyler birbirini beslemez, kaynak karar defteridir"* diyordu. **Yetmiyormuş.** Asıl kural şu olmalı: **bir dosya kendi kümesi dışındaki sayıyı kopyalamaz, gösterir.** `README.md`'nin doğrulama sayısını yazmak yerine *"güncel sayım 12b'de"* demesi tam da bu yüzden bugün doğru kaldı — **tek kopyalamayan yüzey, tek bayatlamayan yüzey oldu.** Bu, K-108 için bir kural adayıdır; bugün kural yazılmadı, gözlem kaydedildi.
+
+### 5 · Bulunmayanlar da kayda geçiyor
+
+**Temiz çıkanlar:** karar sayacı 18 yüzeyde de **106** · okuma sayısı `12d` ve portalda **39** · portal sayısal yüzeyleri (K-100'de 70 yerde toplu güncellenmişti) **tek hata vermedi** · `08-ON` ve `03-05-11`'in bütün eski sayıları **doğru etiketli** · `12b` B.19'un ilerleme satırı doğru tarih.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6**. Hiçbir düzeltme bir modeli değiştirmedi; hepsi **kaydın kendisiyle model arasındaki farkı** kapattı.
+
+**Uygulama:** `04b` tablosu yeniden üretildi + uyarı · `08-10` üç yer · `README` bir yer · `13-okur` üç yer · `DURUM` bayrak tanımı · `DEVIR` iki liste · `11-simetri` §4 tarihsel işaret.
+
+**Karar veren/uygulayan: Claude (Faik'in isteğiyle).** **Durum:** uygulandı; 11 bayatlık düzeltildi; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

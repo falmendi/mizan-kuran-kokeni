@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **106 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **107 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
@@ -53,7 +53,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 106 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 107 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -174,7 +174,7 @@ Boşnak sözlü ozanı **Avdo Međedović** — okuma yazma bilmeyen bir icracı
 
 **Aleyhte pasajlar meselesi — ince ama önemli.** Metinde faili azarlayan, düzelten pasajlar var (80:1-10; 9:43 *"Allah seni affetsin, niçin izin verdin?"*; 66:1; 8:67…). Popüler anlatıda bunlar "samimiyet kanıtı" olarak vahiy lehine sayılır. Arşivin bulgusu daha keskindir: bu pasajlar **H1'e karşı** (bilinçli sahtekâr modeli) gerçekten ayrım yapar — ama bizim varsayılan rakibimiz H1 değil **H5'tir**, ve H5 samimiyeti **zaten kabul eder**. H5 karşısında bu pasajların kanıt oranı ≈ 1'dir: **atıl.** En çok alıntılanan delil, doğru rakibe karşı hiçbir iş yapmıyor.
 
-H5'in kendi yanlışlayıcısı da test edildi: *"failin bilemeyeceği, bağımsız doğrulanabilir dış bilgi"* metinde var mı? Bu, Bölüm 9'un sorusudur — ve cevap orada. Küme toplamı: **06/07 = −0.365.**
+H5'in kendi yanlışlayıcısı da test edildi: *"failin bilemeyeceği, bağımsız doğrulanabilir dış bilgi"* metinde var mı? Bu, Bölüm 9'un sorusudur — ve cevap orada. Küme toplamı: **06/07 = −0.380.**
 
 → *Arşiv: 06-07 §B-D, §G · Foley 2005 · Aziz 2020 · K-005*
 
@@ -253,7 +253,7 @@ Terazide bu bölüm, "dönemin ortak yanlışı" ilkesi gereği doğal model leh
 
 **Bu sonucu ne çürütür?** (Peşinen ilan edilmiş yanlışlayıcılar:) Bir paralellikte gerçek **ortak hata** bulunması (H3'ü diriltir, işareti çevirebilir) · Q 19:1-63'ün **640 öncesi** bir yazmada çıkması · klasik tefsirde kilitlenmiş, **dönemde karşılığı olmayan, modern bilgiyle örtüşen** bir anlam · sansürsüz erken epigrafide **anlam düzeyinde** yinelenen ayrılık · ön-kayıtlı sayısal testte kontrol korpuslarında çıkmayan bir yapı.
 
-**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **21 tam + 4 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
+**Sınırlar** (tam liste arşivde): katsayılar duyarlılık parametresidir, ölçülmüş frekans değildir · kalemlerin 26'sının bandı sonradan ilan edildi · toplama kuralları keyfîdir (bu yüzden dördü birden) · kaynakçada katsayıya değen **16 tam + 3 kısmen doğrulanmamış** künye açıktır · çalışma boyunca hatalar yapıldı, yakalandı ve **defterde durur** — bulunan hata sayısı, bulunmamış hata olmadığının kanıtı değildir.
 
 → *Arşiv: 08-10-sentez · sentez_hesap.py (yeniden üretim: tek komut) · 12c bağımsız denetim*
 
@@ -279,7 +279,7 @@ Sonuç iki yönlü ve öğretici:
 
 ## 12 · KAYNAKLAR VE DOĞRULAMA DİSİPLİNİ
 
-Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 115'i açık; bunların **21 tam + 4 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir. (Dosyaların "en kritik" ilan ettiği üç künye — Galen'in cümlesi, Taberî'deki kıraat varyantı, A-144'ün tarihi — birincil kaynaklardan doğrulandı ve kapandı.)
+Bu çalışmanın kaynak kuralı: **hiçbir kaynağın gücü özetinden nitelendirilmez** (bu kural iki kez yanılarak öğrenildi ve defterde kayıtlıdır); her yük taşıyan iddia birincil metinden okunur; okunamayan her künye `[DOĞRULANMADI]` etiketiyle deftere işlenir. Bugünkü durum: 142 kayıttan 115'i açık; bunların **16 tam + 3 kısmen** hâli bir katsayıya değiyor — ve bu, sonucun ilan edilmiş sınırlarından biridir. (Dosyaların "en kritik" ilan ettiği üç künye — Galen'in cümlesi, Taberî'deki kıraat varyantı, A-144'ün tarihi — birincil kaynaklardan doğrulandı ve kapandı.)
 
 Popüler kaynakçalar bu disiplinle triyaja sokulduğunda üçe ayrılır:
 
@@ -293,7 +293,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (106 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (107 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
 
 ---
 
@@ -322,7 +322,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 106 karar, düzeltmeleriyle |
+| Hata defteri | yok | 107 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---

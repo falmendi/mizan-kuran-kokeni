@@ -83,6 +83,8 @@ Bu turda önce "blok 09 −0.50 toplanıyor ama −0.45 yazılmış, aritmetik k
 
 ## 4 · DÜŞMANCA KALİBRASYON — testin kendisi bozuktu
 
+> ⚠ **BU BÖLÜMÜN SAYILARI KENDİ DÖNEMİNE AİTTİR (K-107 işareti).** Aşağıdaki tablo bu turun (K-012 öncesi) değerleriyle koşulmuştur ve o turun kaydıdır; **güncel düşmanca test** `08-ON-model-durumu.md` §4.5-4.6 ve `sentez_hesap.py` §4-5'tedir. Bölümün kalıcı katkısı **testin yönünün düzeltilmesidir** (negatif bir sonucu daha negatif yapmak boş testtir), sayıları değil.
+
 **Sorun:** El Kitabı §8.6 "her `L_j` bölümün eğilimine en aleyhte uca çekilir" diyor. Uygulamada bu, **her kalemi H1 aleyhine** germek olarak koşturulmuştu (−3.28) — oysa sonucumuz **zaten H1 aleyhine**. Negatif bir sonucu daha negatif yapıp "işaret korundu" demek **boş bir testtir**; hiçbir şey sınamaz.
 
 **Doğru test:** sonuç negatifse, düşmanca yön **H1 lehinedir**. Bandı kayıtlı her kalem H1'e en elverişli ucuna çekildi:

@@ -42,7 +42,7 @@ frontmatter-karari: K-063
 | 04 dil | **+0.165** | H6 lehine |
 | 04 sayısal | **0.000** | nötr (ön-kayıtlı null) |
 | 03/05/11 içerik paralelliği | **−0.345** | doğal model lehine |
-| 06/07 biyografik | **−0.365** | doğal model lehine |
+| 06/07 biyografik | **−0.380** | doğal model lehine |
 | 09 bilimsel temalar | **−0.420** | doğal model lehine |
 
 ---
@@ -53,8 +53,8 @@ frontmatter-karari: K-063
 |---|---|
 | **Toplama kuralı** | Dört kuralın dördünde de işaret korunuyor: **%85,6 · %86,6 · %89,2 · %95,2** (sırasıyla işarete göre · mevcut · kaynağa göre · ham; K-100). **Ayrıcalıklı nokta tahmin yok** (K-025) |
 | **Monte Carlo** (n=200.000, bantlar içinde bağımsız) | Ortanca −0.933; %5–95 aralığı [−1.606, −0.185]; başabaş önsel [%60,5, %97,6]; **P(işaret döner) ≈ %1,8** — dört kuralın en kötümseri; diğerleri %0,5–1,4 (K-022, K-047, K-061) |
-| **Sistematik eğilim** | Bandı sıfırdan geniş **25 kalemin** hepsinde, aynı yönde, bandın bu kadarı sapmalı ki işaret dönsün (geçişi düzgün iki kural): **%28–32** (`b* ≈ 0.28`; K-061). Mevcut ve kaynağa-göre kuralların eşikleri raporlanmaz — geçişleri süreksiz (K-022) |
-| **Küme bazlı düşmanca** | **Birincil kırılganlık `03/05/11`** — dört kuralın dördünde de çeviriyor (+0.185 / +0.080 / +0.640 / +0.500; mevcut / işarete / kaynağa / ham). **İkincil: `06/07`, yalnız kaynağa-göre kuralda** (+0.105; K-061 bulgusu). Diğer dört küme hiçbir kuralda çeviremiyor |
+| **Sistematik eğilim** | Bandı sıfırdan geniş **25 kalemin** hepsinde, aynı yönde, bandın bu kadarı sapmalı ki işaret dönsün (geçişi düzgün iki kural): **%30–32** (`b* ≈ 0.30`; K-100, K-061'de ≈0.28 idi). Mevcut ve kaynağa-göre kuralların eşikleri raporlanmaz — geçişleri süreksiz (K-022) |
+| **Küme bazlı düşmanca** | **Birincil kırılganlık `03/05/11`** — dört kuralın dördünde de çeviriyor (+0.185 / +0.080 / +0.640 / +0.500; mevcut / işarete / kaynağa / ham). **İkincil: `06/07`, yalnız kaynağa-göre kuralda** (**+0.055**; K-061'de +0.105 idi, K-100'de yarıya indi). Diğer dört küme hiçbir kuralda çeviremiyor |
 
 ### Dürüst kayıt: marjın seyri
 Önceki turda `b* ≈ 0.50` idi; `03/05/11` uzlaştırması güvenlik payını küçülttü. K-021/K-022: yayınlanan `0.34` hem ızgara artefaktıydı hem en iyimser kuraldan seçilmişti; mevcut kuralda eşikte L sıfırı geçmiyor, **atlıyor** — o kuralın eşiği raporlanmaz. **K-061 (12c denetimi):** kaynağa-göre kuralın değeri, K-047'nin yarattığı Dye/Sinai mutlak-değer eşitliğinde ilan edilmemiş liste sırasına bağlı çıktı; eşitlik kuralı (ortalama) ilan edildi, değer −0.970→**−0.865** (sonucu yumuşatan yönde). Mekanik bant taraması gürültü marjını **güçlendirdi** (en kötümser MC %2,2→%1,8) ama **ikincil bir kırılganlık noktası** açığa çıkardı (06/07, yalnız kaynağa-göre). **K-100 (Faik'in kararı, Stein +0.10 → +0.05):** MC en kötümser **%1,8 → %1,6**, ikincil kırılganlık **+0.105 → +0.055** (yarıya indi, kalkmadı), yayın `b*` ≈0.28 → **≈0.30**. **`KOŞULLU SAĞLAM` korundu.**

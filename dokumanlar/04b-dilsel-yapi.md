@@ -142,17 +142,24 @@ Delil: *malakūt, malik, masǧid, zakariyā, mīkāʔīl* — hiçbiri Süryanic
 
 **`L₀₄₋dil = +0,165`** · `L₀₄₋sayısal = 0,00`
 
-### Güncel toplam
+### Güncel toplam *(K-107'de yeniden üretildi)*
+
+> ### ⚠ **BU TABLO K-012 DÖNEMİNDEN BERİ BAYATTI (K-107).**
+> Eski hâli `03/05/11 = −0,500`, `06/07 = −0,365`, `TOPLAM = −0,530` ve **başabaş önsel %77,2** diyordu. Üçü de o günden bu yana değişti; **doksandan fazla karar boyunca kimse bu tabloya bakmadı.** Aynı tablo `06-07`de de duruyor ama orada *"TARİHSEL ARA DURUM"* diye bayraklanmıştı; burada bayrak konmamıştı. Sayılar aşağıda `sentez_hesap.py`'den yeniden üretildi.
+
 | Küme | L |
 |---|---|
 | 01 metin aktarımı | +0,170 |
 | 04 dil | +0,165 |
 | 04 sayısal | 0,000 |
-| 03/05/11 içerik paralelliği | −0,500 |
-| 06/07 biyografik | −0,365 |
-| **TOPLAM** | **−0,530** |
+| 03/05/11 içerik paralelliği | **−0,345** |
+| 06/07 biyografik | **−0,380** |
+| 09 bilimsel temalar | **−0,420** |
+| **TOPLAM** | **−0,810** |
 
-`BF_eff = 0,295` → **başabaş önsel %77,2**
+`BF_eff = 0,155` → **başabaş önsel %86,6** *(mevcut kural; ayrıcalıklı nokta tahmin yoktur — K-025. Alt sınır **%85,6**.)*
+
+> **Not:** eski tabloda `09 bilimsel temalar` satırı **hiç yoktu** — tablo altı kümeden beşini gösteriyordu. Bu yüzden toplamı yalnız bayat değil, **eksikti**.
 
 ## G · YÖNTEM UYARISI — çapraz küme korelasyonu
 Hicaz-köken delili artık **iki kümede birden** görünüyor: 03/05/11'de Sinai'nin Habeşçe argümanı içinde, 04-dil'de van Putten'in lehçe argümanı olarak. Korelasyon indirimimiz **küme içi** çalışıyor, küme **arası** çalışmıyor. Bu yüzden van Putten kalemini +0,20 yerine **+0,15**'te tuttum. Bu, modelin bilinen bir zayıflığıdır ve arşive işlenmiştir.
