@@ -3371,6 +3371,68 @@ K-107 §5 *"bulunmayanlar da kayda geçiyor"* diyerek temiz çıkanları saymı�
 
 K-021 gereği o cümleler silinmiyor; **buradan düzeltiliyor.** Ve kayda geçen asıl şey şu: **temiz beyanı, bulgu beyanından daha dikkatli verilmeli.** "Şunu buldum" yanlışsa düzeltilir; **"orada bir şey yok" yanlışsa aramayı durdurur.**
 
+---
+
+## K-109 · 2026-08-28 · **FAİK BİR RESMİ GÖSTERİP "BU NE İFADE EDİYOR" DİYE SORDU. CEVAP: doğru şeyi, YANLIŞ YERDE. Sayının ALTINCI yaşama biçimi bulundu: piksel geometrisi**
+
+**Soru (Faik):** ana sayfadaki sayı doğrusunun ekran görüntüsünü gönderip *"buradaki gösterge ne ifade ediyor?"*
+
+### 1 · Bulgu
+
+Grafik dört toplama kuralını `L` ekseninde gösteriyor. Eksen etiketlerinden kalibrasyon: **500 piksel = 1 `L` birimi**, `L = 0` → `x = 730`. Buna göre noktaların gerçekte nerede durduğu hesaplandı:
+
+| Nokta | İpucu ne diyor | `cx` nerede | O konum hangi `L`? |
+|---|---|---|---|
+| ham | `−1.300` | 105 | **−1.250** |
+| kaynağa göre | `−0.915` | 297 | **−0.866** |
+| mevcut | `−0.810` | 332 | **−0.796** |
+| işarete göre | `−0.775` | 350 | **−0.760** |
+| gölgeli bant | −1.300…−0.775 | 105-350 | **−1.250…−0.760** |
+
+**Dördü de K-100 ÖNCESİ konumlarda.** *(Eski değerler: −1.250 · −0.865 · −0.795 · −0.760.)* İpuçları K-100'ün toplu güncellemesinde düzeltilmişti; **noktaların kendisi düzeltilmemişti.**
+
+> **Grafiğin üstüne gelince doğru sayı çıkıyordu, ama resmin kendisi eski sayıları çiziyordu.** Ve bu, portalın **ilk ekranındaki** görsel.
+
+### 2 · ⚠ Neden altı turdan hiçbiri bulamadı — sayının ALTINCI biçimi
+
+K-108 sayının beş yaşama biçimini saymıştı. **Altıncısı bu:**
+
+| # | Biçim | Örnek | Hangi tur bakar |
+|---|---|---|---|
+| 1 | düz metin | *"başabaş önsel %85,6"* | §1 |
+| 2 | veri yapısı | `["16","katsayıya değen…"]` | §3 |
+| 3 | ayna kopyası | `yayin/dokumanlar/…` | §4 |
+| 4 | gövde cümlesi | *"defterde 108 kayıt"* | §5 |
+| 5 | biçimli varyant | `K-001…K-108` · `6:1 – 20:1` | §5 |
+| **6** | **piksel geometrisi** | **`cx="105"`** | **§6 (bugün yazıldı)** |
+
+**Hiçbir metin taraması `cx="105"`i bir `L` değeri olarak göremezdi** — orada bir sayı yok, bir **koordinat** var. Sayı, koordinat ile eksen kalibrasyonu arasındaki ilişkide gizli.
+
+> **K-108'in dersi altıncı kez doğrulandı:** kontrol kendi tanımı içinde başarılıydı, **tanım dardı.** K-108 *"bir yüzeyi taramak, o yüzeyin BÜTÜN biçimlerini tanımayı gerektirir"* diye bitmişti; bugün o cümlenin kendisi eksik çıktı — beş biçim sayılmıştı, **altı vardı.**
+
+### 3 · Ve bulan yine bir soru oldu
+
+**Bu, bulunma biçimi bakımından K-106'nın ikizidir.** Orada Faik *"o ayna nerede?"* diye sordu ve soru `12d`'de bayat bir satır buldu. Burada *"bu gösterge ne ifade ediyor?"* diye sordu ve soru **grafiğin kendisinin bayat olduğunu** buldu.
+
+**Desen:** arşivin mekanik denetimleri **metni** tarıyor; Faik'in soruları **yüzeye bakıyor.** İkisi farklı şeyler buluyor — ve bugüne kadar üç bayatlığı (K-106 · K-108 §7e'yi tetikleyen yayın öncesi okuma · K-109) **bakmak** buldu, tarama değil.
+
+### 4 · Yapılanlar
+
+| İşlem | Sonuç |
+|---|---|
+| Dört nokta ve bant, eksen kalibrasyonundan **yeniden hesaplandı** | `cx` = 80 · 272.5 · 325 · 342.5; bant `x=80 w=262.5` |
+| Etiket konumları yeniden dengelendi | tarayıcıda ölçüldü: **çakışma 0** |
+| Betiğe **§6 · PORTAL EKSEN GEOMETRİSİ** eklendi | kalibrasyon **eksen etiketlerinden türetilir**, sabit sayı yazılmaz; her `cx`, kendi ipucundaki `L` ile ±1 piksel toleransla karşılaştırılır; bant ayrıca denetlenir |
+| Regresyon testi | eski konumlar geri konduğunda **beşini de yakalıyor**; canlı arşivde 0 |
+
+**Betik artık altı tur:** eski sayı · başlık iddiası · portal kartı · ayna · portal metni · **eksen geometrisi**.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]` · `[%85,6, %95,2]`. Grafik türetilmiş yüzeydir, hiçbir hesabın girdisi değildir (K-020).
+
+**Ama zararın cinsi öncekilerden farklı:** bayat bir tablo **okunmak** zorundadır, bayat bir grafik **bakılır.** Hata büyüklük olarak küçüktü (en fazla 0,05 `L`, kabaca noktanın çapı kadar), ama portalın ilk ekranındaydı ve okurun sayılara dair ilk izlenimini kuruyordu.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

@@ -12,7 +12,7 @@ frontmatter-karari: K-063
 # KUR'AN'IN KÖKENİ VE OLASILIK ANALİZİ
 **Okur sürümü · Faik (çalışma adı) & Claude · 2026-08-26**
 
-> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **108 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
+> **Bu belge nedir?** Kur'an'ın kökeni sorusunu altı kanıt kümesi ve altı açıklama modeliyle tartan **109 kararlık bir araştırma arşivinin** tek-belge okur sürümü: ön-kayıtlı testler, birincil kaynak okumaları, iki yönlü titizlik, bağımsız denetim ve tek betikle yeniden üretilebilen bir hesap. Popüler tartışmanın iki yakasında da dolaşan "kombine olasılık" hesaplarından nerede ve neden ayrıldığı, sondaki **EK**'te tek tabloda özetlenmiştir.
 >
 > **Durum:** Kırmızı takım (düşmanca okuma) turu yapıldı (K-068; yazar-içi tur — bağımsız değil). Bütün sayılar kanonik arşivden alınmıştır (K-061 durumu), üslup okur içindir.
 
@@ -53,7 +53,7 @@ Bu sorunun popüler tartışması genellikle iki hipotez tanır: "insan yapımı
 
 Hesabın motoru da popüler "kombine olasılık" hesaplarından farklıdır. O hesaplar her etkileyici özellik için bir küçüklük atar (1/10⁶, 1/10⁷…) ve bunları çarpar — terazinin öbür kefesini hiç tartmadan. Bu çalışmanın motoru **iki kefeli olabilirlik oranıdır**: her kanıt kalemi için *"bu gözlem H6 altında mı daha beklenir, doğal modeller altında mı?"* sorusu sorulur ve cevap küçük, gerekçeli, **bantlı** bir log-değer olarak yazılır (pozitif = H6 lehine, negatif = doğal lehine). Kalemler dört ayrı kuralla toplanır ve **tek sayı değil, aralık** raporlanır.
 
-Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 108 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
+Oyunun kuralları baştan yazılıdır: sayısal testler **ön-kayıtlıdır** (test, sonuç görülmeden tasarlanır ve kontrol korpuslarıyla koşulur); her iddia **birincil kaynağından** okunur, özetten güç nitelemesi yasaktır; doğrulanamayan her künye `[DOĞRULANMADI]` defterine işlenir; lehte bulgu da aleyhte bulgu da **aynı sertlikle** sınanır; her karar gerekçesiyle numaralı deftere yazılır (bugün 109 karar); ve sonucu neyin **çürüteceği** peşinen ilan edilir.
 
 Ve baştan konulmuş bir ilke: **bu çalışma Tanrı'nın varlığını ölçmez.** Belirli bir metnin tarihsel açıklanabilirliğini tartar. Metafizik soru veriyle kapanmaz; **önselle** kapanır, ve önsel okuyucunundur.
 
@@ -293,7 +293,7 @@ Arşivin kendisi açık yayındır: karar defteri (K-001'den bugüne), kalem tab
 cd betikler && python3 sentez_hesap.py
 ```
 
-→ *Arşiv: 12-arsiv-karar-kaydi (108 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
+→ *Arşiv: 12-arsiv-karar-kaydi (109 karar) · 12b-kaynakca · 12d-okuma-kaydi · 12c-bagimsiz-denetim*
 
 ---
 
@@ -322,7 +322,7 @@ Popüler tartışmanın her iki yakasında da aynı hesap şablonu dolaşır: et
 | Kaynak disiplini | özet/aktarım | birincil kaynak + `[DOĞRULANMADI]` defteri |
 | Simetri testi | yok | üç korpusa aynı protokol |
 | Yanlışlayıcı | yok | beş kayıtlı yanlışlayıcı |
-| Hata defteri | yok | 108 karar, düzeltmeleriyle |
+| Hata defteri | yok | 109 karar, düzeltmeleriyle |
 | Nihai hüküm | "tek rasyonel açıklama …dır" | nihai yüzde yok — **önsel okuyucunun** |
 
 ---

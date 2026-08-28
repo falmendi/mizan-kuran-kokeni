@@ -388,7 +388,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 108 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 109 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -1383,10 +1383,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"108 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"109 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 108 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 109 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1588,7 +1588,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-108). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-109). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],
@@ -1735,7 +1735,7 @@ function anaHtml(){
     '<figure class="eksen" aria-label="Dört toplama kuralının değerleri sayı doğrusunda">' +
       '<svg viewBox="0 0 860 116" role="img">' +
         '<line x1="30" y1="62" x2="830" y2="62" stroke="var(--cizgi)" stroke-width="2"/>' +
-        '<rect x="105" y="54" width="245" height="16" rx="8" fill="var(--dogal-zayif)"/>' +
+        '<rect x="80" y="54" width="262.5" height="16" rx="8" fill="var(--dogal-zayif)"/>' +
         '<line x1="730" y1="32" x2="730" y2="86" stroke="var(--sonuk)" stroke-width="1.5" stroke-dasharray="3 4"/>' +
         '<text x="730" y="104" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--sonuk)">0</text>' +
         '<g font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--sonuk)">' +
@@ -1743,10 +1743,10 @@ function anaHtml(){
           '<text x="355" y="104" text-anchor="middle">−0.75</text>' +
           '<text x="605" y="104" text-anchor="middle">−0.25</text>' +
         '</g>' +
-        '<g data-ipucu="Ham toplam · L = −1.300 · başabaş önsel %95,2"><circle cx="105" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="105" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g>' +
-        '<g data-ipucu="Kaynağa göre gruplu · L = −0.915 · başabaş önsel %89,2"><circle cx="297" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="297" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g>' +
-        '<g data-ipucu="Mevcut kural · L = −0.810 · başabaş önsel %86,6"><circle cx="332" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="330" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g>' +
-        '<g data-ipucu="İşarete göre ayrık · L = −0.775 · başabaş önsel %85,6"><circle cx="350" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="378" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g>' +
+        '<g data-ipucu="Ham toplam · L = −1.300 · başabaş önsel %95,2"><circle cx="80" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="80" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">ham</text></g>' +
+        '<g data-ipucu="Kaynağa göre gruplu · L = −0.915 · başabaş önsel %89,2"><circle cx="272.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="272.5" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">kaynağa</text></g>' +
+        '<g data-ipucu="Mevcut kural · L = −0.810 · başabaş önsel %86,6"><circle cx="325" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="323" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">mevcut</text></g>' +
+        '<g data-ipucu="İşarete göre ayrık · L = −0.775 · başabaş önsel %85,6"><circle cx="342.5" cy="62" r="8" fill="var(--dogal)" stroke="var(--zemin)" stroke-width="2"/><text x="370" y="38" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--murekkep)">işarete</text></g>' +
       '</svg>' +
       '<figcaption class="eksen-not"><span>← doğal açıklamalar lehine</span><span>dört toplama kuralı</span><span>aşkın kaynak lehine →</span></figcaption>' +
     '</figure>' +

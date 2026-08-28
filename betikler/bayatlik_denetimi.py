@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 108
+    KARAR = 109
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -217,3 +217,51 @@ if os.path.exists(PORTAL):
             if b != dogru:
                 print("  ⚠ %-34s bulunan=%-6s olmasi gereken=%s" % (ad, b, dogru)); kotu += 1
     print("  (temiz)" if kotu == 0 else "", "\nPORTAL METIN SUPHELI: %d\n" % kotu)
+
+# ---------------------------------------------------------------------------
+# 6 · PORTAL EKSEN GEOMETRISI  (K-109)
+#
+# Faik ana sayfadaki sayi dogrusunu isaret edip "bu gosterge ne ifade ediyor"
+# diye sordu. Cevap: dogru sey, ama YANLIS YERDE. Dort noktanin cx degerleri
+# K-100 oncesi konumlardaydi (-1.250 / -0.865 / -0.795 / -0.760); ipuclari
+# yeni degerleri soyluyordu. Resim eski sayilari gosteriyordu.
+#
+# Bu, sayinin ALTINCI yasama bicimi: PIKSEL GEOMETRISI. Ne duz metin (§1),
+# ne veri yapisi (§3), ne govde metni (§5) taramasi gorebilirdi — sayi
+# 'cx="105"' olarak yaziliydi.
+#
+# Kalibrasyon eksen etiketlerinden turetilir; sabit sayi yazilmaz.
+# ---------------------------------------------------------------------------
+print("### 6 · PORTAL EKSEN GEOMETRISI (K-109)\n")
+if os.path.exists(PORTAL):
+    h = io.open(PORTAL, encoding="utf-8").read()
+    i = h.find('class="eksen"')
+    seg = h[i:i + 2600] if i >= 0 else ""
+    etk = re.findall(r'<text x="([\d.]+)" y="104"[^>]*>(−?[\d.]+)</text>', seg)
+    kotu = 0
+    if len(etk) < 2:
+        print("  ? eksen etiketleri okunamadi"); kotu += 1
+    else:
+        xs = [(float(a), float(b.replace("−", "-"))) for a, b in etk]
+        (x1, L1), (x2, L2) = xs[0], xs[1]
+        px = (x2 - x1) / (L2 - L1)
+        x0 = x1 - L1 * px
+        print("  kalibrasyon: %.1f px / 1 L · L=0 -> x=%.1f" % (px, x0))
+        TOL = 1.0  # piksel
+        for m in re.finditer(
+                r'data-ipucu="([^"]*?)L = (−[\d.]+)[^"]*"><circle cx="([\d.]+)"', seg):
+            ad = m.group(1).split("·")[0].strip()
+            L = float(m.group(2).replace("−", "-"))
+            cx = float(m.group(3))
+            olmali = x0 + L * px
+            if abs(cx - olmali) > TOL:
+                print("  ⚠ %-22s ipucu L=%+.3f ama cx=%s  (o konum L=%+.3f)"
+                      % (ad, L, cx, (cx - x0) / px)); kotu += 1
+        r = re.search(r'<rect x="([\d.]+)"[^>]*width="([\d.]+)"', seg)
+        if r:
+            a, w = float(r.group(1)), float(r.group(2))
+            bl, br = (a - x0) / px, (a + w - x0) / px
+            if abs(bl - (-1.300)) > 0.005 or abs(br - (-0.775)) > 0.005:
+                print("  ⚠ bant L=%+.3f..%+.3f  (olmasi gereken −1.300..−0.775)"
+                      % (bl, br)); kotu += 1
+    print("  (temiz)" if kotu == 0 else "", "\nEKSEN GEOMETRISI SUPHELI: %d\n" % kotu)
