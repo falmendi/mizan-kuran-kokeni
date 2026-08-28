@@ -114,6 +114,69 @@ Klasik külliyatta okuma **madde ve ayet düzeyindedir**; sayfa değil, künye +
 
 ---
 
+### 2b · BİRİNCİL METİN KORPUSLARI VE MODERN-ÖNCESİ TANIKLAR — **K-118'de bu kayda eklendi**
+
+İ-69 taraması, `12d`'nin dışında kalmış **beş okuma ailesi** buldu. Hepsi arşivde belgeli, hiçbiri bu kayıtta değildi. Aşağıdaki satırlar o boşluğu kapatıyor; kaynak dosya her satırda anılıyor ki okur asıl metne gidebilsin.
+
+**A · Dört test korpusu** — `04 dil` ve `04 sayısal` kümelerinin bütün sayıları bu dört külliyattan çıkar.
+
+| Kaynak | Okunan / kullanılan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Kur'an — `t_quran.json` (Hafs/rasm tabanı), 114 sure tam metin** | tamamı; `parse.py` `norm_ar` normalizasyonuyla | dijital nüsha; kurulum `DEVIR-NOTU.md` §3 | ön-kayıt turu, **K-118'de kayda alındı** | Dört test ailesinin (A/B/C/D) taban korpusu |
+| **Kur'an — Tanzil Uthmânî ve Tanzil Simple, iki imlâ** | ikisi de tamamı | `tanzil.net` indirme sayfası | aynı | **Sürüm hassasiyeti testi:** sonuçlar imlâ seçimine dayanıklı çıktı (`04c`, `stres.py` hattı) |
+| **Tanah — Westminster Leningrad Codex (WLC), OSIS XML, 39 kitap** | tamamı; `norm_he` ile ünsüz iskelete indirgenmiş | `openscriptures/morphhb`, GitHub, açık lisans | aynı | Aile A/B/C/D'nin İbranice ayağı |
+| **Tanah — MAM / Halep geleneği** | karşılaştırma sürümü | Sefaria API | aynı | İbranice sürüm hassasiyeti; WLC ile sonuç farkı yok |
+| **Yeni Ahit — Nestle 1904 morfolojik metin (`nestle-mat.txt`)** | tamamı; `norm_gr` ile aksansız küçük harfe indirgenmiş | dijital nüsha | aynı | Aile A/B/C/D'nin Yunanca ayağı |
+| ⚠ **Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)** | **222 blok × 2.500 jeton** (≈555 bin jeton); iç Delta 1,043 | **`DEVIR-NOTU.md` §3'te yalnız *"açık hadis korpusları"* yazıyor: ad, nüsha, sürüm ve adres YOK** | **K-118 — İ-80 açıldı** | Kalemi değil, **`04 dil` kümesinin manşetini** taşıyor: *"Kur'an %27 daha homojen, z = −40"*. Diğer beş korpusun hepsinin adresi var, bunun yok |
+
+**B · `11c` Yeni Ahit ve patristik tanıklar** — simetri testinin ikinci yarısı. Kaynak dosya: `11c-yeni-ahit-simetri.md` (205 Yunanca metin bloğu).
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **SBLGNT — yerel MorphGNT korpusu** | analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan çıkarıldı, ikinci elden değil | yerel korpus dosyaları | K-026 vd., **K-118'de kayda alındı** | **Kritik metin bulgusu: Luka 17:36 SBLGNT'de YOK** (`63-Lk.txt`: … 33 34 35 **37**). Bir web sorgusu "içeriyor" demişti; **birincil dosya web'i düzeltti** |
+| **Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII** | homilinin ilgili kısmı | NPNF çevirisi | aynı | İbr. 11:3'ü yoktan yaratma olarak okur; "atom" okumasının karşısında |
+| **Basileios, *Hexaemeron* I.2** | ilgili § | NPNF çevirisi | aynı | Atomculuğu **adıyla reddediyor** |
+| **Origenes, *De Principiis* II.1.4** | ilgili § | ANF çevirisi | aynı | Madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik |
+| **Augustinus, *De civitate Dei* XX.16 ve XX.18** | iki bölüm | `augustinus.it` (Nuova Biblioteca Agostiniana, PL 34 esaslı) | aynı | "Gökler" = yerin atmosferi; `στοιχεῖα` = dört-unsur nitelikleri |
+| **Filon, *De opificio mundi* 16-25** | ilgili §§ (mimar analojisi 17-20; `νοητὸς κόσμος` 24-25) | Yonge çevirisi | K-026 | Künye biçimi `11d`'nin önerisine göre düzeltildi |
+| **Sefaria şerh hattı** | `כְּחַרְדָּל` deyimsel kullanımı | sefaria.org | aynı | Hardal tohumu **deyim**; "en küçük" iddiası deyimsel |
+| *(erişilemedi)* **Origenes, *Comm. in Matthaeum Series* 134** (GCS 38) · **Metzger, *A Textual Commentary*** · Khrysostomos PG sütun numaraları (PG 63 · PG 58) | — | denendi, ulaşılamadı | aynı | Analize **dâhil edilmedi**; `11c` §[DOĞRULANMADI]'da açık |
+
+**C · `11d` dönem taraması** — "bu bilgi o dönemde çevrede var mıydı" sorusunun tamamı. Kaynak dosya: `11d-donem-taramasi.md` (46 birincil bağlantı; dosyanın kendi etiketleriyle **1 [BM-GR/LAT] · 26 [BM-ÇEV] · 11 [İK] · 3 [DOĞRULANMADI]**).
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Batlamyus yıldız kataloğu · Hipparkhos kataloğu** | katalog künyeleri ve sayımları | Michigan *Early Astronomy* · ikincil | K-026, **K-118'de kayda alındı** | "Yıldızlar sayılamaz" iddiasının dönem karşılığı |
+| **Arşimet, *Kum Hesabı (Arenarius)*** | metnin ilgili kısmı | Weber State dijital nüshası | aynı | Antik dünyada **çok büyük sayı** kavrayışı mevcut |
+| **Ksenophanes fragmanları** | fragman metinleri | Vermont dijital derlemesi + SEP | aynı | Yerin desteksizliği tartışmasının erken tanığı |
+| **Filon, *De opificio mundi*** (Yonge) · **Süleyman'ın Hikmeti 7:17-21** | ilgili pasajlar | earlyjewishwritings.com · biblia.com | aynı | Helenistik Yahudi doğa bilgisi; `11c` ile ortak |
+| **Julius Africanus, *Extant Fragments*** | ilgili fragman | CCEL, ANF VI | aynı | Çarmıh karanlığı tartışmasının antik tanığı |
+| **Herodot 2.104** · **Ebers Papirüsü** · **Aten'e Büyük İlahi** | ilgili pasaj / künye | dijital nüshalar | aynı | Mısır ayağı: sünnet, tıp, güneş ilahisi |
+| **Noegel, "Sex, Sticks, and the Trickster in Gen. 30:31-43", *JANES* (1997)** · **Megahed, *Anthropologie* (2011)** | makalelerin ilgili kısımları | açık erişim PDF | aynı | Yar. 30 çubuk pasajı ve Mısır sünneti için birincil literatür |
+| **Hippokratik külliyat, *Airs Waters Places*** | metin | Internet Classics Archive | aynı | El kitabı §4'ün istediği dönem taramasının Yunan tıp ayağı |
+
+**D · `11-EK` ve `11b`'nin K-117 satırının dışında kalanı** — K-117 altı şârihi kaydetti; bu üç hat eksik kalmıştı.
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **Targum Onkelos** | ilgili ayet lokusları | sefaria.org | **K-118** | Aramîce tanık; K-117 satırında yoktu |
+| **Saadia Gaon** | Yar. 17:12 (kullanılan tek yer) | sefaria.org | **K-118** | **Sınır açıkça kayıtlı:** Sefaria'da yalnız Tora şerhleri var; Eyüp/İşaya'da Saadia görüşü **verilmedi**, rakia sözleri yalnız İbn Ezra'nın aktarımıyla biliniyor |
+| **Menahem ben Saruq, *Maḥberet*** | Resh harfi bölümü çekildi | sefaria.org | **K-118** | `רקע` maddesine **ulaşılamadı**; eksik açıkça beyan edildi |
+| **İbranice sözlük hattı: BDB (1906) · Klein (1987) · Jastrow (1903) · HALOT · Gesenius** | kök maddeleri | Sefaria sözlük API'si | **K-118** | Hepsi **modern sözlük**; `11-EK`'te `[MODERN SÖZLÜK — kanıt değeri yok]` etiketiyle kullanıldı |
+| *(erişilemedi)* **Yonah ibn Cenah, *Kitāb al-Uṣūl*** · **Radak, *Sefer HaShorashim*** (`חוג` `בלם` `נבך` `עדן` `גרע` maddeleri) | — | Sefaria'da yok / kısmî | **K-118** | **Hiçbir görüş bu iki eserden kullanılmadı**; protokolün istediği sözlük ayağı bu ölçüde eksik |
+
+**E · `09`'un `ʿalaqa` sözlük hattı ve Yunan tıp kontrolü** — arşivin vitrin vakasının kendi anlam kilidi.
+
+| Kaynak | Okunan | Erişim | Karar | Ne çıktı |
+|---|---|---|---|---|
+| **İbn Fâris, *Mekâyîsü'l-luga*** | `ع ل ق` maddesi | dijital sözlük hattı | K-070 vd., **K-118'de kayda alındı** | Kök "yüksek bir şeye asılmak"; `ʿalaq` = **donmuş kan** (*ed-demü'l-câmid*) |
+| **er-Râgıb el-İsfahânî, *el-Müfredât*** | `ع ل ق` maddesi | dijital sözlük hattı | aynı | *"Çocuğun kendisinden olduğu ʿalaqa = donmuş kan"* |
+| **Fayyûmî, *el-Misbâhu'l-münîr*** | `ع ل ق` maddesi | dijital sözlük hattı | aynı | Aynı anlam alanı; Bucaille'in "çeviri hatası" iddiasının karşısındaki dördüncü tanık |
+| **Zemahşerî, *el-Keşşâf*** | 86:7 · 21:30 · 57:25 üzerine kayıtlar; `Esâsü'l-Belâga` `م ر ج` maddesi | tafsir.app · sözlük hattı | K-071, K-076, **K-118'de kayda alındı** | 86:7'de *"el-ʿazm ve'l-ʿasab erkekten"* — **Niddah 31a ile birebir örtüşüyor** (`09` §133'ün açık sorusu) |
+| **Aristoteles, *Generation of Animals* II.6** | ilgili pasaj | dijital nüsha | K-070 vd., **K-118** | **Sıra ters:** ette en saf malzeme, kemik/sinir "en son biçimlenir". 23:14'ün sırası Aristoteles'ten **gelmiyor** |
+
+---
+
 ## 3 · KISMÎ OKUMALAR (sayfa aralığı beyanlı)
 
 Okumanın nerede bittiği açıkça yazılıdır. **Okunmayan kısım, okunmuş gibi kullanılmadı.**
@@ -173,6 +236,15 @@ Bant kuralının değdiği dört kalemin arkasındaki beş kaynak. **Hiçbiri ok
 | **Stewart, "Approaches to the Investigation of Speech Genres in the Qurʾan"**, *JQS* 24/1 (2022): 1-45 | Tür dönüşümü **−0.10** | tam · DOI `10.3366/jqs.2022.0489` | EUP ücretli; öz açık |
 | **Foley 2005** · ***SCHS* c. 3-4, c. 6** | Međedović **−0.35** | **aday, teyit yok** | Wiley ücretli; *SCHS* basılı (Harvard UP 1974, 1980) |
 
+### 6c · AÇIK KÜNYELER — **K-118'de bu kayda eklendi**
+
+Denetim betiğinin 8. turu (`kaynak_haritasi.py` ↔ `12d` tutarlılığı) bu iki satırı **ilk koşuşta** buldu: makine kaydında "okunmadı" diye duruyorlardı, insan kaydında hiç yoklardı.
+
+| Kaynak | Hangi kalem | Durum | Neden açık |
+|---|---|---|---|
+| **İbn Sînâ, *el-Kânûn fi't-tıbb*, c. 2, s. 558** | Embriyoloji dönemde mevcut **−0.30** | okunmadı | Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı |
+| **Görke · Powers (2011)** | Uygun vahiy **−0.25** | okunmadı | Kalemin kaynak-eleştirel ayağı. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam; eksik olan ikinci ayak (İ-76) |
+
 ---
 
 ## 7 · BU KAYDIN SINIRLARI
@@ -181,6 +253,7 @@ Dürüstlük gereği açıkça yazılıyor:
 
 1. **Kayıt, karar defterinden türetilmiştir.** Erken oturumlarda (K-001 ile K-020 arası) okumalar çoğu zaman sayfa düzeyinde kaydedilmedi. O turlarda okunmuş olup burada görünmeyen kaynaklar olabilir. **Görünmüyorsa, sayılmaz.**
    > **Bu sınırın somut örneği bulundu ve kısmen onarıldı (K-095).** `03b`'nin bir tek satırı sekiz tam metin okumasını taşıyordu ve bu kayda hiç girmemişti; §1b olarak eklendi. **Ama onarım eksiksiz değil:** o sekizin sayfa aralığı yok, çünkü o turda tutulmadı. Yani sınır kalkmadı, **bir kez ölçüldü**. Aynı sınıftan başka satırlar `01b`, `03`, `11e` gibi erken dosyalarda durabilir; bulundukça eklenecek.
+   > **Ve sınır bir kez daha, çok daha büyük ölçekte ölçüldü (K-118, İ-69 taraması).** `03b` bir dosyaydı; bu kez **beş okuma ailesi** birden kayıt dışı çıktı: dört test korpusu · `11c`'nin Yunanca ve patristik tanıkları (205 metin bloğu) · `11d`'nin dönem taraması (46 birincil bağlantı) · `11-EK`/`11b`'nin K-117 satırının dışında kalanı · `09`'un `ʿalaqa` sözlük hattı. **Hepsi §2b olarak eklendi.** Desenin adı artık belli: *okuma yapıldı, sonucu kullanıldı, kaydı ayrı bir dosyaya düşmedi.* K-095 · K-117 · K-118, aynı sınırın üç ölçümü.
 2. **"Tam okundu" ifadesi, o oturumun beyanıdır.** Bağımsız bir denetçi bunu ancak aynı kaynağa bakarak sınayabilir; bu dosyanın amacı zaten o sınamayı mümkün kılmaktır.
 3. **Klasik külliyatta sayfa numarası verilmez.** Tefsir ve sözlükler madde/ayet düzeyinde adreslenir; hangi dijital nüshanın kullanıldığı yazılıdır, çünkü nüshalar arasında fark olabilir.
 4. **Bu dosya bir okuma listesi değildir.** Okunacaklar `12b` Bölüm B'de ve `12`'nin açık iş listesinde durur.
@@ -193,10 +266,11 @@ Dürüstlük gereği açıkça yazılıyor:
 |---|---|
 | Tam okunan modern makale/bölüm | **39** — sayfa aralığı beyanlı **31** *(+Stewart/Klar böl. 8, K-105)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
 | Birincil arşiv belgesi, kapsamı beyanlı | **3 belge / 1.062 s.** *(MPCOL 12.389 + 12.441 el yazması, K-102/K-103; MPCOL Text 35 daktilo, K-104 — hiçbiri tam sayfa taraması DEĞİL)* |
-| Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
+| Tefsir, sözlük ve korpus sorgusu | **46 kayıt** — K-118 öncesi 14 (8 sözlük tek satırda) + **İ-69 taramasının açtığı 32 satır** (§2b: 6 korpus · 8 Yunanca/patristik · 8 dönem taraması · 5 İbranice tanık · 5 `ʿalaqa` sözlük hattı) |
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
 | Erişilemedi (denenen yollarla) | **5** *(K-083'te ikisi kapandı)* |
+| Birincil metin korpusu, kaynağı beyanlı | **5 / 6** — Kur'an (Hafs + Tanzil ×2) · Tanah (WLC + MAM) · Yeni Ahit (Nestle 1904). ⚠ **Buhârî'nin adresi yok** (İ-80) |
 | Kaynakçadaki toplam künye (`12b`) | 491 |
 | Hâlâ açık doğrulama kalemi (`12b` B.19) | 115, bunların **16 tamı + 3 kısmı** katsayıya dayanıyor *(K-095'te güncellendi; sayaç K-084'ten beri bayattı)* |
 | Katsayı taşıyan kalem, dayanağı hiç açılmamış | **1 / 24** *(**K-113 DÜZELTMESİ:** bu satır `0 / 24 ✅` diyordu; K-015 turu ilk kez **mekanik** koşturulunca **`Recasting` (−0.10)** açıkta çıktı — Zellentin *Unlocking the Medinan Qurʾan* 315-389 ve Witztum 2011 hiç okunmadı, **İ-75**. Ayrıca **K-115:** `Embriyoloji` kaleminin **aktarım halkası** (Sergius 536) altı yerde kullanılıp hiç künyelenmemişti; Brock/GEDSH ile kapatıldı, açık kalan yalnız Hunayn *Risâle* rakamı (**İ-77**))* |

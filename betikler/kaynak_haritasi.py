@@ -193,6 +193,100 @@ OKUMA = [
   "TEMİN EDİLEMEDİ; kalemin dayanağı K-105'te Klar cildinden karşılandı", "Tur donusumu", None, "erişilemedi"),
  ("Foley 2005 · SCHS c. 3-4, c. 6", "TEMİN EDİLEMEDİ; birincil el yazması K-102/104'te geldi",
   "Medjedovic sozlu kapasite", None, "erişilemedi"),
+ # ---------------------------------------------------------------------------
+ # I-69 TARAMASI  (K-118) — 12d'nin disinda kalmis BES okuma ailesi.
+ # K-095 bir dosya bulmustu (03b), K-117 bir bolum ailesi (11), bu tur BES aile.
+ # Desen ayni: okuma yapildi, sonucu kullanildi, kaydi ayri dosyaya dusmedi.
+ # ---------------------------------------------------------------------------
+
+ # --- A · DORT TEST KORPUSU (04 dil + 04 sayisal kumelerinin BUTUN verisi) ---
+ ("**Kur'an — `t_quran.json` (Hafs/rasm tabanı), 114 sure**",
+  "tamamı; `parse.py` `norm_ar` normalizasyonuyla", None, "04", "dijital nüsha"),
+ ("**Kur'an — Tanzil Uthmânî ve Tanzil Simple (iki imlâ)**",
+  "ikisi de tamamı; sürüm hassasiyeti testi imlâya dayanıklı çıktı", None, "04", "tanzil.net"),
+ ("**Tanah — Westminster Leningrad Codex (WLC), OSIS XML, 39 kitap**",
+  "tamamı; ünsüz iskelete indirgenmiş", None, "04", "openscriptures/morphhb (GitHub)"),
+ ("**Tanah — MAM / Halep geleneği**",
+  "karşılaştırma sürümü; WLC ile sonuç farkı yok", None, "04", "Sefaria API"),
+ ("**Yeni Ahit — Nestle 1904 morfolojik metin**",
+  "tamamı; aksansız küçük harfe indirgenmiş", None, "04", "dijital nüsha"),
+ ("⚠ **Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)**",
+  "222 blok × 2.500 jeton (≈555 bin jeton); iç Delta 1,043. "
+  "**`04 dil` kümesinin manşetini taşıyor** (Kur'an %27 daha homojen, z = −40). "
+  "**Kaynağı hiçbir yerde yok:** `DEVIR-NOTU.md` §3'te yalnız \"açık hadis korpusları\" yazıyor — "
+  "ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin var (İ-80)",
+  None, "04", "⚠ adressiz"),
+
+ # --- B · 11c YENI AHIT VE PATRISTIK (simetri testinin IKINCI yarisi) ---
+ ("**SBLGNT — yerel MorphGNT korpusu**",
+  "analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan; **Luka 17:36 SBLGNT'de YOK** "
+  "(`63-Lk.txt`: …33 34 35 37) — bir web sorgusu \"içeriyor\" demişti, birincil dosya düzeltti",
+  None, "11", "yerel korpus"),
+ ("**Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII**",
+  "İbr. 11:3'ü yoktan yaratma olarak okur; \"atom\" okumasının karşısında", None, "11", "NPNF çevirisi"),
+ ("**Basileios, *Hexaemeron* I.2**",
+  "atomculuğu adıyla ve açıkça reddediyor", None, "11", "NPNF çevirisi"),
+ ("**Origenes, *De Principiis* II.1.4**",
+  "madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik", None, "11", "ANF çevirisi"),
+ ("**Augustinus, *De civitate Dei* XX.16 ve XX.18**",
+  "\"gökler\" = yerin atmosferi; στοιχεῖα = dört-unsur nitelikleri", None, "11",
+  "augustinus.it (NBA, PL 34 esaslı)"),
+ ("**Filon, *De opificio mundi* 16-25**",
+  "mimar analojisi §§17-20; νοητὸς κόσμος §§24-25 (künye biçimi K-026'da düzeltildi)",
+  None, "11", "Yonge çevirisi"),
+
+ # --- C · 11d DONEM TARAMASI (46 birincil baglanti) ---
+ ("**Batlamyus yıldız kataloğu · Hipparkhos kataloğu**",
+  "katalog künyeleri ve sayımları; \"yıldızlar sayılamaz\" iddiasının dönem karşılığı",
+  None, "11", "Michigan Early Astronomy"),
+ ("**Arşimet, *Kum Hesabı (Arenarius)***",
+  "antik dünyada çok büyük sayı kavrayışı mevcut", None, "11", "Weber State dijital nüshası"),
+ ("**Ksenophanes fragmanları**",
+  "yerin desteksizliği tartışmasının erken tanığı", None, "11", "Vermont derlemesi + SEP"),
+ ("**Süleyman'ın Hikmeti 7:17-21**",
+  "Helenistik Yahudi doğa bilgisi", None, "11", "biblia.com"),
+ ("**Julius Africanus, *Extant Fragments***",
+  "çarmıh karanlığı tartışmasının antik tanığı", None, "11", "CCEL, ANF VI"),
+ ("**Herodot 2.104 · Ebers Papirüsü · Aten'e Büyük İlahi**",
+  "Mısır ayağı: sünnet, tıp, güneş ilahisi", None, "11", "dijital nüshalar"),
+ ("**Noegel, \"Sex, Sticks, and the Trickster in Gen. 30:31-43\", *JANES* (1997)** · "
+  "**Megahed, *Anthropologie* (2011)**",
+  "Yar. 30 çubuk pasajı ve Mısır sünneti için birincil literatür", None, "11", "açık erişim PDF"),
+ ("**Hippokratik külliyat, *Airs Waters Places***",
+  "El Kitabı §4'ün istediği dönem taramasının Yunan tıp ayağı", None, "11",
+  "Internet Classics Archive"),
+
+ # --- D · 11-EK / 11b'nin K-117 satirinin DISINDA kalani ---
+ ("**Targum Onkelos**", "ilgili ayet lokusları; Aramîce tanık", None, "11", "sefaria.org"),
+ ("**Saadia Gaon**",
+  "Yar. 17:12 (kullanılan tek yer). **Sınır kayıtlı:** Sefaria'da yalnız Tora şerhleri var; "
+  "Eyüp/İşaya'da Saadia görüşü verilmedi, rakia sözleri yalnız İbn Ezra'nın aktarımıyla biliniyor",
+  None, "11", "sefaria.org"),
+ ("**Menahem ben Saruq, *Maḥberet***",
+  "Resh harfi bölümü çekildi; `רקע` maddesine ulaşılamadı, eksik açıkça beyan edildi",
+  None, "11", "sefaria.org"),
+ ("**İbranice sözlük hattı: BDB (1906) · Klein (1987) · Jastrow (1903) · HALOT · Gesenius**",
+  "kök maddeleri; hepsi modern sözlük, `[MODERN SÖZLÜK — kanıt değeri yok]` etiketiyle kullanıldı",
+  None, "11", "Sefaria sözlük API'si"),
+
+ # --- E · 09'un `alaqa` sozluk hatti (arsivin VITRIN vakasinin anlam kilidi) ---
+ ("**İbn Fâris, *Mekâyîsü'l-luga***",
+  "`ع ل ق` maddesi: kök \"yüksek bir şeye asılmak\"; `ʿalaq` = donmuş kan (*ed-demü'l-câmid*)",
+  None, "09", "dijital sözlük hattı"),
+ ("**er-Râgıb el-İsfahânî, *el-Müfredât***",
+  "`ع ل ق` maddesi: \"çocuğun kendisinden olduğu ʿalaqa = donmuş kan\"", None, "09",
+  "dijital sözlük hattı"),
+ ("**Fayyûmî, *el-Misbâhu'l-münîr***",
+  "`ع ل ق` maddesi; Bucaille'in \"çeviri hatası\" iddiasının karşısındaki dördüncü tanık",
+  None, "09", "dijital sözlük hattı"),
+ ("**Zemahşerî, *el-Keşşâf* ve *Esâsü'l-Belâga***",
+  "86:7 · 21:30 · 57:25 üzerine kayıtlar + `م ر ج` maddesi. 86:7'de "
+  "\"el-ʿazm ve'l-ʿasab erkekten\" — **Niddah 31a ile birebir örtüşüyor**",
+  None, "09", "tafsir.app · sözlük hattı"),
+ ("**Aristoteles, *Generation of Animals* II.6**",
+  "**sıra ters:** ette en saf malzeme, kemik/sinir \"en son biçimlenir\" — 23:14'ün sırası "
+  "Aristoteles'ten gelmiyor",
+  None, "09", "dijital nüsha"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -231,5 +325,20 @@ ACIK = [
   "Yalnız yazardan istenebiliyor", "03", None),
  ("Stefanidis, \"The Qur'an Made Linear\", JQS (2008)", "erişilemedi",
   "Üç akademik uç aynı gün hız sınırı verdi; **dolanılmadı**", "04", None),
+
+ # --- I-69 taramasindan (K-118) ---
+ ("Buhârî korpusunun kaynağı", "adressiz",
+  "222 blok × 2.500 jeton; `04 dil` manşetini (Kur'an %27 daha homojen, z = −40) taşıyor. "
+  "`DEVIR-NOTU.md` §3'te yalnız \"açık hadis korpusları\" yazıyor: ad, nüsha, sürüm, adres yok. "
+  "Diğer beş korpusun hepsinin adresi var (İ-80)",
+  "04", "Stilometrik homojenlik"),
+ ("Origenes, *Comm. in Matthaeum Series* 134 (GCS 38) · Metzger, *A Textual Commentary* · "
+  "Khrysostomos PG sütunları (PG 63 · PG 58)", "erişilemedi",
+  "`11c` analizine **dâhil edilmedi**; dosyanın kendi [DOĞRULANMADI] listesinde açık",
+  "11", None),
+ ("Yonah ibn Cenah, *Kitāb al-Uṣūl* · Radak, *Sefer HaShorashim* "
+  "(`חוג` `בלם` `נבך` `עדן` `גרע` maddeleri)", "erişilemedi",
+  "Sefaria'da yok ya da kısmî; **hiçbir görüş bu iki eserden kullanılmadı**",
+  "11", None),
 ]
 

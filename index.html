@@ -459,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 117 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 118 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -636,7 +636,8 @@ S.b01 = {
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">temin</span><div><strong>Dye, "Le corpus coranique. Questions autour de sa canonisation" (2019): 847-918</strong> — bölümün tamamı</div></li>
-</ul>`}
+</ul>
+`}
   ],
   notlar:[
     ["Arketip","Bütün kopyaların indiği ortak ata metin. Burada tarihi MS 644-655."],
@@ -810,7 +811,8 @@ S.b03 = {
 <li><span class="cip acik">künye eksik</span><div><strong>Witztum, Joseph (2011)</strong> <span class="terim">— kalem: Recasting</span><br>*Recasting* teriminin kaynağı; <code>12b</code> 564'te künye eksik olarak kayıtlı</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Goudarzi, "The Eucharist in the Qurʾan", ICMR 34/2 (2023) — tam metin</strong><br>Yayıncı, kurum deposu, iki akademik ağ ve bir açık erişim tarayıcısı denendi; açık erişim kopya yok</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Sinai, bir cildin 10. bölümü (365-402)</strong><br>Yalnız yazardan istenebiliyor</div></li>
-</ul>`}
+</ul>
+`}
   ],
   notlar:[
     ["Ortak hata","Filolojinin kopya tespitindeki altın standardı: aynı yanlışın iki metinde birden bulunması."],
@@ -903,7 +905,7 @@ S.b04 = {
     {b:"Bu yöntemin akademik emsali", et:"1994 ve 1999", g:`
 <p>Yöntem yeni değil. Witztum, Rips ve Rosenberg 1994'te <em>Statistical Science</em> dergisinde Tekvin'de gizli kodlar bildirdi (9/3: 429-438). McKay, Bar-Natan, Bar-Hillel ve Kalai 1999'da aynı dergide çürüttü (14/2: 150-173): aynı prosedürü <em>Savaş ve Barış</em>'ın İbranice çevirisinin ilk 78.064 harfine uygulayıp "milyonda bir" anlamlılık ürettiler.</p>
 <p>Buradaki çalışma o mantığı üç kutsal metne <strong>aynı çerçevede</strong> uyguluyor. Böylece sonuç hangi yöne çıkarsa çıksın tek taraflı olamıyor. Çoklu karşılaştırma düzeltmesi de önceden ilan edildi: eşik <span class="mono">p &lt; 0,0042</span>.</p>`},
-    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"10 okuma", g:`
+    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"16 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px">Kalem: <strong>Aramice arkaik</strong> <span class="mono">+0.15</span></h4>
 <ul class="kunye">
@@ -926,15 +928,23 @@ S.b04 = {
 </ul>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
+<li><span class="cip notr">tanzil.net</span><div><strong><strong>Kur'an — Tanzil Uthmânî ve Tanzil Simple (iki imlâ)</strong></strong> — ikisi de tamamı; sürüm hassasiyeti testi imlâya dayanıklı çıktı</div></li>
+<li><span class="cip notr">dijital nüsha</span><div><strong><strong>Kur'an — <code>t_quran.json</code> (Hafs/rasm tabanı), 114 sure</strong></strong> — tamamı; <code>parse.py</code> <code>norm_ar</code> normalizasyonuyla</div></li>
+<li><span class="cip notr">Sefaria API</span><div><strong><strong>Tanah — MAM / Halep geleneği</strong></strong> — karşılaştırma sürümü; WLC ile sonuç farkı yok</div></li>
+<li><span class="cip notr">openscriptures/morphhb (GitHub)</span><div><strong><strong>Tanah — Westminster Leningrad Codex (WLC), OSIS XML, 39 kitap</strong></strong> — tamamı; ünsüz iskelete indirgenmiş</div></li>
+<li><span class="cip notr">dijital nüsha</span><div><strong><strong>Yeni Ahit — Nestle 1904 morfolojik metin</strong></strong> — tamamı; aksansız küçük harfe indirgenmiş</div></li>
 <li><span class="cip notr">önizleme</span><div><strong>Klar (ed.), Structural Dividers in the Qur'an</strong> — 109 sayfalık önizleme</div></li>
 <li><span class="cip notr">önizleme</span><div><strong>Klar, "Structural Dividers in the Qur'an", giriş bölümü (2021): 1-24</strong> — tamamı</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Stefanidis, "The Qur'an Made Linear", JQS (2008)</strong> — erişilemedi; üç akademik uç hız sınırı verdi</div></li>
+<li><span class="cip acik">⚠ adressiz</span><div><strong>⚠ <strong>Buhârî — Arapça kontrol korpusu (çok râvi, aynı dil)</strong></strong> — 222 blok × 2.500 jeton (≈555 bin jeton); iç Delta 1,043. <strong><code>04 dil</code> kümesinin manşetini taşıyor</strong> (Kur'an %27 daha homojen, z = −40). <strong>Kaynağı hiçbir yerde yok:</strong> <code>DEVIR-NOTU.md</code> §3'te yalnız "açık hadis korpusları" yazıyor — ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin var (İ-80)</div></li>
 </ul>
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">erişilemedi</span><div><strong>Stefanidis, "The Qur'an Made Linear", JQS (2008)</strong><br>Üç akademik uç aynı gün hız sınırı verdi; **dolanılmadı**</div></li>
-</ul>`}
+<li><span class="cip acik">erişilemedi</span><div><strong>Stefanidis, "The Qur'an Made Linear", JQS (2008)</strong><br>Üç akademik uç aynı gün hız sınırı verdi; <strong>dolanılmadı</strong></div></li>
+<li><span class="cip acik">adressiz</span><div><strong>Buhârî korpusunun kaynağı</strong> <span class="terim">— kalem: Stilometrik homojenlik</span><br>222 blok × 2.500 jeton; <code>04 dil</code> manşetini (Kur'an %27 daha homojen, z = −40) taşıyor. <code>DEVIR-NOTU.md</code> §3'te yalnız "açık hadis korpusları" yazıyor: ad, nüsha, sürüm, adres yok. Diğer beş korpusun hepsinin adresi var (İ-80)</div></li>
+</ul>
+`}
   ],
   notlar:[
     ["Ön-kayıt","Testin kurallarının sonuç görülmeden yazılıp kilitlenmesi."],
@@ -986,7 +996,8 @@ S.b05 = {
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Quranic Arabic Corpus (Dukes)</strong> — kelime sayımı konvansiyonu</div></li>
-</ul>`}
+</ul>
+`}
   ],
   notlar:[
     ["Betimleyici","Nesneyi tarif eden ama hipotezleri ayırmayan ölçüm."],
@@ -1061,7 +1072,8 @@ S.b06 = {
 <h4 style="margin-top:22px">Kalem: <strong>Uygun vahiy</strong> <span class="mono">-0.25</span></h4>
 <ul class="kunye">
 <li><span class="cip dusuk">inceleme nesnesi</span><div><strong>Kur'an metni — 33:37 ve 33:50</strong> — "yalnız sana mahsus olmak üzere, diğer mü'minlere değil"; faile özel istisna metnin kendisinde</div></li>
-</ul>`}
+</ul>
+`}
   ],
   notlar:[
     ["Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
@@ -1145,7 +1157,8 @@ S.b07 = {
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
 <li><span class="cip acik">okunmadı</span><div><strong>Görke · Powers (2011)</strong> <span class="terim">— kalem: Uygun vahiy</span><br><code>Uygun vahiy</code> kaleminin kaynak-eleştirel ayağı; çekirdeği (33:50 metnin kendisinde) birincil ve sağlam (İ-76)</div></li>
-</ul>`}
+</ul>
+`}
   ],
   notlar:[
     ["İcrada kompozisyon","Sözlü ozanın metni ezberden okumak yerine her icrada kalıplarla yeniden kurması."],
@@ -1429,7 +1442,7 @@ S.b09 = {
 </tbody></table></div>
 <p>Kararın anlamı, kalemin yerinde kalması değil. Bir kalemin oynamaması iki farklı şeyden olabilir: hiç sınanmamıştır, ya da iki yönden birden sınanmış ve dengede kalmıştır. <strong>Bu satır ikincisidir.</strong> İki bulgu aynı gün, zıt yönlerde, aynı sertlikle kaydedildi; biri arşivin kendi hatasını düzeltip iddia lehine işledi, öteki soruyu soranın beklediği yönün tersine işledi.</p>
 <div class="uyari n"><b>KAPANIŞ</b><div>Satır artık askıdaki öneri değil, <strong>kapanmış karar</strong>. Her iki bulgu da bu kararın içine sayıldı; kalemi yeniden açmak için bunlar ikinci kez gerekçe olarak kullanılamaz. Yeniden açılış <strong>yeni birincil veri</strong> gerektirir.</div></div>`},
-    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"23 okuma", g:`
+    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"28 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px">Kalem: <strong>86:7 anatomik</strong> <span class="mono">-0.10</span></h4>
 <ul class="kunye">
@@ -1461,6 +1474,11 @@ S.b09 = {
 </ul>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
+<li><span class="cip notr">dijital nüsha</span><div><strong>**Aristoteles, *Generation of Animals* II.6<strong></strong> — </strong>sıra ters:<strong> ette en saf malzeme, kemik/sinir "en son biçimlenir" — 23:14'ün sırası Aristoteles'ten gelmiyor</div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>Fayyûmî, *el-Misbâhu'l-münîr*<strong></strong> — <code>ع ل ق</code> maddesi; Bucaille'in "çeviri hatası" iddiasının karşısındaki dördüncü tanık</div></li>
+<li><span class="cip notr">tafsir.app · sözlük hattı</span><div><strong></strong>Zemahşerî, *el-Keşşâf* ve *Esâsü'l-Belâga*<strong></strong> — 86:7 · 21:30 · 57:25 üzerine kayıtlar + <code>م ر ج</code> maddesi. 86:7'de "el-ʿazm ve'l-ʿasab erkekten" — </strong>Niddah 31a ile birebir örtüşüyor<strong></div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>er-Râgıb el-İsfahânî, *el-Müfredât*<strong></strong> — <code>ع ل ق</code> maddesi: "çocuğun kendisinden olduğu ʿalaqa = donmuş kan"</div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>İbn Fâris, *Mekâyîsü'l-luga***</strong> — <code>ع ل ق</code> maddesi: kök "yüksek bir şeye asılmak"; <code>ʿalaq</code> = donmuş kan (*ed-demü'l-câmid*)</div></li>
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Cevherî *Sıhâh* · İbn Manzûr *Lisân* (<code>بنن</code>)</strong> — <code>بنان</code> maddesi: "parmak uçları" ve "parmaklar" iki okuma; Câbir'in Uhud naklı</div></li>
 <li><span class="cip dusuk">dijital külliyat</span><div><strong>Halîl b. Ahmed *Kitâbü'l-Ayn* · Sâhib b. Abbâd *el-Muhît* · Lane (<code>ذر</code>)</strong> — <code>ذرّة</code>: "küçük karıncalar" · "güneş ışığındaki toz zerrecikleri"</div></li>
 <li><span class="cip dusuk">açık erişim</span><div><strong>INTERPOL, *A History of Fingerprints*</strong> — parmak izinin işaret olarak kullanım tarihi; MS 650 *Yung-Hwui*; Grew 1684 → Galton 1892</div></li>
@@ -1470,8 +1488,9 @@ S.b09 = {
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
 <li><span class="cip acik">okunmadı</span><div><strong>İbn Sînâ, *el-Kânûn fi't-tıbb*, c. 2, s. 558</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı</div></li>
-<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, *Risâle*</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Sergius'a atfedilen Galen çevirilerinin **sayısı** buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
-</ul>`}
+<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, *Risâle*</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Sergius'a atfedilen Galen çevirilerinin <strong>sayısı</strong> buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
+</ul>
+`}
   ],
   notlar:[
     ["Anlam kilidi","Dönem-içi anlamı en eski sözlük ve tefsirlerden sabitleme kuralı."],
@@ -1636,18 +1655,43 @@ S.b11 = {
 <p>Bir protokolün ayırt etme gücü olduğunu göstermenin yolu, onun <em>bazı durumlarda pozitif verdiğini</em> göstermektir. Sürekli "hayır" diyen bir test, bilgi taşımıyor olabilir.</p>
 <p>Bu yüzden eşik bilerek gevşetildi ve ikinci bir raf tanımlandı: "kesin değil ama dikkat çekici". Tanah'ta dört kalem bu rafa girdi.</p>
 <p>Bunun anlamı çift yönlü. Bir yandan protokolün körlüğü olmadığını gösteriyor. Öte yandan gevşek eşiğin ne kadar kolay "isabet" ürettiğini de gösteriyor ki popüler listelerin tam olarak yaptığı budur.</p>`},
-    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"7 okuma", g:`
+    {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"25 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
-<li><span class="cip notr">ikincil üzerinden</span><div><strong>**Anaksimandros · Epikuros · Lucretius** tanıklıkları</strong> — yerin desteksiz asılı olması ve sayısız dünya doktrini; dönem taramasının Yunan ayağı *(Epikuros'un tam § künyesi DOĞRULANMADI listesinde)*</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong>**Aristoteles, *Meteorologica* I.9 ve *De Caelo* II.14**</strong> — su döngüsü ve yerin küreselliği kanıtları; MÖ 4. yy'dan MS 7. yy'a Yunan-Süryani müfredatının çekirdeği</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong>**Batlamyus, *Almagest* I.4-I.6**</strong> — küresel yer · merkezî yer · nokta-oranlı yer; başlıklar doğrulandı</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong>**Plinius, *Naturalis Historia* 2.56**</strong> — güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda — MS 77 tarihli açık ifade</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>**Septuaginta** ve **Vulgata**</strong> — karşılaştırmalı okumalar; 27 + 12 anma</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>**Talmud** (Berakhot 58b vd.) ve **Midraş** (Bereşit Rabba)</strong> — takımyıldız, gök kubbe ve yaratılış pasajları</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>Klasik Yahudi şerh hattı: **Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David**</strong> — 61 ayrı ayet lokusu üzerine şerhler; 1.786 İbranice metin bloğu doğrudan alıntılandı (Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.)</div></li>
-</ul>`}
+<li><span class="cip notr">ikincil üzerinden</span><div><strong><strong>Anaksimandros · Epikuros · Lucretius</strong> tanıklıkları</strong> — yerin desteksiz asılı olması ve sayısız dünya doktrini; dönem taramasının Yunan ayağı *(Epikuros'un tam § künyesi DOĞRULANMADI listesinde)*</div></li>
+<li><span class="cip notr">birincil metin</span><div><strong>**Aristoteles, *Meteorologica* I.9 ve *De Caelo* II.14<strong></strong> — su döngüsü ve yerin küreselliği kanıtları; MÖ 4. yy'dan MS 7. yy'a Yunan-Süryani müfredatının çekirdeği</div></li>
+<li><span class="cip notr">Weber State dijital nüshası</span><div><strong></strong>Arşimet, *Kum Hesabı (Arenarius)*<strong></strong> — antik dünyada çok büyük sayı kavrayışı mevcut</div></li>
+<li><span class="cip notr">augustinus.it (NBA, PL 34 esaslı)</span><div><strong></strong>Augustinus, *De civitate Dei* XX.16 ve XX.18<strong></strong> — "gökler" = yerin atmosferi; στοιχεῖα = dört-unsur nitelikleri</div></li>
+<li><span class="cip notr">NPNF çevirisi</span><div><strong></strong>Basileios, *Hexaemeron* I.2<strong></strong> — atomculuğu adıyla ve açıkça reddediyor</div></li>
+<li><span class="cip notr">Michigan Early Astronomy</span><div><strong></strong>Batlamyus yıldız kataloğu · Hipparkhos kataloğu<strong></strong> — katalog künyeleri ve sayımları; "yıldızlar sayılamaz" iddiasının dönem karşılığı</div></li>
+<li><span class="cip notr">birincil metin</span><div><strong></strong>Batlamyus, *Almagest* I.4-I.6<strong></strong> — küresel yer · merkezî yer · nokta-oranlı yer; başlıklar doğrulandı</div></li>
+<li><span class="cip notr">Yonge çevirisi</span><div><strong></strong>Filon, *De opificio mundi* 16-25<strong></strong> — mimar analojisi §§17-20; νοητὸς κόσμος §§24-25 (künye biçimi K-026'da düzeltildi)</div></li>
+<li><span class="cip notr">dijital nüshalar</span><div><strong></strong>Herodot 2.104 · Ebers Papirüsü · Aten'e Büyük İlahi<strong></strong> — Mısır ayağı: sünnet, tıp, güneş ilahisi</div></li>
+<li><span class="cip notr">Internet Classics Archive</span><div><strong></strong>Hippokratik külliyat, *Airs Waters Places*<strong></strong> — El Kitabı §4'ün istediği dönem taramasının Yunan tıp ayağı</div></li>
+<li><span class="cip notr">CCEL, ANF VI</span><div><strong></strong>Julius Africanus, *Extant Fragments*<strong></strong> — çarmıh karanlığı tartışmasının antik tanığı</div></li>
+<li><span class="cip notr">NPNF çevirisi</span><div><strong></strong>Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII<strong></strong> — İbr. 11:3'ü yoktan yaratma olarak okur; "atom" okumasının karşısında</div></li>
+<li><span class="cip notr">Vermont derlemesi + SEP</span><div><strong></strong>Ksenophanes fragmanları<strong></strong> — yerin desteksizliği tartışmasının erken tanığı</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong></strong>Menahem ben Saruq, *Maḥberet*<strong></strong> — Resh harfi bölümü çekildi; <code>רקע</code> maddesine ulaşılamadı, eksik açıkça beyan edildi</div></li>
+<li><span class="cip notr">açık erişim PDF</span><div><strong></strong>Noegel, "Sex, Sticks, and the Trickster in Gen. 30:31-43", *JANES* (1997)<strong> · </strong>Megahed, *Anthropologie* (2011)<strong></strong> — Yar. 30 çubuk pasajı ve Mısır sünneti için birincil literatür</div></li>
+<li><span class="cip notr">ANF çevirisi</span><div><strong></strong>Origenes, *De Principiis* II.1.4<strong></strong> — madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik</div></li>
+<li><span class="cip notr">birincil metin</span><div><strong></strong>Plinius, *Naturalis Historia* 2.56<strong></strong> — güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda — MS 77 tarihli açık ifade</div></li>
+<li><span class="cip notr">yerel korpus</span><div><strong></strong>SBLGNT — yerel MorphGNT korpusu<strong></strong> — analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan; </strong>Luka 17:36 SBLGNT'de YOK<strong> (<code>63-Lk.txt</code>: …33 34 35 37) — bir web sorgusu "içeriyor" demişti, birincil dosya düzeltti</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong></strong>Saadia Gaon<strong></strong> — Yar. 17:12 (kullanılan tek yer). </strong>Sınır kayıtlı:<strong> Sefaria'da yalnız Tora şerhleri var; Eyüp/İşaya'da Saadia görüşü verilmedi, rakia sözleri yalnız İbn Ezra'nın aktarımıyla biliniyor</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong></strong>Septuaginta<strong> ve </strong>Vulgata<strong></strong> — karşılaştırmalı okumalar; 27 + 12 anma</div></li>
+<li><span class="cip notr">biblia.com</span><div><strong></strong>Süleyman'ın Hikmeti 7:17-21<strong></strong> — Helenistik Yahudi doğa bilgisi</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong></strong>Talmud<strong> (Berakhot 58b vd.) ve </strong>Midraş<strong> (Bereşit Rabba)</strong> — takımyıldız, gök kubbe ve yaratılış pasajları</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong></strong>Targum Onkelos<strong></strong> — ilgili ayet lokusları; Aramîce tanık</div></li>
+<li><span class="cip notr">Sefaria sözlük API'si</span><div><strong></strong>İbranice sözlük hattı: BDB (1906) · Klein (1987) · Jastrow (1903) · HALOT · Gesenius<strong></strong> — kök maddeleri; hepsi modern sözlük, <code>[MODERN SÖZLÜK — kanıt değeri yok]</code> etiketiyle kullanıldı</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong>Klasik Yahudi şerh hattı: </strong>Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David**</strong> — 61 ayrı ayet lokusu üzerine şerhler; 1.786 İbranice metin bloğu doğrudan alıntılandı (Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.)</div></li>
+</ul>
+<h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
+<p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
+<ul class="kunye">
+<li><span class="cip acik">erişilemedi</span><div><strong>Origenes, *Comm. in Matthaeum Series* 134 (GCS 38) · Metzger, *A Textual Commentary* · Khrysostomos PG sütunları (PG 63 · PG 58)</strong><br><code>11c</code> analizine <strong>dâhil edilmedi</strong>; dosyanın kendi [DOĞRULANMADI] listesinde açık</div></li>
+<li><span class="cip acik">erişilemedi</span><div><strong>Yonah ibn Cenah, *Kitāb al-Uṣūl* · Radak, *Sefer HaShorashim* (<code>חוג</code> <code>בלם</code> <code>נבך</code> <code>עדן</code> <code>גרע</code> maddeleri)</strong><br>Sefaria'da yok ya da kısmî; <strong>hiçbir görüş bu iki eserden kullanılmadı</strong></div></li>
+</ul>
+`}
   ],
   notlar:[
     ["Simetri testi","Aynı ölçünün karşılaştırılan bütün metinlere uygulanması."],
@@ -1718,10 +1762,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"117 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"118 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 117 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 118 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1928,7 +1972,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-117). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-118). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],

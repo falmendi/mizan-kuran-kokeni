@@ -3845,6 +3845,63 @@ Satır *"Katsayı taşıyan kalem, dayanağı hiç açılmamış: **0 / 24** ✅
 
 **Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: okuma kaydının tabanı, `b11`'in görünürlüğü, `b09`'un okunabilirliği.
 
+## K-118 · 2026-08-28 · **İ-69 · DESEN ÜÇÜNCÜ KEZ ÖLÇÜLDÜ: BEŞ OKUMA AİLESİ BİRDEN KAYIT DIŞIYDI — ve `04` kümesinin manşetini taşıyan korpusun adresi yok**
+
+**İstek (Faik):** *"tamam en uygun sıradan başlayıp tamamlayalım o halde."* Sıradaki iş İ-69 idi: `12d`'de başka kayıt dışı okuma var mı.
+
+### 1 · Neden bu iş öndeydi
+
+K-095 bir dosyanın okumasını (`03b`, sekiz tam metin) kayıt dışı bulmuştu. K-117 bir bölüm ailesinin tamamını (`11`, 290 KB). İkisi de **elle**, başka bir işi araştırırken çıktı. Üçüncüsünü de tesadüfe bırakmak yöntem değildi.
+
+### 2 · Bulunan: beş aile
+
+| # | Aile | Kanıt | `12d` satırı | Ne taşıyor |
+|---|---|---|---|---|
+| **A** | **Dört test korpusu** (Kur'an + Tanzil ×2 · Buhârî · WLC + MAM · Nestle 1904) | `04c` içinde yükleyici kodu | **0** | `04 dil` ve `04 sayısal` kümelerinin **bütün** verisi |
+| **B** | **`11c` Yeni Ahit ve patristik** (SBLGNT · Khrysostomos · Basileios · Origenes · Augustinus · Filon) | **205 Yunanca metin bloğu** | **0** | Simetri testinin **ikinci yarısı** |
+| **C** | **`11d` dönem taraması** (Arşimet · Ksenophanes · Julius Africanus · Ebers · Herodot · Batlamyus kataloğu…) | **46 birincil bağlantı**; dosyanın kendi etiketleriyle 1 `[BM-GR/LAT]` + 26 `[BM-ÇEV]` | **0** | *"O dönemde biliniyor muydu"* sorusunun tamamı |
+| **D** | **`11-EK` / `11b`'nin kalanı** (Onkelos · Saadia · Menahem ben Saruq · İbranice sözlük hattı) | K-117'nin satırının dışında kalanlar | **0** | **K-117'nin kendi satırı eksikti** |
+| **E** | **`09`'un `ʿalaqa` sözlük hattı** (İbn Fâris · Râgıb · Fayyûmî · Zemahşerî *Keşşâf* · Aristoteles *GA* II.6) | 171 Arapça bloğun bir kısmı | **0** | Arşivin **vitrin vakasının** anlam kilidi |
+
+**Toplam 32 satır** `12d` §2b olarak eklendi ve `kaynak_haritasi.py`ye girdi. `b11` portal kaynak bloğu **7 → 25**, `b04` **10 → 16**, `b09` **23 → 28** okumaya çıktı. `b11`'in derin katmanı **502 → 7.071 karakter**.
+
+### 3 · ⚠ VE ASIL BULGU: `04` kümesinin manşetini taşıyan korpusun adresi yok
+
+Beş korpusun tamamının kaynağı `DEVIR-NOTU.md` §3'te yazılı: Tanzil (Kur'an), `openscriptures/morphhb` (WLC), Sefaria API (MAM), Nestle 1904 (Yeni Ahit). **Altıncısı için yazan tek şey şu:**
+
+> **Buhârî (Arapça kontrol korpusu) | *"açık hadis korpusları"* | —**
+
+Ad yok, nüsha yok, sürüm yok, adres yok. Ve bu korpus şunu taşıyor:
+
+| | |
+|---|---|
+| Hacim | **222 blok × 2.500 jeton** ≈ 555 bin jeton |
+| Ölçülen | İç Delta **1,043** (Kur'an 0,76) |
+| Yayınlanan cümle | ***"Kur'an %27 daha homojen; boyut kontrolünde z = −40"*** |
+| Kaynağı | **yok** |
+
+> **K-115'in Sergius bulgusuyla aynı şekil, daha büyük ölçekte.** Orada bir aktarım halkası altı kez anılıyor ve künyesi yoktu; burada bir **korpus** bütün bir kümenin manşetini taşıyor ve adresi yok. Ve yine aynı sebeple görünmedi: kontroller **kalem** düzeyinde bakıyor, bu bir **veri** kusuru.
+
+**Karar: katsayı oynatılmadı, açık ilan edildi.** Test yeniden koşulmadı, sonuç geri çekilmedi; korpusun kendisi mevcut ve sonuç ondan çıkmış. Eksik olan **yeniden üretilebilirlik**: bir denetçi bugün bu sayıyı tekrar üretemez. **İ-80** açıldı.
+
+### 4 · İkinci bulgu: Türkçe arşivin içinde İngilizce bir asistan cümlesi
+
+`11d-donem-taramasi.md` 11. satır: *"I have the material I need. Writing up the findings."* Model çıktısı, belgeye sızmış, **`yayin/` aynasında da duruyordu**. Yedi denetim turunun hiçbiri göremezdi: sayı değil, künye değil, geometri değil.
+
+### 5 · İki yeni denetim turu — desen artık makineye bağlandı
+
+**Tur 8 · `kaynak_haritasi.py` ↔ `12d` tutarlılığı.** Harita makine kaydı, `12d` insan kaydı; ikisi aynı şeyi anlatmak zorunda. Haritadaki her kaynak `12d`'de bulunabilmeli. **İlk koşuşta iki gerçek boşluk buldu** (İbn Sînâ · Görke/Powers: makine kaydında "okunmadı" diye duruyorlardı, insan kaydında hiç yoklardı) — `12d` §6c olarak kapatıldı.
+
+**Tur 9 · sızan asistan cümlesi.** On dört kalıp, bütün `.md` yüzeylerinde. **Kontrolün kendisi sınandı:** dosyaya kasten bir satır eklendi, tur yakaladı, satır geri alındı. *(Sınanmamış kontrol, kontrol değildir — K-108'in dersi.)*
+
+### 6 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: okuma kaydı 14 → 46 korpus/sözlük satırı, `b11` ilk kez gerçek hacimli, iki yeni mekanik kontrol, ve arşivin en büyük yeniden-üretilebilirlik açığı **kayda geçti**.
+
+> **Desenin adı artık kayıtlı:** *okuma yapıldı, sonucu kullanıldı, kaydı ayrı bir dosyaya düşmedi.* K-095 · K-117 · K-118 — aynı sınırın üç ölçümü. Farkı şu: ilk ikisi tesadüftü, üçüncüsü **taramaydı**, ve dördüncüsü artık **tur 8**.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3922,11 +3979,12 @@ Satır *"Katsayı taşıyan kalem, dayanağı hiç açılmamış: **0 / 24** ✅
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | **İ-78** | `b11` (simetri testi) derin katmanı **502 karakter**, arkasında **290 KB** doküman var — portalın en kötü kapsama oranı. Malzeme `11d` §H'de hazır (iki soruluk dönem taraması + MÖ 3. yy Kudüs / MS 7. yy Hicaz karşılaştırması) | C | yeni (K-117) |
+| **İ-80** | ⚠ **Buhârî korpusunun kaynağı:** `04 dil` kümesinin manşetini (Kur'an %27 daha homojen, z = −40) taşıyan 555 bin jetonluk korpusun adı, nüshası ve adresi hiçbir yerde yok. Diğer beş korpusun hepsinin var. **Katsayı oynatılmadı, açık ilan edildi** | C | **yeni (K-118)** |
 | **İ-79** | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter — oysa protokol bütün bölümlerin dayandığı yöntem. Malzeme `00-yontem-el-kitabi` §4 | C | yeni (K-117) |
 | **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
 | **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |
-| **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
+| ~~İ-69~~ | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir | C | **KAPANDI (K-118)** — sistematik tarama koşuldu, **beş aile** bulundu ve 32 satırla kapatıldı; desen **tur 8** olarak makineye bağlandı |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |
 | İ-10 | Firestone, *EQ* I:192-193 "Azar" maddesi | C | **tamamlandı** — archive.org taramasından okundu (K-018) |
 | İ-11 | Gilliot'un tezine hakemli cevap | C | **tamamlandı** — Griffith 2013, Shoemaker 2022 (K-018) |

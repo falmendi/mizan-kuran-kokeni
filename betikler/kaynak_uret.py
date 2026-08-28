@@ -63,7 +63,7 @@ def portal_blok(b):
     CIP = {"açık erişim":"dusuk","temin":"dusuk","tenkitli baskı":"dusuk","dijital külliyat":"dusuk",
            "birincil belge":"dusuk","kütüphane taraması":"dusuk","doğrudan":"dusuk",
            "inceleme nesnesi":"dusuk","önizleme":"notr","kısmî":"notr",
-           "doğrulanmadı":"acik","erişilemedi":"acik"}
+           "doğrulanmadı":"acik","erişilemedi":"acik","⚠ adressiz":"acik"}
     h = ['<p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; '
          'kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, '
          '<span class="mono">kaynak_haritasi.py</span>\'den üretiliyor.</p>']
@@ -90,6 +90,9 @@ def portal_blok(b):
     ham = "\n".join(h)
     # markdown `kod` -> <code>kod</code>  (kacistan ONCE, yoksa backtick metne sizar)
     ham = re.sub(r"`([^`]+)`", r"<code>\1</code>", ham)
+    # markdown **kalin** -> <strong>  (K-118: yeni satirlar ** kullaniyordu,
+    # uretici cevirmiyordu ve portalda YILDIZLAR gorunuyordu — ekran goruntusu yakaladi)
+    ham = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", ham)
     # Blok bir JS SABLON DIZESI icine giriyor: backtick ve ${ kacisla yazilmali.
     # (Ilk denemede `ashaar` kaynak adindaki backtick sablonu kirdi — node --check yakaladi.)
     return ham.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")

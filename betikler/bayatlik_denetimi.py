@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """BAYATLIK DENETIMI — kanonik degerleri betikten al, butun canli yuzeyleri tara."""
-import io,os,re,subprocess,glob
+import io,os,re,subprocess,glob,unicodedata
 
 # K-108: yuzeyler DOSYA ADIYLA listelenir, dizinle degil.
 # Sabit "denetim/" onekiyle listeleniyorlardi; bulutta dogru, CIHAZDA yoktu
@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 117
+    KARAR = 118
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -315,3 +315,121 @@ try:
         print()
 except Exception as _e:
     print("  ? tur kosulamadi: %s\n" % _e)
+
+
+# ---------------------------------------------------------------------------
+# 8 · HARITA ↔ OKUMA KAYDI TUTARLILIGI  (K-118, I-69)
+#
+# NEDEN: K-095 bir dosyanin okumasinin (03b) 12d'ye hic girmedigini buldu.
+# K-117 bir bolum ailesinin (11) tamamini buldu. I-69 taramasi BES aile buldu:
+# dort test korpusu, 11c'nin Yunanca/patristik tanıklari, 11d'nin donem
+# taramasi, 11-EK/11b'nin kalani, 09'un `alaqa` sozluk hatti.
+#
+# Desen her seferinde ayni: OKUMA YAPILDI, SONUCU KULLANILDI, KAYDI DUSMEDI.
+# Uc kez elle bulundu; dorduncusu icin elle bakmayi beklemek yontem degil.
+#
+# BU TUR: kaynak_haritasi.py MAKINE kaydi, 12d INSAN kaydi. Ikisi ayni seyi
+# anlatmak zorunda. Haritadaki her kaynak 12d'de bulunabilmeli. Bulunamiyorsa
+# ya kayit eksik ya harita yanlis; ikisi de kusur.
+#
+# SINIR (durustce): eslesme kaynak adindan cikarilan AYIRT EDICI bir jetona
+# bakar. Jeton bulunamayan satir "eslesemedi" olarak degil, "atlandi" olarak
+# raporlanir — sessiz gecmez.
+# ---------------------------------------------------------------------------
+print("### 8 · HARITA ↔ OKUMA KAYDI TUTARLILIGI (K-118)\n")
+
+def _sadelestir(s):
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    for a, b in [("ı","i"),("İ","I"),("ʾ",""),("ʿ",""),("’","'"),("‘","'"),
+                 ("“",'"'),("”",'"'),("–","-"),("—","-")]:
+        s = s.replace(a, b)
+    return s.lower()
+
+_ATLA_JETON = set("""the and for from with kitab kitabu risale bolum tamami
+uzerine ilgili maddesi metin metni yazma kaynak analiz onsoz giris sonuc
+konu birinci ikinci ucuncu dorduncu besinci""".split())
+
+def _jeton(ad):
+    """Kaynak adindan ayirt edici jetonlari cikarir (>=5 harf, sayi degil)."""
+    t = _sadelestir(re.sub(r"[*`_\[\]()<>]", " ", ad))
+    return [w for w in re.findall(r"[a-z']{5,}", t) if w not in _ATLA_JETON]
+
+_y12d = _bul("12d-okuma-kaydi.md")
+try:
+    _har8 = _yukle("kaynak_haritasi.py")
+except Exception:
+    _har8 = None
+
+if not _y12d or not _har8:
+    print("  ? 12d ya da kaynak_haritasi.py bulunamadi\n")
+else:
+    _m12d = _sadelestir(open(os.path.join(KOK, _y12d), encoding="utf-8").read())
+    _eksik, _atlanan = [], []
+    for _kayit, _etiket in ((_har8.OKUMA, "OKUMA"), (_har8.ACIK, "ACIK")):
+        for _r in _kayit:
+            _ad = _r[0]
+            _js = _jeton(_ad)
+            if not _js:
+                _atlanan.append((_etiket, _ad)); continue
+            if not any(j in _m12d for j in _js):
+                _eksik.append((_etiket, _ad, _js[:3]))
+    print("  haritadaki kaynak satiri : %d" % (len(_har8.OKUMA) + len(_har8.ACIK)))
+    print("  12d'de karsiligi bulunan : %d"
+          % (len(_har8.OKUMA) + len(_har8.ACIK) - len(_eksik) - len(_atlanan)))
+    if _atlanan:
+        print("\n  · ayirt edici jeton uretilemedi (elle bakilmali): %d" % len(_atlanan))
+        for _e, _a in _atlanan[:5]:
+            print("     [%s] %s" % (_e, _a[:70]))
+    if _eksik:
+        print("\n  ⚠ HARITADA VAR, 12d'DE YOK: %d" % len(_eksik))
+        for _e, _a, _j in _eksik:
+            print("     [%s] %-58s  (arananlar: %s)" % (_e, _a[:58], ", ".join(_j)))
+    else:
+        print("  (temiz)")
+    print()
+
+# ---------------------------------------------------------------------------
+# 9 · SIZAN ASISTAN CUMLESI  (K-118)
+#
+# NEDEN: I-69 taramasi 11d-donem-taramasi.md'nin 11. satirinda su cumleyi
+# buldu: "I have the material I need. Writing up the findings." Turkce bir
+# arsiv dokumaninin icinde, Ingilizce, ve YAYIN aynasinda da duruyordu.
+# Yedi denetim turunun hicbiri bunu goremezdi: sayi degil, kunye degil,
+# geometri degil — model ciktisinin metne sizmasi.
+# ---------------------------------------------------------------------------
+print("### 9 · SIZAN ASISTAN CUMLESI (K-118)\n")
+_SIZINTI = re.compile(
+    r"^[ \t]*(I have|I'll|I will|I'm going to|Let me|I need to|Now I|I've|"
+    r"Here's what I|I should|Perfect[.!]|Great[.!]|Looking at)\b", re.M)
+_bulunan9 = []
+for _f in _md_dosyalar() if "_md_dosyalar" in dir() else []:
+    pass
+_kok_md = []
+for _d in ARAMA_SIRASI:
+    _yol = os.path.join(KOK, _d)
+    if not os.path.isdir(_yol): continue
+    for _f in sorted(os.listdir(_yol)):
+        if _f.endswith(".md"):
+            _kok_md.append(os.path.join(_d, _f))
+_gorulen = set()
+for _rel in _kok_md:
+    _tam = os.path.join(KOK, _rel)
+    _anahtar = os.path.basename(_rel)
+    if _anahtar in _gorulen: continue
+    _gorulen.add(_anahtar)
+    try:
+        _t9 = open(_tam, encoding="utf-8").read()
+    except Exception:
+        continue
+    for _m9 in _SIZINTI.finditer(_t9):
+        _sat = _t9[:_m9.start()].count("\n") + 1
+        _icerik = _t9[_m9.start():_t9.find("\n", _m9.start())].strip()
+        _bulunan9.append((_rel, _sat, _icerik[:90]))
+if _bulunan9:
+    print("  ⚠ SIZAN CUMLE: %d" % len(_bulunan9))
+    for _r, _s, _c in _bulunan9:
+        print("     %s:%d  %s" % (_r, _s, _c))
+else:
+    print("  (temiz)")
+print()
