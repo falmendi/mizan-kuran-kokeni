@@ -3902,6 +3902,63 @@ Ad yok, nüsha yok, sürüm yok, adres yok. Ve bu korpus şunu taşıyor:
 
 ---
 
+## K-119 · 2026-08-28 · **İ-78 ve İ-79 KAPANDI: portalın iki en ince bölümü yazıldı — ve ikisi de arşivin en çok gösterilmesi gereken yerleriydi**
+
+**İstek (Faik):** *"devam."* K-118'in bıraktığı sıra: `b11` ve `b02` derin katmanları.
+
+### 1 · Neden bu ikisi öncelikliydi
+
+K-117 on iki bölümün derin katmanını ölçmüştü. En kötü ikisi **rastgele değildi**:
+
+| Bölüm | Ne anlatıyor | Önceki hacim |
+|---|---|---|
+| `b02` | **Anlam kilidi protokolü** — bütün bölümlerin dayandığı yöntem | 1 blok · 625 karakter |
+| `b11` | **Simetri testi** — "aynı ölçüyü üç metne birden uyguladık" iddiasının kendisi | 1 blok · 502 karakter |
+
+Yani portal, arşivin **iki yöntemsel omurgasını** en az anlatan yerdi. Bir okur "ölçü nasıl sabitleniyor" ve "ölçü gerçekten simetrik mi" sorularını tam da bu iki sayfada soracaktı.
+
+### 2 · `b11` — sekiz blok yazıldı
+
+| Blok | Ne getiriyor |
+|---|---|
+| **Tam kova tablosu** | Üç korpusun sekiz satırlık karşılaştırması. Üst katmandaki `3 · 0 · 4` sayıları ilk kez **dayanağıyla** görünüyor |
+| **Dört kalem** | Gevşetilmiş eşikte Tanah'ta içeri giren dört kalem **adlarıyla**: rāqīaʿ · Mez. 104:5 · Lev. 11:6 · Yar. 30:37-39. Üst katman "4" diyordu, okur hangileri olduğunu göremiyordu |
+| **Dönem taraması** | On maddelik tablo, iki soruyla (mevcut muydu / yere ulaşmış mıydı), skor **8 / 1 / 1**, ve taramanın kendi doğrulama etiketleri (1 `[BM-GR/LAT]` · 26 `[BM-ÇEV]` · 11 `[İK]` · 15 doğrulanamayan künye) |
+| **Vitrin vakası: Luka 23:45** | *"O dönemin okuru fark edemezdi"* savunmasının **ampirik olarak çürütüldüğü** yer: Plinius (MS 77) → Africanus (MS ~220) → müstensihlerin metni değiştirmesi |
+| **İletimin iki imzası** | Tesniye 28:23 ↔ Esarhaddon satır 528-533 · 1 Enoch'un **Filistin enlemi için yanlış** Babil 2:1 oranı |
+| **Yeni Ahit tarafı** | İbr. 11:3 · 2. Pet. 3 · hardal tohumu; ve SBLGNT bulgusu: **Luka 17:36 yok**, birincil dosya web sorgusunu düzeltti |
+| **⚠ Aleyhte bulgu** | Tanah'ta 4 kalem A′ rafında, Kur'an'da 0. **Ham hâliyle H1 lehine.** Puanlanmadı, üç gerekçe **okura açık yazıldı**, ve deftere şu işlendi: *ölçüt bulunursa kalem yeniden açılır* |
+| **Üçüncü kategori** | Kategori C: metin çevresinin **yanlış** inancını paylaşıyorsa bu nötr değil, insanî üretim lehine pozitif kanıt |
+| **Yanlışlayıcı** | Dört maddesi de üç korpusa simetrik |
+
+**Sonuç: 1 blok / 502 karakter → 11 blok / 21.030 karakter.** Sayfa metni 8.108'e çıktı.
+
+### 3 · `b02` — beş blok yazıldı
+
+| Blok | Ne getiriyor |
+|---|---|
+| **Üç kova ve tavanları** | `±0.30 / ±0.10 / 0.00`. Kilit tek başına hüküm vermez; hükmü kova verir ve **tavan önceden yazılıdır**. Ön-kayıt mantığının yoruma uygulanmış hâli |
+| **Kilit iki yönde de bağlar** | Aynı bölümden iki ters yönlü vaka: `34:3` *dharrah* bir **mucize** iddiasını düşürüyor (Lane: *"güneş ışığında görünen toz zerrecikleri"* = görünürlük eşiğinin kendi deyimi); `18:86` bir **hata** iddiasına karşı modern kurtarmayı reddediyor (Kaffâl'ın savunması 10. yy'a ait ve gerekçesi Yunan astronomisi) |
+| **Sayı şartı neden var** | Tek müfessir her iddia için bulunabilir. `banān` vakası: sözlük gerçekten iki okuma taşıyor, ama beş müfessir birlikte okununca baskın okuma **iddianın ters yönünde** çıkıyor (`مثل خف البعير`). Ve **iki yönlü kayıt**: "parmak uçları" okuması gelenekte gerçekten var |
+| **Dönem taramasının maliyeti** | Bir **yokluk iddiası** kurmak, ve iki soru birden sormak: mevcut muydu / yere ulaşmış mıydı |
+| **Yanlışlayıcı** | Dördü de protokolün kendisini hedefliyor, sonucunu değil |
+
+**Sonuç: 1 blok / 625 karakter → 6 blok / 6.948 karakter.**
+
+### 4 · Üretici hatası, ekran görüntüsüyle yakalandı
+
+Portal kaynak listelerinde `**kalın**` ve `*eğik*` yıldızları **metin olarak görünüyordu**: üretici markdown vurgusunu HTML'e çevirmiyordu, yalnız `` `kod` `` çeviriyordu. Ölçüm bunu göremezdi (karakter sayısı doğruydu). **Ekran görüntüsü yakaladı.**
+
+Düzeltme iki turlu oldu: ilk regex `**Yazar, *Eser* s.**` gibi **iç içe vurguyu** bölüyordu; sıra düzeltildi (önce kalın, içi `*` içerebilir; sonra eğik). Sekiz bölümün hepsinde yeniden üretildi ve sıfır kalan yıldız doğrulandı.
+
+> **K-109'un dersinin tekrarı:** bazı kusurlar yalnız **bakınca** görünür. Sayaç doğru, dosya doğru, sözdizimi temiz, ve sayfa yanlış duruyor.
+
+### 5 · Etki
+
+**Katsayı hareketi: SIFIR.** `L ∈ [−1.300, −0.775]`. Değişen: portalın en ince iki sayfası artık arşivin en çok gösterilmesi gereken iki şeyini gösteriyor, ve `b11`'de **bu çalışmanın aleyhine olan bulgu** ilk kez okura görünür hâlde.
+
+---
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -3978,9 +4035,9 @@ Ad yok, nüsha yok, sürüm yok, adres yok. Ve bu korpus şunu taşıyor:
 | ~~İ-73~~ | ~~Parry metin 12.441~~ | F | **KAPANDI (K-103)** — Faik buldu, okundu; numaralandırma devam ediyor, son satır **13.345** |
 | ~~İ-74~~ | ~~13.326 hangi kipten?~~ | C/F | **KAPANDI (K-103) — SÖYLENEN.** Arşivin rakamı doğruymuş; K-102'nin "yazdırılan" çıkarımı yanlıştı |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
-| **İ-78** | `b11` (simetri testi) derin katmanı **502 karakter**, arkasında **290 KB** doküman var — portalın en kötü kapsama oranı. Malzeme `11d` §H'de hazır (iki soruluk dönem taraması + MÖ 3. yy Kudüs / MS 7. yy Hicaz karşılaştırması) | C | yeni (K-117) |
+| ~~İ-78~~ | `b11` (simetri testi) derin katmanı **502 karakter** — malzeme `11d` §H'de hazırdı | C | **KAPANDI (K-119)** — sekiz blok yazıldı: kova tablosu · dört kalem adlarıyla · on maddelik dönem taraması · Luka 23:45 vitrin vakası · iletimin iki imzası · Yeni Ahit tarafı · **aleyhte bulgu** · üçüncü kategori · yanlışlayıcı. **502 → 21.030 karakter** |
 | **İ-80** | ⚠ **Buhârî korpusunun kaynağı:** `04 dil` kümesinin manşetini (Kur'an %27 daha homojen, z = −40) taşıyan 555 bin jetonluk korpusun adı, nüshası ve adresi hiçbir yerde yok. Diğer beş korpusun hepsinin var. **Katsayı oynatılmadı, açık ilan edildi** | C | **yeni (K-118)** |
-| **İ-79** | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter — oysa protokol bütün bölümlerin dayandığı yöntem. Malzeme `00-yontem-el-kitabi` §4 | C | yeni (K-117) |
+| ~~İ-79~~ | `b02` (anlam kilidi) derin katmanı tek blok, 625 karakter, oysa protokol bütün bölümlerin dayandığı yöntem | C | **KAPANDI (K-119)** — beş blok yazıldı: üç kova ve tavanları · kilidin iki yönde de bağladığı iki vaka (`34:3` ve `18:86`) · sayı şartının gerekçesi (`banān`) · dönem taramasının maliyeti · yanlışlayıcı. **625 → 6.948 karakter** |
 | **İ-77** | Hunayn b. İshâk, *Risâle* — Sergius'a atfedilen Galen çevirilerinin **sayısı** (arşivin kullandığı "26" rakamının kaynağı). Çekirdek iddia K-115'te Brock'la künyelendi; açık olan yalnız rakam ve **yük taşımıyor** | C | yeni (K-115) |
 | **İ-75** | **Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389** — `Recasting` kaleminin (−0.10) birincil dayanağı; K-113'te **hiç okunmadığı** mekanik olarak tespit edildi. Witztum 2011 künyesi de eksik (`12b` 564) | **F** | **yeni (K-113).** Katsayı oynatılmadı; açık ilan edildi. Kalem C derecesinde, sıfırlansa işaret dört kuralda da korunuyor |
 | **İ-76** | `Uygun vahiy` (−0.25) kaleminin kaynak-eleştirel ayağı: **Görke** ve **Powers (2011)** okuma kaydında yok. Çekirdeği (33:50 metnin kendisinde) birincil ve sağlam | C | yeni (K-113) |

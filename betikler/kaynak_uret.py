@@ -90,9 +90,11 @@ def portal_blok(b):
     ham = "\n".join(h)
     # markdown `kod` -> <code>kod</code>  (kacistan ONCE, yoksa backtick metne sizar)
     ham = re.sub(r"`([^`]+)`", r"<code>\1</code>", ham)
-    # markdown **kalin** -> <strong>  (K-118: yeni satirlar ** kullaniyordu,
-    # uretici cevirmiyordu ve portalda YILDIZLAR gorunuyordu — ekran goruntusu yakaladi)
-    ham = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", ham)
+    # markdown vurgu -> HTML.  (K-118: portalda YILDIZLAR gorunuyordu; ekran
+    # goruntusu yakaladi. K-119: ic ice vurgu da var — **Yazar, *Eser* s.**;
+    # once KALIN (ici *  icerebilir), sonra EGIK. Sirasi onemli.)
+    ham = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ham)
+    ham = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", ham)
     # Blok bir JS SABLON DIZESI icine giriyor: backtick ve ${ kacisla yazilmali.
     # (Ilk denemede `ashaar` kaynak adindaki backtick sablonu kirdi — node --check yakaladi.)
     return ham.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")

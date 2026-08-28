@@ -63,7 +63,7 @@ Bu not arşivin dizinidir; bağlantılar standart göreli yollardır ve hem GitH
 
 ## 12 · Kararlar, kaynakça, denetim
 
-- [Arşiv karar kaydı · 118 karar, gerekçeleriyle](dokumanlar/12-arsiv-karar-kaydi.md)
+- [Arşiv karar kaydı · 119 karar, gerekçeleriyle](dokumanlar/12-arsiv-karar-kaydi.md)
 - [Kaynakça + `[DOĞRULANMADI]` listesi](dokumanlar/12b-kaynakca-ve-dogrulanmamis-kaynaklar.md)
 - [**Okuma kaydı** · ne okundu, nereye kadar, nasıl erişildi](dokumanlar/12d-okuma-kaydi.md)
 - [Bağımsız denetim raporu (2026-08-26)](dokumanlar/12c-bagimsiz-denetim-2026-08-26.md)

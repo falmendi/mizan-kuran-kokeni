@@ -459,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 118 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 119 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -681,7 +681,50 @@ S.b02 = {
     {b:"Neden bu sıra? Bir örnek üzerinden", et:"gerekçe", g:`
 <p>Diyelim ki bir ayette "gökleri direksiz yükselttik" geçiyor. Modern bilgiyi bilen bir okur bunu kolayca kütleçekimi olarak okuyabilir; ifade uyar gibi durur.</p>
 <p>Protokol önce sözlüğü ve müfessiri açar. Klasik kaynaklarda bu ifade üzerine iki görüş var: "hiç direk yok" ve "direkleri var ama görmüyoruz". İkincisini savunanlardan biri direklerin <em>Kaf dağı üzerinde</em> durduğunu söylüyor. Yani ifadenin dönem-içi tartışması, kütleçekimiyle değil, dönemin kozmografyasıyla ilgili.</p>
-<p>Kilit konduktan sonra modern okuma tartılabilir. Bu örnekte oturmuyor. Sıra ters olsaydı, modern okumanın uyduğu izlenimi kilidi kendisi belirleyecekti.</p>`}
+<p>Kilit konduktan sonra modern okuma tartılabilir. Bu örnekte oturmuyor. Sıra ters olsaydı, modern okumanın uyduğu izlenimi kilidi kendisi belirleyecekti.</p>`},
+    {b:"Kilidin kendisi: üç kova ve tavanları", id:"derin-kova02", et:"ölçü", g:`
+<p>Kilit tek başına bir hüküm vermez; hükmü <strong>kova</strong> verir. Kilitlenen anlam modern iddiayla karşılaştırıldığında sonuç üçünden birine düşer, ve her kovanın <strong>katsayı tavanı</strong> önceden yazılıdır. Sonradan pazarlık edilmez.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Kova</th><th>Koşul</th><th class="sag">Tavan</th></tr></thead>
+<tbody>
+<tr><td><strong>Güçlü</strong></td><td>Kilitli anlam modern bilgiyle örtüşüyor · dönem taramasında öncül <em>bulunamadı</em> · çeviriden bağımsız</td><td class="sag"><span class="mono">±0.30</span></td></tr>
+<tr><td><strong>Tartışmalı</strong></td><td>Kilitli anlam kısmen örtüşüyor, ya da dönem taramasında yakın öncül var</td><td class="sag"><span class="mono">±0.10</span></td></tr>
+<tr><td><strong>Zayıf</strong></td><td>Örtüşme ancak modern sonrası okumayla kuruluyor · çeviriye bağlı · öncülü belgelenmiş</td><td class="sag"><span class="mono">0.00</span></td></tr>
+</tbody></table></div>
+<p>Tavanların işlevi şu: bir kalem "tartışmalı" damgası yediyse, sonraki bir turda ne kadar ikna edici görünürse görünsün <strong>0.10'u aşamaz</strong>. Ölçü, o kalemi savunanın hevesinden bağımsız.</p>
+<div class="uyari n"><b>ÖN-KAYIT MANTIĞI</b><div>Bu, <a href="#/tr/b04">4. bölümdeki</a> sayısal ön-kayıtla aynı fikrin yoruma uygulanmış hâli: kuralı <strong>sonucu görmeden</strong> yaz, sonra uygula. Sayıda ön-kayıt hipotezi ve sayım birimini kilitler; burada anlamı kilitler.</div></div>`},
+    {b:"Kilit iki yönde de bağlar: aynı bölümden iki vaka", id:"derin-simetri02", et:"simetri", g:`
+<p>Bir prosedürün dürüst olduğunu gösteren şey, <strong>kimin lehine çalıştığından bağımsız</strong> işlemesidir. Aynı kural aynı bölümde iki kez, iki ters yöne uygulandı.</p>
+<h4 style="margin-top:22px">Yön 1 · Kilit bir <em>mucize</em> iddiasını düşürüyor</h4>
+<p><span class="ayet">34:3</span> <span class="terim">dharrah</span> — iddia: "zerre ağırlığı" atom, "ondan daha küçüğü" atom altı parçacık. Protokol sözlüğü açıyor. Halîl b. Ahmed (<em>Kitâbü'l-Ayn</em>): <span class="mono">الذَّرُّ: صِغارُ النَّمل</span> <strong>"küçük karıncalar"</strong>. Lane'in verdiği ikinci anlam:</p>
+<blockquote><em>"the motes that are seen in a ray of the sun that enters through an aperture"</em><br>bir delikten giren güneş ışığında görünen toz zerrecikleri.</blockquote>
+<p>Bu, klasik Arapçanın <strong>"gözle görülebilen en küçük şey"</strong> için kullandığı deyimdir. İddia görülemeyen bir şey arıyordu; kelimenin kendi tanımı görünürlük eşiğini adlandırıyor. <strong>Kova C.</strong> İddia kendi zemininde öldü.</p>
+<h4 style="margin-top:22px">Yön 2 · Aynı kilit bir <em>hata</em> iddiasına karşı modern kurtarmayı reddediyor</h4>
+<p><span class="ayet">18:86</span> güneşin çamurlu pınarda batması. Savunma: "bu bir görsel izlenim anlatımı". Protokol sorar: <em>bu okuma dönem içinde var mı?</em></p>
+<p>Cevap: rasyonalist "görsel izlenim" savunması <strong>10. yüzyıla</strong> ait (Kaffâl, ö. 365/976) ve gerekçesi <strong>Yunan astronomisi</strong>. Asıl anlam değil, sonradan gelen uyarlama. Ve dönem içi belge daha da net: İbn Abbâs ile Muâviye ihtilaf edince Kaʿb el-Ahbâr'ı hakem yapıyorlar ve <em>"bunu Tevrat'ta nasıl buluyorsun?"</em> diye soruyorlar.</p>
+<div class="uyari n"><b>ASIL NOKTA</b><div>Kilidi bir tarafın işine geldiğinde uygulayıp öbür tarafta gevşetmek, ölçüyü ölçü olmaktan çıkarır. Bu yüzden kural şöyle yazıldı: <strong>bir mucize iddiasını düşüren klasik anlam, bir hata iddiasına karşı modern kurtarmaya da izin vermez.</strong></div></div>`},
+    {b:"En az üç müfessir, en az iki sözlük: neden sayı şartı var", id:"derin-sayi02", et:"koruma", g:`
+<p>Tek bir müfessir her iddia için bulunabilir. Klasik tefsir külliyatı geniştir ve bir ayet üzerine çoğu zaman <strong>birden fazla kavil</strong> taşır; içinden işe geleni seçmek, kilit değil <em>seçmeli alıntıdır</em>.</p>
+<p>Sayı şartı bunu engelliyor. Ve etkisi somut: <span class="ayet">75:3-4</span> <span class="terim">banān</span> vakasında sözlük gerçekten <strong>iki okuma birden</strong> taşıyor ("parmak uçları" ve "parmaklar"). Ama beş müfessir birlikte okunduğunda baskın okuma çıkıyor, ve <strong>iddianın ters yönünde</strong>:</p>
+<blockquote>İbn Abbâs naklı: <span class="mono">مثل خف البعير</span> — parmakların ayrımı kaldırılıp <strong>"deve ayağı gibi tek parça"</strong> yapılabilirdi.</blockquote>
+<p>Yani ayet, parmak izinin <em>ayırt ediciliğinden</em> değil, parmakların <em>ayrımının kaldırılabilmesinden</em> söz ediyor. Tek bir sözlük maddesiyle yetinilseydi, iddiaya uyan okuma bulunabilirdi ve bulunan şey kilit sayılırdı.</p>
+<div class="uyari n"><b>İKİ YÖNLÜ KAYIT</b><div>Aynı turda bu çalışmanın <strong>aleyhine</strong> olan bir bulgu da kaydedildi: "parmak uçları" okuması gelenekte <strong>gerçekten vardır</strong> (Cevherî; <em>Lisân</em>'ın ikinci kavli). Yani iddianın dayandığı kelime anlamı uydurma değil. Düşen şey kelime değil, ondan çıkarılan sonuç.</div></div>`},
+    {b:"Protokolün pahalı adımı: dönem taraması", id:"derin-donem02", et:"6. adım", g:`
+<p>Altı adımın en zoru sonuncusu, çünkü bir <strong>yokluk iddiası</strong> kurmayı gerektiriyor. "7. yüzyılda kimse bunu bilmiyordu" cümlesi, ancak taranmış külliyatlarla söylenebilir:</p>
+<ul>
+  <li><strong>Yunan:</strong> Aristoteles · Galen · Hipokratik külliyat · Batlamyus</li>
+  <li><strong>Süryani:</strong> tıp ve kozmoloji aktarım hattı</li>
+  <li><strong>Yakın Doğu:</strong> Babil, Mısır, rabbinik külliyat</li>
+</ul>
+<p>Ve tarama iki soru sorar, biri yetmez: <em>(a)</em> bilgi o dönemde <strong>mevcut muydu</strong>, <em>(b)</em> metnin yazıldığı <strong>yere ulaşmış mıydı</strong>. Mevcut olmak yetmez; iletim kanalı gösterilmeli. Aynı tarama Tevrat ve İncil için de koşuldu, <a href="#/tr/b11">11. bölümde</a> on madde üzerinden.</p>
+<p class="alt">Taramanın maliyeti şurada görünüyor: dönem taraması yapılmadan hiçbir kalem "güçlü" kovaya giremiyor, ve bu çalışmanın güçlü kovası <strong>üç metinde de boş</strong>.</p>`},
+    {b:"Bu protokolü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li>Kilitlenen bir anlamın, aynı dönemin başka bir modern öncesi tanığıyla <strong>çürütülmesi</strong>: sözlük ya da müfessir gösterilip kilidin yanlış konduğunun kanıtlanması.</li>
+  <li>Protokolün bir yönde gevşek uygulandığı bir örnek: aynı kanıt türünün mucize iddiasında reddedilip hata iddiasında kabul edildiği (ya da tersi) bir vaka.</li>
+  <li>Kova tavanlarının bir kalemde <strong>aşıldığının</strong> gösterilmesi.</li>
+  <li>Dönem taramasının atladığı bir külliyat gösterilip, orada aranan bilginin bulunması — bu, "güçlü kova boş" sonucunu değil, taramanın yeterliliğini çürütür.</li>
+</ul>`}
   ],
   notlar:[
     ["Anlam kilidi","Dönem-içi anlamı en eski sözlük ve tefsirlerden sabitleme kuralı."],
@@ -807,8 +850,8 @@ S.b03 = {
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">okunmadı</span><div><strong>Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), *Unlocking the Medinan Qurʾan*, Brill 2022: 315-389</strong> <span class="terim">— kalem: Recasting</span><br><code>Recasting</code> kaleminin (−0.10) birincil dayanağı; K-113'te hiç okunmadığı mekanik olarak tespit edildi (İ-75)</div></li>
-<li><span class="cip acik">künye eksik</span><div><strong>Witztum, Joseph (2011)</strong> <span class="terim">— kalem: Recasting</span><br>*Recasting* teriminin kaynağı; <code>12b</code> 564'te künye eksik olarak kayıtlı</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>Zellentin, "Law in the Medinan Qurʾan", in Sinai (ed.), <em>Unlocking the Medinan Qurʾan</em>, Brill 2022: 315-389</strong> <span class="terim">— kalem: Recasting</span><br><code>Recasting</code> kaleminin (−0.10) birincil dayanağı; K-113'te hiç okunmadığı mekanik olarak tespit edildi (İ-75)</div></li>
+<li><span class="cip acik">künye eksik</span><div><strong>Witztum, Joseph (2011)</strong> <span class="terim">— kalem: Recasting</span><br><em>Recasting</em> teriminin kaynağı; <code>12b</code> 564'te künye eksik olarak kayıtlı</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Goudarzi, "The Eucharist in the Qurʾan", ICMR 34/2 (2023) — tam metin</strong><br>Yayıncı, kurum deposu, iki akademik ağ ve bir açık erişim tarayıcısı denendi; açık erişim kopya yok</div></li>
 <li><span class="cip acik">erişilemedi</span><div><strong>Sinai, bir cildin 10. bölümü (365-402)</strong><br>Yalnız yazardan istenebiliyor</div></li>
 </ul>
@@ -1452,7 +1495,7 @@ S.b09 = {
 </ul>
 <h4 style="margin-top:22px">Kalem: <strong>Embriyoloji donemde mevcut</strong> <span class="mono">-0.30</span></h4>
 <ul class="kunye">
-<li><span class="cip dusuk">açık erişim</span><div><strong>Brock, "Sergios of Reshʿayna (d. 536)", *GEDSH*</strong> — maddenin tamamı; Galen'in Süryaniceye aktarımı ve Hunayn'ın atfı</div></li>
+<li><span class="cip dusuk">açık erişim</span><div><strong>Brock, "Sergios of Reshʿayna (d. 536)", <em>GEDSH</em></strong> — maddenin tamamı; Galen'in Süryaniceye aktarımı ve Hunayn'ın atfı</div></li>
 <li><span class="cip dusuk">tenkitli baskı</span><div><strong>Galenos, De semine, CMG V 3,1 (De Lacy 1992)</strong> — I 9,2-10 (ss. 93, 95) ve I 10,13 (s. 101)</div></li>
 <li><span class="cip notr">kısmî</span><div><strong>Soranos, Gynaecia 1.39.1</strong> — pasajın künyesi; baskı sayfası doğrulanmadı</div></li>
 </ul>
@@ -1474,21 +1517,21 @@ S.b09 = {
 </ul>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
-<li><span class="cip notr">dijital nüsha</span><div><strong>**Aristoteles, *Generation of Animals* II.6<strong></strong> — </strong>sıra ters:<strong> ette en saf malzeme, kemik/sinir "en son biçimlenir" — 23:14'ün sırası Aristoteles'ten gelmiyor</div></li>
-<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>Fayyûmî, *el-Misbâhu'l-münîr*<strong></strong> — <code>ع ل ق</code> maddesi; Bucaille'in "çeviri hatası" iddiasının karşısındaki dördüncü tanık</div></li>
-<li><span class="cip notr">tafsir.app · sözlük hattı</span><div><strong></strong>Zemahşerî, *el-Keşşâf* ve *Esâsü'l-Belâga*<strong></strong> — 86:7 · 21:30 · 57:25 üzerine kayıtlar + <code>م ر ج</code> maddesi. 86:7'de "el-ʿazm ve'l-ʿasab erkekten" — </strong>Niddah 31a ile birebir örtüşüyor<strong></div></li>
-<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>er-Râgıb el-İsfahânî, *el-Müfredât*<strong></strong> — <code>ع ل ق</code> maddesi: "çocuğun kendisinden olduğu ʿalaqa = donmuş kan"</div></li>
-<li><span class="cip notr">dijital sözlük hattı</span><div><strong></strong>İbn Fâris, *Mekâyîsü'l-luga***</strong> — <code>ع ل ق</code> maddesi: kök "yüksek bir şeye asılmak"; <code>ʿalaq</code> = donmuş kan (*ed-demü'l-câmid*)</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>Cevherî *Sıhâh* · İbn Manzûr *Lisân* (<code>بنن</code>)</strong> — <code>بنان</code> maddesi: "parmak uçları" ve "parmaklar" iki okuma; Câbir'in Uhud naklı</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>Halîl b. Ahmed *Kitâbü'l-Ayn* · Sâhib b. Abbâd *el-Muhît* · Lane (<code>ذر</code>)</strong> — <code>ذرّة</code>: "küçük karıncalar" · "güneş ışığındaki toz zerrecikleri"</div></li>
-<li><span class="cip dusuk">açık erişim</span><div><strong>INTERPOL, *A History of Fingerprints*</strong> — parmak izinin işaret olarak kullanım tarihi; MS 650 *Yung-Hwui*; Grew 1684 → Galton 1892</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>Taberî · Kurtubî · İbn Kesîr · Bagavî · Sa'dî</strong> — 75:3-4 — İbn Abbâs naklı "deve ayağı gibi"; *sülâmiyyât* okuması</div></li>
+<li><span class="cip notr">dijital nüsha</span><div><strong><strong>Aristoteles, <em>Generation of Animals</em> II.6</strong></strong> — <strong>sıra ters:</strong> ette en saf malzeme, kemik/sinir "en son biçimlenir" — 23:14'ün sırası Aristoteles'ten gelmiyor</div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong><strong>Fayyûmî, <em>el-Misbâhu'l-münîr</strong></em></strong> — <code>ع ل ق</code> maddesi; Bucaille'in "çeviri hatası" iddiasının karşısındaki dördüncü tanık</div></li>
+<li><span class="cip notr">tafsir.app · sözlük hattı</span><div><strong><strong>Zemahşerî, <em>el-Keşşâf</em> ve <em>Esâsü'l-Belâga</strong></em></strong> — 86:7 · 21:30 · 57:25 üzerine kayıtlar + <code>م ر ج</code> maddesi. 86:7'de "el-ʿazm ve'l-ʿasab erkekten" — <strong>Niddah 31a ile birebir örtüşüyor</strong></div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong><strong>er-Râgıb el-İsfahânî, <em>el-Müfredât</strong></em></strong> — <code>ع ل ق</code> maddesi: "çocuğun kendisinden olduğu ʿalaqa = donmuş kan"</div></li>
+<li><span class="cip notr">dijital sözlük hattı</span><div><strong><strong>İbn Fâris, <em>Mekâyîsü'l-luga</strong></em></strong> — <code>ع ل ق</code> maddesi: kök "yüksek bir şeye asılmak"; <code>ʿalaq</code> = donmuş kan (<em>ed-demü'l-câmid</em>)</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong>Cevherî <em>Sıhâh</em> · İbn Manzûr <em>Lisân</em> (<code>بنن</code>)</strong> — <code>بنان</code> maddesi: "parmak uçları" ve "parmaklar" iki okuma; Câbir'in Uhud naklı</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong>Halîl b. Ahmed <em>Kitâbü'l-Ayn</em> · Sâhib b. Abbâd <em>el-Muhît</em> · Lane (<code>ذر</code>)</strong> — <code>ذرّة</code>: "küçük karıncalar" · "güneş ışığındaki toz zerrecikleri"</div></li>
+<li><span class="cip dusuk">açık erişim</span><div><strong>INTERPOL, <em>A History of Fingerprints</em></strong> — parmak izinin işaret olarak kullanım tarihi; MS 650 <em>Yung-Hwui</em>; Grew 1684 → Galton 1892</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong>Taberî · Kurtubî · İbn Kesîr · Bagavî · Sa'dî</strong> — 75:3-4 — İbn Abbâs naklı "deve ayağı gibi"; <em>sülâmiyyât</em> okuması</div></li>
 </ul>
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">okunmadı</span><div><strong>İbn Sînâ, *el-Kânûn fi't-tıbb*, c. 2, s. 558</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı</div></li>
-<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, *Risâle*</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Sergius'a atfedilen Galen çevirilerinin <strong>sayısı</strong> buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>İbn Sînâ, <em>el-Kânûn fi't-tıbb</em>, c. 2, s. 558</strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Arapça metin henüz açılmadı; ortaçağ tıp geleneğinin embriyoloji şemasını nasıl aktardığı</div></li>
+<li><span class="cip acik">okunmadı</span><div><strong>Hunayn b. İshâk, <em>Risâle</em></strong> <span class="terim">— kalem: Embriyoloji donemde mevcut</span><br>Sergius'a atfedilen Galen çevirilerinin <strong>sayısı</strong> buradan geliyor; arşivin kullandığı rakam aracısızdı (İ-77, K-115)</div></li>
 </ul>
 `}
   ],
@@ -1651,45 +1694,148 @@ S.b11 = {
 <h2 id="karsi">Karşı yön ayetleri de tarandı</h2>
 <p>Aynı simetri, "bugün yanlış görünen ifadeler" için de uygulandı: üç metinde de dönemin kozmografyasını paylaşan ifadeler bulundu ve kaydedildi. Bir metni bu ifadeler yüzünden mahkûm eden bir ölçü, aynı sertlikle diğer ikisini de mahkûm eder. Bu yüzden ölçü, mahkûmiyet değil <strong>dönem tespiti</strong> olarak kullanılıyor.</p>`,
   derin:[
+    {b:"Üç metin, aynı protokol: tam sonuç tablosu", id:"derin-kova", et:"sayım", g:`
+<p>Üst katmandaki üç sayı (<span class="mono">3 · 0 · 4</span>) buradan çıkıyor. Aynı altı adımlı protokol, aynı kilit kuralları, aynı eşikler; her korpusta hem "mucize" iddiaları hem de <strong>karşı yön</strong> ayetleri tarandı.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th></th><th class="sag">Kur'an</th><th class="sag">Tanah</th><th class="sag">Yeni Ahit</th></tr></thead>
+<tbody>
+<tr><td>İncelenen "mucize" iddiası</td><td class="sag">8</td><td class="sag">8 (+1 ayrık kilit)</td><td class="sag">3 ana + 8 envanter</td></tr>
+<tr><td><strong>Kova A (güçlü)</strong></td><td class="sag"><strong>0</strong></td><td class="sag"><strong>0</strong></td><td class="sag"><strong>0</strong></td></tr>
+<tr><td>Kova B</td><td class="sag">var</td><td class="sag">4</td><td class="sag">0</td></tr>
+<tr><td>Kova C</td><td class="sag">var</td><td class="sag">4</td><td class="sag">3</td></tr>
+<tr><td>Kova D</td><td class="sag">—</td><td class="sag">1</td><td class="sag">8</td></tr>
+<tr><td>İncelenen karşı yön ayeti</td><td class="sag">5</td><td class="sag">10</td><td class="sag">6</td></tr>
+<tr><td><strong>Kova A′ (güçlü karşı kanıt)</strong></td><td class="sag"><strong>0</strong></td><td class="sag"><strong>4</strong></td><td class="sag"><strong>0</strong></td></tr>
+<tr><td>Kova B′</td><td class="sag">1 <span class="terim">(18:86)</span></td><td class="sag">2</td><td class="sag">2</td></tr>
+</tbody></table></div>
+<p>Bu tablonun tek başına söylediği şey şu: <strong>güçlü raf üç metinde de boş</strong>. Protokol Kur'an'a özel bir sonuç üretmiyor, çünkü hiçbirine üretmiyor.</p>`},
+    {b:"Peki protokol sadece \"hayır\" diyen bir makine olabilir mi?", id:"derin-dort", et:"ayırt etme gücü", g:`
+<p>Meşru itiraz. Sürekli olumsuz veren bir test, ölçmüyor da olabilir: eşiği yeterince yükseğe koyarsanız hiçbir şey geçmez ve sonuç bilgi taşımaz.</p>
+<p>Bu yüzden eşik <strong>bilerek gevşetildi</strong> ve ikinci bir raf tanımlandı: <em>"kesin değil ama dikkat çekici"</em>. Tanah tarafında <strong>dört kalem</strong> bu rafa girdi. Üst katmandaki "4" bu dördü sayıyor:</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Lokus</th><th>Ne var</th><th>Neden A′</th></tr></thead>
+<tbody>
+<tr><td><span class="ayet">Yar. 1:6</span><span class="terim">rāqīaʿ</span></td><td>Katı gök kubbe</td><td>Kökün kendisi (<span class="mono">רקע</span>) dövme, yayma anlamında; metin kendi kelime dağarcığında katı bir yüzey varsayıyor</td></tr>
+<tr><td><span class="ayet">Mez. 104:5</span></td><td>"Yeri temelleri üzerine kurdu, asla sarsılmasın diye"</td><td>Yerin hareketsizliği; dönemin standart kozmografyası</td></tr>
+<tr><td><span class="ayet">Lev. 11:6</span></td><td>Tavşan geviş getiren sayılıyor</td><td>Zoolojik olarak yanlış; diyet taksonomisinin içinde</td></tr>
+<tr><td><span class="ayet">Yar. 30:37-39</span></td><td>Yakup'un çubukları: çiftleşme anında görülen desen yavruya geçiyor</td><td><strong>Maternal impression</strong> — dönemin ortak yanlışı; Soranos <em>Gyn.</em> I.39 at yetiştiricilerinin aynı pratiğini anlatıyor</td></tr>
+</tbody></table></div>
+<div class="uyari n"><b>NE İSPATLIYOR</b><div>Prosedür, cömert davranmayı seçtiğinde <strong>"isabet" üretebiliyor</strong>. Yani Kur'an tarafında güçlü rafın boş çıkması, testin körlüğünden değil. Ayırt etme gücü bu dört kalemle kanıtlandı.</div></div>`},
     {b:"Gevşetilmiş eşik ne demek?", et:"kontrol", g:`
 <p>Bir protokolün ayırt etme gücü olduğunu göstermenin yolu, onun <em>bazı durumlarda pozitif verdiğini</em> göstermektir. Sürekli "hayır" diyen bir test, bilgi taşımıyor olabilir.</p>
 <p>Bu yüzden eşik bilerek gevşetildi ve ikinci bir raf tanımlandı: "kesin değil ama dikkat çekici". Tanah'ta dört kalem bu rafa girdi.</p>
 <p>Bunun anlamı çift yönlü. Bir yandan protokolün körlüğü olmadığını gösteriyor. Öte yandan gevşek eşiğin ne kadar kolay "isabet" ürettiğini de gösteriyor ki popüler listelerin tam olarak yaptığı budur.</p>`},
+    {b:"\"O dönemde zaten biliniyor muydu?\" — soru nasıl cevaplandı", id:"derin-donem", et:"10 madde", g:`
+<p>Protokolün en pahalı adımı bu. Bir ifadenin "döneminde bilinemezdi" olduğunu söylemek, bir <strong>yokluk iddiasıdır</strong>, ve yokluk iddiası ancak taranmış bir külliyatla kurulabilir. Tanah ve Yeni Ahit için tarama on madde üzerinden yürütüldü, her madde iki ayrı soruyla:</p>
+<ol>
+  <li><strong>Dönemde mevcut muydu?</strong> Yunan, Latin, Mısır ve Mezopotamya külliyatlarında belgeli arama.</li>
+  <li><strong>Metnin yazıldığı yere ulaşmış mıydı?</strong> Mevcut olmak yetmez; iletim kanalı gösterilmeli.</li>
+</ol>
+<div class="tablo-sar"><table>
+<thead><tr><th>Madde</th><th>Dönemde?</th><th>Yere ulaşmış?</th><th>Sonuç</th></tr></thead>
+<tbody>
+<tr><td>Yerin desteksiz asılması</td><td>Evet <span class="terim">(Anaksimandros, MÖ ~6. yy)</span></td><td>Kanıtlanamıyor</td><td>Yunan'da var, Kudüs'te <strong>yok</strong></td></tr>
+<tr><td>Yerin küreselliği</td><td><strong>Yerleşik</strong>, MÖ 4. yy'dan</td><td>Evet <span class="terim">(Helenistik)</span></td><td>MEVCUT</td></tr>
+<tr><td>Su döngüsü</td><td>Evet <span class="terim">(MÖ 6-4. yy Yunan)</span></td><td>Evet</td><td>MEVCUT</td></tr>
+<tr><td>Katı gök kubbe</td><td>Ortak Yakın Doğu malı</td><td>Zaten metnin içinde</td><td>MEVCUT</td></tr>
+<tr><td>Yıldızların sayısızlığı</td><td>Retorik trop; karşı gelenek de var <span class="terim">(Arşimet)</span></td><td>Gerekmiyor</td><td><strong>DEĞERLENDİRİLEMEZ</strong></td></tr>
+<tr><td>Kanın hayat taşıyıcısı olması</td><td>En yaygın antik kanaat</td><td>Gerekmiyor</td><td>MEVCUT</td></tr>
+<tr><td>Sünnet pratiği</td><td>MÖ ~2350'den beri Mısır'da</td><td>Evet <span class="terim">(Herodot II.104)</span></td><td>MEVCUT</td></tr>
+<tr><td>Maternal impression</td><td>Evet <span class="terim">(Yunan-Roma)</span></td><td>Kısmen</td><td>MEVCUT + <strong>dönemin ortak yanlışı</strong></td></tr>
+<tr><td>Tutulmanın yalnız yeni ayda olması</td><td>Kesin <span class="terim">(Plinius <em>NH</em> 2.56)</span></td><td>Evet</td><td>MEVCUT</td></tr>
+<tr><td>Atomculuk, görünmeyen nedenler</td><td>Evet <span class="terim">(Epikuros, Lucretius, Filon)</span></td><td>Evet</td><td>MEVCUT</td></tr>
+</tbody></table></div>
+<p><strong>Skor: 8 mevcut, 1 mevcut değil (iletim gerekçesiyle), 1 değerlendirilemez.</strong> Ve dikkat: tek "mevcut değil" hükmü bir mucize lehine değil, <em>iletim kanalı belgelenemediği</em> için verildi. Tarama, kendi eksik bilgisini de sonuç olarak yazıyor.</p>
+<p class="alt">Taramanın kendi doğrulama etiketleri var: <span class="mono">[BM-GR/LAT]</span> özgün dilde görüldü · <span class="mono">[BM-ÇEV]</span> güvenilir çeviride görüldü · <span class="mono">[İK]</span> yalnız ikincil · <span class="mono">[DOĞRULANMADI]</span>. Bu turda 1 + 26 + 11 dağılımı çıktı ve <strong>15 künye doğrulanamadı</strong>, sonda listelendi. Doğrulanamayan hiçbiri kullanılmadı.</p>`},
+    {b:"Vitrin vakası: \"o dönemin okuru fark edemezdi\" savunması sınandı ve çürüdü", id:"derin-luka", et:"yöntem kazanımı", g:`
+<p>Bilimsel mucize tartışmalarının en çok kullanılan kalkanı şudur: <em>"O dönemde kimse bunu fark edemezdi, dolayısıyla metnin ifadesi anakronik bir ölçüyle yargılanamaz."</em> Bu savunma genellikle <strong>sınanamaz</strong> olduğu için güçlüdür.</p>
+<p>Bu bölümde sınandı. Luka 23:45, çarmıh saatinde güneşin "tutulduğunu" söyler. Fısıh dolunayda olur; dolunayda güneş tutulması <strong>imkânsızdır</strong>. Soru şu: dönemin okuru bunu fark edebilir miydi?</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Tanık</th><th>Tarih</th><th>Ne diyor</th></tr></thead>
+<tbody>
+<tr><td>Plinius, <em>NH</em> 2.56</td><td>MS 77</td><td>Güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda olur</td></tr>
+<tr><td>Iulius Africanus, <em>Chron.</em> frg. XVIII</td><td>MS ~220</td><td><em>"Fısıh ayın on dördündedir… ay güneşin neredeyse tam karşısındayken nasıl tutulma olabilir?"</em></td></tr>
+<tr><td>Müstensihler</td><td>erken el yazmaları</td><td>Zor okumayı (<span class="mono">τοῦ ἡλίου ἐκλιπόντος</span>) kolay okumayla (<span class="mono">ἐσκοτίσθη ὁ ἥλιος</span>) değiştirdiler</td></tr>
+</tbody></table></div>
+<div class="uyari n"><b>SONUÇ</b><div>Antik okurlar metinleri <strong>kendi dönemlerinin bilimine karşı fiilen denetliyorlardı</strong>. Fark ettiler, yazdılar, hatta metni değiştirdiler. Bu, "anakronizm" itirazını bu maddede geçersiz kılar — ve aynı testin <a href="#/tr/b09">Kur'an bloğunda</a> da meşru olduğunu gösterir: klasik müfessirler bir ayette hiç sorun görmediyse, ya bilgi mevcut değildi ya da ayet o anlamı taşımıyordu.</div></div>`},
+    {b:"İletimin iki temiz imzası", id:"derin-iletim", et:"kanıt tipi", g:`
+<p>"Çevrede zaten dolaşıyordu" cümlesi kolayca spekülasyona kayar. İki vaka bunu <strong>metinsel olarak</strong> gösteriyor.</p>
+<h4 style="margin-top:22px">1 · Tesniye 28:23 ↔ Esarhaddon Ardıllık Antlaşması, satır 528-533</h4>
+<p>Asur imparatorluk antlaşma formülü (MÖ 672) ile Tesniye lanet listesi <strong>aynı iki motifi aynı sırayla</strong> kullanıyor: <em>tunç gök + demir toprak</em>. Aynı formül Homeros'a da geçmiş. Yani Asur'dan Ege'ye tek bir edebî havuz var, ve İbranice metin o havuzun içinde.</p>
+<h4 style="margin-top:22px">2 · 1 Enoch 72-82'deki Babil 2:1 gündüz oranı</h4>
+<p>Bu daha keskin. Yahudi bir metin (4Q208, MÖ 3. yy sonu), <strong>Filistin enlemi için yanlış</strong> olan bir Babil parametresini kullanıyor. Doğru bilginin paylaşılması tesadüf sayılabilir; <em>yanlış</em> bir parametrenin paylaşılması sayılamaz. Bu, ödünç almanın fiziksel imzasıdır.</p>
+<div class="uyari n"><b>NİYE ÖNEMLİ</b><div>İkinci vaka aynı zamanda iletim sorusunun cevabının <strong>ikili olmadığını</strong> gösteriyor: doğrudan erişim yoktu, ama Aramîce üzerinden dolaylı iletim vardı. "Evet/hayır" değil, <strong>hangi kanaldan, ne kadar bozularak</strong>.</div></div>`},
+    {b:"Yeni Ahit tarafı, ve bir metin bulgusu", id:"derin-ya", et:"11c", g:`
+<p>Üçüncü korpus için aynı altı adım koşuldu. Yunanca metin <strong>yerel SBLGNT korpusundan doğrudan</strong> çıkarıldı, ikinci elden değil; modern öncesi tanıklar Khrysostomos, Basileios, Origenes, Augustinus ve Filon'dan okundu.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Lokus</th><th>Modern iddia</th><th>Modern öncesi tanıklar ne diyor</th></tr></thead>
+<tbody>
+<tr><td><span class="ayet">İbr. 11:3</span></td><td>"Görünen, görünmeyenden yapıldı" = atom</td><td>Khrysostomos: <strong>yoktan yaratma</strong>. Basileios atomculuğu <em>adıyla</em> reddediyor. Origenes dört nitelik ve <span class="mono">ὕλη</span> üzerinden konuşuyor. Üçü de atomcu okumanın karşısında</td></tr>
+<tr><td><span class="ayet">2. Pet. 3</span></td><td><span class="mono">στοιχεῖα</span> eriyecek = nükleer imha</td><td>Augustinus <em>De civ. Dei</em> XX.16: dört unsurun <strong>nitelikleri</strong>. Ve "nükleer" okuma <em>daha zayıf</em> olan Bizans varyantına dayanıyor</td></tr>
+<tr><td><span class="ayet">Mat. 13:32</span></td><td>Hardal tohumu = en küçük tohum, botanik hata</td><td>Sefaria şerh hattı: <span class="mono">כְּחַרְדָּל</span> <strong>deyimsel</strong> kullanım, "çok küçük bir büyüklük için örnek"</td></tr>
+</tbody></table></div>
+<div class="uyari n"><b>ARŞİVİN KENDİ BULGUSU</b><div>Tarama sırasında bir metin sorusu çıktı: <strong>Luka 17:36 SBLGNT'de yok.</strong> Yerel dosyada 17. bab şöyle numaralanıyor: <span class="mono">…33 34 35 37</span>. Bir web sorgusu "SBLGNT bu ayeti içeriyor" cevabı vermişti; <strong>birincil dosya web'i düzeltti</strong>. Ayet Matta 24:40'tan asimilasyon.</div></div>`},
+    {b:"Ve bulgunun bu çalışmanın aleyhine olan tarafı", id:"derin-asimetri", et:"puanlanmadı", g:`
+<p>Tabloda göze çarpan bir asimetri var: Tanah'ta <strong>dört</strong> kalem güçlü karşı kanıt rafında, Kur'an'da <strong>sıfır</strong>. Ham hâliyle bu, aşkın kaynak hipotezi lehine bir veridir.</p>
+<p><strong>Puanlanmadı.</strong> Üç gerekçeyle, ve gerekçeler burada açık yazılıyor ki okur kendi tartabilsin:</p>
+<ol>
+  <li><strong>Tür ve hacim normalize edilemiyor.</strong> Dört kalemin ikisi (Lev. 11:6 diyet taksonomisi, Yar. 30:37-39 hayvan yetiştirme) Kur'an'da <em>karşılığı olmayan</em> metin türlerinden geliyor. Doğa hakkında daha çok konuşan metin, daha çok hata payı taşır; bu bir üstünlük ölçüsü değil, hacim farkı.</li>
+  <li><strong>Kalan ikisinin Kur'an muadili zaten puanlanmış.</strong> Rakia' ve Mez. 104:5 motiflerinin Kur'an karşılıkları (78:12 · 21:32 · 88:20 · 78:7) <a href="#/tr/b09">09'daki −0.30 kozmoloji kaleminin</a> içinde sayılı. İkinci kez saymak çift sayım olurdu.</li>
+  <li><strong>Beklenen yönde.</strong> MS 7. yüzyıl Yakın Doğu'sunda Batlamyus kozmolojisi Süryanice dolaşımdayken yazan bir yazar, MÖ 6. yüzyıl Yahuda'sında yazan bir yazardan <em>daha az</em> modern öncesi kozmolojik hata yapar. Bu, insanî üretim modelinin de öngördüğü bir sonuç.</li>
+</ol>
+<div class="uyari n"><b>KAYIT</b><div>Yine de deftere işlendi: <strong>hacim ve tür normalize edilebilir bir ölçüt bulunursa bu kalem yeniden açılmalıdır.</strong> Aleyhte veriyi kaydetmeden kaldırmak, bu çalışmanın kendi sözleşmesinin en ağır ihlali olurdu.</div></div>`},
+    {b:"Yönteme eklenen üçüncü kategori", id:"derin-kategori", et:"kural", g:`
+<p>Bu bölüm, el kitabına kalıcı bir ayrım kazandırdı. Önceden iki hüküm vardı: mucize, ya da mucize değil. Üçüncüsü gerekliydi.</p>
+<div class="tablo-sar"><table>
+<thead><tr><th>Kategori</th><th>Durum</th><th>Kanıt değeri</th></tr></thead>
+<tbody>
+<tr><td><strong>A</strong></td><td>Metin, çevresinin <em>doğru</em> inancını paylaşıyor</td><td>Sıfır <span class="terim">(LR ≈ 1)</span></td></tr>
+<tr><td><strong>B</strong></td><td>Metin, çevresinde <em>hiçbir yerde bulunmayan</em> doğru bir bilgi içeriyor</td><td>Aşkın kaynak lehine</td></tr>
+<tr><td><strong>C</strong> <span class="terim">(yeni)</span></td><td>Metin, çevresinin <em>yanlış</em> inancını paylaşıyor</td><td><strong>İnsanî üretim lehine</strong> <span class="terim">(LR &lt; 1)</span></td></tr>
+</tbody></table></div>
+<p>Yar. 30:37-39 açık bir C vakası: maternal impression inancı dönemin ortak yanlışıydı ve metin onu paylaşıyor. Kural simetrik uygulanıyor: aynı kategori Kur'an bloğunda da geçerli.</p>`},
+    {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
+<ul>
+  <li>Üç korpustan <strong>herhangi birinde</strong> güçlü rafı geçen bir doğa ifadesi bulunması. Eşik üçü için de aynı: kilitli anlam + dönemde yokluk + iletim kanalı yokluğu.</li>
+  <li>Gevşetilmiş eşikteki dört Tanah kaleminden birinin, modern öncesi tanıklarla <strong>çürütülmesi</strong> (örneğin rakia'ın klasik şârihlerde katı bir yüzey anlamına gelmediğinin gösterilmesi).</li>
+  <li>Protokolün bir korpusa sistematik olarak farklı uygulandığının gösterilmesi: aynı kanıt türünün birinde kabul, ötekinde ret edildiği bir örnek.</li>
+  <li>Puanlanmayan asimetri için hacim ve tür normalize eden bir ölçüt bulunması — bu durumda kalem yeniden açılır ve <strong>bu çalışmanın aleyhine</strong> işleyebilir.</li>
+</ul>`},
     {b:"Bu bölümü besleyen okumalar", id:"kaynaklar", et:"25 okuma", g:`
 <p>Bu bölümün sonucunu taşıyan okumalar. Her satır bir <strong>kanıt kalemine</strong> bağlı; kalemi olmayanlar bölümün bağlam okumasıdır. Liste elle yazılmıyor, <span class="mono">kaynak_haritasi.py</span>'den üretiliyor.</p>
 <h4 style="margin-top:22px"><strong>Bağlam okumaları</strong> <span class="terim">(tek bir kaleme bağlı değil)</span></h4>
 <ul class="kunye">
-<li><span class="cip notr">ikincil üzerinden</span><div><strong><strong>Anaksimandros · Epikuros · Lucretius</strong> tanıklıkları</strong> — yerin desteksiz asılı olması ve sayısız dünya doktrini; dönem taramasının Yunan ayağı *(Epikuros'un tam § künyesi DOĞRULANMADI listesinde)*</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong>**Aristoteles, *Meteorologica* I.9 ve *De Caelo* II.14<strong></strong> — su döngüsü ve yerin küreselliği kanıtları; MÖ 4. yy'dan MS 7. yy'a Yunan-Süryani müfredatının çekirdeği</div></li>
-<li><span class="cip notr">Weber State dijital nüshası</span><div><strong></strong>Arşimet, *Kum Hesabı (Arenarius)*<strong></strong> — antik dünyada çok büyük sayı kavrayışı mevcut</div></li>
-<li><span class="cip notr">augustinus.it (NBA, PL 34 esaslı)</span><div><strong></strong>Augustinus, *De civitate Dei* XX.16 ve XX.18<strong></strong> — "gökler" = yerin atmosferi; στοιχεῖα = dört-unsur nitelikleri</div></li>
-<li><span class="cip notr">NPNF çevirisi</span><div><strong></strong>Basileios, *Hexaemeron* I.2<strong></strong> — atomculuğu adıyla ve açıkça reddediyor</div></li>
-<li><span class="cip notr">Michigan Early Astronomy</span><div><strong></strong>Batlamyus yıldız kataloğu · Hipparkhos kataloğu<strong></strong> — katalog künyeleri ve sayımları; "yıldızlar sayılamaz" iddiasının dönem karşılığı</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong></strong>Batlamyus, *Almagest* I.4-I.6<strong></strong> — küresel yer · merkezî yer · nokta-oranlı yer; başlıklar doğrulandı</div></li>
-<li><span class="cip notr">Yonge çevirisi</span><div><strong></strong>Filon, *De opificio mundi* 16-25<strong></strong> — mimar analojisi §§17-20; νοητὸς κόσμος §§24-25 (künye biçimi K-026'da düzeltildi)</div></li>
-<li><span class="cip notr">dijital nüshalar</span><div><strong></strong>Herodot 2.104 · Ebers Papirüsü · Aten'e Büyük İlahi<strong></strong> — Mısır ayağı: sünnet, tıp, güneş ilahisi</div></li>
-<li><span class="cip notr">Internet Classics Archive</span><div><strong></strong>Hippokratik külliyat, *Airs Waters Places*<strong></strong> — El Kitabı §4'ün istediği dönem taramasının Yunan tıp ayağı</div></li>
-<li><span class="cip notr">CCEL, ANF VI</span><div><strong></strong>Julius Africanus, *Extant Fragments*<strong></strong> — çarmıh karanlığı tartışmasının antik tanığı</div></li>
-<li><span class="cip notr">NPNF çevirisi</span><div><strong></strong>Khrysostomos, *In ep. ad Hebraeos*, Hom. XXII<strong></strong> — İbr. 11:3'ü yoktan yaratma olarak okur; "atom" okumasının karşısında</div></li>
-<li><span class="cip notr">Vermont derlemesi + SEP</span><div><strong></strong>Ksenophanes fragmanları<strong></strong> — yerin desteksizliği tartışmasının erken tanığı</div></li>
-<li><span class="cip notr">sefaria.org</span><div><strong></strong>Menahem ben Saruq, *Maḥberet*<strong></strong> — Resh harfi bölümü çekildi; <code>רקע</code> maddesine ulaşılamadı, eksik açıkça beyan edildi</div></li>
-<li><span class="cip notr">açık erişim PDF</span><div><strong></strong>Noegel, "Sex, Sticks, and the Trickster in Gen. 30:31-43", *JANES* (1997)<strong> · </strong>Megahed, *Anthropologie* (2011)<strong></strong> — Yar. 30 çubuk pasajı ve Mısır sünneti için birincil literatür</div></li>
-<li><span class="cip notr">ANF çevirisi</span><div><strong></strong>Origenes, *De Principiis* II.1.4<strong></strong> — madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik</div></li>
-<li><span class="cip notr">birincil metin</span><div><strong></strong>Plinius, *Naturalis Historia* 2.56<strong></strong> — güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda — MS 77 tarihli açık ifade</div></li>
-<li><span class="cip notr">yerel korpus</span><div><strong></strong>SBLGNT — yerel MorphGNT korpusu<strong></strong> — analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan; </strong>Luka 17:36 SBLGNT'de YOK<strong> (<code>63-Lk.txt</code>: …33 34 35 37) — bir web sorgusu "içeriyor" demişti, birincil dosya düzeltti</div></li>
-<li><span class="cip notr">sefaria.org</span><div><strong></strong>Saadia Gaon<strong></strong> — Yar. 17:12 (kullanılan tek yer). </strong>Sınır kayıtlı:<strong> Sefaria'da yalnız Tora şerhleri var; Eyüp/İşaya'da Saadia görüşü verilmedi, rakia sözleri yalnız İbn Ezra'nın aktarımıyla biliniyor</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong></strong>Septuaginta<strong> ve </strong>Vulgata<strong></strong> — karşılaştırmalı okumalar; 27 + 12 anma</div></li>
-<li><span class="cip notr">biblia.com</span><div><strong></strong>Süleyman'ın Hikmeti 7:17-21<strong></strong> — Helenistik Yahudi doğa bilgisi</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong></strong>Talmud<strong> (Berakhot 58b vd.) ve </strong>Midraş<strong> (Bereşit Rabba)</strong> — takımyıldız, gök kubbe ve yaratılış pasajları</div></li>
-<li><span class="cip notr">sefaria.org</span><div><strong></strong>Targum Onkelos<strong></strong> — ilgili ayet lokusları; Aramîce tanık</div></li>
-<li><span class="cip notr">Sefaria sözlük API'si</span><div><strong></strong>İbranice sözlük hattı: BDB (1906) · Klein (1987) · Jastrow (1903) · HALOT · Gesenius<strong></strong> — kök maddeleri; hepsi modern sözlük, <code>[MODERN SÖZLÜK — kanıt değeri yok]</code> etiketiyle kullanıldı</div></li>
-<li><span class="cip dusuk">dijital külliyat</span><div><strong>Klasik Yahudi şerh hattı: </strong>Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David**</strong> — 61 ayrı ayet lokusu üzerine şerhler; 1.786 İbranice metin bloğu doğrudan alıntılandı (Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.)</div></li>
+<li><span class="cip notr">ikincil üzerinden</span><div><strong><strong>Anaksimandros · Epikuros · Lucretius</strong> tanıklıkları</strong> — yerin desteksiz asılı olması ve sayısız dünya doktrini; dönem taramasının Yunan ayağı <em>(Epikuros'un tam § künyesi DOĞRULANMADI listesinde)</em></div></li>
+<li><span class="cip notr">birincil metin</span><div><strong><strong>Aristoteles, <em>Meteorologica</em> I.9 ve <em>De Caelo</em> II.14</strong></strong> — su döngüsü ve yerin küreselliği kanıtları; MÖ 4. yy'dan MS 7. yy'a Yunan-Süryani müfredatının çekirdeği</div></li>
+<li><span class="cip notr">Weber State dijital nüshası</span><div><strong><strong>Arşimet, <em>Kum Hesabı (Arenarius)</strong></em></strong> — antik dünyada çok büyük sayı kavrayışı mevcut</div></li>
+<li><span class="cip notr">augustinus.it (NBA, PL 34 esaslı)</span><div><strong><strong>Augustinus, <em>De civitate Dei</em> XX.16 ve XX.18</strong></strong> — "gökler" = yerin atmosferi; στοιχεῖα = dört-unsur nitelikleri</div></li>
+<li><span class="cip notr">NPNF çevirisi</span><div><strong><strong>Basileios, <em>Hexaemeron</em> I.2</strong></strong> — atomculuğu adıyla ve açıkça reddediyor</div></li>
+<li><span class="cip notr">Michigan Early Astronomy</span><div><strong><strong>Batlamyus yıldız kataloğu · Hipparkhos kataloğu</strong></strong> — katalog künyeleri ve sayımları; "yıldızlar sayılamaz" iddiasının dönem karşılığı</div></li>
+<li><span class="cip notr">birincil metin</span><div><strong><strong>Batlamyus, <em>Almagest</em> I.4-I.6</strong></strong> — küresel yer · merkezî yer · nokta-oranlı yer; başlıklar doğrulandı</div></li>
+<li><span class="cip notr">Yonge çevirisi</span><div><strong><strong>Filon, <em>De opificio mundi</em> 16-25</strong></strong> — mimar analojisi §§17-20; νοητὸς κόσμος §§24-25 (künye biçimi K-026'da düzeltildi)</div></li>
+<li><span class="cip notr">dijital nüshalar</span><div><strong><strong>Herodot 2.104 · Ebers Papirüsü · Aten'e Büyük İlahi</strong></strong> — Mısır ayağı: sünnet, tıp, güneş ilahisi</div></li>
+<li><span class="cip notr">Internet Classics Archive</span><div><strong><strong>Hippokratik külliyat, <em>Airs Waters Places</strong></em></strong> — El Kitabı §4'ün istediği dönem taramasının Yunan tıp ayağı</div></li>
+<li><span class="cip notr">CCEL, ANF VI</span><div><strong><strong>Julius Africanus, <em>Extant Fragments</strong></em></strong> — çarmıh karanlığı tartışmasının antik tanığı</div></li>
+<li><span class="cip notr">NPNF çevirisi</span><div><strong><strong>Khrysostomos, <em>In ep. ad Hebraeos</em>, Hom. XXII</strong></strong> — İbr. 11:3'ü yoktan yaratma olarak okur; "atom" okumasının karşısında</div></li>
+<li><span class="cip notr">Vermont derlemesi + SEP</span><div><strong><strong>Ksenophanes fragmanları</strong></strong> — yerin desteksizliği tartışmasının erken tanığı</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong><strong>Menahem ben Saruq, <em>Maḥberet</strong></em></strong> — Resh harfi bölümü çekildi; <code>רקע</code> maddesine ulaşılamadı, eksik açıkça beyan edildi</div></li>
+<li><span class="cip notr">açık erişim PDF</span><div><strong><strong>Noegel, "Sex, Sticks, and the Trickster in Gen. 30:31-43", <em>JANES</em> (1997)</strong> · <strong>Megahed, <em>Anthropologie</em> (2011)</strong></strong> — Yar. 30 çubuk pasajı ve Mısır sünneti için birincil literatür</div></li>
+<li><span class="cip notr">ANF çevirisi</span><div><strong><strong>Origenes, <em>De Principiis</em> II.1.4</strong></strong> — madde tartışması dört nitelik ve ὕλη üzerinden; Aristotelesçi-Stoacı fizik</div></li>
+<li><span class="cip notr">birincil metin</span><div><strong><strong>Plinius, <em>Naturalis Historia</em> 2.56</strong></strong> — güneş tutulması yalnız kavuşumda, ay tutulması yalnız dolunayda — MS 77 tarihli açık ifade</div></li>
+<li><span class="cip notr">yerel korpus</span><div><strong><strong>SBLGNT — yerel MorphGNT korpusu</strong></strong> — analiz edilen bütün lokusların Yunanca metni doğrudan dosyadan; <strong>Luka 17:36 SBLGNT'de YOK</strong> (<code>63-Lk.txt</code>: …33 34 35 37) — bir web sorgusu "içeriyor" demişti, birincil dosya düzeltti</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong><strong>Saadia Gaon</strong></strong> — Yar. 17:12 (kullanılan tek yer). <strong>Sınır kayıtlı:</strong> Sefaria'da yalnız Tora şerhleri var; Eyüp/İşaya'da Saadia görüşü verilmedi, rakia sözleri yalnız İbn Ezra'nın aktarımıyla biliniyor</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong><strong>Septuaginta</strong> ve <strong>Vulgata</strong></strong> — karşılaştırmalı okumalar; 27 + 12 anma</div></li>
+<li><span class="cip notr">biblia.com</span><div><strong><strong>Süleyman'ın Hikmeti 7:17-21</strong></strong> — Helenistik Yahudi doğa bilgisi</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong><strong>Talmud</strong> (Berakhot 58b vd.) ve <strong>Midraş</strong> (Bereşit Rabba)</strong> — takımyıldız, gök kubbe ve yaratılış pasajları</div></li>
+<li><span class="cip notr">sefaria.org</span><div><strong><strong>Targum Onkelos</strong></strong> — ilgili ayet lokusları; Aramîce tanık</div></li>
+<li><span class="cip notr">Sefaria sözlük API'si</span><div><strong><strong>İbranice sözlük hattı: BDB (1906) · Klein (1987) · Jastrow (1903) · HALOT · Gesenius</strong></strong> — kök maddeleri; hepsi modern sözlük, <code>[MODERN SÖZLÜK — kanıt değeri yok]</code> etiketiyle kullanıldı</div></li>
+<li><span class="cip dusuk">dijital külliyat</span><div><strong>Klasik Yahudi şerh hattı: <strong>Raşi · Radak · İbn Ezra · Ramban · Ralbag · Metsudat David</strong></strong> — 61 ayrı ayet lokusu üzerine şerhler; 1.786 İbranice metin bloğu doğrudan alıntılandı (Mez. 75:4 · 104:5 · Eyüp 9:6 · 26:7 · 38:31 · İşa. 40:22 · Yar. 1:6 · 7:11 · 30:37 vd.)</div></li>
 </ul>
 <h4 style="margin-top:26px">Açık künyeler <span class="terim">(bu bölümde okunmamış olanlar)</span></h4>
 <p class="alt">Arşivin kuralı: okunamayan kaynak gizlenmez, sayısıyla birlikte yayımlanır.</p>
 <ul class="kunye">
-<li><span class="cip acik">erişilemedi</span><div><strong>Origenes, *Comm. in Matthaeum Series* 134 (GCS 38) · Metzger, *A Textual Commentary* · Khrysostomos PG sütunları (PG 63 · PG 58)</strong><br><code>11c</code> analizine <strong>dâhil edilmedi</strong>; dosyanın kendi [DOĞRULANMADI] listesinde açık</div></li>
-<li><span class="cip acik">erişilemedi</span><div><strong>Yonah ibn Cenah, *Kitāb al-Uṣūl* · Radak, *Sefer HaShorashim* (<code>חוג</code> <code>בלם</code> <code>נבך</code> <code>עדן</code> <code>גרע</code> maddeleri)</strong><br>Sefaria'da yok ya da kısmî; <strong>hiçbir görüş bu iki eserden kullanılmadı</strong></div></li>
+<li><span class="cip acik">erişilemedi</span><div><strong>Origenes, <em>Comm. in Matthaeum Series</em> 134 (GCS 38) · Metzger, <em>A Textual Commentary</em> · Khrysostomos PG sütunları (PG 63 · PG 58)</strong><br><code>11c</code> analizine <strong>dâhil edilmedi</strong>; dosyanın kendi [DOĞRULANMADI] listesinde açık</div></li>
+<li><span class="cip acik">erişilemedi</span><div><strong>Yonah ibn Cenah, <em>Kitāb al-Uṣūl</em> · Radak, <em>Sefer HaShorashim</em> (<code>חוג</code> <code>בלם</code> <code>נבך</code> <code>עדן</code> <code>גרע</code> maddeleri)</strong><br>Sefaria'da yok ya da kısmî; <strong>hiçbir görüş bu iki eserden kullanılmadı</strong></div></li>
 </ul>
 `}
   ],
@@ -1762,10 +1908,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"118 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"119 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 118 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 119 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1972,7 +2118,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-118). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-119). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],
