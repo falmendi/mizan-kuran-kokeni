@@ -3075,6 +3075,36 @@ Bölümün asıl sonucu `04`ün değil `01`/`03`ün alanına düşüyor ve **not
 
 **Karar veren/uygulayan: Claude (Faik'in sorusu üzerine).** **Durum:** uygulandı; **A sınıfı sıfır**; katsayı hareketi sıfır.
 
+## K-106 · 2026-08-28 · **"O ayna nerede?" — cevap: hiçbir yere yazılmadı, bilerek. Ve soru `12d`'de bayat bir satır buldu**
+
+**Faik'in sorusu:** `12d` §5'teki *"Sidky, JIQSA 5 (2020) · Meşru kanal bulunamadı; paylaşım aynası kullanılmadı"* satırını okuyup **aynanın nerede olduğunu** sordu.
+
+### 1 · Adres kayıtlı değil, ve bu bir eksiklik değil
+
+**Aynanın adresi arşivin hiçbir yerinde yok** — ne karar defterinde, ne `12b`'de, ne `12d`'de. Bu bir unutma değil, **K-049'un uygulanmasıdır**: engellenen içerik dolanılmadı, ve dolanmanın **yolu da kaydedilmedi**. Bir adresi kayda geçirmek, kuralı ihlal etmenin talimatını arşive yazmak olurdu.
+
+**Bu turda da aranmadı.** Soru üzerine gidip bulmak, kuralı bir tur gecikmeyle çiğnemek olurdu.
+
+> **Kuralın arşiv için taşıdığı ağırlık:** `12d`'nin okuma kaydı, arşivin *"neyin arkasında birinci elden bir metin var"* iddiasının tek dayanağıdır. O kaydın güvenilirliği, kaynakların **nasıl** elde edildiğinin de temiz olmasına bağlı. Erişilemedi tablosu bu yüzden `12d`'nin en önemli bölümlerinden biri: **kuralın bedelini görünür kılıyor.**
+
+### 2 · VE ZATEN GEREKMİYOR — soru bayat bir satır buldu
+
+**Sidky K-087'de okundu.** Faik kendi kanalından temin etti, 78 sayfanın tamamı birinci elden okundu, ve okuma iki kendi-sınırını ortaya çıkardı (coğrafî atıf stemmatikten çıkmıyor; örneklem *"altmışı biraz aşkın"* varyant).
+
+Ama `12d` §5'teki satır hâlâ *"Temin listesinde (B.20, 2. sıra)"* diyordu. **B.20 K-105'te boşaldı** ve Sidky ondan çok önce, K-087'de çıkmıştı. Yani kapanmış bir kalem, kaydın bir yerinde hâlâ açık görünüyordu.
+
+**Düzeltildi:** satır üstü çizildi, K-087 kapanışı ve §1'e taşındığı işlendi. **Tarihsel kayıt olarak silinmedi** (K-021) — çünkü o satır artık iki şeyi birlikte gösteriyor: kuralın bedelini, ve bedelin nasıl ödendiğini (Faik'in meşru kanalı).
+
+> **`12d`'de altıncı bayatlık vakası.** *(Önceki beş: K-072 web altbilgisi · K-075 sentez sayımı · K-084 Ek portal okuma sayfası · K-092 satır yerleri · K-095 B.19 sayacı.)* Desen aynı: **bir kalem kapanınca kapanış, kalemin göründüğü bütün yüzeylere işlenmiyor.** Bu sefer bulan, arşiv değil **Faik'in sorusu** oldu.
+
+### 3 · Ve şu an ihtiyaç da yok
+
+**Temin listesi boş** (K-105). Açık kalan tek şey *JQS* 24/1 (2022)'nin **künye borcu**, ve o kaleme bağlı değil. Yani aynaya ihtiyaç duyacak bir kaynak arayışı **kalmadı**.
+
+**Katsayı hareketi: SIFIR.** Alt sınır **%85,6**.
+
+**Karar veren/uygulayan: Claude (Faik'in sorusu üzerine).** **Durum:** uygulandı; adres kaydedilmedi ve aranmadı; `12d` §5 düzeltildi.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.

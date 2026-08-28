@@ -140,7 +140,7 @@ Bunlar **okunmuş sayılmaz** ve hiçbir katsayıya ağırlık taşımaz (K-015 
 | **Sinai, böl. 10 (s. 365-402)** | ResearchGate | Yalnız "yazardan tam metin iste"; açık bölümler 3 ve 6 ile sınırlı | K-039 |
 | **Stefanidis, "The Qur'an Made Linear", *JQS* (2008)** | Semantic Scholar, OpenAlex, scholar.archive.org | Üçü de 429 (hız sınırı); **etik gereği curl ile dolaşılmadı** | K-057 |
 | **Firestone *EQ* maddesi (ilk tur)** | Brill | Paywall; sonra archive.org'dan okundu (K-018) | K-015 |
-| **Sidky, *JIQSA* 5 (2020): 133-210** | açık erişim araması | Meşru kanal bulunamadı; paylaşım aynası **kullanılmadı**. Temin listesinde (B.20, 2. sıra) | K-082 |
+| ~~**Sidky, *JIQSA* 5 (2020): 133-210**~~ | açık erişim araması | Meşru kanal bulunamadı; paylaşım aynası **kullanılmadı**. ~~Temin listesinde (B.20, 2. sıra)~~ → **KAPANDI (K-087):** Faik kendi kanalından temin etti, tamamı okundu, satır **§1'e taşındı**. *(Bu satır tarihsel kayıt olarak duruyor — kuralın bedelini ve bedelin nasıl ödendiğini birlikte gösteriyor. **Aynanın adresi hiçbir yere yazılmadı, bilerek** — K-106.)* | K-082, **K-087** |
 
 *(K-082'de bu tabloda duran iki satır **kapandı**: van Putten 2022 Faik'in temin etmesiyle okundu, van Putten 2020'nin kaynağı bulundu ve okundu. İkisi de §1'e taşındı — K-083.)*
 
