@@ -201,7 +201,7 @@ print("### 5 · PORTAL METIN ICI SAYI TARAMASI (K-108)\n")
 if os.path.exists(PORTAL):
     h = io.open(PORTAL, encoding="utf-8").read()
     # kanonik sayilar sentez_hesap ile ayni kaynaktan tureyecek sekilde sabit:
-    KARAR = 115
+    KARAR = 116
     kotu = 0
     kontroller = [
         (r"defterde (\d+) kayıt", str(KARAR), "karar defteri sayaci (govde)"),
@@ -210,6 +210,11 @@ if os.path.exists(PORTAL):
         (r"(\d+) kararlık", str(KARAR), "ayak bilgisi"),
         (r"(\d+) karar", str(KARAR), "genel karar sayaci"),
         (r"lehine 6:1 – (\d+):1", "20", "oran rozeti (10^1.300 = 19,95)"),
+        # K-116: sayinin YEDINCI yasama bicimi — HARFLE yazilmis hali.
+        # K-114 aday sayisini 8->10 yapti; "0 / 10" karti ve kisaca guncellendi
+        # ama iki yerde "Sekiz adayin" / "Sekiz adaydan" yaziyla kalmisti ve
+        # rakam arayan hicbir tarama bunu goremezdi.
+        (r"(\w+) aday(?:ın|dan|ın hiçbirinde)", "On", "aday sayaci (harfle yazilmis)"),
     ]
     for pat, dogru, ad in kontroller:
         bulunanlar = set(re.findall(pat, h))

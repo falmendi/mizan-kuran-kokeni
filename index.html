@@ -459,7 +459,7 @@ input[type=range]{flex:1;min-width:200px;accent-color:var(--chrome);height:26px}
 <footer class="ayak">
   <div class="ic">
     <p><strong>Mizan</strong> · Kur'an'ın kökeni üzerine açık araştırma arşivinin okur portalı · Faik (çalışma adı) &amp; Claude · 2026</p>
-    <p>Kaynak arşiv: 31 doküman, 22 betik, 115 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
+    <p>Kaynak arşiv: 31 doküman, 22 betik, 116 kararlık gerekçeli karar defteri, bağımsız denetim raporu. Bütün sayılar kanonik arşivden alınmıştır; çelişkide arşiv esastır. Nihai hesap tek komutla yeniden üretilir: <span class="mono">cd betikler &amp;&amp; python3 sentez_hesap.py</span></p>
     <p>Dokümanlar CC BY 4.0 · betikler MIT · sürüm v0.9 (durum bayraklı erken yayın). Hata bildirimi ve karşı-kanıt katkısı davetlidir; en değerli katkı, kayıtlı yanlışlayıcılardan birini tetikleyen bulgudur.</p>
   </div>
 </footer>
@@ -1220,7 +1220,7 @@ S.b09 = {
 <h2 id="sinav">Sınav nasıl işliyor</h2>
 <p class="alt">Kural basit: önce ayet, sonra iddia.</p>
 <p>Bir ayete "genişleyen evren" ya da "kıta kayması" anlamı vermeden önce şu soruyu cevaplamak gerekir: <em>bu kelime, bu cümle indiği çağda ne anlıyordu?</em> Çalışma bu soruyu tahminle değil belgeyle cevaplıyor: en eski Arapça sözlükler ve klasik tefsirler ne diyorsa, ayetin dönem-içi anlamı odur. Modern okuma ancak bu kilidin üstüne oturabiliyorsa "ayırt edici" sayılıyor.</p>
-<p>Sekiz adayın hiçbirinde oturmadı. Biri (iki deniz) klasik gelenekte kısmî bir karşılık buldu ve <strong>kova B'ye</strong> alındı; ayrıntısı aşağıda.</p>
+<p>On adayın hiçbirinde oturmadı. Biri (iki deniz) klasik gelenekte kısmî bir karşılık buldu ve <strong>kova B'ye</strong> alındı; ayrıntısı aşağıda.</p>
 <div class="tablo-sar"><table>
 <thead><tr><th>Ayet</th><th>7. yüzyılda ne anlaşılıyordu</th><th>Modern iddia</th><th>Sonuç</th></tr></thead>
 <tbody>
@@ -1380,17 +1380,17 @@ S.b09 = {
 </blockquote>
 <p>Derinlik anlamı klasik sözlükte <strong>yok</strong>. Bu bir negatif bulgudur ve öyle kaydedilmiştir: iddianın dilsel dayanağı arandı ve bulunamadı.</p>`},
     {b:"Sayı nasıl çıktı: kalemler ve bantlar", et:"−0.420", g:`
-<p>Küme toplamı iki kalemden geliyor; her kalemin bir merkez değeri ve bir belirsizlik bandı var.</p>
+<p>Küme toplamı <strong>üç</strong> kalemden geliyor; her kalemin bir merkez değeri ve bir belirsizlik bandı var. Kümedeki diğer üç kalem <span class="mono">0.00</span> taşıyor, yani "argüman kalktı" kayıtlarıdır ve toplama girmez.</p>
 <div class="tablo-sar"><table>
 <thead><tr><th>Kalem</th><th>Değer</th><th>Gerekçe</th></tr></thead>
 <tbody>
 <tr><td>Embriyoloji şeması dönemde mevcut</td><td class="mono">−0.30 <span style="color:var(--sonuk)">[−0.45, −0.15]</span></td><td>"Bilinemezdi" öncülü düştü; üstelik metin Aristoteles yerine Galenik geleneği seçiyor.</td></tr>
-<tr><td>Kilitli kozmoloji anlamları dönemin kozmografyasını paylaşıyor</td><td class="mono">−0.30 <span style="color:var(--sonuk)">[−0.45, −0.15]</span></td><td>Erken okurların literal okuması; savunmanın 10. yüzyılda doğması.</td></tr>
+<tr><td>Kilitli kozmoloji anlamları dönemin kozmografyasını paylaşıyor</td><td class="mono">−0.30 <span style="color:var(--sonuk)">[−0.45, −0.15]</span></td><td>Erken okurların literal okuması; savunmanın 10. yüzyılda doğması.</td></tr><tr><td>86:7 kilitli anlamın anatomiyle uyuşmazlığı</td><td class="mono">−0.10 <span style="color:var(--sonuk)">[−0.30, 0.00]</span></td><td>Ham hâliyle −0.25 olurdu; <strong>tür itirazı simetrik uygulandığı için indirildi</strong>.</td></tr>
 </tbody></table></div>
-<p>Kalemler tek tek toplanmıyor: aynı olguyu iki kez saymamak için korelasyon indirimi uygulanıyor. Bu kümenin ham toplamı <span class="mono">−0.700</span>, indirimli değeri <span class="mono">−0.420</span>.</p>`},
+<p>Kalemler tek tek toplanmıyor: aynı olguyu iki kez saymamak için korelasyon indirimi uygulanıyor. <strong>Baskın kalem tam değerini korur, diğerleri 0,3 katsayısıyla sayılır:</strong></p><p class="mono" style="background:var(--yuzey2);padding:12px 14px;border-radius:8px">−0.30 + 0,3 × (−0.30 + −0.10) = <strong>−0.420</strong></p><p>Ham toplam <span class="mono">−0.700</span>, indirimli değer <span class="mono">−0.420</span>. Üç satırı toplayıp formülü kendiniz koşturabilirsiniz; bu bloğun işi zaten o.</p>`},
     {b:"Bu bölümü ne çürütür", et:"yanlışlayıcı", g:`
 <ul>
-  <li>Sekiz adaydan <strong>herhangi birinde</strong>, modern okumayı destekleyen modern öncesi bir tanık bulunması: bir sözlük maddesi, bir müfessir kaydı.</li>
+  <li>On adaydan <strong>herhangi birinde</strong>, modern okumayı destekleyen modern öncesi bir tanık bulunması: bir sözlük maddesi, bir müfessir kaydı.</li>
   <li>Kur'an'da, dönemin bilgi havuzunda karşılığı olmayan ve sonradan doğrulanmış <strong>somut ve ayırt edici</strong> bir ifadenin gösterilmesi.</li>
   <li>Galenik şemanın 7. yüzyıl Arabistan'ında dolaşımda olmadığının gösterilmesi.</li>
 </ul>
@@ -1676,10 +1676,10 @@ S.b12 = {
 <p>Bu kural iki kez yanılarak öğrenildi. İlkinde bir kaynağın ne dediği, onun özetinden aktarıldı ve özet yanlış çıktı. İkincisinde bir alıntının kaynağı hiç doğrulanmadan kullanıldı ve alıntının <strong>uydurma</strong> olduğu sonradan tespit edildi.</p>
 <p>Her iki olay da deftere yazıldı ve silinmedi. Kural bundan doğdu: bir kaynağın gücü, onun hakkındaki özetten nitelendirilemez; kaynağın kendisi okunmalıdır.</p>
 <p>Bu, çalışmanın en pahalı ama en verimli kuralı oldu; sonraki turlarda birden çok yanlış aktarımı yakaladı.</p>`},
-    {b:"Karar defteri nedir?", et:"115 kayıt", g:`
+    {b:"Karar defteri nedir?", et:"116 kayıt", g:`
 <p>Çalışma boyunca alınan her karar numaralı bir deftere yazıldı: ne karar verildi, neden, hangi tarihte, kim tarafından, ve etkisi ne oldu.</p>
 <p>Defterin iki kuralı var. Birincisi: <strong>geçmiş yeniden yazılmaz</strong>. Sonradan yanlış olduğu anlaşılan bir karar silinmez; üstüne düzeltme kaydı yazılır. İkincisi: sayısal bir değişiklik ancak defterde gerekçesiyle yer alıyorsa geçerlidir.</p>
-<p>Bugün defterde 115 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
+<p>Bugün defterde 116 kayıt var. Aralarında bu çalışmanın kendi hatalarının kayıtları da bulunuyor.</p>`}
   ],
   notlar:[
     ["Künye","Bir kaynağın kimlik satırı: yazar, eser, sayfa."],
@@ -1886,7 +1886,7 @@ S.sozluk = {
     ["TERİM","Arketip","Bütün kopyaların indiği ortak ata metin."],
     ["TERİM","Ümmî","Kur'an'da altı kez geçen terim; ağırlık merkezi \"kendisine kitap verilmemiş halktan\"."],
     ["TERİM","Geç Antik Çağ","Kabaca MS 250-750 arası; Kur'an'ın doğduğu, Yahudi-Hıristiyan-Arap geleneklerinin iç içe yaşadığı dönem."],
-    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-115). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
+    ["KOD","K- ve İ- numaraları","K = karar defterinin kayıt numarası (K-001…K-116). İ = açık iş listesinin numarası. Portalda görünmezler; arşiv dosyalarında geçerler."]
   ],
   notlar:[
     ["Neden sözlük?","Arşivin iç dili teknik. Portal bu dili kullanmıyor ama arşive gidenler için karşılıkları burada duruyor."],

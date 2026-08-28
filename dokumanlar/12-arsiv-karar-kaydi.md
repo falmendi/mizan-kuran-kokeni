@@ -3733,6 +3733,51 @@ Bu cümle **altı yerde** geçiyor (`09` ×3 · `08-ON` · `08-10` · `11d` §H.
 
 **K-015 turu kalem düzeyinde çalışıyor, iddia düzeyinde değil.** Bir kalemin arkasında okuma olabilir ve yine de **o okumayı sonuca bağlayan halka** künyesiz olabilir. Bugün bulunan tam olarak buydu, ve bulan şey yine bir soru oldu — betik değil.
 
+---
+
+## K-116 · 2026-08-28 · **9. BÖLÜMÜN DERİN KATMANI GÖZDEN GEÇİRİLDİ: "sayı nasıl çıktı" bloğu SAYIYI ÜRETEMİYORDU, ve K-114'ün iki bayat sayacı kaldı**
+
+**İstek (Faik):** *"9. bölümün Derine in kısmını review eder misin?"*
+
+On blok tek tek açıldı, metinleri çıkarıldı ve kanonik değerlerle karşılaştırıldı. **Dört somut kusur.**
+
+### 1 · ⚠ EN AĞIRI: "Sayı nasıl çıktı" bloğu sayıyı üretemiyordu
+
+Bloğun tek işi okurun `−0.420`'yi kendi eliyle çıkarabilmesi. Yapamıyordu:
+
+| Blok ne diyordu | Gerçek |
+|---|---|
+| *"Küme toplamı **iki** kalemden geliyor"* | **üç** katsayı taşıyan kalem var |
+| Tabloda **iki** satır: −0.30 · −0.30 = **−0.60** | ham toplam **−0.700** |
+| *"ham toplamı −0.700"* | gösterilen satırlardan **çıkmıyor** |
+| İndirim formülü | **hiç yazılmamış** |
+
+Eksik olan **`86:7 anatomik` (−0.10)** kalemiydi — kümenin üçüncü ağırlık taşıyan kalemi, ve `09` dosyasının §4-5'inde uzun uzun anlatılan **tür indirimi** vakası. Blok onu hiç anmıyordu.
+
+**Düzeltildi:** üçüncü satır eklendi, sıfır bantlı üç kalemin neden toplama girmediği yazıldı, ve indirim **açık formülle** gösterildi: `−0.30 + 0,3 × (−0.30 + −0.10) = −0.420`. Okur artık üç satırı toplayıp formülü kendisi koşturabiliyor.
+
+> **Bu, K-108'in desenidir yine:** kontrol kendi tanımı içinde başarılıydı. Bloğun bütün sayıları **tek tek doğruydu** (−0.30 · −0.30 · −0.700 · −0.420 hepsi kanonik); yanlış olan **aralarındaki ilişkiydi**. Hiçbir bayatlık taraması bunu göremezdi, çünkü taranacak bayat sayı yok — eksik olan bir satır.
+
+### 2 · K-114'ün iki bayat sayacı
+
+`Sekiz adayın hiçbirinde oturmadı` (gövde) ve `Sekiz adaydan herhangi birinde` (yanlışlayıcı bloğu) — ikisi de **K-114'te on**a çıkmıştı. K-114 `kisaca` satırını ve `0 / 10` kartını güncellemiş, bu ikisini kaçırmıştı.
+
+> **Ve betik de göremezdi:** §5 portal metin taraması **rakam** arıyor (`defterde N kayıt`, `K-001…K-NNN`). Burada sayı **yazıyla** duruyordu: *"sekiz"*. **Sayının yedinci yaşama biçimi: harfle yazılmış hâli.**
+
+### 3 · Karara bağlanmayan iki bulgu (Faik'e sunuldu)
+
+**(a) Denge bozuk.** Derin katmanın metin hacmi ~20.700 karakter; **iki deniz bloğu tek başına 11.085, yani %54'ü.** Buna karşılık embriyoloji — kümenin **en büyük kalemi (−0.30, A derecesi)** ve bölümün vitrin vakası — **1.390 karakter.**
+
+Sebep organik: §14 her Faik sorusunda büyüdü (K-076, K-078, K-092). Ama sonuç şu: **derin katmanın ağırlığı, kanıtın ağırlığının tersine dağılmış.** İki deniz Kova B'de ve katsayıyı **sıfır** oynattı; embriyoloji kümenin motoru.
+
+**(b) K-114'ün iki adayının derin bloğu yok.** `75:3-4 banān` ve `ذرّة` gövde tablosuna satır olarak girdi ama **gidecek yerleri yok**; okur "geçemedi" görüyor, gerekçeyi göremiyor. Malzeme `09` §15'te hazır duruyor.
+
+**(c) İki kaynak listesi yan yana.** Blok 9 (elle yazılmış, 6 künye) ve blok 10 (üretilmiş, 23 kaynak) aynı katmanda. Blok 9'un blok 10'da **olmayan** bir şeyi var: **açık künye** (İbn Sînâ, *Kânûn* — okunmadı). Üretici yalnız **okunanları** listeliyor. Birleştirme, üreticiye "açık künyeler" bölümü eklemeyi gerektirir.
+
+### 4 · Etki
+
+**Katsayı hareketi: SIFIR.** `09` kümesi −0.420, `L ∈ [−1.300, −0.775]`. Değişen şey **okurun sayıyı yeniden üretebilmesi**.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
