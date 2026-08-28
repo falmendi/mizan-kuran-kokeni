@@ -2778,6 +2778,83 @@ Arşivin alıntısı doğrulandı. Üstüne üç somut delil kayda girdi:
 
 **Karar veren/uygulayan: Claude (Faik'in temin ettiği makaleyle).** **Durum:** uygulandı; kalem A sınıfından çıktı; katsayı hareketi sıfır.
 
+## K-102 · 2026-08-28 · **MEĐEDOVIĆ'İN BİRİNCİL EL YAZMASI GELDİ — basılı baskıdan bir adım daha yakın. VE ARŞİVİN HİÇ YAPMADIĞI BİR AYRIM ORTAYA ÇIKTI: SÖYLENEN mi, YAZDIRILAN mı?**
+
+**Temin:** Faik `temin/` klasörüne **`URN-3-HLNC.MPCOL-753627.pdf`** koydu (147 MB, 387 sayfa, tamamen taranmış görüntü, metin katmanı yok). `MPCOL` = **Milman Parry Collection of Oral Literature**, Harvard. Dosya cihazda incelendi: sayfalar JPEG'e dönüştürülüp okundu.
+
+### 1 · Bu tam olarak ne
+
+Kapak sayfası (s. 1) el yazısıyla şunu veriyor:
+
+> **Avdo Međedović**
+> **"Osman Delibegović i Pavičević Luka"**
+> *Pjesma na pločama* — **plaklardaki şarkı**
+> **Br: 12.389** *(Parry metin numarası)* · **Ploča broj: 5712** *(plak numarası)*
+> **July 17–20, 1935**
+
+Yani bu, arşivin andığı iki eserden **birinin birincil saha el yazmasıdır**: Nikola Vujnović'in Parry'nin alüminyum plaklarından yaptığı **transkripsiyon defteri**, düzeltme işaretleri, kenar boşluğunda beşer beşer satır numaraları ve (sonraki bir elden) Almanca sözlük notlarıyla (*"obružiti = beschimpfen"*, *"pljoska – Kantine"*).
+
+> **Bu, aradığımız *SCHS* c. VI basılı baskısından bir adım DAHA YAKIN bir kaynaktır.** Basılı baskı bu defterin edisyonudur; defterin kendisi elimizde.
+
+### 2 · Satır sayısı BİRİNCİL KAYNAKTAN ölçüldü — ve ~7.136 çıktı
+
+Kenar numaralandırması sürekli ve beşer beşer. İki bağımsız kontrol:
+
+| Kontrol | Değer |
+|---|---|
+| s. 1 → ilk numaralar 5, 10 | başlangıç 1 |
+| s. 200 → numaralar **3665, 3670, 3675, 3680** | sayfa başına **18,40** satır |
+| s. 387 → numaralar **7125, 7130, ~7135**, ardından **★** (şarkının sonu) | sayfa başına **18,48** satır (200→387 arası) |
+| Doğrusallık sınaması | s. 1'in oranından öngörülen son satır **7121**; gözlenen **~7135**; **sapma %0,2** |
+
+**Hüküm: bu el yazmasındaki icra ~7.136 dizedir.** Numaralandırma 387 sayfa boyunca kesintisiz ve iki uçtan tutarlı; ara sayfa kontrolü de tutuyor.
+
+### 3 · ⚠ VE İŞTE ARŞİVİN HİÇ YAPMADIĞI AYRIM
+
+Arşiv (`06/07` B.2) şunu yazıyor: *"Avdo Međedović'in icraları — Smailagić Meho'nun Düğünü **12.311 dize**, Osmanbeg Delibegović **13.326 dize**. Okuryazar olmayan bir sözlü kültür, İlyada ölçeğinde eser **üretip icra edebiliyor.**"*
+
+**Ama bu el yazması aynı şarkının SÖYLENEN (plağa okunan) hâlidir ve ~7.136 dizedir — 13.326 değil.**
+
+Demek ki arşivin 13.326 rakamı bu şarkının **söylenen** hâline ait değil. Büyük olasılıkla **yazdırılan** (dikte edilen) hâline ya da basılı baskının bütününe ait. **Arşiv bu iki kipi hiç ayırmamıştı**, ve ayrım kalemin cümlesinde **yük taşıyor**: *"üretip **icra edebiliyor**"* iddiası, sayının hangi kipten geldiğine bağlıdır.
+
+**İkinci somut bulgu, aynı sayfadan (s. 387).** Şarkının bitiş yıldızından hemen sonra yeni bir oturum açılıyor:
+
+> **"Pjevanje II. (nastavak)"** — İkinci söyleyiş (devam)
+> **Ploča 6471** · **Ruk. Broj: 12.441** · **Aug 1–3, 1935**
+> **N:** *"Koju ćeš pjesmu pjevat, Avdo?"* — **A:** *"Pavičević Luka."* — **N:** *"A kad si, gdje si tu pjesmu čuo…"*
+
+Yani Vujnović'in standart röportajıyla açılan **ayrı bir oturum**. Sonuç: bu şarkının söylenen hâli **en az iki oturuma** yayılmış (17-20 Temmuz ve 1-3 Ağustos), ve elimizdeki PDF **12.389'un tamamı + 12.441'in ilk sayfasıdır.**
+
+**Ve birinci oturumun kendisi dört gün sürmüş.** Yani ~7.136 dize bile tek oturuşta değil.
+
+### 4 · İki yönlü değerlendirme (K-042)
+
+| Kalemin aleyhine | Kalemin lehine |
+|---|---|
+| Söylenen hâlin bir oturumu ~7.136 dize — anılan rakamın **yarısı kadar** | 7.136 dize **söylenmiş** olarak yine de devasa: İlyada ~15.700, Odysseia ~12.100 dize |
+| O oturum bile **dört güne** yayılmış; "tek icra" imgesi yanlış | **Aynı ozan aynı şarkıyı üç hafta içinde İKİ KEZ** söylemiş (Temmuz ve Ağustos) — arşivde olmayan, kapasiteyi **güçlendiren** bir veri |
+| 13.326'nın hangi kipten geldiği **arşivde hiç sorulmamış** | Kayıt aygıtı, plak numaraları, tarih ve röportaj protokolü belgeli — kanıtın **niteliği yükseldi** |
+
+### 5 · HÜKÜM: katsayı oynatılmadı, ifade düzeltildi, kalem HÂLÂ A SINIFINDA
+
+**Katsayı −0.35 yerinde kalıyor.** Kalemin yendiği itiraz *"bir insan bu ölçekte eser üretemez"*dir; belgeli bir **7.136 dizelik söyleyiş** o itirazı zaten tümüyle yıkar. Rakamın yarıya inmesi hükmü değiştirmiyor.
+
+**Ama kalem KAPANMADI ve A sınıfından çıkmadı.** Sebep dürüstlük: elimizde **iki şarkıdan birinin, iki oturumdan birinin** birincil metni var. *Smailagić Meho* (12.311) hiç açılmadı; 12.441 (ikinci oturum) elimizde değil; ve **13.326'nın kipi belirsiz.** Kalem, bu üçü kapanana kadar açık kalır.
+
+> **DOKUZUNCU DESEN ÖRNEĞİ — ve bu sefer kaynak basılı bile değil, EL YAZMASI.** Önceki sekizinde özet, kaynağın ihtiyat kaydını ya da çıkarım sınırını düşürüyordu. Burada düşen şey bir **kip ayrımı**: "icra edilen" ile "yazdırılan" arasındaki fark, ikinci elden aktarımda tamamen kaybolmuş. Desen artık şunu da gösteriyor: **kaynağa ne kadar yaklaşırsak, özetin sildiği ayrım o kadar somutlaşıyor.**
+
+### 6 · Açılan yeni işler
+
+- **İ-72:** *Smailagić Meho*'nun (12.311) birincil el yazması — MPCOL'da aynı seride aranacak.
+- **İ-73:** 12.441 (Pjevanje II) — bu şarkının ikinci oturumu.
+- **İ-74:** **13.326 hangi kipten?** Söylenen mi, yazdırılan mı? Bu kalemin ifadesini belirleyen soru. Basılı *SCHS* c. VI ya da MPCOL kataloğu cevaplayabilir.
+
+**Uygulama:** `06/07` B.2'ye birincil el yazması kaydı ve kip uyarısı eklendi · `12b`'ye MPCOL künyesi girildi (Foley "aday" satırının yanına) · `12d` §1'e satır eklendi (tam okuma **38 → 39**; "okunan" sütunu kapsamı açıkça beyanlı) · üç yeni açık iş.
+
+**Not (çalışma dosyaları):** sayfa görüntüleri `temin/_tarama/` altında bırakıldı (11 JPEG). Silinmesinde sakınca yok; arşiv paketine girmez.
+
+**Karar veren/uygulayan: Claude (Faik'in temin ettiği el yazmasıyla).** **Durum:** uygulandı; kalem A sınıfında kaldı; katsayı hareketi sıfır.
+
 ## Açık iş listesi
 
 **Sahip sütunu:** F = Faik · C = Claude. Sözleşme gereği **yorum ve ağırlıklandırmada nihai söz Faik'te**; araştırma ve tarama Claude'da.
@@ -2849,7 +2926,10 @@ Arşivin alıntısı doğrulandı. Üstüne üç somut delil kayda girdi:
 | İ-67 | Portal derin katmanının tamamlanması (01-08, 10-12 bölümlerinin kalan "derine in" blokları) | C | sürüyor |
 | İ-17 | *(açılış sayımı)* 126 açık `[DOĞRULANMADI]` kaleminden **katsayıya dayanan 35'i** öncelikli doğrulanmalı | C | **sürüyor** — güncel **16 tam + 3 kısmen** (K-095 düzeltmesi; sayaç K-084'ten beri bayattı); açık sayımı **115** (12b B.19); "en kritik" üçlü kapandı. **K-095 taraması:** 24 katsayılı kalemin **4'ünün** dayanağı hiç açılmamış |
 | **İ-68** | **Bant kuralı (K-086/K-093/K-094)** | **F** | **ÜÇÜNCÜ YOL SEÇİLDİ (K-097):** bant genişletilmeyecek, **dört kaynak okunacak**. Künyeler tespit edildi (4 tam, 1 aday), erişim yolları B.20'de. Kaynaklar gelene kadar kural **yazılı ama uygulanmamış** durumda; K-095'in sayısal tablosu geçerli |
-| **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** |
+| **İ-70** | **Temin (K-097):** ~~Flowers~~ **K-098** · ~~Stein~~ **K-099** · ~~Aziz~~ **K-101** · **Stewart *JQS* 24/1 (2022) — ÖNCELİKLİ** · Foley/*SCHS* *(en az gerekli)* | **F** | **2 kaldı** — *SCHS* ayağı için **birincil el yazması K-102'de geldi** (MPCOL 12.389) |
+| **İ-72** | *Smailagić Meho*'nun (12.311 dize) birincil el yazması — MPCOL aynı seride | F | yeni (K-102) |
+| **İ-73** | Parry metin **12.441** — *Pavičević Luka*'nın ikinci söyleyiş oturumu (Ploča 6471, 1-3 Ağu 1935) | F | yeni (K-102) |
+| **İ-74** | **13.326 hangi kipten: söylenen mi, yazdırılan mı?** Međedović kaleminin ifadesini belirleyen soru | C/F | yeni (K-102) |
 | ~~İ-71~~ | ~~Stein kaleminin katsayısı: +0.10 → +0.05~~ | **F** | **KAPANDI (K-100) — KABUL EDİLDİ.** K-050'den beri ilk katsayı hareketi; alt sınır %85,2 → **%85,6** |
 | **İ-69** | `12d`'nin erken-oturum boşluğu: `03b` gibi başka dosyalarda da kayda girmemiş okuma satırları olabilir (K-095 bir örneğini kapattı) | C | yeni |
 | İ-18 | `08-ON` §4.2 ρ tablosu, güncel listeyle yeniden koşuldu | C | **tamamlandı** — ve hüküm değişti (aşağı bkz.) |

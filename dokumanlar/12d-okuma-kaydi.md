@@ -56,6 +56,7 @@ Makalenin ya da bölümün tamamı birinci elden okundu.
 | **Stein, Peter, "Literacy in Pre-Islamic Arabia: An Analysis of the Epigraphic Evidence"**, in Neuwirth/Sinai/Marx (eds.), *The Qurʾān in Context*, Brill 2010: 255-280 | tamamı (26 s.); kullanılan yerler ss. 256-257, 263, 266, 268, 271, 273 | Faik temin etti (yazarın academia yüklemesi) | K-099 | Çekirdek dayandı, **üç düzeltme**: "ticarî okuryazarlık" **Nöldeke'nin tavizi** · arşivin atladığı cümle *("Mekke ve Medine'de okuryazarların varlığı epeyce makul", Yahudi/Hıristiyan bağıyla)* **kalemin aleyhine** · Hicaz hükmü üç kez kayıtlı **ekstrapolasyon**. Katsayı önerisi Faik'te |
 | **Stewart, Devin J., "Speech Genres and Interpretation of the Qurʾan", *Religions* 12/7 (2021): 529**, DOI `10.3390/rel12070529` | tamamı (34 s.); kullanılan yerler ss. 9, 11, 12, 14, 22-23, 28 | Faik temin etti (açık erişim) | K-099 | **Arşivin andığı makale DEĞİL** (o *JQS* 24/1, 2022). Komşu çalışma; tür listesinin kaynağı, İbn Hişâm'la kâhin repertuvarı teyidi, ve **Stewart'ın kendi ihtiyat kaydı**: İslamî gelenek kâhin icraları hakkında *"sınırlı malzeme muhafaza eder"* |
 | **Aziz, Hasan, "Did Prophet Mohammad (PBUH) have epilepsy? A neurological analysis", *Epilepsy & Behavior* 103 Part A (2020), no. 106654**, DOI `10.1016/j.yebeh.2019.106654` | tamamı (6 s.); kullanılan yerler §§3.2, 3.3, 3.5 ve sonuç | Faik temin etti (**açık erişim, CC BY-NC-ND** — K-097'nin "ücretli" notu yanlıştı) | K-101 | Çekirdek dayandı, üç somut delil eklendi (`oseeb`/`omeeb` hatası · terminolojik sessizlik · Gibbon/Carlyle/Watt reddi); **üç ihtiyat kaydı**: analiz hadisi klinik veri sayıyor, on epizottan biri nöbeti taklit ediyor, sonuç bir **çağrı** |
+| **Međedović, Avdo, *"Osman Delibegović i Pavičević Luka"*, *Pjesma na pločama*, Parry metin no. 12.389, Ploča 5712, 17-20 Tem 1935 — EL YAZMASI, 387 s.** (transkripsiyon: N. Vujnović) | **kapsam açıkça: kapak (s. 1), ilk sayfalar (1-8), ara kontrol (s. 200), son sayfalar (383-387)** — numaralandırmanın sürekliliği doğrulandı, **bütün sayfalar tek tek okunmadı** | Faik temin etti · Harvard **MPCOL** `URN-3-HLNC.MPCOL-753627` | K-102 | **Satır sayısı birincil kaynaktan: ~7.136** (doğrusallık sapması %0,2). **Bu SÖYLENEN hâl; arşivin andığı 13.326 değil.** Son sayfada ikinci oturum açılıyor (Ruk. 12.441, 1-3 Ağu 1935). **Arşivin hiç yapmadığı kip ayrımı ortaya çıktı** |
 
 ### 1b · `03b` TARAMASINDA TAM METİN OKUNAN SEKİZ KAYNAK — **K-095'te bu kayda eklendi**
 
@@ -177,6 +178,7 @@ Dürüstlük gereği açıkça yazılıyor:
 | | Sayı |
 |---|---|
 | Tam okunan modern makale/bölüm | **38** — sayfa aralığı beyanlı **30** *(+Aziz, K-101)* + `03b` taramasından gelen, sayfa kaydı olmayan **8** *(§1b, K-095)* |
+| Birincil arşiv el yazması, kapsamı beyanlı | **1** *(MPCOL 12.389, K-102 — §1'de ayrı satır; tam sayfa taraması DEĞİL)* |
 | Tefsir, sözlük ve korpus sorgusu | **14 kayıt** (8 sözlük tek satırda) |
 | Sayfa aralığı beyanlı kısmî okuma | **8** — gerçek eksik **ikiye** indi (Goudarzi gövdesi · Sinai ss. 71-119); Dye LCdH böl. XIX **K-093'te kapandı** |
 | Yalnız özet/önizleme/fragman | **4** |
